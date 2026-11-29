@@ -42,9 +42,9 @@ All37 tractates remain incomplete. Captured production records11819/81793 segmen
 | L06 | Beitzah | 1151 | 412 | 739 | Beitzah 15b:1 | 2 |
 | L06 | Meilah | 515 | 416 | 99 | Meilah 18a:8 | 2 |
 
-## Exact resume and blockers
+## Capture-time blockers and later resume state
 
-Use the active run and coordinator ledger revision7. This capture preserves ledger6 as historical evidence. Verify CURRENT against the saved snapshot/proposal chain before resuming; never reset a job to this release. All six local source packages remain available and byte-pinned.
+Use the current active-run pointer and its assignment ledger, not the historical owner epochs in this table. This capture preserves ledger revision 6 as historical evidence. Verify CURRENT against the saved snapshot/proposal chain before resuming; never reset a job to this release. All six local source packages remain available and byte-pinned.
 
 - L01: Chagigah has complete recorded extraction but targeted corrections and required independent review remain. Existing Chullin/Chagigah exclusions and all qualifications stay explicit.
 - L02: completed bounded repair package recovered and published at b5eaa75587367905d796fb361b2b81aae494ed8f in draft PR21. Keritot4a1 attribution uncertainty and reader-anchor issue remain; resume production at4a2 only under existing ownership.
@@ -56,3 +56,11 @@ Use the active run and coordinator ledger revision7. This capture preserves ledg
 Lane leads were idle at inspection; several turns ended at platform usage limits. Use available authorized agents and preserve lane ownership, evidence and per-job epochs. No new metered API spending or automatic merges. Exact per-job hashes and local resume paths are in PRODUCTION_PROGRESS_AUDIT_20261129.json; thread states are in AGENT_PROGRESS_20261129.json.
 
 Complete missing required passes, source accounting and declared independent cohorts before full tractate delivery. Optional enrichment does not block core completion. No supervised export is authorized by this partial assembly.
+
+## Post-capture continuation — 2026-11-29
+
+The table above is frozen release accounting. Tamid subsequently reached 207/207 segments in every recorded core pass under epoch 2, snapshot `338f6684498137f192af50a15992e98860a3c3f3bdc854055e73cf9d9a9663f8`, published in draft PR22 at `c77f957f50dc3fbe80794024cffa3f24312222bd`. Its new 37 segments remain outside this assembly; fresh independent reading and comparison are in progress. Current live extraction therefore totals 11,856 segments per pass, with 69,937 remaining. Full tractate admission remains zero.
+
+Makkot's replacement reader and comparison completed their bounded ten-core sample. The producer then submitted the E1/E2/A1 correction under epoch 4, snapshot `90a507d4df2957cc379bc87c2c1902af9d7ae902c31d1e2abbc1ab063e3faf13`, preserving 253 segments per pass. All 186 portable package artifacts verified; full replay and identical exports passed. The original comparator is performing the exact-version bounded recheck. Reader error R1 and interpretive restrictions U1/U2 remain explicit. These changes do not revise the frozen corpus or its review031 cutoff.
+
+The abandoned Tamid census plan has no reading artifacts and its actual plan hash differs from its freeze declaration. Both originals are preserved, receive zero credit, and are not the source plan used by the fresh reviewer. Resume from the authoritative current ledger and exact job CURRENT pointers; do not restore capture-time states.
