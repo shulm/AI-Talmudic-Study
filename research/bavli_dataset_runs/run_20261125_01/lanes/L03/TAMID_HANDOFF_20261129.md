@@ -15,3 +15,7 @@ Injected checkpoint interruption left CURRENT unchanged; identical resubmission 
 The interrupted011 builder and frozen prior20-core reading are preserved byte-for-byte. This successor producer saw both; no fresh/blind independent claim is made. Initial unsupported actor-only attribution proposals were removed without changing the schema or assigning actors false speaker roles; original builder and recovery retained. Historical010 bounded review remains restricted to its own version. Printed33b:2 entry/exit variant remains uncertain.
 
 Next: independent continuation comparison and remaining full-tractate review gates. No additional source remains to extract. Do not change the frozen integration capture or infer acceptance from extraction completion. Other L03 jobs and uncommitted work were not modified.
+
+## Later targeted correction152
+
+Current17-proposal snapshot `66c1f86a3685febbdbebe2cfea6c2803376c31ab65a2f0c5f1f202e00055d53d`, proposal `9e877ba94a5ad65d1100942a258c1067d2de0cdbbabc4b00472e8d4182a6791d`. P1 anonymous gate respondents/version distinction/response relation and S1 bounded Sabbath context corrected; independent recheck pending. OptionalP2/P3 unchanged, initial review and R1/R2/U1/U2/U3 preserved.207coverage perpass unchanged, no delivery/eligibility. Full-prefix replay and identical58-file exports passed. See [response](tamid/correction152_20261129/RESPONSE.json). Original continuation hashes above remain historical.
