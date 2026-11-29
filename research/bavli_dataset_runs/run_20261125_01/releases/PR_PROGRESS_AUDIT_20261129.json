@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-29",
+  "pull_requests": [
+    {
+      "headRefName": "codex/l01-production-20261125",
+      "headRefOid": "b8877a16f0b2b2f56cb3f5dd9c6a8b4c06b85450",
+      "isDraft": true,
+      "mergedAt": null,
+      "number": 23,
+      "state": "OPEN",
+      "url": "https://github.com/shulm/AI-Talmudic-Study/pull/23",
+      "lane": "L01",
+      "local_head": "b8877a16f0b2b2f56cb3f5dd9c6a8b4c06b85450",
+      "local_matches_remote": true
+    },
+    {
+      "headRefName": "codex/bavli-l02-production",
+      "headRefOid": "b5eaa75587367905d796fb361b2b81aae494ed8f",
+      "isDraft": true,
+      "mergedAt": null,
+      "number": 21,
+      "state": "OPEN",
+      "url": "https://github.com/shulm/AI-Talmudic-Study/pull/21",
+      "lane": "L02",
+      "local_head": "b5eaa75587367905d796fb361b2b81aae494ed8f",
+      "local_matches_remote": true
+    },
+    {
+      "headRefName": "codex/bavli-l03-production-20261125",
+      "headRefOid": "778e24b1a6ed62f0a70acad1f0921453ffde0af0",
+      "isDraft": true,
+      "mergedAt": null,
+      "number": 22,
+      "state": "OPEN",
+      "url": "https://github.com/shulm/AI-Talmudic-Study/pull/22",
+      "lane": "L03",
+      "local_head": "778e24b1a6ed62f0a70acad1f0921453ffde0af0",
+      "local_matches_remote": true
+    },
+    {
+      "headRefName": "codex/bavli-l04-production-20261126",
+      "headRefOid": "7cd06a940a752db586b51315f8f313708aba0f18",
+      "isDraft": true,
+      "mergedAt": null,
+      "number": 29,
+      "state": "OPEN",
+      "url": "https://github.com/shulm/AI-Talmudic-Study/pull/29",
+      "lane": "L04",
+      "local_head": "7cd06a940a752db586b51315f8f313708aba0f18",
+      "local_matches_remote": true
+    },
+    {
+      "headRefName": "dataset/bavli-l05-production-20261126",
+      "headRefOid": "dd32b38ccd03d0ed37e8b9a1c6df738c7021eef3",
+      "isDraft": true,
+      "mergedAt": null,
+      "number": 28,
+      "state": "OPEN",
+      "url": "https://github.com/shulm/AI-Talmudic-Study/pull/28",
+      "lane": "L05",
+      "local_head": "dd32b38ccd03d0ed37e8b9a1c6df738c7021eef3",
+      "local_matches_remote": true
+    },
+    {
+      "headRefName": "codex/bavli-l06-production-20261126",
+      "headRefOid": "8ac8ff5a143dac328f444265b310dd61f8007d23",
+      "isDraft": true,
+      "mergedAt": null,
+      "number": 24,
+      "state": "OPEN",
+      "url": "https://github.com/shulm/AI-Talmudic-Study/pull/24",
+      "lane": "L06",
+      "local_head": "8ac8ff5a143dac328f444265b310dd61f8007d23",
+      "local_matches_remote": true
+    },
+    {
+      "headRefName": "codex/bavli-integration-release-20261126",
+      "headRefOid": "318c621902dc31b3fbe93774c5b80235d90f4f4e",
+      "isDraft": true,
+      "mergedAt": null,
+      "number": 30,
+      "state": "OPEN",
+      "url": "https://github.com/shulm/AI-Talmudic-Study/pull/30",
+      "lane": "integration",
+      "local_head": "318c621902dc31b3fbe93774c5b80235d90f4f4e",
+      "local_matches_remote": true
+    }
+  ],
+  "l02_recovery": {
+    "commit": "b5eaa75587367905d796fb361b2b81aae494ed8f",
+    "manifest_sha256": "2d302afe25153093fd1841cdf7a9db71b160e78dbf4b59d83a0b9d38eb825cd0",
+    "manifest_files_verified": 18,
+    "manifest_file_bytes": 3289044,
+    "external_review_bindings_verified": 5,
+    "live_job_owner_snapshot_pins_verified": 5,
+    "exact_delta_replays_passed": 3,
+    "bm001_correction_replay_passed": true,
+    "scope": "Packaging only. No new semantic completion or eligibility. Keritot4a1 voice uncertainty and reader anchor issue remain."
+  },
+  "resume_blockers": [
+    {
+      "lane": "L02",
+      "tractate": "Keritot",
+      "status": "L02 completed wave now published; unresolved 4a:1 attribution and immutable reader-anchor correction remain; next production4a:2 depends on existing review/capacity gates.",
+      "resume_path": "C:/Users/David/.codex/worktrees/bavli-l02-production/AI Talmudic Study/research/bavli_dataset_runs/run_20261125_01/lanes/L02/WAVE_20261127.md",
+      "next_action": "Verify and publish existing exact package preserving original reading and residual uncertainty; continue next 4a:2 only under existing owner",
+      "no_new_review_credit": true
+    },
+    {
+      "lane": "L03",
+      "tractate": "Tamid",
+      "status": "170/207 completed; bounded_011 has build.py only, fresh SOURCE_READING and manifest exist, no submitted next-window proposal or comparison in that directory",
+      "resume_path": "C:/Users/David/.codex/worktrees/bavli-l03-production/AI Talmudic Study/research/bavli_dataset_runs/run_20261125_01/lanes/L03/tamid/bounded_011_20261127/build.py",
+      "reading_path": "C:/Users/David/.codex/worktrees/bavli-l03-production/AI Talmudic Study/research/bavli_dataset_runs/run_20261125_01/lanes/L03/tamid_next20_011_review_20261127",
+      "next_action": "Inspect unfinished builder against exact CURRENT; finish authorized bounded proposal/replay and distinct comparison, preserve prior correction_010 and census; next core32b:2",
+      "no_new_review_credit": true
+    },
+    {
+      "lane": "L05",
+      "tractate": "Temurah",
+      "status": "104/1150; initial comparison requires T22-R01 material continuation repair and T22-W01 uncertain abbreviated speaker title; prepared correction JSON and author script exist but no correction submission/recheck in session22",
+      "resume_path": "F:/Sefaria_QA/worktrees/bavli-l05-production-20261126/research/bavli_dataset_runs/run_20261125_01/lanes/L05/session_20261127_22/README.md",
+      "correction_path": "F:/Sefaria_QA/worktrees/bavli-l05-production-20261126/research/bavli_dataset_runs/run_20261125_01/lanes/L05/session_20261127_22/temurah_T22_R01_W01_correction.json",
+      "next_action": "Read 34 missing context segments5b:5–6a:13; validate prepared context correction against CURRENT; submit under existing owner only, independent exact recheck, package/archive. No new core credit. Horayot session23 remains held."
+    }
+  ]
+}
