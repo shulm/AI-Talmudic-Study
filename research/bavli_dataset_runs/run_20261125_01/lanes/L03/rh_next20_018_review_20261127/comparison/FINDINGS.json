@@ -1,0 +1,28 @@
+{
+  "artifact_kind": "independent_exact_version_findings",
+  "agent_id": "/root/blind_review",
+  "model": null,
+  "route": "interactive_agent",
+  "snapshot_sha256": "616852734b13eb9f5d2ef8684baab242f51dae7b9f89de64a5c776f06d67395c",
+  "source_reading_sha256": "da0bf6a1ab988e7aa91e3af2ebea9a796bf7cc74452b682d548765677a8092e8",
+  "findings": [
+    {
+      "id": "RH018-01",
+      "record_ids": [
+        "rh.e3.b018.yitzhak_shmuel"
+      ],
+      "source_scope": "Rosh Hashanah 13b:11 [25,10]",
+      "issue": "The raw title is abbreviated א\"ר. Candidate and transmission chain expand it to Rabbi Yitzhak bar Nahmani without identifying expansion as editorial/conventional; frozen reader finding035 explicitly requires qualification. The actual Yitzhak→Shmuel chain is correct.",
+      "minimum_repair": "Retain the raw abbreviated title or add an explicit uncertainty/scope caveat that Rabbi is a conventional/contextual expansion rather than fully spelled source text. Do not force Rav or change chain. Preserve initial record and immutable dependent-reference updates.",
+      "evidence": [
+        {
+          "end_char": 145,
+          "quote": "א\"ר יצחק בר נחמני אמר שמואל הלכה כרבי יוסי בן כיפר שאמר משום ר\"ש שזורי מתקיף לה רבי זירא ומי אמר שמואל הכי והאמר שמואל לכל אין בילה חוץ מיין ושמן",
+          "segment_id": "seg_148b1859177c03418931",
+          "start_char": 0
+        }
+      ]
+    }
+  ],
+  "review_status": "Semantic reading completed; exact integrity checks and full finding map being finalized."
+}

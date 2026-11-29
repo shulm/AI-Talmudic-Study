@@ -1,0 +1,3 @@
+Exact correction recheck; next production under coordinator instructions at13a8, reuse context through13b2 and preserve withdrawn initial harvest proof. No additional cores.
+Snapshot d2c644610100244f4cff5191bff6c32e19f830798fde59b3ce6af4ee0a2f333f; proposal b8fae06fb85b5c93511006f4b2a20a6606d1e41e17831324144f3fc32cf83e85
+302/1025 per layer unchanged,723remain. OwnerL03/rosh_hashanah epoch3. Export F:\Sefaria_QA\bavli_production_run_20261125_01\L03\bavli_rosh_hashanah\exports\correction_017_20261127

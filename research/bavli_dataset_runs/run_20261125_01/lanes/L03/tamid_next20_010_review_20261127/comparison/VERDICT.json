@@ -1,0 +1,727 @@
+{
+  "verdict": "REWORK_TARGETED",
+  "reviewer": "/root/yevamot",
+  "snapshot_sha256": "41c258e76698e2cd8e587cdefdc12ccb9136f5faba4c7b6073677007b8aa6fc6",
+  "proposal_sha256": "8cdd7451ac634d4f0fa35e776b27c5c53d5cda4cd042e4192da6a518fa6e1afe",
+  "receipt_sha256": "a04e5eecd04cfef9242eb0168e6020f3ed70b573a8491a29503323aa1e414640",
+  "producer_manifest_sha256": "89c7492dd0b64a47c6a4819ac43c7b3a5c38b059465ad37f9bc5a74b9528bcb0",
+  "source_reading_sha256": "397c6ae0e91045d894268fb1b284c0285682d7cc5022944a87abc71f8adac1b1",
+  "review_exposure": {
+    "new_tamid010_producer_labels_seen": false,
+    "prior_tamid004_006_comparisons_seen": true,
+    "prior_tamid005_006_source_preparations": true,
+    "tamid_production_authorship": false,
+    "fresh_blind_cohort": false,
+    "random_cohort": false
+  },
+  "method": "Frozen source-only manual reading followed by exact-version comparison; prior review exposure disclosed. No fresh blind/random cohort.",
+  "findings": [
+    {
+      "id": "T010-01",
+      "source_ref": "Tamid 31b:11",
+      "source_quote": "מכדי אין עניות במקום עשירות אמאי עבדי דשיש ניעבדו דכסף ניעבדו דזהב אמר רב חיננא בשם רבי אסי ורבי אסי בשם רבי שמואל בר רב יצחק מפני שהוא מרתיח:",
+      "record_ids": [
+        "tam008.context.heat_chain"
+      ],
+      "problem": "The single transmitter row lists Rav Hinena, Rabbi Asi and Rabbi Shmuel bar Rav Yitzhak together as candidate identities. The source gives two definite reporting links, not three uncertain identities for one transmitter; final reported authority is not another transmitter on this evidence.",
+      "minimal_repair": "Preserve full chain; revise candidate identity to actual initiating transmitter, with scope explicitly identifying the nested Rabbi Asi transmission and final authority, or split the two explicit transmitter links into distinct attribution rows. Refresh dependent coverage. No claim that source chain itself is wrong."
+    },
+    {
+      "id": "T010-02",
+      "source_ref": "Tamid 32b:1",
+      "source_quote": "אמר להו מי אכלי אינשי נהמא דדהבא אמרו ליה אלא אי נהמא בעית לא הוה לך באתרך נהמא למיכל דשקלית ואתית להכא כי נפיק ואתי כתב אבבא דמחוזא אנא אלכסנדרוס מוקדון הויתי שטייא עד דאתיתי למדינת אפריקי דנשיא ויליפת עצה מן נשיא",
+      "record_ids": [
+        "tam010.bread_rebuke",
+        "tam010.gold_bread_q"
+      ],
+      "problem": "Women’s distinct rhetorical question why he travelled here if bread was available at home is preserved as a claim but absent from question layer. The only question at this source is Alexander’s gold-bread question; it has a different speaker and content.",
+      "minimal_repair": "Add the evidence-anchored women’s rhetorical question, retain existing reply claim, and link its rebuke/answer role narrowly. Refresh questions/edges/reconciliation coverage without adding source coverage."
+    }
+  ],
+  "mapping": [
+    {
+      "reader_id": "tam010.f001",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.marble_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f002",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.heat"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f003",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.heat_chain"
+      ],
+      "disposition": "partial_requires_repair"
+    },
+    {
+      "reader_id": "tam010.f004",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.morning_lemma"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f005",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.location_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f006",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.day",
+        "tam008.context.hisda"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f007",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.baraita_day"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f008",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.day_alt"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f009",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.obligation"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f010",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.day_remaining"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f011",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.morning"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f012",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.afternoon"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f013",
+      "scope": "core",
+      "producer_ids": [
+        "tam008.context.morning_lemma",
+        "tam008.context.morning"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f014",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.ten_questions"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f015",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.distance_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f016",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.distance"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f017",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.sun_east",
+        "tam010.sun_west",
+        "tam010.sun_mid"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f018",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.equal"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f019",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.psalm_distances"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f020",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.why_both"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f021",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.sun_visibility_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f022",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.sun_direct"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f023",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.creation_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f024",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.creation",
+        "tam010.creation_verse"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f025",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.light_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f026",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.no_solution",
+        "tam010.nonanswer_motive"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f027",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.darkness_challenge_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f028",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.fear_cosmology"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f029",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.earlier_answer_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f030",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.initial_casual"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f031",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.repeated_inquiry"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f032",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.wise_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f033",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.wise"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f034",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.strong_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f035",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.strong"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f036",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.rich_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f037",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.rich"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f038",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.live_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f039",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.live"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f040",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.die_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f041",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.die"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f042",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.accepted_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f043",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.accepted"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f044",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.alexander_politics"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f045",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.habitation_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f046",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.habitation"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f047",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.sailors"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f048",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.wisest_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f049",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.wisest",
+        "tam010.one_answer"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f050",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.oppose_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f051",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.oppose"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f052",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.death_threat"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f053",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.royal_power",
+        "tam010.royal_honesty"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f054",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.purple"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f055",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.gold_chains"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f056",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.africa_intent"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f057",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.dark_mountains"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f058",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.journey_insistence",
+        "tam010.route_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f059",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.libyan_donkeys"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f060",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.ropes",
+        "tam010.return_rope"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f061",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.journey_done"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f062",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.war_intent"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f063",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.women_killed"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f064",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.king_killed"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f065",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.bread_request",
+        "tam010.gold_bread"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f066",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.gold_bread_q"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f067",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.bread_rebuke"
+      ],
+      "disposition": "partial_requires_repair"
+    },
+    {
+      "reader_id": "tam010.f068",
+      "scope": "core",
+      "producer_ids": [
+        "tam010.inscription"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f069",
+      "scope": "context",
+      "producer_ids": [
+        "tam010.context.fish",
+        "tam010.context.eden_inference"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f070",
+      "scope": "context",
+      "producer_ids": [
+        "tam010.context.face"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f071",
+      "scope": "context",
+      "producer_ids": [
+        "tam010.context.gate",
+        "tam010.context.gate_reply"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f072",
+      "scope": "context",
+      "producer_ids": [
+        "tam010.context.king_request",
+        "tam010.context.gulgalta"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f073",
+      "scope": "context",
+      "producer_ids": [
+        "tam010.context.eye"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f074",
+      "scope": "context",
+      "producer_ids": [
+        "tam010.context.dust",
+        "tam010.context.proverb"
+      ],
+      "disposition": "represented"
+    },
+    {
+      "reader_id": "tam010.f075",
+      "scope": "context",
+      "producer_ids": [],
+      "disposition": "future_context_not_produced_no_current_coverage_claim"
+    },
+    {
+      "reader_id": "tam010.f076",
+      "scope": "context",
+      "producer_ids": [],
+      "disposition": "future_context_not_produced_no_current_coverage_claim"
+    },
+    {
+      "reader_id": "tam010.f077",
+      "scope": "context",
+      "producer_ids": [],
+      "disposition": "future_context_not_produced_no_current_coverage_claim"
+    },
+    {
+      "reader_id": "tam010.f078",
+      "scope": "context",
+      "producer_ids": [],
+      "disposition": "future_context_not_produced_no_current_coverage_claim"
+    },
+    {
+      "reader_id": "tam010.f079",
+      "scope": "context",
+      "producer_ids": [],
+      "disposition": "future_context_not_produced_no_current_coverage_claim"
+    }
+  ],
+  "core_findings": 68,
+  "core_findings_represented_fully": 66,
+  "core_findings_partial": 2,
+  "context_findings": 11,
+  "context_findings_represented": 6,
+  "integrity": {
+    "source_spans": 285,
+    "proposal_rows": 225,
+    "source_indices": true,
+    "live_dependencies": true,
+    "coverage_refs": true,
+    "prior_records_preserved_except_declared_release_states": true,
+    "superseded_count": 2,
+    "exact_apply": true,
+    "producer_manifest": true,
+    "export_files": 43,
+    "exact_replay": true,
+    "completed_by_layer": {
+      "structure": 170,
+      "utterances": 170,
+      "claims": 170,
+      "attributions": 170,
+      "questions": 170,
+      "positions": 170,
+      "edges": 170,
+      "reconciliation": 170
+    }
+  },
+  "qualifications": [
+    "Printed morning-corner conflict preserved without normalization.",
+    "Reported cosmology, narrative actions and inscription not authenticated as historical/empirical facts.",
+    "Elders, later sages, Alexander and women retain distinct voices and alternative advice.",
+    "Life/death aphorisms preserved as quoted narrative answers, not literal practical instructions.",
+    "Opaque phrases and object term retained with uncertainty; no fabricated zoology/geography.",
+    "Narrative continuation170–172 extracted but uncounted; later teachings and chapter marker remain future core."
+  ],
+  "next_ref": "Tamid 32b:2",
+  "next_source_index": [
+    63,
+    1
+  ],
+  "open_tails": [
+    "tam010.alexander_structure"
+  ],
+  "ml_eligible": false,
+  "tractate_acceptance": false,
+  "resume": "Repair only two localized records/layer gaps immutably; refresh all dependent coverage and preserve initial. Recheck exact corrected snapshot;170coverage unchanged."
+}
