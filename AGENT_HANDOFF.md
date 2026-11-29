@@ -1,5 +1,9 @@
 # Research handoff — updated 2026-11-24
 
+## Rolling Bavli integration — 2026-11-29
+
+See [the current partial release](research/bavli_dataset_runs/run_20261125_01/releases/INTEGRATION_20261129_01.md). Frozen production spans11,819/81,793 segments per required pass,98,010 included provisional records,99,654 preserved versions and12 active exclusions. All37 tractates remain incomplete and eligibility is zero. Two independent builds matched1,795files; independent export audit passed. Format1.1 history parts reconstruct exact logical bytes. Frozen review cutoff031; later032–034 and Tamid010 recheck stay separate. Coordinator ledger9 preserves later Tamid epoch2 extraction207/207 (new37UNREVIEWED) and Makkot bounded-correction epoch4; never reset live jobs to this capture. Draft PR30 stays unmerged.
+
 ## Rolling Bavli integration — 2026-11-27, review015
 
 See [the current partial release](research/bavli_dataset_runs/run_20261125_01/releases/INTEGRATION_20261127_02_REVIEW015.md). Frozen production spans 10,519/81,793 segments per required pass, with 84,263 included provisional records, 85,429 preserved versions and 21 exclusions. All 37 tractates remain incomplete and task eligibility is zero. All 37 source/proposal chains replayed; two builds matched 1,606 files. Coordinator ledger 6 preserves within-lane ownership. Later producer/review versions remain separate; do not reset them to this capture. Draft PR30 stays unmerged.

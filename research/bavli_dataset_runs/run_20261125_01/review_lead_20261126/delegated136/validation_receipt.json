@@ -1,0 +1,38 @@
+{
+  "result": "PASS_LOCAL_MECHANICAL_ONLY",
+  "reading_sha256": "70a0e6cd1078033a7cfdadf2ecae72b3d5d4f688f14b8cce15c7797a9d79b060",
+  "exposure_sha256": "592f7c3254206a1d35db1c5e9699ecc915ba16601de14aab722a948c4386dc14",
+  "source_sha256": "ca2b205e20bd401000af94a7f6d9da4ba9fa5208b9a0f78c5f50aa2bda618efd",
+  "schema_sha256": "43638e2127e40eeb33124f5e884c980bcf8bd7a6a84ba37896b1c8f65cd7f7aa",
+  "checks": [
+    "Pinned source and common dependency hashes",
+    "JSON Schema validation",
+    "All exact Python Unicode half-open quote spans",
+    "Unique IDs and link existence",
+    "Typed positions claim/question endpoints",
+    "Typed edge endpoints including structure-only continuation restriction",
+    "Core primary structure exact character partition",
+    "Exactly ten core refs and 80 per-layer coverage cells",
+    "Coverage IDs have matching layer and segment"
+  ],
+  "counts": {
+    "structure": 10,
+    "utterances": 38,
+    "claims": 36,
+    "attributions": 41,
+    "questions": 9,
+    "positions": 36,
+    "edges": 20,
+    "reconciliation": 0
+  },
+  "core_count": 10,
+  "fully_reviewed_context_count": 0,
+  "limitations": [
+    "Core begins within 6a:5–7 exchange; context 6a:5–6 supplies speakers. Earlier background outside 6a was not read.",
+    "The 6b:8 challenge ends קשיא; no invented resolution.",
+    "Context 6a:1–6 and 6b:7–11 read for interpretation but not fully annotated on every layer; no context completeness claimed.",
+    "Production adapter, canonical segment IDs, run-contract, ownership, replay, and policy gates not inspected; human scholarly and ML eligibility remain unestablished."
+  ],
+  "validator": "build.py local checks; not production validator or scholarly certification",
+  "validator_sha256": "780d663f16b9757765d46aebc99e78dda4ad613ba9e8561be7e57c7bfb5531dc"
+}
