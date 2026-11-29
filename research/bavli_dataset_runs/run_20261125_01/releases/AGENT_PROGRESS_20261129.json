@@ -1,0 +1,71 @@
+{
+  "observation_date": "2026-11-29",
+  "timezone": "Asia/Jerusalem",
+  "scope": "Compact thread status snapshots plus read-only exact CURRENT audit, not continuous monitoring or semantic acceptance.",
+  "lane_threads": [
+    {
+      "lane_id": "L01",
+      "thread_id": "01a21482-c7de-7da1-9010-0dd36d0c977d",
+      "observed_status": "idle",
+      "blocker": "Review agents hit usage limit; production checkpoint preserved."
+    },
+    {
+      "lane_id": "L02",
+      "thread_id": "01a21483-b191-7e82-a58c-c96c099af09f",
+      "observed_status": "idle_failed",
+      "blocker": "Usage limit; tool reports retry Dec3 22:29, timezone unspecified. Existing verified package recovery now assigned separately."
+    },
+    {
+      "lane_id": "L03",
+      "thread_id": "01a21483-ec6e-7d80-9dce-324790c682f2",
+      "observed_status": "idle_failed",
+      "blocker": "Usage limit; tool reports retry Dec4 12:49, timezone unspecified. Tamid continuation unfinished."
+    },
+    {
+      "lane_id": "L04",
+      "thread_id": "01a21956-bd7a-7460-b00f-2c883bff697a",
+      "observed_status": "idle_failed",
+      "blocker": "Usage limit; tool reports retry Dec4 12:49, timezone unspecified. MA132 previous active status stale pending audit."
+    },
+    {
+      "lane_id": "L05",
+      "thread_id": "01a21957-2064-7bf3-96dd-e0bbd53f5c85",
+      "observed_status": "idle_failed",
+      "blocker": "Usage limit; tool reports retry Dec4 12:49, timezone unspecified. Temurah correction unsubmitted."
+    },
+    {
+      "lane_id": "L06",
+      "thread_id": "01a21928-350c-7da2-b814-a9124aa5316f",
+      "observed_status": "idle",
+      "blocker": "Prior usage-limit interruption retained; Meilah review/correction acceptance pending."
+    }
+  ],
+  "previous_local_subagents": "No previous local subagents live in collaboration inventory. User-supplied historical names are not proof of active execution.",
+  "continued_work": [
+    "Fresh all37 source/contract/replay capture",
+    "Independent next-policy audit",
+    "L02 validated-package publication recovery",
+    "Review lead resumed to inspect actual MA132 state",
+    "Separate opt-in deterministic JSONL sharding wrapper; frozen production/old assembler unchanged"
+  ],
+  "review_lead_thread": "01a21928-d823-7640-a819-7afa816fc1a1",
+  "review_lead_observed_status": "active after explicit continuation; no completion inferred",
+  "production_audit_sha256": "04d431888cdcdea06c9164c85431df5ff9ccc9c2227de394130f07ac610181d2",
+  "source_audit_sha256": "2cc6c174f395db57461a59805d34e9911c4219377f629678e7d15ae2f9dcc655",
+  "metered_external_budget_change": false,
+  "ownership_change": false,
+  "full_tractates_admitted": 0,
+  "published_release_at_observation": "20261127_02_review015",
+  "later_capture_status": "BUILD_PENDING_NOT_YET_RELEASED",
+  "completed_recovery": {
+    "lane_id": "L02",
+    "commit": "b5eaa75587367905d796fb361b2b81aae494ed8f",
+    "draft_pr": 21,
+    "manifest_sha256": "2d302afe25153093fd1841cdf7a9db71b160e78dbf4b59d83a0b9d38eb825cd0",
+    "files_verified": 18,
+    "bytes_verified": 3289044,
+    "delta_replays_passed": 3,
+    "coverage_change": false,
+    "scope": "Packaging recovery only; exact review bindings and false eligibility preserved. No producer state or ownership mutation."
+  }
+}
