@@ -1,0 +1,96 @@
+{
+  "artifact_type": "exact_targeted_correction_recheck",
+  "created_utc": "2026-11-27T10:34:35.468125+00:00",
+  "scope": "GIT-CMP-01 only; Gittin 5b:20–21",
+  "bindings": {
+    "initial_reading_sha256": "33d4845fa43e4719e8ee0647fced4675668e87ab49b904347cc97b719ce7936c",
+    "original_comparison_sha256": "3ca1db63eb521ebe16a5a0d6ed1eeffe2c20955cac9a1ebd0c5019c3fbc918a5",
+    "old_snapshot_sha256": "f3fe34947e41266a2f969dc4a0e9af8ec5928fe86e736abed2b4beae81fc1765",
+    "new_snapshot_sha256": "980fbd002f92e68441688e2cf0f73959187bea2f256f97280ec512cad72b67ca",
+    "correction_proposal_sha256": "151f2fa2145bd640d1e8195b8afacf22b1a84cd83ead7291f6b21f7432963d4c",
+    "source_sha256": "a5f62b44b8d7169783a97a1b894d6186ab446f45f3e7a88df67bc18d575d6de6"
+  },
+  "source_reread": [
+    {
+      "ref": "Gittin 5b:20",
+      "source_text": "בר הדיא בעי לאתויי גיטא אתא לקמיה דרבי אחי דהוה ממונה אגיטי א\"ל צריך אתה לעמוד על כל אות ואות אתא לקמיה דרבי אמי ור' אסי אמרי ליה לא צריכת"
+    },
+    {
+      "ref": "Gittin 5b:21",
+      "source_text": "וכי תימא אעביד לחומרא נמצא אתה מוציא לעז על גיטין הראשונים"
+    }
+  ],
+  "edge_checked": {
+    "content": {
+      "explicitness": "source_explicit",
+      "relation": "support",
+      "source_id": "L02.git.open.resume005.c.o4",
+      "target_id": "L02.git.open.resume005.c.o3"
+    },
+    "evidence": [
+      {
+        "end_char": 138,
+        "quote": "בר הדיא בעי לאתויי גיטא אתא לקמיה דרבי אחי דהוה ממונה אגיטי א\"ל צריך אתה לעמוד על כל אות ואות אתא לקמיה דרבי אמי ור' אסי אמרי ליה לא צריכת",
+        "segment_id": "seg_fa3c552a10cd2457225f",
+        "start_char": 0
+      },
+      {
+        "end_char": 58,
+        "quote": "וכי תימא אעביד לחומרא נמצא אתה מוציא לעז על גיטין הראשונים",
+        "segment_id": "seg_9f3c58a66305e0d74385",
+        "start_char": 0
+      }
+    ],
+    "id": "L02.git.cmp01.aspersion_support",
+    "layer": "edges",
+    "links": [
+      "L02.git.open.resume005.c.o4",
+      "L02.git.open.resume005.c.o3"
+    ],
+    "ml_eligible": false,
+    "origin": "source_paraphrase",
+    "release_state": "valid",
+    "review_state": "unreviewed",
+    "uncertainty": [
+      "The continuation has no renewed speaker marker; this support edge does not resolve its speaker."
+    ]
+  },
+  "semantic_assessment": "The rationale that voluntary stringency casts aspersion on earlier gittin supports the preceding Ami/Asi instruction that every letter need not be attended. Direction o4→o3 and support type are justified by immediate text. The edge explicitly leaves continuation speaker unresolved.",
+  "keyed_integrity": {
+    "old_records_identical": true,
+    "removed_records": 0,
+    "added_record_ids": [
+      "L02.git.cmp01.aspersion_support"
+    ],
+    "coverage_key_set_unchanged": true,
+    "distinct_covered_segments_before": 110,
+    "distinct_covered_segments_after": 110,
+    "coverage_rows_changed": [
+      {
+        "segment_id": "seg_9f3c58a66305e0d74385",
+        "layer": "edges"
+      },
+      {
+        "segment_id": "seg_9f3c58a66305e0d74385",
+        "layer": "reconciliation"
+      },
+      {
+        "segment_id": "seg_fa3c552a10cd2457225f",
+        "layer": "edges"
+      },
+      {
+        "segment_id": "seg_fa3c552a10cd2457225f",
+        "layer": "reconciliation"
+      }
+    ],
+    "coverage_note": "Coverage rows are not byte-identical: edge/reconciliation record links and rationale updated for existing segments. Source/layer coverage key sets remain unchanged.",
+    "initial_reading_and_comparison_unchanged": true
+  },
+  "verdict": "GIT-CMP-01 RESOLVED at exact new snapshot; targeted correction accepted",
+  "limits": [
+    "No full admission or task eligibility granted.",
+    "Other original findings remain as originally recorded.",
+    "Replay not independently rerun; keyed record/source checks performed here.",
+    "No production mutation; one new immutable review artifact only."
+  ]
+}

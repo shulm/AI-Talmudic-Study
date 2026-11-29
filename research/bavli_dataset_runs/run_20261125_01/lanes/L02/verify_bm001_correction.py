@@ -34,7 +34,11 @@ assert principle['content']['assertion_mode']=='asserted'
 assert all(not x['ml_eligible'] for x in after.values())
 assert r.report(old,segments)['completed_by_layer']==r.report(new,segments)['completed_by_layer']
 assert old['open_tails']==new['open_tails']
-assert r.replay(job)['snapshot_sha256']==receipt['snapshot_sha256']
+# CURRENT may legitimately advance after this exact-version correction review.
+# The immutable corrected snapshot above, not newest production, is its scope.
+live=r.current(job)
+assert live['proposals'][:len(new['proposals'])]==new['proposals']
+assert r.replay(job)['replay_pass']
 review_raw=(HERE/'review/bm001_scope_independent_verification.json').read_bytes()
 assert r.sha(review_raw)=='c35f8c7a5102733ace0cb62582aeaddc964c5ed6e95b3adbb2b108cc31feb2e0'
 review=json.loads(review_raw)

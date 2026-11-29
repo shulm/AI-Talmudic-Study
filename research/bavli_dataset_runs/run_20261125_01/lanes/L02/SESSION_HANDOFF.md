@@ -1,5 +1,9 @@
 # L02 resumable partial production checkpoint
 
+Latest bounded wave: `WAVE_20261127.md`; 413/13,669 per required layer.
+Keritot advanced to4a:1 and Gittin's directed-relation correction was independently
+rechecked at its exact new snapshot. All prior packets below remain historical.
+
 Latest continuation: see `RESUME_20261126.md` and
 `resume_20261126/RECEIPT.json`. Coverage is now 391/13,669 per required layer.
 All three child agents stopped at a platform usage limit; accepted work and three

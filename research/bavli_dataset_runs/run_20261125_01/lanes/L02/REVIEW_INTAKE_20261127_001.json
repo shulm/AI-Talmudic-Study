@@ -1,0 +1,58 @@
+{
+  "run_id": "run_20261125_01",
+  "coordination_commit": "de1f667100c6f9f167fc46f8d7c8bf7126341604",
+  "assignment_revision_observed": 5,
+  "contract_sha256": "6e6f3bb4c0095a47cb7e5b07b1e296e76dd7d67fdbea34995054354c914c5174",
+  "review_delivery_files_verified": 397,
+  "review_bindings": [
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\DELIVERY_MANIFEST_010.json",
+      "sha256": "f4cb993a019a2ae91a8092823eea610822f382b2ab77fc29cb6cecff804fb59a",
+      "status": null
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\verdicts\\sotah_batch001_v2_verdict.json",
+      "sha256": "730b6a75cb64c78d54db6f3dffdd72e7db651d628f5205f7ad4c33c4e2c24c3f",
+      "status": "ACCEPT_PARTIAL_WITH_EXCEPTIONS"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\comparisons\\sanhedrin_batch001_exact_version.json",
+      "sha256": "931b91c64933461aa2b60057d00fc8140d47f7c7d787f646f866b2d0b9e19a8f",
+      "status": "PENDING_PRODUCTION_NO_COMPLETED_SAMPLED_CORES"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\comparisons\\gittin_batch001_exact_version.json",
+      "sha256": "02dfbd3fbb0bedab1c764891bb6eef82c9495f011a27ceec60463d09f39addf5",
+      "status": "PENDING_PRODUCTION_NO_COMPLETED_SAMPLED_CORES"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\comparisons\\keritot_batch001_exact_version.json",
+      "sha256": "9a2e2c959871e3488fc318cc41ddca4772c4924985e3a1edaa5edc7007472414",
+      "status": "PENDING_PRODUCTION_NO_COMPLETED_SAMPLED_CORES"
+    }
+  ],
+  "required_new_L02_changes_in_inspected_verdicts": [],
+  "bounded_wave": {
+    "producer": "/root/bava_metzia",
+    "owner_epoch": 2,
+    "tractate": "Keritot",
+    "core_start": "Keritot 3b:10",
+    "core_end": "Keritot 4a:1",
+    "frozen_review_overlap": "Keritot 3b:22–4a:1",
+    "starting_snapshot_sha256": "160f470b13ecb9fc104d6484ae4ee7b1b30c3e7ca3378b2902c48ea65889304f",
+    "status_at_dispatch": "worker running; no coverage credit until promotion"
+  },
+  "comparison_wave": {
+    "comparator": "/root/review_resume",
+    "core": "Gittin 5b:9–6a:5",
+    "snapshot_sha256": "f3fe34947e41266a2f969dc4a0e9af8ec5928fe86e736abed2b4beae81fc1765",
+    "reading_sha256": "33d4845fa43e4719e8ee0647fced4675668e87ab49b904347cc97b719ce7936c",
+    "type": "comparison of existing frozen source-first reading; no new reader dispatch"
+  },
+  "limits": [
+    "Sotah verdict only 4a:12 at caf1a0e2; no inherited acceptance.",
+    "Pending unprocessed sampled cores are not established omissions.",
+    "No owner, epoch, contract or task eligibility changes.",
+    "Previous three-agent usage failure retained; current bounded retry not proof of restored sustained capacity."
+  ]
+}
