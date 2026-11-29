@@ -1,0 +1,199 @@
+{
+  "exposure": "NONBLIND exact-version comparator; producer previously saw inherited annotated draft; fresh reader did not. Comparator read frozen reader and producer outputs.",
+  "snapshot_sha256": "338f6684498137f192af50a15992e98860a3c3f3bdc854055e73cf9d9a9663f8",
+  "proposal_sha256": "598ff0c0a1434070c474adb425dae8fc2e5a0bf93d1346971427051e5c00a869",
+  "reader_sha256": "bf97b75dfe1192239f32a93c1bf62c0c25d5a713dbb82b5568447be6ae2c07d4",
+  "core_count": 37,
+  "closing_overlap_count": 7,
+  "findings": [
+    {
+      "id": "152-P1",
+      "side": "producer",
+      "refs": [
+        "Tamid 32b:3"
+      ],
+      "affected_ids": [
+        "tam010.context.face",
+        "tam010.context.gate",
+        "tam010.context.gate_reply",
+        "tam011.frame171"
+      ],
+      "source_quote": "איכא דאמרי שקל מהנהו מיא טרא באפיה איכא דאמרי אידלי כוליה עד דמטא לפתחא דגן עדן רמא קלא פתחו לי בבא אמרו ליה",
+      "assessment": "The two narrative versions and gate response survive in claims, so there is no lost narrative proposition. The dedicated edges and attributions layers omit the explicit version distinction and the embedded unidentified gate respondents. Anonymous narrative framing is not the same speaker as אמרו ליה. Reader t145.edges.0109 and t145.attributions.0114 preserve these.",
+      "required_action": "Add an evidenced distinction relation between the version claims and scoped anonymous gate-respondent attribution; do not identify respondents as the sages of 32b:4. Add explicit entry request/response relation, using an editorial dialogue-request question if schema policy requires that distinction. Do not label an imperative a literal interrogative without qualification."
+    },
+    {
+      "id": "152-P2",
+      "side": "producer",
+      "refs": [
+        "Tamid 32b:4",
+        "Tamid 33b:8"
+      ],
+      "affected_ids": [
+        "tam010.context.eye.p",
+        "tam010.context.dust.p",
+        "tam011.circuit_start.p"
+      ],
+      "source_quote": "מאי האי ... ממאי דהכי הוא; מהיכן הוא מתחיל מקרן דרומית מזרחית",
+      "assessment": "These answer positions have null question_id despite their own claims already having explicit answer edges to object_q, eye_proof_q and circuit_start_q. This is a typed-position linkage gap, not missing answer content. Reader correctly links analogous positions.",
+      "required_action": "Bind positions to the existing questions with new version IDs and dependent closure; retain narrative status for the eye demonstration. Question answer_set_status partial versus topic_inventory is not, alone, a source contradiction."
+    },
+    {
+      "id": "152-P3",
+      "side": "producer",
+      "refs": [
+        "Tamid 33a:11"
+      ],
+      "affected_ids": [
+        "tam011.context.spilled",
+        "tam011.context.spilled.p"
+      ],
+      "source_quote": "נתפזר ממנו לתוכו נותנו לו בחפניו",
+      "assessment": "The proposition mentions spilled incense but conditions are empty in claim and position; the spilled-into-spoon case should remain an explicit condition, as in t145.claims.0236. No lost clause is alleged.",
+      "required_action": "Encode the spilling condition in claim and position; avoid inventing an actor identification beyond the local pronouns."
+    },
+    {
+      "id": "152-R1",
+      "side": "reader",
+      "refs": [
+        "Tamid 33b:10"
+      ],
+      "affected_ids": [
+        "t145.structure.0092",
+        "t145.utterances.0093",
+        "t145.claims.0300"
+      ],
+      "source_quote": "יהי רצון שיבנה במהרה בימינו אמן",
+      "assessment": "Reader includes the closing prayer only within full-segment structure/utterance evidence and has no semantic prayer claim/position. Producer tam011.rebuilding_prayer correctly preserves it as a wish, not fulfilled prediction.",
+      "required_action": "Retain the reader omission; any reader successor should extract the prayer with appropriate wish/report scope, without modifying reading_r2."
+    },
+    {
+      "id": "152-R2",
+      "side": "reader",
+      "refs": [
+        "Tamid 33a:3",
+        "Tamid 33a:9",
+        "Tamid 33a:11",
+        "Tamid 33a:12",
+        "Tamid 33b:4",
+        "Tamid 33b:5"
+      ],
+      "affected_ids": [
+        "t145.claims.0198",
+        "t145.claims.0224",
+        "t145.claims.0238",
+        "t145.claims.0244",
+        "t145.claims.0262",
+        "t145.claims.0264",
+        "t145.claims.0266",
+        "t145.claims.0306"
+      ],
+      "source_quote": "בשביל שלא תתגלגל; שממנו היה מדליק; שלא תכוה; ואם היה כ\"ג; אלא שבמדינה; חוץ מכהן גדול",
+      "assessment": "Reader merges explicit reasons or contrasting/exception branches into claims and lacks corresponding relation records. Producer preserves chain_reason, lamp_purpose, context.warning_reason, incense_high_priest_qualification, blessing_distinction, name_distinction, hands_distinction and hp_exception_edge. Content coverage is not an edges-layer pass.",
+      "required_action": "Keep these reader graph omissions visible; do not downgrade correct producer edges solely because the reader lacks them. Source-based successor may split claims where necessary to represent relations."
+    },
+    {
+      "id": "152-S1",
+      "side": "shared",
+      "refs": [
+        "Tamid 33a:3",
+        "Tamid 33a:4"
+      ],
+      "affected_ids": [
+        "tam011.cover_coals",
+        "tam011.cover_coals.p",
+        "t145.claims.0200",
+        "t145.positions.0201"
+      ],
+      "source_quote": "ובשבת כופין עליהם פסכתר ... כופין אותה על גבי גחלים ועל השרץ בשבת",
+      "assessment": "Both summarize the later coal-covering use without a Sabbath condition or link back to the immediately preceding Sabbath case. The earlier case is correctly preserved by both. The syntax of בשבת in the later list alone can be scoped narrowly to sheretz; this does not justify forgetting the preceding coal case.",
+      "required_action": "Record the cross-segment Sabbath context explicitly or flag scope uncertainty in the later coal-use occurrence. Preserve repeated occurrences; do not assert an exclusive weekday prohibition from this excerpt alone."
+    },
+    {
+      "id": "152-U1",
+      "side": "unresolved alternatives",
+      "refs": [
+        "Tamid 32b:5",
+        "Tamid 32b:6",
+        "Tamid 32b:10",
+        "Tamid 33b:5"
+      ],
+      "affected_ids": [
+        "tam011.elijah_school.a",
+        "tam011.hiyya.a",
+        "tam011.azaria.a",
+        "tam011.yakov.a",
+        "tam011.yehuda.a",
+        "t145.attributions.0135",
+        "t145.attributions.0142",
+        "t145.attributions.0148",
+        "t145.attributions.0302"
+      ],
+      "source_quote": "תנא דבי אליהו; תנא רבי חייא; אמר ר\"א בן עזריה; ר\"א בן יעקב אומר",
+      "assessment": "Reader uses transmitter/speaker/position_holder; producer uses quoted_authority. Neither invents a multi-person transmission chain. תנא can mark a teaching attribution; the text does not name an earlier authority transmitted through Hiyya. Producer preserves abbreviated names while reader expands them.",
+      "required_action": "Do not force a transmitter chain or expansion solely from reader agreement. Preserve the raw form and functional distinction; an expanded-name claim needs its own disambiguation rationale. No named-order assignment is involved."
+    },
+    {
+      "id": "152-U2",
+      "side": "preserved uncertainty",
+      "refs": [
+        "Tamid 32b:3",
+        "Tamid 33a:12",
+        "Tamid 33b:2"
+      ],
+      "affected_ids": [
+        "tam010.context.gulgalta",
+        "tam011.context.spread_exit",
+        "tam011.variant_motion",
+        "t145.claims.0118",
+        "t145.claims.0240",
+        "t145.claims.0252"
+      ],
+      "source_quote": "גולגלתא; התחיל מרדדן ויוצא; נכנס (יוצא)",
+      "assessment": "Both preserve object interpretation from continuation, unresolved spreading/exit actor, and the printed entry/exit variant. No harmonized narrative or imposed actor resolution is supported here.",
+      "required_action": "Retain these uncertainties unchanged in substance; do not convert them into contradictions between annotations."
+    },
+    {
+      "id": "152-U3",
+      "side": "relation granularity",
+      "refs": [
+        "Tamid 33b:11"
+      ],
+      "affected_ids": [
+        "tam011.sabbath_interpretation",
+        "t145.claims.0333"
+      ],
+      "source_quote": "מזמור שיר לעתיד לבוא ליום שכולו שבת ומנוחה לחיי העולמים",
+      "assessment": "Both preserve the eschatological interpretation. Producer calls its relation to the Sabbath song qualification. It is explanatory interpretation, not a restriction replacing the weekly Sabbath song.",
+      "required_action": "Retain the interpretation; clarify relation rationale if qualification would imply restriction. No claim of a source-explicit temporal replacement is warranted."
+    }
+  ],
+  "method": "All37 source segments and paired semantic summaries inspected. Counts are not used as omission tests. Reader343 records and producer422 new rows have different granularity and inherited context records; neither number is a gold count.",
+  "context_log": [
+    {
+      "refs": [
+        "Tamid 32b:1"
+      ],
+      "purpose": "Prior women-city narrative identifies Alexander antecedent",
+      "credit": "context only; not independent fullcontext review"
+    },
+    {
+      "refs": [
+        "Tamid 32a narrative through 32b:1"
+      ],
+      "purpose": "Producer combined-structure evidence incidentally viewed during intake, no semantic rereview credited",
+      "credit": "no fullcontext credit"
+    },
+    {
+      "refs": [
+        "Tamid 33b:12"
+      ],
+      "purpose": "Tractate closing heading; no later base source segment",
+      "credit": "core endpoint"
+    }
+  ],
+  "prior010": "Prior bounded correction and its historical review remain separately version-bound; no rescinding or transfer of credit. Findings against inherited context records are limited to their active use in this exact new-core snapshot.",
+  "full_admission": false,
+  "ml_eligible": false,
+  "human_certification": false
+}
