@@ -446,8 +446,8 @@
     },
     {
       "checkpoint": {
-        "accepted_proposal_count": 16,
-        "snapshot_sha256": "338f6684498137f192af50a15992e98860a3c3f3bdc854055e73cf9d9a9663f8"
+        "accepted_proposal_count": 17,
+        "snapshot_sha256": "66c1f86a3685febbdbebe2cfea6c2803376c31ab65a2f0c5f1f202e00055d53d"
       },
       "completed_source_segments_by_layer": {
         "attributions": 207,
@@ -467,7 +467,7 @@
       "owner": "/root/tamid_continuation_20261129",
       "source_segments": 207,
       "source_sha256": "d37fab6314d84a21da855c5b5d8b91f8bfc594b336817e13393e383ffdcd453d",
-      "state": "extraction_complete_review_incomplete",
+      "state": "correction_pending_independent_recheck",
       "tractate": "Tamid"
     },
     {
@@ -649,7 +649,7 @@
       "owner": "/root/makkot_correction_20261129",
       "source_segments": 709,
       "source_sha256": "ca2b205e20bd401000af94a7f6d9da4ba9fa5208b9a0f78c5f50aa2bda618efd",
-      "state": "bounded_correction_pending_independent_recheck",
+      "state": "bounded_corrections_pass_with_restrictions",
       "tractate": "Makkot"
     },
     {
@@ -1003,7 +1003,7 @@
       "state": "checkpointed_partial_with_review_remaining"
     }
   },
-  "revision": 10,
-  "revision_note": "Coordinator-authorized checkpoint reconciliation only: Makkot23-proposal bounded correction at90a507d4,253segments per required pass, independent recheck pending. Root independently verified186 packet files, manifest3b6adb959ab3f0f64d39e0836a03a3186414720693878f669c1686416a8e106b. Ownership/epochs and allotherjobs unchanged; immutable contract unchanged. Exact revision9 archived.",
+  "revision": 11,
+  "revision_note": "Coordinator-authorized checkpoint/state reconciliation: Tamid17-proposal correction66c1f86a,207segments/pass, independent recheck pending; Makkot bounded corrections pass with restrictions per root-verified imported delivery035/MA147. Ownership, epochs, coverage and allotherjobs unchanged. Exact revision10 archived; immutable contract and frozen integration unchanged.",
   "run_id": "run_20261125_01"
 }
