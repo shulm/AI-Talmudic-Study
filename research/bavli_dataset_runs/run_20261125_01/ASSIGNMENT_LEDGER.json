@@ -628,8 +628,8 @@
     },
     {
       "checkpoint": {
-        "accepted_proposal_count": 22,
-        "snapshot_sha256": "e333dd7cc2439e0580d6bb28174c5fe73d28f413663b508fdfbdbf2b5d6345fd"
+        "accepted_proposal_count": 23,
+        "snapshot_sha256": "90a507d4df2957cc379bc87c2c1902af9d7ae902c31d1e2abbc1ab063e3faf13"
       },
       "completed_source_segments_by_layer": {
         "attributions": 253,
@@ -649,7 +649,7 @@
       "owner": "/root/makkot_correction_20261129",
       "source_segments": 709,
       "source_sha256": "ca2b205e20bd401000af94a7f6d9da4ba9fa5208b9a0f78c5f50aa2bda618efd",
-      "state": "active_bounded_correction",
+      "state": "bounded_correction_pending_independent_recheck",
       "tractate": "Makkot"
     },
     {
@@ -1003,7 +1003,7 @@
       "state": "checkpointed_partial_with_review_remaining"
     }
   },
-  "revision": 9,
-  "revision_note": "Coordinator Nov29: Tamid epoch2 completed207/207 recorded extraction in all8passes, new37 UNREVIEWED, no full delivery. Makkot alone handed from interrupted L04 owner epoch3 to replacement bounded-correction owner epoch4. Other jobs unchanged. Frozen integration capture remains11819/ledger6; later production preserved separately.",
+  "revision": 10,
+  "revision_note": "Coordinator-authorized checkpoint reconciliation only: Makkot23-proposal bounded correction at90a507d4,253segments per required pass, independent recheck pending. Root independently verified186 packet files, manifest3b6adb959ab3f0f64d39e0836a03a3186414720693878f669c1686416a8e106b. Ownership/epochs and allotherjobs unchanged; immutable contract unchanged. Exact revision9 archived.",
   "run_id": "run_20261125_01"
 }
