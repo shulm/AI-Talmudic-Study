@@ -446,18 +446,18 @@
     },
     {
       "checkpoint": {
-        "accepted_proposal_count": 15,
-        "snapshot_sha256": "47c6c44807c0df5dac22c897069dbcc3190bd29e778942d7f63fd68d0008c48f"
+        "accepted_proposal_count": 16,
+        "snapshot_sha256": "338f6684498137f192af50a15992e98860a3c3f3bdc854055e73cf9d9a9663f8"
       },
       "completed_source_segments_by_layer": {
-        "attributions": 170,
-        "claims": 170,
-        "edges": 170,
-        "positions": 170,
-        "questions": 170,
-        "reconciliation": 170,
-        "structure": 170,
-        "utterances": 170
+        "attributions": 207,
+        "claims": 207,
+        "edges": 207,
+        "positions": 207,
+        "questions": 207,
+        "reconciliation": 207,
+        "structure": 207,
+        "utterances": 207
       },
       "epoch": 2,
       "job_dir": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L03\\bavli_tamid",
@@ -467,7 +467,7 @@
       "owner": "/root/tamid_continuation_20261129",
       "source_segments": 207,
       "source_sha256": "d37fab6314d84a21da855c5b5d8b91f8bfc594b336817e13393e383ffdcd453d",
-      "state": "active_bounded_continuation",
+      "state": "extraction_complete_review_incomplete",
       "tractate": "Tamid"
     },
     {
@@ -641,15 +641,15 @@
         "structure": 253,
         "utterances": 253
       },
-      "epoch": 3,
+      "epoch": 4,
       "job_dir": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L04\\bavli_makkot",
       "job_id": "bavli_makkot",
       "lane_id": "L04",
       "legacy_note": "No inherited pilot",
-      "owner": "L04/makkot_resume_20261126",
+      "owner": "/root/makkot_correction_20261129",
       "source_segments": 709,
       "source_sha256": "ca2b205e20bd401000af94a7f6d9da4ba9fa5208b9a0f78c5f50aa2bda618efd",
-      "state": "captured_partial",
+      "state": "active_bounded_correction",
       "tractate": "Makkot"
     },
     {
@@ -1003,7 +1003,7 @@
       "state": "checkpointed_partial_with_review_remaining"
     }
   },
-  "revision": 8,
-  "revision_note": "Coordinator resumes only Tamid within L03 under new per-job epoch2 on2026-11-29 after old lead usage-limit interruption. All other owners/epochs unchanged. Frozen integration20261129_01 retains earlier owner1/capture; new production remains separately unreviewed.",
+  "revision": 9,
+  "revision_note": "Coordinator Nov29: Tamid epoch2 completed207/207 recorded extraction in all8passes, new37 UNREVIEWED, no full delivery. Makkot alone handed from interrupted L04 owner epoch3 to replacement bounded-correction owner epoch4. Other jobs unchanged. Frozen integration capture remains11819/ledger6; later production preserved separately.",
   "run_id": "run_20261125_01"
 }
