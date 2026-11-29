@@ -1,9 +1,10 @@
 # Research handoff — updated 2026-11-24
 
-## Rolling Bavli integration — 2026-11-27, review015
+## Rolling Bavli integration — 2026-11-29, review031
 
-Current release pointer: `research/bavli_dataset_runs/run_20261125_01/releases/INTEGRATION_20261127_02_REVIEW015_POINTER.json`. Integration commit `0a8a901997db95590872dc596cfae287ce8a3c72` in draft PR30 records 10,519/81,793 segments per required pass, 84,263 included provisional records, 85,429 preserved versions and 21 exclusions. All 37 tractates remain incomplete; eligibility is zero. Two independent builds match 1,606 files and the export audit passed. Ledger revision 6 preserves within-lane ownership; later production/review work remains separate. Keep PRs unmerged.
+Current release pointer: `research/bavli_dataset_runs/run_20261125_01/releases/INTEGRATION_20261129_01_POINTER.json`. Published integration commit `5be7628b5d29a635f990752f10b5c700d281cf99` in draft PR30 records **11,819/81,793 segments per required pass**, with **69,974 remaining per pass**, 98,010 included provisional records, 99,654 preserved versions and 12 exclusions. Full admissions remain **0/37**, and eligibility is zero. Two independent builds match 1,795 files; the independent export audit passed. Review cutoff is031. Keep all PRs unmerged.
 
+The frozen capture retains ledger revision6 and Tamid170/epoch1. Later coordinator revision9 records Tamid207/207 extraction under epoch2; its37 new segments remain unreviewed and are not included in this release. Later review and bounded corrections stay separately versioned. Previous release pointers and evidence remain preserved. Consult current ACTIVE_RUN/assignment ledger for live ownership; the older coordination snapshot below is historical.
 
 ## Bavli production coordination — 2026-11-25
 
