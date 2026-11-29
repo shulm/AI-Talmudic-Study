@@ -459,15 +459,15 @@
         "structure": 170,
         "utterances": 170
       },
-      "epoch": 1,
+      "epoch": 2,
       "job_dir": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L03\\bavli_tamid",
       "job_id": "bavli_tamid",
       "lane_id": "L03",
       "legacy_note": "No inherited pilot",
-      "owner": "/root/lead_l01_l03",
+      "owner": "/root/tamid_continuation_20261129",
       "source_segments": 207,
       "source_sha256": "d37fab6314d84a21da855c5b5d8b91f8bfc594b336817e13393e383ffdcd453d",
-      "state": "captured_partial",
+      "state": "active_bounded_continuation",
       "tractate": "Tamid"
     },
     {
@@ -1003,7 +1003,7 @@
       "state": "checkpointed_partial_with_review_remaining"
     }
   },
-  "revision": 7,
-  "revision_note": "Coordinator reconciled37 source/schema/replay-verified per-job captures on2026-11-29. Last-observed ownership/checkpoints only, not simultaneous live state or review admission. Reflects existing verified within-lane ownership history; no producer files/epochs or cross-lane assignments changed. Later valid work preserved.",
+  "revision": 8,
+  "revision_note": "Coordinator resumes only Tamid within L03 under new per-job epoch2 on2026-11-29 after old lead usage-limit interruption. All other owners/epochs unchanged. Frozen integration20261129_01 retains earlier owner1/capture; new production remains separately unreviewed.",
   "run_id": "run_20261125_01"
 }
