@@ -1,0 +1,17 @@
+# Prospective partial-release export gate v2
+
+`successor.py` consumes an immutable v1 output and an explicit, versioned review overlay. It verifies every manifest-listed physical artifact and reconstructs/validates logical JSONL streams. It preserves the original artifacts byte-for-byte and adds derived views. It never edits the runner, original records, coverage, or previous release.
+
+Run `python -X utf8 research/bavli_integration_release_v2/successor.py --base <frozen-release> --overlay <overlay.json> --output <new-directory>`. Output must not exist. Run tests with `python -m unittest discover -s research/bavli_integration_release_v2 -p test_successor.py`.
+
+Every included active key is either in the contextual sugya union or `pending_context.jsonl`, exclusively. Contextual overlap between sugyot remains permitted. Pending rows retain exact record/snapshot hashes and source coordinates, with no new coverage credit. No open-tail association is guessed: unknown association is explicit. A pending row does not assert semantic sugya attachment.
+
+Original root auxiliary ledgers are all-version views, retained unchanged. `views/active` uses the same included set as canonical tables, not merely native validity. `views/history` contains excluded/superseded subjects, and `views/unlinked` explicitly types open-tail/nonrecord subjects. History records and all original statuses are preserved.
+
+Overlay fields: `format_version: "2.0"`, `base_output_manifest_sha256`, `scope: "partial_evidence_only"` or `"complete_for_admission"`, `evidence_files: [{path,bytes,sha256}]`, `restrictions`, and `admission_receipts: []`. Evidence paths are relative to the overlay; every evidence byte is verified and copied into the successor. Every restriction requires restriction/finding IDs, subject type, job/native/composite record key, exact snapshot and record hashes, kind, state, rationale, evidence references, originating review SHA, scope (source spans and fields), chronology/exposure, adjudication precedence, disposition, task consequence, and explicit `blocks_core_admission`.
+
+Kinds distinguish detector candidates, producer defects, reader errors, retained uncertainty, optional recommendations, withdrawn findings and bounded correction closures. Exact matches are exposed in the active record review companion and active auxiliary views. Stale/unmatched bindings remain visible and block the affected admission; no closure silently transfers to a newer snapshot. Empty/partial intake never establishes clearance. Core admission and task eligibility are distinct; this export module currently rejects nonempty admission receipts until the separate admission gateway is explicitly integrated. Zero core admissions and zero task eligibility are its default.
+
+This gate validates mechanical bindings, not the truth of scholarly interpretations or reviewer independence. Independent verification and an authorized complete review policy remain required. Human certification is not inferred.
+
+The current exact matcher supports producer-record subjects. Reader records, source spans and open tails remain explicitly unmatched until a separately validated subject adapter supplies their own version bindings; they cannot accidentally acquire producer-record clearance by reusing a key. Scope/chronology/precedence descriptions are preserved evidence, not independently certified chronology. These limitations block affected admission claims, not unrelated extraction coverage.
