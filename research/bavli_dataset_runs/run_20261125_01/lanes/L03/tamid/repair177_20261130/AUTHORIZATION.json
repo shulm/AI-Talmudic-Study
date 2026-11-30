@@ -1,0 +1,23 @@
+{
+  "artifact_kind": "scoped_bounded_correction_authorization",
+  "decision_id": "TAMID177-REPAIR-001",
+  "authority": "GLOBAL_COORDINATOR /root",
+  "job_id": "bavli_tamid",
+  "base_snapshot_sha256": "66c1f86a3685febbdbebe2cfea6c2803376c31ab65a2f0c5f1f202e00055d53d",
+  "old_owner": "/root/tamid_continuation_20261129",
+  "old_epoch": 2,
+  "new_owner": "/root/export_repair_20261130",
+  "new_epoch": 3,
+  "proposal_reviewed_sha256": "9789df33087ed3cabf47e92dd8cae4f2e85afe1432a7e1130dbfc604fedf67a1",
+  "independent_nonblind_verdict_sha256": "19df81b349dc1749b5343d882328fb45f7a4e869a262b9c8eefa0844f5d067ee",
+  "scope": "Only177-P1 gate-objection and177-P2 arcade-objections:3newedges2existingcoverageupdates,0supersessions,0newsourcecoverage",
+  "conditions": [
+    "Rebind owner/epoch only, preserve original proposal and semantic payload; root or independent verifier must check equality before submit",
+    "Verify unchanged66c1base and epoch3 immediately before submit",
+    "Pinned runner validate_apply plus prospective coordinate prerequisites before submit; source-based omission observations preserved",
+    "Full replay/idempotency/two byte-identical exports after submit, publish boundedpacket only",
+    "No changes to174-P1 or reader-side174-R4; no full admission or ML eligibility"
+  ],
+  "prospective_prerequisite_gate_sha256": "85f4deb9c8a7b4c4a08f386dd680d1610441cdcdd922e50e008e633f6ea2c9e3",
+  "general_production_hold": "Retained outside exact correction"
+}
