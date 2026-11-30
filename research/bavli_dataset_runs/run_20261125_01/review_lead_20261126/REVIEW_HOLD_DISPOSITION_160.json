@@ -1,0 +1,321 @@
+{
+  "artifact_kind": "review_lead_attributed_current_hold_disposition",
+  "decision_id": "REVIEW-HOLD-160",
+  "issued_at_utc": "2026-11-30T19:47:38.052071+00:00",
+  "user_facing_date_timezone": "2026-11-30 Asia/Jerusalem",
+  "run_id": "run_20261125_01",
+  "issuer": {
+    "role": "independent review lead for L01-L06",
+    "agent": "/root",
+    "thread_id": "01a21928-d823-7640-a819-7afa816fc1a1",
+    "assignment_commit": "fe30915948fdd3799cf7234e4cc1b21072b91d9d",
+    "assignment_path": "research/bavli_multiplatform_launch_v1/02_INDEPENDENT_REVIEW_LEAD.md",
+    "authority_limit": "Owns review artifacts and review capacity/eligibility gates; does not own production annotations, global assignments or shared implementation. This clarifies the review lead issued checkpoint flag; it does not rewrite coordinator ownership or grant new production authority.",
+    "signature_type": "Attributed agent decision bound by artifact SHA256 and sending thread; NOT a cryptographic or human signature."
+  },
+  "origin_trace": {
+    "earliest_located_explicit_report": "L04_DISPATCH_CONFIRMATION_021 records L04-reported held production positions for Taanit,Nedarim,Makkot,Moed Katan; not proof of the first historical hold instruction.",
+    "reservation_origin": "TA101,ND118,MA132 review-lead reservations retained L04 production pacing holds until source-only freeze/root intake and actual comparator capacity. Their allproducers wording did not enumerate global jobs.",
+    "carried_flag": "Review lead authored REVIEW_CHECKPOINT_140 production_hold:true and carried it additively through143,153,155,159. That boolean omitted explicit scope/expiry and must not be silently interpreted as released when a sample finishes.",
+    "original_motivation": "Prevent unreviewed production backlog while respecting fresh source-only isolation and available comparison capacity.",
+    "historical_limit": "Cannot establish the earliest verbal/global authorization solely from these artifacts. Preserve ambiguity rather than retroactively invent a global production order."
+  },
+  "present_disposition": {
+    "status": "HOLD_RETAINED_NO_BLANKET_RELEASE",
+    "checkpoint159_flag_remains_true": true,
+    "scope_rule": "Pending an explicit scoped coordinator release, conservatively retain the current checkpoint hold on new semantic production across all37 run jobs listed below. This is the current review scheduling disposition, not a claim that every earlier L04 instruction originally covered all37.",
+    "affected_jobs": [
+      {
+        "job_id": "bavli_berakhot",
+        "lane": "L01",
+        "tractate": "Berakhot"
+      },
+      {
+        "job_id": "bavli_zevachim",
+        "lane": "L01",
+        "tractate": "Zevachim"
+      },
+      {
+        "job_id": "bavli_ketubot",
+        "lane": "L01",
+        "tractate": "Ketubot"
+      },
+      {
+        "job_id": "bavli_bekhorot",
+        "lane": "L01",
+        "tractate": "Bekhorot"
+      },
+      {
+        "job_id": "bavli_sukkah",
+        "lane": "L01",
+        "tractate": "Sukkah"
+      },
+      {
+        "job_id": "bavli_chagigah",
+        "lane": "L01",
+        "tractate": "Chagigah"
+      },
+      {
+        "job_id": "bavli_bava_metzia",
+        "lane": "L02",
+        "tractate": "Bava Metzia"
+      },
+      {
+        "job_id": "bavli_sanhedrin",
+        "lane": "L02",
+        "tractate": "Sanhedrin"
+      },
+      {
+        "job_id": "bavli_gittin",
+        "lane": "L02",
+        "tractate": "Gittin"
+      },
+      {
+        "job_id": "bavli_sotah",
+        "lane": "L02",
+        "tractate": "Sotah"
+      },
+      {
+        "job_id": "bavli_keritot",
+        "lane": "L02",
+        "tractate": "Keritot"
+      },
+      {
+        "job_id": "bavli_rosh_hashanah",
+        "lane": "L03",
+        "tractate": "Rosh Hashanah"
+      },
+      {
+        "job_id": "bavli_yevamot",
+        "lane": "L03",
+        "tractate": "Yevamot"
+      },
+      {
+        "job_id": "bavli_eruvin",
+        "lane": "L03",
+        "tractate": "Eruvin"
+      },
+      {
+        "job_id": "bavli_kiddushin",
+        "lane": "L03",
+        "tractate": "Kiddushin"
+      },
+      {
+        "job_id": "bavli_nazir",
+        "lane": "L03",
+        "tractate": "Nazir"
+      },
+      {
+        "job_id": "bavli_arakhin",
+        "lane": "L03",
+        "tractate": "Arakhin"
+      },
+      {
+        "job_id": "bavli_tamid",
+        "lane": "L03",
+        "tractate": "Tamid"
+      },
+      {
+        "job_id": "bavli_taanit",
+        "lane": "L04",
+        "tractate": "Taanit"
+      },
+      {
+        "job_id": "bavli_bava_batra",
+        "lane": "L04",
+        "tractate": "Bava Batra"
+      },
+      {
+        "job_id": "bavli_pesachim",
+        "lane": "L04",
+        "tractate": "Pesachim"
+      },
+      {
+        "job_id": "bavli_avodah_zarah",
+        "lane": "L04",
+        "tractate": "Avodah Zarah"
+      },
+      {
+        "job_id": "bavli_nedarim",
+        "lane": "L04",
+        "tractate": "Nedarim"
+      },
+      {
+        "job_id": "bavli_moed_katan",
+        "lane": "L04",
+        "tractate": "Moed Katan"
+      },
+      {
+        "job_id": "bavli_makkot",
+        "lane": "L04",
+        "tractate": "Makkot"
+      },
+      {
+        "job_id": "bavli_chullin",
+        "lane": "L05",
+        "tractate": "Chullin"
+      },
+      {
+        "job_id": "bavli_shabbat",
+        "lane": "L05",
+        "tractate": "Shabbat"
+      },
+      {
+        "job_id": "bavli_yoma",
+        "lane": "L05",
+        "tractate": "Yoma"
+      },
+      {
+        "job_id": "bavli_shevuot",
+        "lane": "L05",
+        "tractate": "Shevuot"
+      },
+      {
+        "job_id": "bavli_temurah",
+        "lane": "L05",
+        "tractate": "Temurah"
+      },
+      {
+        "job_id": "bavli_horayot",
+        "lane": "L05",
+        "tractate": "Horayot"
+      },
+      {
+        "job_id": "bavli_bava_kamma",
+        "lane": "L06",
+        "tractate": "Bava Kamma"
+      },
+      {
+        "job_id": "bavli_menachot",
+        "lane": "L06",
+        "tractate": "Menachot"
+      },
+      {
+        "job_id": "bavli_niddah",
+        "lane": "L06",
+        "tractate": "Niddah"
+      },
+      {
+        "job_id": "bavli_megillah",
+        "lane": "L06",
+        "tractate": "Megillah"
+      },
+      {
+        "job_id": "bavli_beitzah",
+        "lane": "L06",
+        "tractate": "Beitzah"
+      },
+      {
+        "job_id": "bavli_meilah",
+        "lane": "L06",
+        "tractate": "Meilah"
+      }
+    ],
+    "held_operations": [
+      "New source-coordinate extraction or advancing any pass to previously unprocessed segments",
+      "New semantic production batches or unreviewed production expansion, including background/automatic dispatch",
+      "General semantic rewrites beyond an explicitly authorized exact-version correction scope"
+    ],
+    "not_stopped_by_this_review_hold": [
+      "Fresh source-only reading and frozen-sample review with verified source access and actual capacity",
+      "Read-only diagnostics, integrity/schema/graph checks, in-memory replay against frozen inputs",
+      "Repair preparation in isolated derived files without production submission",
+      "Packaging/publishing already authorized immutable evidence, subject to existing ownership and publication rules"
+    ],
+    "exact_version_corrections": "Permitted only when coordinator has separately authorized a named job/epoch, exact base version and bounded finding scope; require preservation of originals and independent affected-scope recheck. They are not permission for semantic expansion. No new blanket correction authorization is issued here.",
+    "engineering_validation": "May run read-only or isolated replay without changing production/CURRENT, source coverage, ownership, release assembly or task eligibility. Production submission, checkpoint recovery that changes authoritative state, or implementation changes require their own existing coordinator authorization."
+  },
+  "specific_superseding_decisions": [
+    {
+      "job": "bavli_tamid",
+      "authority": "GLOBAL_COORDINATOR thread01a2143b-2a55-7930-b698-1bf09cddadf3",
+      "decision": "Explicit epoch2 handoff to /root/tamid_continuation_20261129 for37remaining source segments32b2–33b12; a scoped historical expansion exception, not blanket release.",
+      "reported_ledger_commit": "28af816604da7ff46bcf81cae9ed8c6b9348b3a9",
+      "completed_snapshot": "338f6684498137f192af50a15992e98860a3c3f3bdc854055e73cf9d9a9663f8",
+      "evidence": "TAMID207_PRODUCTION_OBSERVATION_144.json",
+      "remaining_authorization": "Completed scope exhausted; no further expansion implied."
+    },
+    {
+      "job": "bavli_makkot",
+      "authority": "GLOBAL_COORDINATOR same thread",
+      "decision": "Epoch4 bounded MA139E1/E2/A1 correction only; no source advance.",
+      "reported_ledger_commit": "8b9053adf3bda0941726d33d8a028083b20319f2",
+      "corrected_snapshot": "90a507d4df2957cc379bc87c2c1902af9d7ae902c31d1e2abbc1ab063e3faf13",
+      "evidence": "MA147_CORRECTION_INTAKE_149.json",
+      "remaining_authorization": "Bounded recheck complete; restrictions retained, no general expansion authorization."
+    },
+    {
+      "job": "bavli_tamid",
+      "authority": "GLOBAL_COORDINATOR same thread",
+      "decision": "Existing epoch2 producer authorized152P1 and boundedS1qualification only; P2/P3 optional.",
+      "corrected_snapshot": "66c1f86a3685febbdbebe2cfea6c2803376c31ab65a2f0c5f1f202e00055d53d",
+      "evidence": "TAMID156_CORRECTION_INTAKE_158.json",
+      "remaining_authorization": "Bounded recheck complete; no new coverage or blanket release."
+    }
+  ],
+  "supersession_limit": "Specific coordinator decisions above superseded the hold only for their stated completed operations. No located decision clears all37 or grants future unspecified expansion. Reported later ledger12 bounded clearance changes neither ownership nor coverage and is not interpreted as blanket release.",
+  "release_procedure": {
+    "review_authority": "This review lead can issue an additive scoped review-capacity clearance, identifying frozen source sample/reader freeze, intake and actual comparator capacity for the proposed batch.",
+    "execution_authority": "GLOBAL_COORDINATOR must record a scoped production release naming jobs/epochs/base snapshots, operation and source bounds, and review/capacity conditions; user instructions retain precedence.",
+    "no_automatic_expiry": "A completed reading, boundedPASS, idle slot, ownership handoff, engineeringPASS or elapsed time does not itself clear this hold.",
+    "next_step": "Coordinator may propose the next bounded job/source window for review capacity assessment. Until explicit scope is recorded, new production remains held."
+  },
+  "evidence_bindings": [
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\L04_DISPATCH_CONFIRMATION_021.json",
+      "sha256": "ba41efd0a134ef67587bdaa1387264f9f2bef88ac66d29cdb5fa02d45b267fb8"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\TA101_SOURCE_RESERVATION.json",
+      "sha256": "9f25977a3adac0c71e830c466bc74eb55de11a68c50ce46fc5a816a85a608c15"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\ND118_SOURCE_RESERVATION.json",
+      "sha256": "a679f9291686bf24521c79e015fd3586bd4160e1b75954e96f28ba8ead8514d1"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\ND118_ACTUAL_LAUNCH_120.json",
+      "sha256": "5710f818cd161c4510d2b75b270af15461ceedcb6952583991cc287e3f2e8dba"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\MA132_SOURCE_RESERVATION.json",
+      "sha256": "29e9ed35c96eb680821539038d56c97280a0171d30bd5adc499babb59377f742"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\MA132_ACTUAL_LAUNCH_AND_PIN_CORRECTION_134.json",
+      "sha256": "cdc49d2072b774dafa382c31c2b5e65dcf45add98f6082756995b81b5bd074f0"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\REVIEW_CHECKPOINT_140.json",
+      "sha256": "3fa41bc7b6be0c00088ddd7fb35ced8683bd30df3f2fa89d173198abd775d0bb"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\REVIEW_CHECKPOINT_159.json",
+      "sha256": "09c0d6c4e900bceaec01fce5b32a05a6447033e5539190a883577a6d1e7b8628"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\TAMID207_PRODUCTION_OBSERVATION_144.json",
+      "sha256": "2a91f8fe3603b81ba373f5414e7ea5bcf35ec690429d7613bed42ab0342201dc"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\MA147_CORRECTION_INTAKE_149.json",
+      "sha256": "f109cf1984d1c18f3293b35962a55d7b482dc9cb9d413dbb554e48524a8ba3ed"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\TAMID156_CORRECTION_INTAKE_158.json",
+      "sha256": "09428d022dafbeb706dc5e7fffd4d4ec2d3440a9b2db436ab4a8036739655c4f"
+    }
+  ],
+  "preservation": {
+    "all_original_artifacts_unchanged": true,
+    "delivery037_unchanged": true,
+    "current015_and_frozen031_unchanged": true,
+    "review_counts_unchanged": {
+      "source_reading": 2325,
+      "comparison": 1177
+    },
+    "full_admissions": 0,
+    "task_eligibility_change": false,
+    "human_certification": false
+  }
+}
