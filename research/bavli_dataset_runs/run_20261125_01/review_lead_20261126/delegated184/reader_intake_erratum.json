@@ -1,0 +1,68 @@
+{
+  "finding": {
+    "id": "H184-R01",
+    "refs": [
+      "Horayot 6a:1"
+    ],
+    "kind": "reader_defect",
+    "category": "reader_runner_endpoint_contract",
+    "severity": "medium",
+    "reader_record_ids": [
+      "h179.18.e"
+    ],
+    "producer_record_ids": [
+      "horprep20261130_6a_1_edges_1"
+    ],
+    "evidence": [
+      {
+        "ref": "Horayot 6a:1",
+        "start_char": 0,
+        "end_char": 16,
+        "quote": "אף חטאת לא נאכלת"
+      }
+    ],
+    "initial_interpretation": "Frozen reader uses continuation with claims endpoints. Pinned runner validate_apply requires structure endpoints for continuation. JSON schema alone permits this, but reader validation_receipt and intake183 blanket typed-edge pass overstate runner compatibility. Producer continuation is correctly structure-to-structure.",
+    "final_interpretation": "Frozen reader uses continuation with claims endpoints. Pinned runner validate_apply requires structure endpoints for continuation. JSON schema alone permits this, but reader validation_receipt and intake183 blanket typed-edge pass overstate runner compatibility. Producer continuation is correctly structure-to-structure.",
+    "correction_history": [],
+    "resolution_state": "preserved_nonproducer_observation",
+    "proposed_action": "Append an explicit reader/intake erratum; preserve original bytes. A future corrected reader graph can connect structure records for continuation. Do not penalize producer or silently rewrite frozen reader.",
+    "affected_layers": [
+      "edges"
+    ],
+    "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+  },
+  "reader_sha256": "f448765157c74a6f6ae83f52612184caf18f8e224ce7a9ba3c82035666ef50f7",
+  "intake183_sha256": "16d6c46252a96d0178694dc4cd6f7708e8d1d88ed590c3fb01aa122086aead3d",
+  "earlier_readiness_limit": "Readiness checked pins and exact spans, not typed-edge runner compatibility; readiness is unchanged.",
+  "status": "APPEND_ONLY_ERRATUM",
+  "source_reading_credit_decision": "Root-owned; comparator does not alter intake credit.",
+  "pin_contract": {
+    "runner_sha256": "b929c6bb529eb27c306d925bc234cfa051ea199fd7dcbce4be0a3be4673f8dc0",
+    "rule": "if relation == continuation: source and target layers must both be structure"
+  },
+  "affected_reader_edge": {
+    "id": "h179.18.e",
+    "layer": "edges",
+    "evidence": [
+      {
+        "segment_id": "Horayot 6a:1",
+        "start_char": 0,
+        "end_char": 16,
+        "quote": "אף חטאת לא נאכלת"
+      }
+    ],
+    "content": {
+      "source_id": "h179.18.c",
+      "target_id": "h179.17.c3",
+      "relation": "continuation",
+      "explicitness": "source_explicit"
+    },
+    "origin": "source_paraphrase",
+    "uncertainty": [],
+    "links": [
+      "h179.18.c",
+      "h179.17.c3"
+    ],
+    "supersedes": null
+  }
+}

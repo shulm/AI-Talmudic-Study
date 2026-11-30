@@ -1,0 +1,57 @@
+{
+  "artifact_kind": "additive_reader_contract_clarification",
+  "initial_comparison_manifest_sha256": "dc6f32e4f66b961c6be2c3ef5f6021408a5c8844c0ad400dbd0f2b1ba7b687c9",
+  "finding_id": "H184-R01",
+  "reader_sha256": "f448765157c74a6f6ae83f52612184caf18f8e224ce7a9ba3c82035666ef50f7",
+  "intake183_sha256": "16d6c46252a96d0178694dc4cd6f7708e8d1d88ed590c3fb01aa122086aead3d",
+  "exact_schema_sha256": "43638e2127e40eeb33124f5e884c980bcf8bd7a6a84ba37896b1c8f65cd7f7aa",
+  "schema_scope": "Schema allows continuation enum and string endpoint IDs but has no cross-record endpoint-layer predicate. Schema PASS alone therefore cannot validate this constraint.",
+  "runner_path": "C:\\Users\\David\\.codex\\worktrees\\bavli-integration-release\\AI Talmudic Study\\research\\bavli_production_v1\\runner.py",
+  "runner_sha256": "b929c6bb529eb27c306d925bc234cfa051ea199fd7dcbce4be0a3be4673f8dc0",
+  "exact_runner_line_number": 123,
+  "exact_runner_rule": "if c['relation']=='continuation': need(a==b=='structure','continuation endpoints must be structure')",
+  "edge": {
+    "id": "h179.18.e",
+    "layer": "edges",
+    "evidence": [
+      {
+        "segment_id": "Horayot 6a:1",
+        "start_char": 0,
+        "end_char": 16,
+        "quote": "אף חטאת לא נאכלת"
+      }
+    ],
+    "content": {
+      "source_id": "h179.18.c",
+      "target_id": "h179.17.c3",
+      "relation": "continuation",
+      "explicitness": "source_explicit"
+    },
+    "origin": "source_paraphrase",
+    "uncertainty": [],
+    "links": [
+      "h179.18.c",
+      "h179.17.c3"
+    ],
+    "supersedes": null
+  },
+  "actual_endpoint_layers": {
+    "source_id": {
+      "id": "h179.18.c",
+      "layer": "claims"
+    },
+    "target_id": {
+      "id": "h179.17.c3",
+      "layer": "claims"
+    }
+  },
+  "continuation_endpoint_predicate_result": false,
+  "original179_declared_check_contract": "All edges link existing claims/questions; answer/local_resolution targets questions; objections may target claims/questions; support/analogy/correction/continuation connect claims; contextual qualification may use question-to-claim.",
+  "intake183_declared_result": "PASS",
+  "what_is_established": "179 declared generic claims/questions argument endpoint checks and explicitly allowed continuation between claims.183 declares typed edges PASS while preserving this record. Those receipts establish reported generic typing/foreign-key checks, but the continuation-specific structure predicate was not successfully enforced. No183 execution script was supplied in the intake, so its exact executed implementation is not independently reconstructed.",
+  "limited_correction": "Withdraw only blanket runner-compatible continuation-endpoint PASS for h179.18.e. Original source quote, source hash, core denominator, other exact spans and source-reading evidence are not invalidated. Producer structure-to-structure continuation is valid.",
+  "original179_183_preserved": true,
+  "source_reading_credit_change": 0,
+  "eligibility_change": false,
+  "production_mutation": false
+}
