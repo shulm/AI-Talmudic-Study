@@ -1,0 +1,159 @@
+CONTINUE THE FULL BAVLI DATASET: REPAIR, ADMISSION, AND SCALED PRODUCTION
+Prepared 2026-11-30 for the existing global lead of AI Talmudic Study.
+
+OBJECTIVE
+
+Continue run_20261125_01 toward a rich, reusable corpus covering all 37 Bavli tractates and 81,793 pinned source segments. Preserve accepted checkpoints, original judgments, source occurrences, immutable review evidence, and frozen releases. Use available included platform agents in parallel. The present phase combines shared engineering repair, independently checked scholarly corrections, continued authorized extraction, and exact-version admission. No new metered external API spending is authorized by this instruction.
+
+Read AGENTS.md and AGENT_HANDOFF.md, the actual ACTIVE_RUN.json and RUN_CONTRACT.json, the current assignment ledger and per-job OWNER/CURRENT state, and the latest review and integration receipts. Use current authoritative artifacts when they supersede the dated observations below. Do not restart jobs or create a competing coordinator.
+
+1. RECONCILE THE BASELINE AND EXISTING HOLD
+
+Published observations checked on 2026-11-30:
+
+- Coordination branch dataset/bavli-coordination-v1: f7190bab547124f82c2e675040264ee93ed59c61, ledger revision 11.
+- Integration branch codex/bavli-integration-release-20261126: a4371ebfb7762205e9506b28341acd03ba8c47d6.
+- Revision 11 already records Tamid 207/207. Across 37 jobs it records 11,856 completed segments in each of the eight required passes, with 69,937 remaining per pass. Equal counts alone do not prove identical completed coordinate sets.
+- The older frozen release assembled_20261129_01 records 11,819 per pass, 98,010 included records, 99,654 preserved versions, and 0/37 full admissions. Preserve its bytes and original input/review cutoff.
+- REVIEW_CHECKPOINT_159.json explicitly has production_hold:true. That file alone does not establish the hold's originating authority or scope. Trace the original hold and any later disposition. Record which jobs, operations and promotion/admission actions it affects. Preserve the hold until the responsible existing authority resolves or narrows it. Use a new receipt/current-state update for any disposition; never rewrite the historical checkpoint. Continue permitted read-only, review and repair preparation work while resolving this.
+
+Make a concise current-state receipt binding source, production code, schema, protocol, per-job owner/epoch/snapshot, review cutoff, and publication refs. Resolve discrepancies by inspecting actual artifacts and diffs. Do not blindly publish the audit's alleged unpushed commits. Verify actual local/remote state and preserve concurrent work. Keep PRs draft and unmerged under the existing workflow.
+
+2. RECORD THE AUDIT CORRECTIONS AS EVIDENCE
+
+Treat the audit as a collection of testable findings. The user confirmed the frozen 577-record export omission and a 45-match status query, along with active/history view ambiguity and the Arakhin transmission-role defect. Reproduce machine-checkable findings on their exact input versions before applying them to later releases. A query match is a review candidate, not a scholarly verdict.
+
+Use the actual signed correction artifacts:
+
+- Tamid: TAMID156_CORRECTION_INTAKE_158.json, proposal 9e877ba94a5ad65d1100942a258c1067d2de0cdbbabc4b00472e8d4182a6791d, snapshot 66c1f86a3685febbdbebe2cfea6c2803376c31ab65a2f0c5f1f202e00055d53d. Closed findings 152-P1 and 152-S1. P2/P3 are optional under the preserved adjudication. R1/R2 are reader omissions, not automatically producer failures. U1/U2/U3 retain their specified limits. This is a bounded nonblind recheck with no new coverage or full admission.
+- Makkot: MA147_CORRECTION_INTAKE_149.json, proposal 92460deeeec53d24b7f0e10ef25f2572a2d15bbcb0b0b437e942b796af7d2e96, snapshot 90a507d4df2957cc379bc87c2c1902af9d7ae902c31d1e2abbc1ab063e3faf13. Closed findings MA139-E1/E2/A1. Preserve the separate reader error and U1/U2 restrictions. This is a bounded nonblind recheck with no new coverage or full admission.
+
+Do not adopt the audit's conflicting proposal hashes, correction narratives or claim that published revision 11 still had Tamid at170. Preserve rejected audit statements in an errata register with the contradicting artifact references.
+
+Correct the review denominator as well: the frozen 12,433-core target is the probability/endpoint union. Checkpoint159's 2,325 total reading cores include 252 additional risk/expansion cores. Its reported probability/endpoint subtotal is1,762+408-97=2,073. Calculate actual plan completion from coordinate intersections, not from the total work count. Recheck comparison membership and version validity separately. Do not subtract all2,325 or all1,177 from12,433 to assert an exact backlog.
+
+3. ASSIGN SEPARATE OWNERS TO SHARED ENGINEERING
+
+Use one integration owner, one export/accounting implementer, one review/admission implementer, and an independent verifier. Avoid six incompatible lane-specific fixes. They may work in isolated branches/files with one integration authority. Production agents should not spend their sessions redesigning these shared mechanisms.
+
+A. Complete export accounting.
+
+Define A as included active canonical table keys, C as the union of contextual per-sugya keys, and P as active records requiring explicit pending-context placement. For every partial release require C subset A, P=A-C, A=C union P, and C intersect P empty. Check both set differences. Each pending record must preserve its exact key/version, source coordinates, reason, and a defensible open-tail association if one is known. Do not invent sugya attachment. Contextual membership within C may overlap; the current exporter explicitly defines contextual overlap, not unique ownership.
+
+This fixes complete partial-release accounting. It does not justify claiming that per_sugya alone is complete unless A=C. Final tractate admission must resolve pending placements or justify them under an explicit completion policy. Pending context never increases completed source coverage. Do not quarantine valid lookahead records simply to make an accounting check pass.
+
+First exercise the repair against the unchanged frozen20261129 inputs, so the export delta is distinguishable from new extraction and semantic corrections. Then build a new release from the selected current inputs. Do not overwrite the frozen release.
+
+B. Separate current and historical views.
+
+Active release tables and auxiliary ledgers must derive from the same included active record set. Produce explicit historical/all-version counterparts. Verify zero superseded or release-excluded keys in active views, and verify that all original versions remain in history. Handle open-tail/source-span rows with explicit subject types rather than pretending every ledger row is a producer record.
+
+Distinguish job-valid records from release-included records: runner.export has no integration exclusion policy. Filtering release_state alone cannot implement release quarantine. State the contract of each export and validate exclusions at the release layer.
+
+C. Add exact record-linked review restrictions.
+
+Use a versioned overlay retaining finding ID, subject type, job ID, native/composite key, exact record hash, snapshot, source span/field/scope, originating review artifact hash, chronology/exposure, adjudication precedence, disposition, and task consequence. Distinguish producer defects, producer uncertainty, reader errors, optional improvements, withdrawn findings, and resolved bounded findings.
+
+An active record must expose all applicable restrictions in normalized views and unresolved/qualification outputs. Unmatched or stale bindings must be visible and block only the affected admission claim until resolved. Changed producer records do not automatically inherit an earlier closure. Compare old/new records and dependencies and issue an explicit applicability/recheck receipt. Preserve source-only reading work when source bytes and scope are unchanged, but re-evaluate comparison validity for changed annotations. Reader omissions must not become producer defects. Supported uncertainty can remain valid with explicit limitations.
+
+D. Enforce prerequisites and implement admission receipts.
+
+The published runner accepts a synthetic reconciliation-only completion without any preceding coverage. Reproduce the included in-memory probe with the command below, substituting the actual checkout path. This is a missing validator invariant, not evidence that actual current corpus coordinates violate it. Scan real coordinate sets: completed reconciliation must be a subset of the intersection of all seven preceding completed-pass sets. Verify the separate source-based omission-pass evidence; a rationale string alone is not scholarly proof.
+
+python -X utf8 tools/probe_reconciliation_prerequisites.py --runner "<checkout>/research/bavli_production_v1/runner.py"
+
+The current assembler/reporting code hardcodes full admission false. Add a small versioned receipt validator that can recognize an actual policy-qualified tractate. Bind source and snapshot hashes, exact coverage sets, review-plan version, exposure evidence, comparisons/adjudications, applicable restrictions and completion policy. Default remains unadmitted; stale or incomplete receipts must fail. Report extraction completeness, sampled/census review, core admission, human certification, and task-specific ML eligibility separately. Core admission must never automatically enable ML exports.
+
+Preserve the old pinned replayer and contract. Stricter validation or schema/protocol changes must be adopted through a new pinned version or prospective gateway with an explicit compatibility/migration receipt. Do not silently edit the immutable contract or make historical accepted proposals unreplayable. Preserve existing owner/epoch isolation and accepted chains.
+
+4. REPAIR SEMANTICS WITH INDEPENDENT COMPARISON
+
+Create an exact candidate list for the corrected45-match query using the real nested wrapper and actual native keys. Audit the broader producer/template cohort across affected jobs, including unresolved and conditional cases where appropriate. Keep detector matches, confirmed errors, corrected records and remaining ambiguities as distinct counts.
+
+For each confirmed error, inspect the complete relevant discussion, attribution/transmission, assertion stage, conditions and later disposition. Correct with new immutable superseding records and revise dependent records/coverage where required. Preserve originals. Do not copy claim.assertion_mode mechanically into position.local_status or replace words simply to clear a scan. A claim asserted at one stage and rejected later can be coherently represented when the stages are explicit.
+
+Independently verify the Arakhin role correction and the affected transmission-chain pattern. Preserve reporter, quoted authority, position holder, raw name surfaces and uncertain identity alternatives separately. A composite name string must not silently become a resolved person.
+
+Repair the producer template/prompt responsible for generic statuses before scaling that template further. Restrict the affected operations while permitting unrelated authorized jobs. Independent verifiers must bind their conclusions to exact corrected record/snapshot hashes and describe bounded versus full-scope work honestly.
+
+5. SCALE THE EXISTING TRACTATE JOBS
+
+Retain L01-L06 and one current promoter per tractate. Six lane leads are coordination roles, not a ceiling of six producers. After hold/source/contract readiness is established, use one dedicated producer for each unfinished tractate as capacity permits. There were35 unfinished tractates in the checked ledger. Keep finished extraction jobs on repair/review tracks.
+
+Scale different tractates first. Within a tractate, helpers may prepare detached scoped proposals under the supported protocol, with sequential validation/promotion by the owner. Do not allow parallel writers to canonical job state. Dispatch ordinary within-lane work through the existing delegated lead; cross-lane ownership changes require the coordinator and tractate-local epoch transition.
+
+At the checked ledger, source completion per pass was:
+L01:3,641/13,657; L02:413/13,669; L03:1,347/13,635;
+L04:3,339/13,593; L05:809/13,598; L06:2,307/13,641.
+
+Give new available production capacity first to L02 and L05, then L03, while retaining enough capacity to finish the other jobs. Use remaining source volume, observed validated throughput and review bottlenecks to adjust capacity. Do not assume segment count predicts identical effort.
+
+For a large available pool, a reasonable initial deployment is up to35 tractate producer slots, a separate pool of up to12 source-only readers and12 comparators, and the small shared engineering/integration team. These are capacity assignments, not a claim of running sessions. Use fewer slots when actual availability is lower. Do not increase producer throughput beyond the ability to preserve checkpoints, inspect defects and perform independent review.
+
+Every platform must verify receipt of its pinned source and contract before production. A Windows F: path is not remote access. Record actual transfer/session receipts. Use the authorized source packages outside Git. Replacing a quota-limited worker requires the existing ownership handoff; do not reset the job or create competing writers. Sessions continue through their assigned whole-tractate queue until completion, a concrete blocker or platform limit; save exact resume state before stopping.
+
+6. COMPLETE REVIEW AND ACHIEVE THE FIRST ADMISSIONS
+
+Run review concurrently under the frozen source-coordinate plan. A source-only reader receives exact source/context and protocol, freezes its reading before seeing producer labels, then a separate comparator checks the exact producer version. Fresh context is essential; a fork inheriting producer judgments is not blind. Record observed provenance rather than relying on role names or platform diversity alone.
+
+Calculate missing review work from actual plan-coordinate sets. Keep random, endpoint, risk and expanded-context coverage separate, with deduplicated unions and comparison versions. Source-first readings can proceed ahead of extraction; comparisons wait for the matching producer version. Evaluate omissions against what an independent source reading found, not only against existing producer rows.
+
+Use Tamid and repaired Chagigah as the first admission candidates under the existing declared policy. Tamid's frozen plan is a207-segment census; Chagigah's declared selected target is305 within735 source segments. Verify those plans and current credited scopes. Do not silently turn a sample-based policy into full independent rereading of every Chagigah segment or count bounded correction closure as admission.
+
+In parallel, finish the near-complete extraction jobs if their current states still match: Meilah99 remaining, Taanit174, Horayot310, Nedarim404 and Makkot456. Respect their specific unresolved defects/holds. Use this finite closure queue alongside continued progress on long tractates, rather than starving long jobs to produce attractive short-job totals.
+
+7. PRESERVE RICHNESS AND RESEARCH REUSE
+
+The canonical corpus should retain complete discussions, later resolutions, alternative versions, anonymous reasoning, narratives, statements without an explicit question, conditions, uncertainty, mentions, transmission and occurrence identity. Nullable question links are not automatically defects; use explicit relations where warranted without fabricating questions.
+
+Entity resolution and cross-tractate relations can be developed as independently versioned overlays. Keep same report, quotation, direct parallel and thematic similarity distinct. Preserve all occurrences and raw identities. The existing within-job edge schema cannot express a complete global relation graph; a separately validated global proposal layer can bind exact cross-job keys without disrupting production chains.
+
+These enrichment tracks do not block ordinary core extraction. Downstream research tasks must declare their own requirements. Predictive input cutoffs, family splits and leakage controls belong in task adapters; do not erase useful later discussion from the canonical research graph. Keep ML eligibility disabled until a particular task's qualification is separately admitted.
+
+8. RELEASE GATES AND FINITE EXIT CONDITIONS
+
+Publish a new immutable release only from a frozen selected input set and review cutoff, with versioned tooling. Verify:
+
+- Old frozen bytes and original judgments remain unchanged.
+- Every active included record is accounted for in contextual or explicit pending views; no foreign/historical keys in active views.
+- Active/history and exclusion dependency accounting reconcile.
+- Applicable review restrictions bind to exact subjects and are visible; stale/unmatched cases are explicit.
+- Confirmed attribution/status fixes have independent exact-version receipts; unresolved cases retain restrictions.
+- Coordinate-level prerequisite checks pass or their failures block the affected completion claim.
+- Admissions are derived only from validated receipts; no global flag flip or automatic ML qualification.
+- A clean rebuild reproduces the new manifest and shard streams byte-for-byte.
+- Publication readback matches the intended remote commit/manifests; local prepared, locally committed and published states are distinct.
+
+Use the first old-input repair regression to establish causality, then select one new release ID after checking existing IDs. Do not publish each temporary test build as a separate release. Stop redundant testing once the concrete gates are resolved.
+
+At each durable production checkpoint report: tractate, owner/epoch, snapshot; required-pass completed source-ID sets and their intersection; remaining source ranges and open tails; planned reading/comparison coverage; extra risk coverage; active blockers and finding IDs; exact-version admission state; publication receipt; next executable action. Track net validated source segments and defect repair throughput per actual worker session. Record counts and file counts are secondary.
+
+The work is complete for the core corpus when all37 jobs satisfy full required source coverage and their declared review/admission policy, with complete release accounting and explicit remaining interpretation limits. Optional enrichment has its own completion criteria. Do not claim expert certification or unseen-test performance from AI agreement or deterministic replay.
+
+Proceed autonomously through the authorized queue. Ask the user only for a concrete unavailable input, exhausted authorized access, or a genuinely ungranted action after preparing the reviewable result. At session limits, give the exact durable resume point and bounded blocker; do not claim unattended execution.
+
+READ-ONLY DIAGNOSTIC COMMANDS
+
+Run these from the extracted package directory, replacing <checkout> with the actual selected checkout. The release diagnostic needs only derived release files, not original source access. It currently targets the published seven-table release format; a later format requires an explicit adapter. It writes JSON to stdout and does not change release inputs. Exit0 means the diagnostic completed, not that the dataset passed. Inspect its counts, identities, hashes and scope. Preserve stdout as a new report outside frozen directories if desired.
+
+python -X utf8 tools/audit_release_views.py --release-root "<checkout>/research/bavli_dataset_runs/run_20261125_01/releases/assembled_20261129_01"
+python -X utf8 tools/probe_reconciliation_prerequisites.py --runner "<checkout>/research/bavli_production_v1/runner.py"
+python -X utf8 tools/check_synthetic_release_fixture.py
+
+The release diagnostic checks both table/view set differences and legitimate overlapping memberships, reports auxiliary status mixtures, and joins positions to claims by actual tuple identity and nested record.content. It reports the original three-mode status candidate query separately from an unresolved-mode extension. It does not treat candidates as confirmed errors, certify source interpretation, validate the entire output manifest or prove history completeness. The next release implementation still needs all gates in section8.
+
+SOURCE LINKS
+
+Coordination ledger:
+https://github.com/shulm/AI-Talmudic-Study/blob/f7190bab547124f82c2e675040264ee93ed59c61/research/bavli_dataset_runs/run_20261125_01/ASSIGNMENT_LEDGER.json
+
+Published code and receipts use commit a4371ebfb7762205e9506b28341acd03ba8c47d6:
+https://github.com/shulm/AI-Talmudic-Study/blob/a4371ebfb7762205e9506b28341acd03ba8c47d6/research/bavli_integration_release_v1/assemble.py
+https://github.com/shulm/AI-Talmudic-Study/blob/a4371ebfb7762205e9506b28341acd03ba8c47d6/research/bavli_production_v1/runner.py
+https://github.com/shulm/AI-Talmudic-Study/blob/a4371ebfb7762205e9506b28341acd03ba8c47d6/research/bavli_dataset_runs/run_20261125_01/RUN_CONTRACT.json
+https://github.com/shulm/AI-Talmudic-Study/blob/a4371ebfb7762205e9506b28341acd03ba8c47d6/research/bavli_dataset_runs/run_20261125_01/releases/INTEGRATION_20261129_01.md
+https://github.com/shulm/AI-Talmudic-Study/blob/a4371ebfb7762205e9506b28341acd03ba8c47d6/research/bavli_dataset_runs/run_20261125_01/review_lead_20261126/MA147_CORRECTION_INTAKE_149.json
+https://github.com/shulm/AI-Talmudic-Study/blob/a4371ebfb7762205e9506b28341acd03ba8c47d6/research/bavli_dataset_runs/run_20261125_01/review_lead_20261126/TAMID156_CORRECTION_INTAKE_158.json
+https://github.com/shulm/AI-Talmudic-Study/blob/a4371ebfb7762205e9506b28341acd03ba8c47d6/research/bavli_dataset_runs/run_20261125_01/review_lead_20261126/REVIEW_CHECKPOINT_159.json
+https://github.com/shulm/AI-Talmudic-Study/blob/a4371ebfb7762205e9506b28341acd03ba8c47d6/research/bavli_dataset_runs/run_20261125_01/review_lead_20261126/README.md
+https://github.com/shulm/AI-Talmudic-Study/blob/a4371ebfb7762205e9506b28341acd03ba8c47d6/research/bavli_dataset_runs/run_20261125_01/review_lead_20261126/COVERAGE_CHECKPOINT_127.json

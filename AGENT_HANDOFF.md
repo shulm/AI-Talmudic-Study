@@ -1,5 +1,9 @@
 # Research handoff — updated 2026-11-24
 
+## Rolling Bavli integration — 2026-11-30
+
+Continue from [the new partial release](research/bavli_dataset_runs/run_20261125_01/releases/INTEGRATION_20261130_01.md), its immutable manifests and [37-job remaining-work matrix](research/bavli_dataset_runs/run_20261125_01/releases/REMAINING_INTEGRATION_20261130_01.md). Frozen ledger12/review039 records11,856/81,793 coordinates in every required pass,98,438 included records,100,090 preserved versions and13 exclusions. Every included record is explicitly contextual97,888 or pending550. Typed restrictions and active/history views are additive; no full admission or supervised eligibility. Later ledger14 Arakhin repair and gated Sanhedrin20 continuation remain separate from this capture. Read current coordinator OWNER/CURRENT and scoped authorization before production; general hold160 remains otherwise. Draft PRs stay unmerged. Preserve all earlier release bytes and initial judgments.
+
 ## Rolling Bavli integration — 2026-11-29
 
 See [the current partial release](research/bavli_dataset_runs/run_20261125_01/releases/INTEGRATION_20261129_01.md). Frozen production spans11,819/81,793 segments per required pass,98,010 included provisional records,99,654 preserved versions and12 active exclusions. All37 tractates remain incomplete and eligibility is zero. Two independent builds matched1,795files; independent export audit passed. Format1.1 history parts reconstruct exact logical bytes. Frozen review cutoff031; later032–034 and Tamid010 recheck stay separate. Coordinator ledger9 preserves later Tamid epoch2 extraction207/207 (new37UNREVIEWED) and Makkot bounded-correction epoch4; never reset live jobs to this capture. Draft PR30 stays unmerged.

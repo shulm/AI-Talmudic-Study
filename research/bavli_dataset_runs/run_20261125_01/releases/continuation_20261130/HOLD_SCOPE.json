@@ -1,0 +1,94 @@
+{
+  "artifact_kind": "hold_provenance_audit_pending_authority_receipt",
+  "date": "2026-11-30",
+  "run_id": "run_20261125_01",
+  "auditor": "/root/hold_scope_20261130",
+  "historical_evidence": [
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\L04_DISPATCH_CONFIRMATION_021.json",
+      "sha256": "ba41efd0a134ef67587bdaa1387264f9f2bef88ac66d29cdb5fa02d45b267fb8"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\TA101_SOURCE_RESERVATION.json",
+      "sha256": "9f25977a3adac0c71e830c466bc74eb55de11a68c50ce46fc5a816a85a608c15"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\TA101_ACTUAL_LAUNCH_103.json",
+      "sha256": "5302f8fe49ce0b431c107f5a932b998c18aceb7b9c9195b1062e45423f9c2cea"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\REVIEW_CHECKPOINT_102.json",
+      "sha256": "f35a0926d7e820231bb8ab36cfb22aa5e3834dcf8acf07717fecbfa8a743dad0"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\ND118_SOURCE_RESERVATION.json",
+      "sha256": "a679f9291686bf24521c79e015fd3586bd4160e1b75954e96f28ba8ead8514d1"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\MA132_SOURCE_RESERVATION.json",
+      "sha256": "29e9ed35c96eb680821539038d56c97280a0171d30bd5adc499babb59377f742"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\MA132_ACTUAL_LAUNCH_AND_PIN_CORRECTION_134.json",
+      "sha256": "cdc49d2072b774dafa382c31c2b5e65dcf45add98f6082756995b81b5bd074f0"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\REVIEW_CHECKPOINT_140.json",
+      "sha256": "3fa41bc7b6be0c00088ddd7fb35ced8683bd30df3f2fa89d173198abd775d0bb"
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\REVIEW_CHECKPOINT_159.json",
+      "sha256": "09c0d6c4e900bceaec01fce5b32a05a6447033e5539190a883577a6d1e7b8628"
+    }
+  ],
+  "continuation_package": [
+    {
+      "path": "F:\\Sefaria_Corpus_Normalized\\prompt\\01_CONTINUATION_LEAD_AGENT.txt",
+      "sha256": "f7fd928908af5994c85572a18c75fe8755c077c4a2a7ebcb72fa33b0b3dc83e7"
+    },
+    {
+      "path": "F:\\Sefaria_Corpus_Normalized\\prompt\\EVIDENCE_SNAPSHOT.json",
+      "sha256": "414839854caef03d0df2509bce9cda2a58ae208469f2dbd0fafc77692e479e90"
+    }
+  ],
+  "missing_package_files": [],
+  "findings": [
+    {
+      "id": "H1",
+      "finding": "L04_DISPATCH_CONFIRMATION_021 reports Taanit, Nedarim, Makkot and Moed Katan production counts under production_hold_report; it is a lane-reported hold, not an explicit all-lane authority decision."
+    },
+    {
+      "id": "H2",
+      "finding": "TA101 reservation and checkpoint102, ND118 reservation and MA132 reservation describe all producers held until reading freeze/root intake and comparator capacity. Their immediate scope is L04 reservations; text alone does not resolve all-lane scope."
+    },
+    {
+      "id": "H3",
+      "finding": "Checkpoint140 onward carries production_hold true; checkpoint159 does not state originating authority, scope or release criteria."
+    },
+    {
+      "id": "H4",
+      "finding": "No explicit blanket release found in inspected contract, ledger or hold artifacts. Later bounded work cannot by itself imply blanket supersession."
+    }
+  ],
+  "authority_contact": {
+    "thread_id": "01a21928-d823-7640-a819-7afa816fc1a1",
+    "request_sent": true,
+    "response_state": "active; additive receipt pending",
+    "observed_commentary": "Review lead reports specific coordinator authorizations for Tamid continuation and bounded Makkot/Tamid corrections, but no blanket release. New semantic production remains held; review, diagnostics, repair preparation and frozen-artifact replay may continue without changing production.",
+    "commentary_is_final_authorization": false
+  },
+  "operative_disposition": "PRESERVE_HOLD_PENDING_RESPONSIBLE_AUTHORITY_RECEIPT",
+  "permitted_by_user": [
+    "read-only diagnostics",
+    "independent review",
+    "repair preparation"
+  ],
+  "not_authorized_by_this_audit": [
+    "semantic source expansion",
+    "canonical promotion",
+    "ownership change",
+    "tractate admission"
+  ],
+  "production_mutations_performed": false,
+  "next_action": "Intake and hash review-lead additive disposition; coordinator records any later scope narrowing separately with exact jobs and operations."
+}

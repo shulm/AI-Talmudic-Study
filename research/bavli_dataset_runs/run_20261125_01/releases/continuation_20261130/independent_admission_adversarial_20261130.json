@@ -1,0 +1,62 @@
+{
+  "scope": "Synthetic adversarial checks using implementer fixture, independently selected mutations; not real admission evidence",
+  "checks": [
+    {
+      "name": "wrong_source_pin",
+      "outcome": "REJECTED",
+      "errors": [
+        "stale or missing source_sha256"
+      ]
+    },
+    {
+      "name": "stale_snapshot",
+      "outcome": "REJECTED",
+      "errors": [
+        "stale or missing snapshot_sha256"
+      ]
+    },
+    {
+      "name": "pending_context_not_policy_qualified",
+      "outcome": "REJECTED",
+      "errors": [
+        "pending placements not policy-qualified"
+      ]
+    },
+    {
+      "name": "claim_only_receipt",
+      "outcome": "REJECTED",
+      "errors": [
+        "stale or missing job_id"
+      ]
+    },
+    {
+      "name": "unchecked_existing_source_record",
+      "outcome": "REJECTED",
+      "errors": [
+        "comparison record coverage incomplete"
+      ]
+    },
+    {
+      "name": "foreign_comparison_record",
+      "outcome": "REJECTED",
+      "errors": [
+        "comparison record binding mismatch"
+      ]
+    },
+    {
+      "name": "reconciliation_without_prior_passes",
+      "outcome": "REJECTED",
+      "errors": [
+        "reconciliation prerequisites failed"
+      ]
+    },
+    {
+      "name": "source_evidence_wrong_quote",
+      "outcome": "REJECTED",
+      "errors": [
+        "source evidence quotation mismatch"
+      ]
+    }
+  ],
+  "admission_code_sha256": "85f4deb9c8a7b4c4a08f386dd680d1610441cdcdd922e50e008e633f6ea2c9e3"
+}
