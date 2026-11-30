@@ -4,6 +4,8 @@
 
 This immutable capture preserves ledger12 and review delivery039. The live coordinator ledger14 subsequently records the independently checked Arakhin correction; the scoped Sanhedrin20 continuation is separately authorized. Never reset live jobs to this capture. All prior releases retain their original bytes and qualifications.
 
+**Post-publication admission finding:** A further synthetic audit found that admission2.0 did not require source-pass observations for every completed reconciliation coordinate. [Core admission using that version is now held](continuation_20261130/ADMISSION_GATE_20_HOLD.json); [Admission2.1 has since passed independent verification and been adopted](continuation_20261130/ADMISSION_GATE_21_ADOPTION.json), with39 tests,11 independent adversarial rejections and a real-data export check. No real admission receipt has been issued. No actual tractate was admitted, and the immutable zero-admission release and export-accounting checks remain valid. Coordinate-prerequisite checks are unaffected.
+
 ## Contract and source access
 
 The authoritative [run contract](../RUN_CONTRACT.json) remains unchanged; the [active pointer](../../ACTIVE_RUN.json) and coordinator assignment ledger describe live ownership. Frozen production commit is `15bba19d80273232b4554dfe507ceb37e97843a2`. Prospective export/admission engineering is published at commit `0282ddbb7933b16ac743512021598811b91a0210`; it adds opt-in gates without modifying historical execution.

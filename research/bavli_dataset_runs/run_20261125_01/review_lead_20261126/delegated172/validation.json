@@ -1,0 +1,1255 @@
+{
+  "status": "PASS",
+  "method": "Read-only exact designated snapshot replay using pinned validate_apply; no replay/submit/export lock or producer mutation. Idempotency predicate checked, submit not invoked. Provided export bytes checked against reconstructed state.",
+  "chain": [
+    {
+      "proposal_sha256": "b6fc3bc401a2e7d238384d781dc9afbfe43294e15911d6c5a86df89be7471da0",
+      "snapshot_sha256": "dc612e5fb6bd3d3657e1d0936306f6b5ced9eb216573ba82c8f2f16ce1169fc3",
+      "owner": "/root/sanhedrin",
+      "epoch": 2
+    },
+    {
+      "proposal_sha256": "5b2f0d6c7c2b7eb5fc86393150ada4c1496c10391e6d9a211d19709841ebd4db",
+      "snapshot_sha256": "2b564d836e593b5345a7cd0960ec767117ff993a4b6a2cd8501c9561395ccfef",
+      "owner": "/root/sanhedrin",
+      "epoch": 2
+    },
+    {
+      "proposal_sha256": "e8b7e816bab5a63debb37a6868c14620e74c9b3465acc257adbb23e08af3c3cf",
+      "snapshot_sha256": "b4575728a42e6d57296e8b079cdd84fea74831dfacbaa9d7f15aff767daf79c7",
+      "owner": "/root/sanhedrin",
+      "epoch": 2
+    },
+    {
+      "proposal_sha256": "536b5dc33af2852ebddd2578861db5c883548b4c37128ef2d6c85565bbd03338",
+      "snapshot_sha256": "a36e77f13437f5c466f508bf0c46bcbfff36ad06345d94a2c1e90c493e6f97a8",
+      "owner": "/root/sanhedrin",
+      "epoch": 2
+    }
+  ],
+  "report": {
+    "source_segments": 4171,
+    "semantic_records": 475,
+    "completed_by_layer": {
+      "structure": 38,
+      "utterances": 38,
+      "claims": 38,
+      "attributions": 38,
+      "questions": 38,
+      "positions": 38,
+      "edges": 38,
+      "reconciliation": 38
+    },
+    "outcomes_by_layer": {
+      "structure": {
+        "records_found": 38,
+        "none_found_after_pass": 0,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "utterances": {
+        "records_found": 38,
+        "none_found_after_pass": 0,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "claims": {
+        "records_found": 37,
+        "none_found_after_pass": 1,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "attributions": {
+        "records_found": 38,
+        "none_found_after_pass": 0,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "questions": {
+        "records_found": 18,
+        "none_found_after_pass": 20,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "positions": {
+        "records_found": 37,
+        "none_found_after_pass": 1,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "edges": {
+        "records_found": 29,
+        "none_found_after_pass": 9,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "reconciliation": {
+        "records_found": 38,
+        "none_found_after_pass": 0,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      }
+    },
+    "independent_review_completed": false,
+    "tractate_delivered": false,
+    "next_unprocessed_by_layer": {
+      "structure": "Sanhedrin 3b:3",
+      "utterances": "Sanhedrin 3b:3",
+      "claims": "Sanhedrin 3b:3",
+      "attributions": "Sanhedrin 3b:3",
+      "questions": "Sanhedrin 3b:3",
+      "positions": "Sanhedrin 3b:3",
+      "edges": "Sanhedrin 3b:3",
+      "reconciliation": "Sanhedrin 3b:3"
+    }
+  },
+  "checks": [
+    {
+      "check": "packet .lock",
+      "pass": true
+    },
+    {
+      "check": "packet CURRENT.json",
+      "pass": true
+    },
+    {
+      "check": "packet JOB.json",
+      "pass": true
+    },
+    {
+      "check": "packet OWNER.json",
+      "pass": true
+    },
+    {
+      "check": "packet ownership_history\\1.json",
+      "pass": true
+    },
+    {
+      "check": "packet proposals\\536b5dc33af2852ebddd2578861db5c883548b4c37128ef2d6c85565bbd03338.json",
+      "pass": true
+    },
+    {
+      "check": "packet proposals\\5b2f0d6c7c2b7eb5fc86393150ada4c1496c10391e6d9a211d19709841ebd4db.json",
+      "pass": true
+    },
+    {
+      "check": "packet proposals\\b6fc3bc401a2e7d238384d781dc9afbfe43294e15911d6c5a86df89be7471da0.json",
+      "pass": true
+    },
+    {
+      "check": "packet proposals\\e8b7e816bab5a63debb37a6868c14620e74c9b3465acc257adbb23e08af3c3cf.json",
+      "pass": true
+    },
+    {
+      "check": "packet snapshots\\2b564d836e593b5345a7cd0960ec767117ff993a4b6a2cd8501c9561395ccfef.json",
+      "pass": true
+    },
+    {
+      "check": "packet snapshots\\a36e77f13437f5c466f508bf0c46bcbfff36ad06345d94a2c1e90c493e6f97a8.json",
+      "pass": true
+    },
+    {
+      "check": "packet snapshots\\b4575728a42e6d57296e8b079cdd84fea74831dfacbaa9d7f15aff767daf79c7.json",
+      "pass": true
+    },
+    {
+      "check": "packet snapshots\\dc612e5fb6bd3d3657e1d0936306f6b5ced9eb216573ba82c8f2f16ce1169fc3.json",
+      "pass": true
+    },
+    {
+      "check": "packet source_inventory.json",
+      "pass": true
+    },
+    {
+      "check": "packet source_manifest.json",
+      "pass": true
+    },
+    {
+      "check": "authorization hash",
+      "pass": true
+    },
+    {
+      "check": "compatibility hash",
+      "pass": true
+    },
+    {
+      "check": "runner pin",
+      "pass": true
+    },
+    {
+      "check": "gateway pin",
+      "pass": true
+    },
+    {
+      "check": "reading pin",
+      "pass": true
+    },
+    {
+      "check": "input F:/Sefaria-Export-master/json/Talmud/Bavli/Seder Nezikin/Sanhedrin/Hebrew/Wikisource Talmud Bavli.json",
+      "pass": true
+    },
+    {
+      "check": "input F:/Sefaria-Export-master/schemas/Sanhedrin.json",
+      "pass": true
+    },
+    {
+      "check": "input C:/Users/David/Documents/ChatGPT/AI Talmudic Study/research/bavli_dataset_runs/run_20261125_01/review_lead_20261126/frozen_plans/bavli_sanhedrin.json",
+      "pass": true
+    },
+    {
+      "check": "input C:/Users/David/Documents/ChatGPT/AI Talmudic Study/research/bavli_dataset_runs/run_20261125_01/review_lead_20261126/source_only_common/PROTOCOL.md",
+      "pass": true
+    },
+    {
+      "check": "input C:/Users/David/Documents/ChatGPT/AI Talmudic Study/research/bavli_dataset_runs/run_20261125_01/review_lead_20261126/source_only_common/schema.json",
+      "pass": true
+    },
+    {
+      "check": "input C:/Users/David/Documents/ChatGPT/AI Talmudic Study/research/bavli_dataset_runs/run_20261125_01/review_lead_20261126/source_only_common/INDEPENDENT_REVIEW_PROMPT.md",
+      "pass": true
+    },
+    {
+      "check": "scope",
+      "pass": true
+    },
+    {
+      "check": "ownership",
+      "pass": true
+    },
+    {
+      "check": "proposal owner b6fc3bc401a2e7d238384d781dc9afbfe43294e15911d6c5a86df89be7471da0",
+      "pass": true
+    },
+    {
+      "check": "intermediate dc612e5fb6bd3d3657e1d0936306f6b5ced9eb216573ba82c8f2f16ce1169fc3",
+      "pass": true
+    },
+    {
+      "check": "proposal owner 5b2f0d6c7c2b7eb5fc86393150ada4c1496c10391e6d9a211d19709841ebd4db",
+      "pass": true
+    },
+    {
+      "check": "intermediate 2b564d836e593b5345a7cd0960ec767117ff993a4b6a2cd8501c9561395ccfef",
+      "pass": true
+    },
+    {
+      "check": "proposal owner e8b7e816bab5a63debb37a6868c14620e74c9b3465acc257adbb23e08af3c3cf",
+      "pass": true
+    },
+    {
+      "check": "intermediate b4575728a42e6d57296e8b079cdd84fea74831dfacbaa9d7f15aff767daf79c7",
+      "pass": true
+    },
+    {
+      "check": "proposal owner 536b5dc33af2852ebddd2578861db5c883548b4c37128ef2d6c85565bbd03338",
+      "pass": true
+    },
+    {
+      "check": "intermediate a36e77f13437f5c466f508bf0c46bcbfff36ad06345d94a2c1e90c493e6f97a8",
+      "pass": true
+    },
+    {
+      "check": "four proposals",
+      "pass": true
+    },
+    {
+      "check": "designated base",
+      "pass": true
+    },
+    {
+      "check": "actual final proposal",
+      "pass": true
+    },
+    {
+      "check": "exact successor replay",
+      "pass": true
+    },
+    {
+      "check": "scope coverage",
+      "pass": true
+    },
+    {
+      "check": "coordinate prerequisites",
+      "pass": true
+    },
+    {
+      "check": "frozen companion omission_observations.json",
+      "pass": true
+    },
+    {
+      "check": "frozen companion prospective_prerequisites.json",
+      "pass": true
+    },
+    {
+      "check": "frozen proposal binding",
+      "pass": true
+    },
+    {
+      "check": "frozen candidate binding",
+      "pass": true
+    },
+    {
+      "check": "omission observations binding",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 2b:3",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 2b:4",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 2b:5",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 2b:6",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 2b:7",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 2b:8",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 2b:9",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3a:1",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3a:2",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3a:3",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3a:4",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3a:5",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3a:6",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3a:7",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3a:8",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3a:9",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3a:10",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3a:11",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3b:1",
+      "pass": true
+    },
+    {
+      "check": "omission span Sanhedrin 3b:2",
+      "pass": true
+    },
+    {
+      "check": "idempotency read-only predicate",
+      "pass": true
+    },
+    {
+      "check": "provided deterministic exports match",
+      "pass": true
+    },
+    {
+      "check": "export_a complete reconstructed export",
+      "pass": true
+    },
+    {
+      "check": "export_b complete reconstructed export",
+      "pass": true
+    },
+    {
+      "check": "export_a exact structure",
+      "pass": true
+    },
+    {
+      "check": "export_a exact utterances",
+      "pass": true
+    },
+    {
+      "check": "export_a exact claims",
+      "pass": true
+    },
+    {
+      "check": "export_a exact attributions",
+      "pass": true
+    },
+    {
+      "check": "export_a exact questions",
+      "pass": true
+    },
+    {
+      "check": "export_a exact positions",
+      "pass": true
+    },
+    {
+      "check": "export_a exact edges",
+      "pass": true
+    },
+    {
+      "check": "export_a coverage",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest target",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest attributions.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest claims.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest coverage.json",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest edges.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest per_sugya/232d85656d3b3b635300aaa124bc7551afa52ae0e20942aaa402be20416b04f8.json",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest per_sugya/98fa07f2ea0bbba52b5e25e447a138419c5c1e15797aaf7dfe83a11f45f17555.json",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest per_sugya/aa76241489e1247ce72918e540b2a45ed16065b84068fc0ff31c279accc64b0d.json",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest per_sugya/b272f61a4517e798a6f155b7d34ffe9699601d717410f2826b9f38ebbd1edca0.json",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest per_sugya/dcd413dce8bdd6778b0adc03358175aac59b5a6ad78224f533290910bd609500.json",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest positions.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest qualification.json",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest questions.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest structure.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest unresolved.json",
+      "pass": true
+    },
+    {
+      "check": "export_a manifest utterances.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_b exact structure",
+      "pass": true
+    },
+    {
+      "check": "export_b exact utterances",
+      "pass": true
+    },
+    {
+      "check": "export_b exact claims",
+      "pass": true
+    },
+    {
+      "check": "export_b exact attributions",
+      "pass": true
+    },
+    {
+      "check": "export_b exact questions",
+      "pass": true
+    },
+    {
+      "check": "export_b exact positions",
+      "pass": true
+    },
+    {
+      "check": "export_b exact edges",
+      "pass": true
+    },
+    {
+      "check": "export_b coverage",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest target",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest attributions.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest claims.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest coverage.json",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest edges.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest per_sugya/232d85656d3b3b635300aaa124bc7551afa52ae0e20942aaa402be20416b04f8.json",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest per_sugya/98fa07f2ea0bbba52b5e25e447a138419c5c1e15797aaf7dfe83a11f45f17555.json",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest per_sugya/aa76241489e1247ce72918e540b2a45ed16065b84068fc0ff31c279accc64b0d.json",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest per_sugya/b272f61a4517e798a6f155b7d34ffe9699601d717410f2826b9f38ebbd1edca0.json",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest per_sugya/dcd413dce8bdd6778b0adc03358175aac59b5a6ad78224f533290910bd609500.json",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest positions.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest qualification.json",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest questions.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest structure.jsonl",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest unresolved.json",
+      "pass": true
+    },
+    {
+      "check": "export_b manifest utterances.jsonl",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.001",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.002",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.003",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.004",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.005",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.006",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.007",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.008",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.009",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.010",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.011",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.012",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.013",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.014",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.015",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.016",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.017",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.018",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.019",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.structure.020",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.021",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.022",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.023",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.024",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.025",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.026",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.027",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.028",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.029",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.030",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.031",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.032",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.033",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.034",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.035",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.036",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.037",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.038",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.039",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.040",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.041",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.042",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.043",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.044",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.045",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.046",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.047",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.048",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.049",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.050",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.051",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.052",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.053",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.054",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.055",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.056",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.057",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.058",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.059",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.060",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.061",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.062",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.063",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.064",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.065",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.066",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.067",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.068",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.069",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.070",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.071",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.072",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.073",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.074",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.075",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.076",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.077",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.078",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.079",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.080",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.081",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.082",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.083",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.084",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.085",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.086",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.087",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.088",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.089",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.090",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.091",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.092",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.093",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.094",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.095",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.096",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.097",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.098",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.099",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.100",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.101",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.102",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.103",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.104",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.105",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.106",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.107",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.108",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.109",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.110",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.111",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.112",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.113",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.114",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.115",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.116",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.117",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.118",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.119",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.120",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.121",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.122",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.123",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.124",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.125",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.126",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.127",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.128",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.129",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.130",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.131",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.132",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.133",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.134",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.135",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.utterances.136",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.137",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.138",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.139",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.140",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.141",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.142",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.143",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.144",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.145",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.146",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.147",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.148",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.149",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.150",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.151",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.152",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.153",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.154",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.155",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.156",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.157",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.158",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.attributions.159",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.positions.160",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.edges.161",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.162",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.163",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.questions.164",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.165",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.166",
+      "pass": true
+    },
+    {
+      "check": "reader span s167.claims.167",
+      "pass": true
+    }
+  ],
+  "full_admission": false,
+  "eligibility_change": false,
+  "human_certification": false
+}

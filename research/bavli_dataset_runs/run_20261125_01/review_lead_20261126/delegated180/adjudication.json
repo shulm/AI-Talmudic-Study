@@ -1,0 +1,749 @@
+{
+  "artifact_kind": "additive_nonblind_adjudication",
+  "event": "180-A1",
+  "utc": "2026-11-30T20:21:21.807736+00:00",
+  "reviewer": "/root/compare_tamid174",
+  "target": "174-P1",
+  "final_disposition": "WITHDRAW_REQUIRED_FIX",
+  "original_finding_preserved": {
+    "id": "174-P1",
+    "side": "producer",
+    "category": "omitted_argument_relation",
+    "severity": "localized_required_rework",
+    "refs": [
+      "Tamid 29b:5"
+    ],
+    "producer_ids": [
+      "tam007.wood_verse",
+      "tam007.skewer_wood",
+      "tam007.frame100",
+      "tam006.wood_knots"
+    ],
+    "reader_ids": [
+      "r162.claims.1",
+      "r162.edges.11",
+      "r162.claims.201"
+    ],
+    "judgment": "The baraita is explicitly introduced as מיתיבי after Rav Pappa’s smoke/knots rationale. Producer preserves the verse and explanatory answer and labels the frame an objection, but no active edge encodes this objection against the preceding rationale. Reader explicitly captures that relation. This is a relation omission, not an absent source quotation or a claim that the rationale is ultimately rejected.",
+    "proposed_action": "Add a source-anchored objection relation to the preceding rationale, preserving the subsequent interpretation and its limits. Do not turn the objection into a final rejection.",
+    "basis": "PROTOCOL.md requires edges and actual source-based omission pass; INDEPENDENT_REVIEW_PROMPT.md section2 requires supported relations and section3 prioritizes local objection versus maintained position.",
+    "evidence": [
+      {
+        "ref": "Tamid 29b:4",
+        "start_char": 78,
+        "end_char": 99,
+        "quote": "רב פפא אמר משום דקטרי"
+      },
+      {
+        "ref": "Tamid 29b:5",
+        "start_char": 0,
+        "end_char": 108,
+        "quote": "מיתיבי (ויקרא א, ח) על העצים אשר על האש עצים הנתוכים להיות אש ומאי ניהו דוקרי שפוד דלא קטרי ואזלי מקטר מתוכו"
+      }
+    ],
+    "resolution_state": "adjudicated_nonblind_comparison_no_mutation",
+    "producer_snapshot_sha256": "66c1f86a3685febbdbebe2cfea6c2803376c31ab65a2f0c5f1f202e00055d53d"
+  },
+  "original_verdict_preserved": {
+    "verdict": "REWORK_TARGETED",
+    "applies_to": "70-core bounded argument comparison only; not a whole-tractate verdict",
+    "producer_snapshot_sha256": "66c1f86a3685febbdbebe2cfea6c2803376c31ab65a2f0c5f1f202e00055d53d",
+    "required_producer_fixes": [
+      "174-P1"
+    ],
+    "reader_limitations": [
+      "174-R1",
+      "174-R2",
+      "174-R3",
+      "174-R4"
+    ],
+    "unresolved": [
+      "174-U1"
+    ],
+    "not_defects": [
+      "174-G1",
+      "174-G2"
+    ],
+    "layer_matrix": {
+      "structure": "Exact replay/reader partition pass;70 cores checked",
+      "utterances": "Compared70 cores; no additional confirmed error",
+      "claims": "Compared source-discovered claims; lexical uncertainty174-U1",
+      "attributions": "Compared; unnamed alternatives and transmission retained",
+      "questions": "Compared; embedded rhetorical formulations may remain combined with answers without invented mandatory atomization",
+      "positions": "Compared; conditions/local stages preserved subject174-U1; reader revision local-status dependency exception174-R4",
+      "edges": "Localized producer omission174-P1; reader omissionsR1–R3",
+      "reconciliation": "Bounded omission comparison completed; neither reading complete gold; reader active lineage fails21 dependencies"
+    },
+    "probability_cores_compared": 70,
+    "endpoint_credit": 0,
+    "risk_credit": 0,
+    "context_credit": 0,
+    "full_admission": false,
+    "ml_eligible": false,
+    "human_certification": false,
+    "producer_mutation": false,
+    "required_recheck": "Review new correction ID/evidence and dependent graph plus replay against any new exact snapshot; do not reuse verdict on changed production."
+  },
+  "original_artifact_hashes": {
+    "research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated174\\comparison.json": "66286a7b8fe2b7425ccf6f59b284243c382386d078289ceda360e5ead1e50e2d",
+    "research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated174\\verdict.json": "f615be0babd19212982c488a9df6f523ce42025eb3920a14bd98342bb210aef1",
+    "research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated174\\hashes.json": "ecff7638adaf6703ef1865359751376da4f5f197775b778a8ba1266b0ccea82d",
+    "research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated177\\adjudication.json": "f1aa200a3e6999fa82da51d4bdea865a3a2b6b5be4d3b89c353ec960aa62ee81",
+    "research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated162\\reading.json": "a024111a3add8acfd10c27983c3d5b7a68abbc56fc9c03a88f605ae9a4436b18",
+    "F:\\Sefaria_QA\\tamid152_correction_20261129\\FINAL_SNAPSHOT.json": "66c1f86a3685febbdbebe2cfea6c2803376c31ab65a2f0c5f1f202e00055d53d"
+  },
+  "exposure": "Read delegated177/adjudication.json as explicit nonblind counterargument, then reread original29b:4–9 and active66c1f86a record graph. No claim of fresh blind independence.",
+  "rationale": [
+    "My174-P1 inferred an objection specifically against Rav Pappa from the29b:5 מיתיבי heading and the preceding rationale. That inference was too narrow and not established by the continuation.",
+    "The cited wood teaching continues in29b:6 with the permitted species and Rabbi Eliezer’s additions. The next step29b:7 expressly says בשלמא למאן דאמר משום דקטרי and explains the tannaitic disagreement under that rationale.",
+    "29b:8 then explicitly introduces the difficulty for the Land-of-Israel rationale with אלא למאן דאמר משום ישוב דארץ ישראל. Thus a new objection edge specifically to Rav Pappa is not warranted merely by29b:5 adjacency.",
+    "Existing active tam007.palm_objection already targets tam006.wood_settlement; tam007.palm_answer and tam007.palm_settlement_scope preserve the fruitless-palm answer/qualification in29b:9. Existing knot-explanation edges preserve the29b:7 accommodation.",
+    "The producer contains the local objection progression needed for this particular finding. A separate heading-level structural link might be optional granularity, but cannot rescue my original mandatory semantic repair.",
+    "The source-only reader’s r162.claims.1/r162.edges.11 agreement with my initial inference is not independent proof of its accuracy. Their Rav-Pappa-target inference is unsupported by the full continuation and must remain visible as a reader/comparator error or overinterpretation."
+  ],
+  "effect_on174_verdict": "174-P1 was the sole required producer fix in174. Its REWORK_TARGETED rationale is withdrawn for this issue by this additive event; frozen174 remains unchanged. Recommend root retain bounded comparison with exceptions and existing reader limitations/U1, without promoting full admission or authorizing a repair. Other174 findings are not newly re-reviewed or withdrawn here.",
+  "evidence": [
+    {
+      "ref": "Tamid 29b:4",
+      "source_index": [
+        57,
+        3
+      ],
+      "start_char": 0,
+      "end_char": 139,
+      "quote": "החלו מעלין בגזירין לסדר את המערכה [וכו'] חוץ משל זית ומשל גפן [וכו']: הני מ\"ט רב פפא אמר משום דקטרי רב אחא בר יעקב אמר משום ישוב דארץ ישראל",
+      "quote_sha256": "9ce8bad058221b6490baf23884b79ab6b3b4163e2710315585ea9d91f0383f52"
+    },
+    {
+      "ref": "Tamid 29b:5",
+      "source_index": [
+        57,
+        4
+      ],
+      "start_char": 0,
+      "end_char": 108,
+      "quote": "מיתיבי (ויקרא א, ח) על העצים אשר על האש עצים הנתוכים להיות אש ומאי ניהו דוקרי שפוד דלא קטרי ואזלי מקטר מתוכו",
+      "quote_sha256": "3adcbfe7c67aebfc54d0258d354dec4eee546389a69caa20ceaffed17eb021fe"
+    },
+    {
+      "ref": "Tamid 29b:6",
+      "source_index": [
+        57,
+        5
+      ],
+      "start_char": 0,
+      "end_char": 178,
+      "quote": "וכי כל העצים כשרים למערכה הן כל העצים כשרים חוץ מן זית וגפן אבל באלו היו רגילין במרביות של תאנה ושל אגוז ושל עץ שמן רבי אליעזר מוסיף אף של מייש ושל אלון ושל דקל ושל חרוב ושל שקמה",
+      "quote_sha256": "4e812fee479e5e7e7fa91e78c60fff701f43b6ddea836d100609e03dfa03644e"
+    },
+    {
+      "ref": "Tamid 29b:7",
+      "source_index": [
+        57,
+        6
+      ],
+      "start_char": 0,
+      "end_char": 151,
+      "quote": "בשלמא למאן דאמר משום דקטרי בהא קמיפלגי דמר סבר אף על גב דלא קטרי מגואי כיון דקטרי מבראי לא מייתינן ומר סבר כיון דלא קטרי מגואי אע\"ג דמבראי קטרי מייתינן",
+      "quote_sha256": "6d4a5561a87d1cfe6efdeee23f14132df85ef098fb7fe3c6a1ba04f910b5c2e8"
+    },
+    {
+      "ref": "Tamid 29b:8",
+      "source_index": [
+        57,
+        7
+      ],
+      "start_char": 0,
+      "end_char": 70,
+      "quote": "אלא למאן דאמר משום ישוב דארץ ישראל דקל מי לית ביה משום ישוב דארץ ישראל",
+      "quote_sha256": "df33c9ed003465f6a1b63ed568254d433744082fede651bc4eb93c7e824d9153"
+    },
+    {
+      "ref": "Tamid 29b:9",
+      "source_index": [
+        57,
+        8
+      ],
+      "start_char": 0,
+      "end_char": 113,
+      "quote": "אמר לך וליטעמיך תאנה לית בה משום ישוב דארץ ישראל אלא מאי אית לך למימר בתאנה דלא עבידא פירא דקל נמי בדלא עביד פירא",
+      "quote_sha256": "515b2aacc2a24eb2a9205f812dba59b45c96b83e09c4fa7f81823e82b9e7e7e7"
+    }
+  ],
+  "producer_active_records": [
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [],
+          "proposition": "Rav Pappa explains the exclusion with דקטרי.",
+          "scope": "Local Temple procedure or explicitly linked Gemara interpretation; no independent historical verification claimed"
+        },
+        "evidence": [
+          {
+            "end_char": 139,
+            "quote": "החלו מעלין בגזירין לסדר את המערכה [וכו'] חוץ משל זית ומשל גפן [וכו']: הני מ\"ט רב פפא אמר משום דקטרי רב אחא בר יעקב אמר משום ישוב דארץ ישראל",
+            "segment_id": "seg_5c408e66f555a450bb91",
+            "start_char": 0
+          }
+        ],
+        "id": "tam006.wood_knots",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": [
+          "Local wood-knot/smoke terminology retained; no imported botanical claim."
+        ]
+      },
+      "canonical_record_sha256": "6422c72b374a033722be3e1324cc75befa3c414107288725a903cf12320b9acb"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [],
+          "proposition": "Rav Aha bar Yaakov explains the exclusion by settlement of the Land of Israel.",
+          "scope": "Local Temple procedure or explicitly linked Gemara interpretation; no independent historical verification claimed"
+        },
+        "evidence": [
+          {
+            "end_char": 139,
+            "quote": "החלו מעלין בגזירין לסדר את המערכה [וכו'] חוץ משל זית ומשל גפן [וכו']: הני מ\"ט רב פפא אמר משום דקטרי רב אחא בר יעקב אמר משום ישוב דארץ ישראל",
+            "segment_id": "seg_5c408e66f555a450bb91",
+            "start_char": 0
+          }
+        ],
+        "id": "tam006.wood_settlement",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "deed20c28e5776f3ae36f04031a22279cc82c3f37a955fe34d7593ad2f4a7aab"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [
+            "No internal קטרי",
+            "External קטרי"
+          ],
+          "proposition": "The permissive explanation allows wood without internal קטרי even if external קטרי are present.",
+          "scope": "Local exaggeration, altar wood, or fire-arrangement discussion; textual assertion, not external historical validation"
+        },
+        "evidence": [
+          {
+            "end_char": 151,
+            "quote": "בשלמא למאן דאמר משום דקטרי בהא קמיפלגי דמר סבר אף על גב דלא קטרי מגואי כיון דקטרי מבראי לא מייתינן ומר סבר כיון דלא קטרי מגואי אע\"ג דמבראי קטרי מייתינן",
+            "segment_id": "seg_10b509d34819000320a0",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.external_knots_permit",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": [
+          "Source conditional contrast retained without resolving botanical effects."
+        ]
+      },
+      "canonical_record_sha256": "f43b7387d33ed272a92e3157fe07bc03f0af698cbe77bdfceb752f8836047044"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [
+            "No internal קטרי",
+            "External קטרי"
+          ],
+          "proposition": "The restrictive explanation excludes wood with external קטרי even when it lacks internal קטרי.",
+          "scope": "Local exaggeration, altar wood, or fire-arrangement discussion; textual assertion, not external historical validation"
+        },
+        "evidence": [
+          {
+            "end_char": 151,
+            "quote": "בשלמא למאן דאמר משום דקטרי בהא קמיפלגי דמר סבר אף על גב דלא קטרי מגואי כיון דקטרי מבראי לא מייתינן ומר סבר כיון דלא קטרי מגואי אע\"ג דמבראי קטרי מייתינן",
+            "segment_id": "seg_10b509d34819000320a0",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.external_knots_restrict",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": [
+          "The two מר סבר clauses are kept by condition; no unsupported name-order assignment."
+        ]
+      },
+      "canonical_record_sha256": "78017fbdae45c40a4b4b63c214e09532704bef5fdb2eb9244912940238af518d"
+    },
+    {
+      "record": {
+        "content": {
+          "explicitness": "source_explicit",
+          "relation": "answer",
+          "source_id": "tam007.fruitless_fig",
+          "target_id": "tam007.fig_q"
+        },
+        "evidence": [
+          {
+            "end_char": 113,
+            "quote": "אמר לך וליטעמיך תאנה לית בה משום ישוב דארץ ישראל אלא מאי אית לך למימר בתאנה דלא עבידא פירא דקל נמי בדלא עביד פירא",
+            "segment_id": "seg_33fad1c6945d3b089fe3",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.fig_answer",
+        "layer": "edges",
+        "links": [
+          "tam007.fruitless_fig",
+          "tam007.fig_q"
+        ],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "d6c9210b38bbfde52fd036ecc41a765738f44583945de7e316a495a18d1eb84d"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [
+            "Explanation of fig use"
+          ],
+          "proposition": "The fig trees used in this explanation are those that do not produce fruit.",
+          "scope": "Local exaggeration, altar wood, or fire-arrangement discussion; textual assertion, not external historical validation"
+        },
+        "evidence": [
+          {
+            "end_char": 113,
+            "quote": "אמר לך וליטעמיך תאנה לית בה משום ישוב דארץ ישראל אלא מאי אית לך למימר בתאנה דלא עבידא פירא דקל נמי בדלא עביד פירא",
+            "segment_id": "seg_33fad1c6945d3b089fe3",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.fruitless_fig",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "supersedes": "tam006.fruitless",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "7a40968416f76397fcd0ab486019068c803ef9b31980d30656d4299bdd4c773a"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [
+            "Explanation of palm use"
+          ],
+          "proposition": "The palm trees used in this explanation likewise do not produce fruit.",
+          "scope": "Local exaggeration, altar wood, or fire-arrangement discussion; textual assertion, not external historical validation"
+        },
+        "evidence": [
+          {
+            "end_char": 113,
+            "quote": "אמר לך וליטעמיך תאנה לית בה משום ישוב דארץ ישראל אלא מאי אית לך למימר בתאנה דלא עבידא פירא דקל נמי בדלא עביד פירא",
+            "segment_id": "seg_33fad1c6945d3b089fe3",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.fruitless_palm",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "ef8752ae6c159f9d6156daa20d64f25dfa3224623052834e38d32260a0f3d46c"
+    },
+    {
+      "record": {
+        "content": {
+          "explicitness": "source_explicit",
+          "relation": "support",
+          "source_id": "tam006.wood_knots",
+          "target_id": "tam007.external_knots_restrict"
+        },
+        "evidence": [
+          {
+            "end_char": 139,
+            "quote": "החלו מעלין בגזירין לסדר את המערכה [וכו'] חוץ משל זית ומשל גפן [וכו']: הני מ\"ט רב פפא אמר משום דקטרי רב אחא בר יעקב אמר משום ישוב דארץ ישראל",
+            "segment_id": "seg_5c408e66f555a450bb91",
+            "start_char": 0
+          },
+          {
+            "end_char": 151,
+            "quote": "בשלמא למאן דאמר משום דקטרי בהא קמיפלגי דמר סבר אף על גב דלא קטרי מגואי כיון דקטרי מבראי לא מייתינן ומר סבר כיון דלא קטרי מגואי אע\"ג דמבראי קטרי מייתינן",
+            "segment_id": "seg_10b509d34819000320a0",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.knot_explanation",
+        "layer": "edges",
+        "links": [
+          "tam006.wood_knots",
+          "tam007.external_knots_restrict"
+        ],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "83e0c286f4560f1f09b3efbf4ee9ff7b2e2ae77bc836d46c00cf59bbae13e1f7"
+    },
+    {
+      "record": {
+        "content": {
+          "explicitness": "source_explicit",
+          "relation": "support",
+          "source_id": "tam006.wood_knots",
+          "target_id": "tam007.external_knots_permit"
+        },
+        "evidence": [
+          {
+            "end_char": 139,
+            "quote": "החלו מעלין בגזירין לסדר את המערכה [וכו'] חוץ משל זית ומשל גפן [וכו']: הני מ\"ט רב פפא אמר משום דקטרי רב אחא בר יעקב אמר משום ישוב דארץ ישראל",
+            "segment_id": "seg_5c408e66f555a450bb91",
+            "start_char": 0
+          },
+          {
+            "end_char": 151,
+            "quote": "בשלמא למאן דאמר משום דקטרי בהא קמיפלגי דמר סבר אף על גב דלא קטרי מגואי כיון דקטרי מבראי לא מייתינן ומר סבר כיון דלא קטרי מגואי אע\"ג דמבראי קטרי מייתינן",
+            "segment_id": "seg_10b509d34819000320a0",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.knot_explanation_second",
+        "layer": "edges",
+        "links": [
+          "tam006.wood_knots",
+          "tam007.external_knots_permit"
+        ],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "46d45418dc5d9ecc57bd267847f912dbe5a57d00bc4381380d7f2d976497b124"
+    },
+    {
+      "record": {
+        "content": {
+          "explicitness": "source_explicit",
+          "relation": "answer",
+          "source_id": "tam007.fruitless_palm",
+          "target_id": "tam007.palm_q"
+        },
+        "evidence": [
+          {
+            "end_char": 113,
+            "quote": "אמר לך וליטעמיך תאנה לית בה משום ישוב דארץ ישראל אלא מאי אית לך למימר בתאנה דלא עבידא פירא דקל נמי בדלא עביד פירא",
+            "segment_id": "seg_33fad1c6945d3b089fe3",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.palm_answer",
+        "layer": "edges",
+        "links": [
+          "tam007.fruitless_palm",
+          "tam007.palm_q"
+        ],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "386c3c2e4f8aa667dfc5acf71a537d2db833fc160650ba198ead1b8fcd0f9992"
+    },
+    {
+      "record": {
+        "content": {
+          "explicitness": "source_explicit",
+          "relation": "objection",
+          "source_id": "tam007.palm_settlement",
+          "target_id": "tam006.wood_settlement"
+        },
+        "evidence": [
+          {
+            "end_char": 70,
+            "quote": "אלא למאן דאמר משום ישוב דארץ ישראל דקל מי לית ביה משום ישוב דארץ ישראל",
+            "segment_id": "seg_6539f9ab647fac18de19",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.palm_objection",
+        "layer": "edges",
+        "links": [
+          "tam007.palm_settlement",
+          "tam006.wood_settlement"
+        ],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "aa927be3af2f4f334e84dead46ca657ee0e1c8b3ef29a19196f27a8d299fe469"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "challenged",
+          "conditions": [],
+          "proposition": "Palm use presents a difficulty for the land-settlement explanation.",
+          "scope": "Local exaggeration, altar wood, or fire-arrangement discussion; textual assertion, not external historical validation"
+        },
+        "evidence": [
+          {
+            "end_char": 70,
+            "quote": "אלא למאן דאמר משום ישוב דארץ ישראל דקל מי לית ביה משום ישוב דארץ ישראל",
+            "segment_id": "seg_6539f9ab647fac18de19",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.palm_settlement",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "a6c82aefd51ea4ffc808738828a150b3bf7906cf0f72a4bce5556c00ae75b3e5"
+    },
+    {
+      "record": {
+        "content": {
+          "explicitness": "source_explicit",
+          "relation": "qualification",
+          "source_id": "tam007.fruitless_palm",
+          "target_id": "tam006.wood_settlement"
+        },
+        "evidence": [
+          {
+            "end_char": 113,
+            "quote": "אמר לך וליטעמיך תאנה לית בה משום ישוב דארץ ישראל אלא מאי אית לך למימר בתאנה דלא עבידא פירא דקל נמי בדלא עביד פירא",
+            "segment_id": "seg_33fad1c6945d3b089fe3",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.palm_settlement_scope",
+        "layer": "edges",
+        "links": [
+          "tam007.fruitless_palm",
+          "tam006.wood_settlement"
+        ],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "8fd854a9f2750ea9c6712eb7c3407f8540254816adf9df8cab94ce0280469769"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [],
+          "proposition": "The answer identifies דוקרי שפוד without internal קטרי that smoke from within.",
+          "scope": "Local exaggeration, altar wood, or fire-arrangement discussion; textual assertion, not external historical validation"
+        },
+        "evidence": [
+          {
+            "end_char": 108,
+            "quote": "מיתיבי (ויקרא א, ח) על העצים אשר על האש עצים הנתוכים להיות אש ומאי ניהו דוקרי שפוד דלא קטרי ואזלי מקטר מתוכו",
+            "segment_id": "seg_bb31094c82772bc1ef10",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.skewer_wood",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": [
+          "Source terminology retained; no botanical species identification added."
+        ]
+      },
+      "canonical_record_sha256": "a2081fce1ab25072fab836234cee3285e2413d6b6fcbb54027c86950c81b7f8c"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [
+            "Later fruitless-tree explanation qualifies land-settlement rationale"
+          ],
+          "proposition": "The cited baraita repeats that all woods are suitable except olive and vine.",
+          "scope": "Local exaggeration, altar wood, or fire-arrangement discussion; textual assertion, not external historical validation"
+        },
+        "evidence": [
+          {
+            "end_char": 178,
+            "quote": "וכי כל העצים כשרים למערכה הן כל העצים כשרים חוץ מן זית וגפן אבל באלו היו רגילין במרביות של תאנה ושל אגוז ושל עץ שמן רבי אליעזר מוסיף אף של מייש ושל אלון ושל דקל ושל חרוב ושל שקמה",
+            "segment_id": "seg_69d7356adad5fb75e7f0",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.wood_repeat",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "162fd6da05692f96d1d839316fd4a910b92a4f3f364c8176c93f99efef914c33"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [],
+          "proposition": "The baraita interprets על העצים אשר על האש as wood suitable to become fire.",
+          "scope": "Local exaggeration, altar wood, or fire-arrangement discussion; textual assertion, not external historical validation"
+        },
+        "evidence": [
+          {
+            "end_char": 108,
+            "quote": "מיתיבי (ויקרא א, ח) על העצים אשר על האש עצים הנתוכים להיות אש ומאי ניהו דוקרי שפוד דלא קטרי ואזלי מקטר מתוכו",
+            "segment_id": "seg_bb31094c82772bc1ef10",
+            "start_char": 0
+          }
+        ],
+        "id": "tam007.wood_verse",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "canonical_record_sha256": "ce126fc2b32e0a601e585738c5b62bb2a1c7bec4069b4cc79808a696f8ffb548"
+    }
+  ],
+  "reader_records_relevant_to_initial_error": [
+    {
+      "record": {
+        "id": "r162.claims.1",
+        "layer": "claims",
+        "evidence": [
+          {
+            "segment_id": "Tamid 29b:5",
+            "start_char": 0,
+            "end_char": 62,
+            "quote": "מיתיבי (ויקרא א, ח) על העצים אשר על האש עצים הנתוכים להיות אש "
+          }
+        ],
+        "content": {
+          "proposition": "Baraita objects to the smoke rationale by requiring wood readily converted to fire; this is an objection, not an endorsed rejection of all other wood.",
+          "conditions": [],
+          "scope": "Tamid 29b:5 local clause; source description, not later halachic decision",
+          "assertion_mode": "challenged"
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [],
+        "links": [
+          "r162.utterances.1"
+        ]
+      },
+      "canonical_record_sha256": "877c372667062120d526f8ac35f1558331686c32e3e3f8bcc1603b484b684542"
+    },
+    {
+      "record": {
+        "id": "r162.claims.201",
+        "layer": "claims",
+        "evidence": [
+          {
+            "segment_id": "Tamid 29b:4",
+            "start_char": 78,
+            "end_char": 100,
+            "quote": "רב פפא אמר משום דקטרי "
+          }
+        ],
+        "content": {
+          "proposition": "רב פפא אמר משום דקטרי ",
+          "conditions": [],
+          "scope": "Context only: olive and vine fuel",
+          "assertion_mode": "asserted"
+        },
+        "origin": "literal",
+        "uncertainty": [],
+        "links": []
+      },
+      "canonical_record_sha256": "7e898ca913a446fb64cd837a9d5a4c14bb919dd98825574851677b25c5156f69"
+    },
+    {
+      "record": {
+        "id": "r162.edges.11",
+        "layer": "edges",
+        "evidence": [
+          {
+            "segment_id": "Tamid 29b:5",
+            "start_char": 0,
+            "end_char": 62,
+            "quote": "מיתיבי (ויקרא א, ח) על העצים אשר על האש עצים הנתוכים להיות אש "
+          }
+        ],
+        "content": {
+          "source_id": "r162.claims.1",
+          "target_id": "r162.claims.201",
+          "relation": "objection",
+          "explicitness": "source_explicit"
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [],
+        "links": [
+          "r162.claims.1",
+          "r162.claims.201"
+        ]
+      },
+      "canonical_record_sha256": "cd773da2129f8d4354a465f57586c72d72ab6927ff9414e929efae521d2f9905"
+    }
+  ],
+  "canonical_hash_convention": "SHA256 of UTF-8 JSON with ensure_ascii=False, sort_keys=True, separators=(comma,colon), followed by newline.",
+  "source_sha256": "d37fab6314d84a21da855c5b5d8b91f8bfc594b336817e13393e383ffdcd453d",
+  "producer_snapshot_sha256": "66c1f86a3685febbdbebe2cfea6c2803376c31ab65a2f0c5f1f202e00055d53d",
+  "new_review_credit": 0,
+  "new_context_credit": 0,
+  "new_probability_credit": 0,
+  "full_admission": false,
+  "ml_eligible": false,
+  "human_certification": false,
+  "producer_or_reader_mutation": false,
+  "repair_authorized": false,
+  "root_intake": "pending"
+}
