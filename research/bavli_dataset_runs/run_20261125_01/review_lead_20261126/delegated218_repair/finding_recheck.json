@@ -1,0 +1,179 @@
+{
+  "mode": "NONBLIND_BOUNDED_DETACHED_REPAIR",
+  "rows": [
+    {
+      "original_finding": {
+        "id": "H218-P01",
+        "refs": [
+          "Horayot 6a:11"
+        ],
+        "kind": "producer_error",
+        "severity": "low",
+        "reader_record_ids": [
+          "h204.trans0",
+          "h204.trans1",
+          "h204.trans2"
+        ],
+        "producer_record_ids": [
+          "hor20261201_6a_11_rav_identifies_meir_p",
+          "hor20261201_6a_11_rav_identifies_meir_u",
+          "hor20261201_6a_11_rav_chain"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 6a:11",
+            "start_char": 55,
+            "end_char": 99,
+            "quote": "אמר רב חסדא אמר רבי זירא אמר רב ירמיה אמר רב"
+          }
+        ],
+        "initial_interpretation": "Structured transmission sequence correctly has Rav Hisda, Rabbi Zeira, Rav Yirmeya, Rav. Prose דרך ארבעה מוסרים counts the originating Rav as a fourth intermediary; it should distinguish three transmitters from four named chain members.",
+        "final_interpretation": "Structured transmission sequence correctly has Rav Hisda, Rabbi Zeira, Rav Yirmeya, Rav. Prose דרך ארבעה מוסרים counts the originating Rav as a fourth intermediary; it should distinguish three transmitters from four named chain members.",
+        "corrections": [],
+        "action": "Correct only count wording in dependent status/utterance metadata to three transmitters or four named chain members; preserve structured chain and Rav holder.",
+        "affected_layers": [
+          "utterances",
+          "positions",
+          "reconciliation"
+        ],
+        "resolution_state": "open_targeted_rework"
+      },
+      "candidate_disposition": "RESOLVED_IN_EXACT_DETACHED_CANDIDATE",
+      "initial_recheck_interpretation": "Three intermediary transmitters and four named members including originating Rav are correctly distinguished. Structured chain and holder preserved. Eight immutable revisions close dependencies without changing claim content. Narrator boundary remains uncertain.",
+      "independent_assessment": "Three intermediary transmitters and four named members including originating Rav are correctly distinguished. Structured chain and holder preserved. Eight immutable revisions close dependencies without changing claim content. Narrator boundary remains uncertain.",
+      "corrections": []
+    },
+    {
+      "original_finding": {
+        "id": "H218-P02",
+        "refs": [
+          "Horayot 6a:12"
+        ],
+        "kind": "producer_error",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h204.e15",
+          "h204.c23"
+        ],
+        "producer_record_ids": [
+          "hor20261201_6a_12_public_not_die",
+          "hor20261201_6a_12_q12",
+          "hor20261201_6a_12_alternative_basis"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 6a:12",
+            "start_char": 17,
+            "end_char": 94,
+            "quote": "ונוקמה כרבי שמעון דאמר בית דין עם הצבור מת אחד מן הצבור חייבין דאין צבור מתים"
+          }
+        ],
+        "initial_interpretation": "Producer public-no-death rationale has no incident argument edge. Only court-partner rationale supports proposed Shimon identification. Explicit parallel support from the public branch is absent in typed graph, though correctly present in claim and local-status prose.",
+        "final_interpretation": "Producer public-no-death rationale has no incident argument edge. Only court-partner rationale supports proposed Shimon identification. Explicit parallel support from the public branch is absent in typed graph, though correctly present in claim and local-status prose.",
+        "corrections": [],
+        "action": "Add supported link from public-no-death rationale to alternative-identification question/claim or an equivalent explicit graph representation. No new doctrinal claim is required.",
+        "affected_layers": [
+          "edges",
+          "reconciliation"
+        ],
+        "resolution_state": "open_targeted_rework"
+      },
+      "candidate_disposition": "RESOLVED_IN_EXACT_DETACHED_CANDIDATE",
+      "initial_recheck_interpretation": "Public-no-death claim supports Rabbi Shimon alternative question as explicitly stated. Partner-death branch and subsequent objection remain intact.",
+      "independent_assessment": "Public-no-death claim supports Rabbi Shimon alternative question as explicitly stated. Partner-death branch and subsequent objection remain intact.",
+      "corrections": []
+    },
+    {
+      "original_finding": {
+        "id": "H218-P03",
+        "refs": [
+          "Horayot 6b:3"
+        ],
+        "kind": "producer_error",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h204.e24",
+          "h204.c35"
+        ],
+        "producer_record_ids": [
+          "hor20261201_6b_3_q_b3",
+          "hor20261201_6b_2_levi_not_kahal"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 6b:3",
+            "start_char": 0,
+            "end_char": 22,
+            "quote": "א\"כ חסרי להו י\"ב שבטים"
+          },
+          {
+            "ref": "Horayot 6b:2",
+            "start_char": 25,
+            "end_char": 49,
+            "quote": "שבטו של לוי לא איקרו קהל"
+          }
+        ],
+        "initial_interpretation": "The count-shortage question lacks an objection link to Levi exclusion. Incoming answer from Abaye is present, but the source אם כן dependency that triggers the question is not encoded in typed graph.",
+        "final_interpretation": "The count-shortage question lacks an objection link to Levi exclusion. Incoming answer from Abaye is present, but the source אם כן dependency that triggers the question is not encoded in typed graph.",
+        "corrections": [],
+        "action": "Add objection/dependency relation from the count question to Levi exclusion, preserving conditional rather than settled count status.",
+        "affected_layers": [
+          "edges",
+          "reconciliation"
+        ],
+        "resolution_state": "open_targeted_rework"
+      },
+      "candidate_disposition": "RESOLVED_IN_EXACT_DETACHED_CANDIDATE",
+      "initial_recheck_interpretation": "Shortage question correctly objects to Levi exclusion. Direction is question to challenged claim. Later Abaye/Rava discussion is not replaced by a conclusive tribe-count resolution.",
+      "independent_assessment": "Shortage question correctly objects to Levi exclusion. Direction is question to challenged claim. Later Abaye/Rava discussion is not replaced by a conclusive tribe-count resolution.",
+      "corrections": []
+    },
+    {
+      "original_finding": {
+        "id": "H218-P04",
+        "refs": [
+          "Horayot 6b:7",
+          "Horayot 6b:8"
+        ],
+        "kind": "producer_error",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h204.e32",
+          "h204.e33",
+          "h204.e34"
+        ],
+        "producer_record_ids": [
+          "hor20261201_6b_7_no_female",
+          "hor20261201_6b_7_no_temurah",
+          "hor20261201_6b_7_no_public_death",
+          "hor20261201_6b_7_female_limits_list",
+          "hor20261201_6b_7_temurah_limits_list",
+          "hor20261201_6b_7_death_limits_list",
+          "hor20261201_6b_8_inference_unstated"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 6b:8",
+            "start_char": 51,
+            "end_char": 143,
+            "quote": "ילמוד סתום מן המפורש מה מצינו בולד חטאת ותמורת חטאת ושמתו בעליה ביחיד דברים אמורים ולא בצבור"
+          }
+        ],
+        "initial_interpretation": "Each of three explicit public impossibility premises qualifies the list in producer edges, but none supports the inference node in8. The list qualification links do not express the premise-to-inference function of מה מצינו. All three premises survive in prose; this is three typed relation omissions, not lost claims.",
+        "final_interpretation": "Each of three explicit public impossibility premises qualifies the list in producer edges, but none supports the inference node in8. The list qualification links do not express the premise-to-inference function of מה מצינו. All three premises survive in prose; this is three typed relation omissions, not lost claims.",
+        "corrections": [],
+        "action": "Link each explicit premise to the inference or provide equivalent supported multi-premise representation. Preserve next-step challenge to inference and defended conclusion.",
+        "affected_layers": [
+          "edges",
+          "reconciliation"
+        ],
+        "resolution_state": "open_targeted_rework"
+      },
+      "candidate_disposition": "RESOLVED_IN_EXACT_DETACHED_CANDIDATE",
+      "initial_recheck_interpretation": "All three impossibility claims support the 6b:8 inference. This is a local argument, not final acceptance of its route: 6b:9 possible-from-impossible challenge and unified-tradition answer remain intact.",
+      "independent_assessment": "All three impossibility claims support the 6b:8 inference. This is a local argument, not final acceptance of its route: 6b:9 possible-from-impossible challenge and unified-tradition answer remain intact.",
+      "corrections": []
+    }
+  ],
+  "preparer_semantic_verdict_inherited": false
+}

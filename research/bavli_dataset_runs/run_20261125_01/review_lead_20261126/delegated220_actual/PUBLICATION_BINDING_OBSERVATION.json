@@ -1,0 +1,69 @@
+{
+  "status": "LOCAL_PUBLICATION_RECEIPT_HASH_AND_BINDING_VERIFIED",
+  "publication_batch_sha256": "310c7fbb24ac34e1083cba65cc3d34f42df82e7d7d80d6cbd2c736fd303af0d0",
+  "tamid_publication_entry": {
+    "all_git_blobs_exact": true,
+    "branch": "codex/bavli-l03-production-20261125",
+    "commit": "d03ab216b2c5072db4f200e82e868f69e542d7d4",
+    "draft_unmerged": true,
+    "job_id": "bavli_tamid",
+    "lane": "L03",
+    "manifest_remote_bytes_verified": true,
+    "manifest_sha256": "a0829fdc8de85347e8b00253ed81fba129f8c2aff355ca55352a2454f133f4ae",
+    "package_files": 17,
+    "package_path": "research/bavli_dataset_runs/run_20261125_01/lanes/L03/audit_followup_corrections_20261201/bavli_tamid",
+    "pr": "https://github.com/shulm/AI-Talmudic-Study/pull/22",
+    "preexisting_status_preserved": true,
+    "promotion": {
+      "base": "13f03ad8af8ed3056ea3517a84a1a487cfd5a017e96dbc9b5fc9abb295946fe3",
+      "coverage": {
+        "attributions": 207,
+        "claims": 207,
+        "edges": 207,
+        "positions": 207,
+        "questions": 207,
+        "reconciliation": 207,
+        "structure": 207,
+        "utterances": 207
+      },
+      "export_file_count": 58,
+      "full_admission": false,
+      "idempotency_pass": true,
+      "job_id": "bavli_tamid",
+      "ml_eligible": false,
+      "new_review_credit": 0,
+      "new_source_credit": 0,
+      "next": {
+        "attributions": null,
+        "claims": null,
+        "edges": null,
+        "positions": null,
+        "questions": null,
+        "reconciliation": null,
+        "structure": null,
+        "utterances": null
+      },
+      "owner": {
+        "epoch": 4,
+        "owner": "/root/audit_intake_20261201"
+      },
+      "proposal_count": 19,
+      "proposal_sha256": "5fd3efbf33bd95450052c6fe3716d0897b74ccd1144ee0b2df5378ae389b6715",
+      "replay_pass": true,
+      "scope": "Exact independently reviewed Tamid203-P1 / Chagigah13-stage correction; source uncertainties and audit refutations preserved; no broader tractate verdict.",
+      "snapshot_sha256": "55c5fe4bf5d2964648757971d5c798edec902a2637b5a4e0cdb5f2dcf67b8f4f",
+      "two_exports_identical": true
+    }
+  },
+  "independently_checked": [
+    "Exact local publication batch hash",
+    "Tamid commit and manifest bindings match coordinator supplied pins",
+    "Publication entry binds the actual independently replayed snapshot and proposal"
+  ],
+  "not_independently_checked": [
+    "Remote GitHub commit or blobs",
+    "PR22 draft/unmerged status",
+    "Remote manifest bytes"
+  ],
+  "note": "all_git_blobs_exact and manifest_remote_bytes_verified are publisher claims in the observed receipt, not checks repeated by this reviewer. No additional admission or credit."
+}

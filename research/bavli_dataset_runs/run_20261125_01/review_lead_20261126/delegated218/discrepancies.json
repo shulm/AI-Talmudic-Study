@@ -1,0 +1,320 @@
+{
+  "findings": [
+    {
+      "id": "H218-P01",
+      "refs": [
+        "Horayot 6a:11"
+      ],
+      "kind": "producer_error",
+      "severity": "low",
+      "reader_record_ids": [
+        "h204.trans0",
+        "h204.trans1",
+        "h204.trans2"
+      ],
+      "producer_record_ids": [
+        "hor20261201_6a_11_rav_identifies_meir_p",
+        "hor20261201_6a_11_rav_identifies_meir_u",
+        "hor20261201_6a_11_rav_chain"
+      ],
+      "evidence": [
+        {
+          "ref": "Horayot 6a:11",
+          "start_char": 55,
+          "end_char": 99,
+          "quote": "אמר רב חסדא אמר רבי זירא אמר רב ירמיה אמר רב"
+        }
+      ],
+      "initial_interpretation": "Structured transmission sequence correctly has Rav Hisda, Rabbi Zeira, Rav Yirmeya, Rav. Prose דרך ארבעה מוסרים counts the originating Rav as a fourth intermediary; it should distinguish three transmitters from four named chain members.",
+      "final_interpretation": "Structured transmission sequence correctly has Rav Hisda, Rabbi Zeira, Rav Yirmeya, Rav. Prose דרך ארבעה מוסרים counts the originating Rav as a fourth intermediary; it should distinguish three transmitters from four named chain members.",
+      "corrections": [],
+      "action": "Correct only count wording in dependent status/utterance metadata to three transmitters or four named chain members; preserve structured chain and Rav holder.",
+      "affected_layers": [
+        "utterances",
+        "positions",
+        "reconciliation"
+      ],
+      "resolution_state": "open_targeted_rework"
+    },
+    {
+      "id": "H218-P02",
+      "refs": [
+        "Horayot 6a:12"
+      ],
+      "kind": "producer_error",
+      "severity": "medium",
+      "reader_record_ids": [
+        "h204.e15",
+        "h204.c23"
+      ],
+      "producer_record_ids": [
+        "hor20261201_6a_12_public_not_die",
+        "hor20261201_6a_12_q12",
+        "hor20261201_6a_12_alternative_basis"
+      ],
+      "evidence": [
+        {
+          "ref": "Horayot 6a:12",
+          "start_char": 17,
+          "end_char": 94,
+          "quote": "ונוקמה כרבי שמעון דאמר בית דין עם הצבור מת אחד מן הצבור חייבין דאין צבור מתים"
+        }
+      ],
+      "initial_interpretation": "Producer public-no-death rationale has no incident argument edge. Only court-partner rationale supports proposed Shimon identification. Explicit parallel support from the public branch is absent in typed graph, though correctly present in claim and local-status prose.",
+      "final_interpretation": "Producer public-no-death rationale has no incident argument edge. Only court-partner rationale supports proposed Shimon identification. Explicit parallel support from the public branch is absent in typed graph, though correctly present in claim and local-status prose.",
+      "corrections": [],
+      "action": "Add supported link from public-no-death rationale to alternative-identification question/claim or an equivalent explicit graph representation. No new doctrinal claim is required.",
+      "affected_layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "resolution_state": "open_targeted_rework"
+    },
+    {
+      "id": "H218-P03",
+      "refs": [
+        "Horayot 6b:3"
+      ],
+      "kind": "producer_error",
+      "severity": "medium",
+      "reader_record_ids": [
+        "h204.e24",
+        "h204.c35"
+      ],
+      "producer_record_ids": [
+        "hor20261201_6b_3_q_b3",
+        "hor20261201_6b_2_levi_not_kahal"
+      ],
+      "evidence": [
+        {
+          "ref": "Horayot 6b:3",
+          "start_char": 0,
+          "end_char": 22,
+          "quote": "א\"כ חסרי להו י\"ב שבטים"
+        },
+        {
+          "ref": "Horayot 6b:2",
+          "start_char": 25,
+          "end_char": 49,
+          "quote": "שבטו של לוי לא איקרו קהל"
+        }
+      ],
+      "initial_interpretation": "The count-shortage question lacks an objection link to Levi exclusion. Incoming answer from Abaye is present, but the source אם כן dependency that triggers the question is not encoded in typed graph.",
+      "final_interpretation": "The count-shortage question lacks an objection link to Levi exclusion. Incoming answer from Abaye is present, but the source אם כן dependency that triggers the question is not encoded in typed graph.",
+      "corrections": [],
+      "action": "Add objection/dependency relation from the count question to Levi exclusion, preserving conditional rather than settled count status.",
+      "affected_layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "resolution_state": "open_targeted_rework"
+    },
+    {
+      "id": "H218-P04",
+      "refs": [
+        "Horayot 6b:7",
+        "Horayot 6b:8"
+      ],
+      "kind": "producer_error",
+      "severity": "medium",
+      "reader_record_ids": [
+        "h204.e32",
+        "h204.e33",
+        "h204.e34"
+      ],
+      "producer_record_ids": [
+        "hor20261201_6b_7_no_female",
+        "hor20261201_6b_7_no_temurah",
+        "hor20261201_6b_7_no_public_death",
+        "hor20261201_6b_7_female_limits_list",
+        "hor20261201_6b_7_temurah_limits_list",
+        "hor20261201_6b_7_death_limits_list",
+        "hor20261201_6b_8_inference_unstated"
+      ],
+      "evidence": [
+        {
+          "ref": "Horayot 6b:8",
+          "start_char": 51,
+          "end_char": 143,
+          "quote": "ילמוד סתום מן המפורש מה מצינו בולד חטאת ותמורת חטאת ושמתו בעליה ביחיד דברים אמורים ולא בצבור"
+        }
+      ],
+      "initial_interpretation": "Each of three explicit public impossibility premises qualifies the list in producer edges, but none supports the inference node in8. The list qualification links do not express the premise-to-inference function of מה מצינו. All three premises survive in prose; this is three typed relation omissions, not lost claims.",
+      "final_interpretation": "Each of three explicit public impossibility premises qualifies the list in producer edges, but none supports the inference node in8. The list qualification links do not express the premise-to-inference function of מה מצינו. All three premises survive in prose; this is three typed relation omissions, not lost claims.",
+      "corrections": [],
+      "action": "Link each explicit premise to the inference or provide equivalent supported multi-premise representation. Preserve next-step challenge to inference and defended conclusion.",
+      "affected_layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "resolution_state": "open_targeted_rework"
+    },
+    {
+      "id": "H218-R01",
+      "refs": [
+        "Horayot 6a:13"
+      ],
+      "kind": "reader_metadata_defect",
+      "severity": "low",
+      "reader_record_ids": [
+        "h204.ac27.r2.r2",
+        "h204.c27.r2"
+      ],
+      "producer_record_ids": [],
+      "evidence": [
+        {
+          "ref": "Horayot 6a:13",
+          "start_char": 133,
+          "end_char": 151,
+          "quote": "ר\"א ור\"ש אומר ירעו"
+        }
+      ],
+      "initial_interpretation": "Active reader attribution scope text is h204.c27, the superseded original claim, although links and active position target corrected h204.c27.r2. This is stale descriptive scope text, not a schema/runner foreign-key failure and not invalidity of source evidence.",
+      "final_interpretation": "Active reader attribution scope text is h204.c27, the superseded original claim, although links and active position target corrected h204.c27.r2. This is stale descriptive scope text, not a schema/runner foreign-key failure and not invalidity of source evidence.",
+      "corrections": [],
+      "action": "Preserve frozen204; append metadata correction if reader artifacts are revised under authorization. Do not replace original v1/v2 or intake210.",
+      "affected_layers": [
+        "attributions"
+      ],
+      "resolution_state": "preserve_qualification"
+    },
+    {
+      "id": "H218-R02",
+      "refs": [
+        "Horayot 6a:10"
+      ],
+      "kind": "reader_endpoint_caveat",
+      "severity": "low",
+      "reader_record_ids": [
+        "h204.e8",
+        "h204.c14",
+        "h204.c11"
+      ],
+      "producer_record_ids": [],
+      "evidence": [
+        {
+          "ref": "Horayot 6a:10",
+          "start_char": 0,
+          "end_char": 14,
+          "quote": "והא מזידין הוו"
+        }
+      ],
+      "initial_interpretation": "Reader intentional-sin objection points to living-survivors proposition. It challenges sufficiency of that prior justification for offerings, not the existence of survivors. Treat as coarse contextual target; a more direct target is ordinary offering permissibility. Not a producer defect or a mechanically dangling edge.",
+      "final_interpretation": "Reader intentional-sin objection points to living-survivors proposition. It challenges sufficiency of that prior justification for offerings, not the existence of survivors. Treat as coarse contextual target; a more direct target is ordinary offering permissibility. Not a producer defect or a mechanically dangling edge.",
+      "corrections": [],
+      "action": "Retain contextual interpretation; do not export this as evidence that intentional sin disproves survival. A future reader graph may narrow target.",
+      "affected_layers": [
+        "edges"
+      ],
+      "resolution_state": "preserve_qualification"
+    },
+    {
+      "id": "H218-U01",
+      "refs": [
+        "Horayot 6a:11"
+      ],
+      "kind": "supported_boundary_uncertainty",
+      "severity": "low",
+      "reader_record_ids": [
+        "h204.ac20",
+        "h204.ac21"
+      ],
+      "producer_record_ids": [
+        "hor20261201_6a_11_court_intact_a",
+        "hor20261201_6a_11_court_partner_death_a"
+      ],
+      "evidence": [
+        {
+          "ref": "Horayot 6a:11",
+          "start_char": 138,
+          "end_char": 165,
+          "quote": "הלכך מת אחד מן הצבור חייבין"
+        }
+      ],
+      "initial_interpretation": "Reader assigns explanatory clauses directly to Rav; producer marks boundary of Rav quotation versus anonymous explanation uncertain. Source has no explicit closing quotation marker. Neither personal expansion nor anonymous labeling is established as uniquely certain.",
+      "final_interpretation": "Reader assigns explanatory clauses directly to Rav; producer marks boundary of Rav quotation versus anonymous explanation uncertain. Source has no explicit closing quotation marker. Neither personal expansion nor anonymous labeling is established as uniquely certain.",
+      "corrections": [],
+      "action": "Keep producer uncertainty and do not quote explanatory clauses as certain verbatim Rav speech.",
+      "affected_layers": [
+        "attributions",
+        "utterances"
+      ],
+      "resolution_state": "preserve_qualification"
+    },
+    {
+      "id": "H218-U02",
+      "refs": [
+        "Horayot 6a:13"
+      ],
+      "kind": "unresolved_abbreviation",
+      "severity": "low",
+      "reader_record_ids": [
+        "h204.c27.r2"
+      ],
+      "producer_record_ids": [
+        "hor20261201_6a_13_ra_shimon_graze"
+      ],
+      "evidence": [
+        {
+          "ref": "Horayot 6a:13",
+          "start_char": 133,
+          "end_char": 151,
+          "quote": "ר\"א ור\"ש אומר ירעו"
+        }
+      ],
+      "initial_interpretation": "Original abbreviation does not independently choose Eliezer versus Elazar. Reader v2 correction and producer retain abbreviation; reader original expansion remains historical, not effective.",
+      "final_interpretation": "Original abbreviation does not independently choose Eliezer versus Elazar. Reader v2 correction and producer retain abbreviation; reader original expansion remains historical, not effective.",
+      "corrections": [],
+      "action": "Preserve uncertainty and exclude resolved-person use unless separately established.",
+      "affected_layers": [
+        "attributions"
+      ],
+      "resolution_state": "preserve_qualification"
+    },
+    {
+      "id": "H218-U03",
+      "refs": [
+        "Horayot 6b:6"
+      ],
+      "kind": "contextual_question_scope",
+      "severity": "low",
+      "reader_record_ids": [
+        "h204.q17"
+      ],
+      "producer_record_ids": [
+        "hor20261201_6b_6_q_b6"
+      ],
+      "evidence": [
+        {
+          "ref": "Horayot 6b:6",
+          "start_char": 0,
+          "end_char": 11,
+          "quote": "מאי הוי עלה"
+        }
+      ],
+      "initial_interpretation": "Partners/public topic is reconstructed from context; exact short source supplies no full formulation. Both readings disclose this. No explicit final resolution by named speaker is manufactured.",
+      "final_interpretation": "Partners/public topic is reconstructed from context; exact short source supplies no full formulation. Both readings disclose this. No explicit final resolution by named speaker is manufactured.",
+      "corrections": [],
+      "action": "Keep reconstruction distinct from source quote and preserve later baraita as argument context.",
+      "affected_layers": [
+        "questions"
+      ],
+      "resolution_state": "preserve_qualification"
+    }
+  ],
+  "producer_finding_rows": 4,
+  "typed_argument_relation_omissions": 5,
+  "material_claim_omissions": 0,
+  "initial_progress_observations": [
+    {
+      "stage": "after source/record reading",
+      "observation": "No material omitted independent content identified; granularity differences dominate. Graph completeness not yet established."
+    },
+    {
+      "stage": "after exact active-edge search",
+      "observation": "Five missing typed relationships across three finding rows confirmed: public rationale support, shortage objection, three impossibility supports. Earlier content conclusion remains; graph verdict narrowed."
+    }
+  ],
+  "no_producer_or_reader_adjudication_contact": true,
+  "original_artifacts_preserved": true
+}
