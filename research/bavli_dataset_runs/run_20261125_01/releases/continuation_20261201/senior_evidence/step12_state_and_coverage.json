@@ -1,0 +1,1645 @@
+{
+  "resolved_commits": {
+    "integ_head_cbf760e": {
+      "full_sha": "cbf760e1ba7f23c938867fe6c036a7004983407b",
+      "info": "2026-11-30 23:00:57 +0200 | Preserve independent coordinate audit with explicit six-coordinate comparison gap"
+    },
+    "earlier_integ_f10881b": {
+      "full_sha": "f10881b7658cc63b0702ac932b7a4bd7ed1d3c74",
+      "info": "2026-11-30 22:57:23 +0200 | Preserve review043 bounded acceptance and final ledger20 partial handoff"
+    },
+    "release_20261130_01_7cbcc67": {
+      "full_sha": "7cbcc673bb9b61a8f4461f6513db04edb469f29c",
+      "info": "2026-11-30 22:19:45 +0200 | Publish independently verified v2 partial corpus with complete record accounting"
+    },
+    "gate21_7a179e2": {
+      "full_sha": "7a179e25c1ce4d919b593cc008ae46c66017263f",
+      "info": "2026-11-30 22:36:56 +0200 | Add independently verified admission 2.1 with complete reconciliation evidence"
+    },
+    "coord_head_f508dfb": {
+      "full_sha": "f508dfb0fe4df24df4997ae71d682deecfb684db",
+      "info": "2026-11-30 22:57:42 +0200 | Publish ledger20 partial delivery and precise remaining jobs"
+    },
+    "horayot_pr28_fe932a7": {
+      "full_sha": "fe932a7fe9d3ae38e70fb29a1dc0fe108fb55762",
+      "info": "2026-11-30 22:49:28 +0200 | Correct Horayot review184 findings with immutable lineage and bounded review"
+    },
+    "original_assignments_fe30915": {
+      "full_sha": "fe30915948fdd3799cf7234e4cc1b21072b91d9d",
+      "info": "2026-11-25 21:36:38 +0200 | Add ordered multi-platform launch instructions for all 37 Bavli tractates"
+    },
+    "runner_commit_15bba19": {
+      "full_sha": "15bba19d80273232b4554dfe507ceb37e97843a2",
+      "info": "2026-11-25 21:52:45 +0200 | Implement pinned Bavli production runner and preserve verified semantic shakedown"
+    }
+  },
+  "live_remote_refs": [
+    {
+      "sha": "cbf760e1ba7f23c938867fe6c036a7004983407b",
+      "ref": "refs/heads/codex/bavli-integration-release-20261126"
+    },
+    {
+      "sha": "524db2293dbf7e585add690ecd43cc0211438edf",
+      "ref": "refs/heads/codex/bavli-l02-production"
+    },
+    {
+      "sha": "f9950fe27e189975f3c94d51c09250c0812a4dfe",
+      "ref": "refs/heads/codex/bavli-l03-production-20261125"
+    },
+    {
+      "sha": "80b8f9787d41397d601b74737cb06c3a4839b123",
+      "ref": "refs/heads/codex/bavli-l04-production-20261126"
+    },
+    {
+      "sha": "8ac8ff5a143dac328f444265b310dd61f8007d23",
+      "ref": "refs/heads/codex/bavli-l06-production-20261126"
+    },
+    {
+      "sha": "b8877a16f0b2b2f56cb3f5dd9c6a8b4c06b85450",
+      "ref": "refs/heads/codex/l01-production-20261125"
+    },
+    {
+      "sha": "f508dfb0fe4df24df4997ae71d682deecfb684db",
+      "ref": "refs/heads/dataset/bavli-coordination-v1"
+    },
+    {
+      "sha": "fe932a7fe9d3ae38e70fb29a1dc0fe108fb55762",
+      "ref": "refs/heads/dataset/bavli-l05-production-20261126"
+    }
+  ],
+  "ledger_check": {
+    "coord_sha256": "4b780b53a938042f6f6ac8ec276dfb375ffa75c950458302d1de7588292085e8",
+    "integ_sha256": "4b780b53a938042f6f6ac8ec276dfb375ffa75c950458302d1de7588292085e8",
+    "identical": true,
+    "revision": 20,
+    "top_keys": [
+      "global_owner",
+      "integration_capture_sha256",
+      "lanes",
+      "revision",
+      "revision_note",
+      "run_id"
+    ]
+  },
+  "artifact_hashes": {
+    "RUN_CONTRACT": {
+      "exists": true,
+      "sha256": "6e6f3bb4c0095a47cb7e5b07b1e296e76dd7d67fdbea34995054354c914c5174",
+      "matches": true
+    },
+    "PROSPECTIVE_SUPPLEMENT_02": {
+      "exists": true,
+      "sha256": "551ae986a1fe7dea73704f391d6189330ad357cdbe70c5e298145a88fd960c84",
+      "matches": true
+    },
+    "OUTPUT_MANIFEST_20261130_01": {
+      "exists": true,
+      "sha256": "70e6b539b06d244635c4bb801fe10dc6bacfa293034bba5da88aedc04347d29f",
+      "matches": true
+    },
+    "DELIVERY_MANIFEST_043": {
+      "exists": true,
+      "sha256": "b55cab9deb508e73ab8240b134457a0316cfd269c8c173e768b505b8dd43d152",
+      "matches": true
+    },
+    "AUDIT_199_JSON": {
+      "exists": true,
+      "sha256": "a80fe6096c1b51c00c00b91f20a5420873ccb0797ab107de20131b44d74acb24",
+      "matches": true
+    },
+    "AUDIT_199_MANIFEST": {
+      "exists": false,
+      "sha256": null,
+      "matches": false
+    },
+    "SOURCE_MANIFEST": {
+      "exists": true,
+      "sha256": "11997b5ed2c4e2faf84f625164e93f85084fc36c54ce8ba874644835ce071e9c",
+      "matches": true
+    }
+  },
+  "source_toc_sha_matches": true,
+  "source_and_coverage_summary": {
+    "tractate_count": 37,
+    "total_denominator": 81793,
+    "total_completed_intersection": 11896,
+    "total_remaining": 69897,
+    "source_mismatch_errors": [],
+    "pass_set_mismatches": [],
+    "reconciliation_prereq_violations": [],
+    "duplicate_coverage_cells": [],
+    "all_37_match_ledger20": true,
+    "jobs_not_in_lane_pr_head": [
+      "bavli_berakhot",
+      "bavli_zevachim",
+      "bavli_ketubot",
+      "bavli_bekhorot",
+      "bavli_sukkah",
+      "bavli_chagigah",
+      "bavli_bava_metzia",
+      "bavli_gittin",
+      "bavli_sotah",
+      "bavli_keritot",
+      "bavli_rosh_hashanah",
+      "bavli_yevamot",
+      "bavli_eruvin",
+      "bavli_kiddushin",
+      "bavli_nazir",
+      "bavli_arakhin",
+      "bavli_tamid",
+      "bavli_makkot",
+      "bavli_chullin",
+      "bavli_shabbat",
+      "bavli_yoma",
+      "bavli_shevuot",
+      "bavli_temurah",
+      "bavli_horayot"
+    ],
+    "total_valid_records_live": 98988,
+    "total_superseded_records_live": 1709,
+    "total_lookahead_records_live": 618,
+    "total_open_tails_live": 69,
+    "total_zero_result_cells_live": 19873,
+    "total_zero_result_reconciliation_cells_live": 6261
+  },
+  "jobs": [
+    {
+      "lane_id": "L01",
+      "job_id": "bavli_berakhot",
+      "tractate": "Berakhot",
+      "denom": 2749,
+      "completed_intersection": 858,
+      "per_pass_counts": {
+        "structure": 858,
+        "utterances": 858,
+        "claims": 858,
+        "attributions": 858,
+        "questions": 858,
+        "positions": 858,
+        "edges": 858,
+        "reconciliation": 858
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 1891,
+      "first_missing_ref": "Berakhot 18a:13",
+      "covered_ranges": [
+        "Berakhot 2a:1..Berakhot 18a:12 (858)"
+      ],
+      "missing_ranges": [
+        "Berakhot 18a:13..Berakhot 64a:15 (1891)"
+      ],
+      "snapshot_sha256": "ae3a7226846547de55b82729014b18a8d3dbc05dc0fc27d82f1bbc625a504e37",
+      "matches_ledger20": true,
+      "owner": "/root/blind_reader_wave3",
+      "epoch": 5,
+      "proposals_accepted": 61,
+      "valid_records": 5014,
+      "superseded_records": 113,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 2418,
+      "zero_result_reconciliation_cells": 858,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L01",
+      "job_id": "bavli_zevachim",
+      "tractate": "Zevachim",
+      "denom": 3817,
+      "completed_intersection": 794,
+      "per_pass_counts": {
+        "structure": 794,
+        "utterances": 794,
+        "claims": 794,
+        "attributions": 794,
+        "questions": 794,
+        "positions": 794,
+        "edges": 794,
+        "reconciliation": 794
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 3023,
+      "first_missing_ref": "Zevachim 22a:9",
+      "covered_ranges": [
+        "Zevachim 2a:1..Zevachim 22a:8 (794)"
+      ],
+      "missing_ranges": [
+        "Zevachim 22a:9..Zevachim 120b:3 (3023)"
+      ],
+      "snapshot_sha256": "d0c2bbab79b855ca6aafa0035a4389cb4a77c8218417ffcf7a2ff70079f700db",
+      "matches_ledger20": true,
+      "owner": "/root/zevachim_resume",
+      "epoch": 5,
+      "proposals_accepted": 41,
+      "valid_records": 4493,
+      "superseded_records": 56,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 2074,
+      "zero_result_reconciliation_cells": 794,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L01",
+      "job_id": "bavli_ketubot",
+      "tractate": "Ketubot",
+      "denom": 3038,
+      "completed_intersection": 312,
+      "per_pass_counts": {
+        "structure": 312,
+        "utterances": 312,
+        "claims": 312,
+        "attributions": 312,
+        "questions": 312,
+        "positions": 312,
+        "edges": 312,
+        "reconciliation": 312
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 2726,
+      "first_missing_ref": "Ketubot 13b:17",
+      "covered_ranges": [
+        "Ketubot 2a:1..Ketubot 13b:16 (312)"
+      ],
+      "missing_ranges": [
+        "Ketubot 13b:17..Ketubot 112b:4 (2726)"
+      ],
+      "snapshot_sha256": "4ef122106254c66d352db5e5bfc34266578c943df669d3a0f1ec59d6b1392095",
+      "matches_ledger20": true,
+      "owner": "/root/ketubot_resume",
+      "epoch": 3,
+      "proposals_accepted": 31,
+      "valid_records": 2483,
+      "superseded_records": 26,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 741,
+      "zero_result_reconciliation_cells": 312,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L01",
+      "job_id": "bavli_bekhorot",
+      "tractate": "Bekhorot",
+      "denom": 1957,
+      "completed_intersection": 541,
+      "per_pass_counts": {
+        "structure": 541,
+        "utterances": 541,
+        "claims": 541,
+        "attributions": 541,
+        "questions": 541,
+        "positions": 541,
+        "edges": 541,
+        "reconciliation": 541
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 1416,
+      "first_missing_ref": "Bekhorot 15b:2",
+      "covered_ranges": [
+        "Bekhorot 2a:1..Bekhorot 15b:1 (541)"
+      ],
+      "missing_ranges": [
+        "Bekhorot 15b:2..Bekhorot 61a:14 (1416)"
+      ],
+      "snapshot_sha256": "e485048c56fd9c25e5c843aaa61f93f304785b0b6120f0822c721fdb1774f360",
+      "matches_ledger20": true,
+      "owner": "/root/l01_bekhorot",
+      "epoch": 2,
+      "proposals_accepted": 37,
+      "valid_records": 3374,
+      "superseded_records": 0,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 1605,
+      "zero_result_reconciliation_cells": 541,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L01",
+      "job_id": "bavli_sukkah",
+      "tractate": "Sukkah",
+      "denom": 1361,
+      "completed_intersection": 401,
+      "per_pass_counts": {
+        "structure": 401,
+        "utterances": 401,
+        "claims": 401,
+        "attributions": 401,
+        "questions": 401,
+        "positions": 401,
+        "edges": 401,
+        "reconciliation": 401
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 960,
+      "first_missing_ref": "Sukkah 16a:9",
+      "covered_ranges": [
+        "Sukkah 2a:1..Sukkah 16a:8 (401)"
+      ],
+      "missing_ranges": [
+        "Sukkah 16a:9..Sukkah 56b:9 (960)"
+      ],
+      "snapshot_sha256": "e5fcbe2e6fee6675b638e519c92f99ee037cb016911e2186b2afa2162f48be56",
+      "matches_ledger20": true,
+      "owner": "/root/sukkah_production",
+      "epoch": 2,
+      "proposals_accepted": 15,
+      "valid_records": 2652,
+      "superseded_records": 0,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 456,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L01",
+      "job_id": "bavli_chagigah",
+      "tractate": "Chagigah",
+      "denom": 735,
+      "completed_intersection": 735,
+      "per_pass_counts": {
+        "structure": 735,
+        "utterances": 735,
+        "claims": 735,
+        "attributions": 735,
+        "questions": 735,
+        "positions": 735,
+        "edges": 735,
+        "reconciliation": 735
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 0,
+      "first_missing_ref": null,
+      "covered_ranges": [
+        "Chagigah 2a:1..Chagigah 27a:9 (735)"
+      ],
+      "missing_ranges": [],
+      "snapshot_sha256": "66fff5277fd5ae728f817bbdc9b6752b773c80908d617c6b64887f4ae65f38ed",
+      "matches_ledger20": true,
+      "owner": "/root/chagigah_production",
+      "epoch": 2,
+      "proposals_accepted": 32,
+      "valid_records": 8122,
+      "superseded_records": 0,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 745,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L02",
+      "job_id": "bavli_bava_metzia",
+      "tractate": "Bava Metzia",
+      "denom": 3660,
+      "completed_intersection": 84,
+      "per_pass_counts": {
+        "structure": 84,
+        "utterances": 84,
+        "claims": 84,
+        "attributions": 84,
+        "questions": 84,
+        "positions": 84,
+        "edges": 84,
+        "reconciliation": 84
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 3576,
+      "first_missing_ref": "Bava Metzia 4a:19",
+      "covered_ranges": [
+        "Bava Metzia 2a:1..Bava Metzia 4a:18 (76)",
+        "Bava Metzia 22b:11..Bava Metzia 23a:2 (8)"
+      ],
+      "missing_ranges": [
+        "Bava Metzia 4a:19..Bava Metzia 22b:10 (638)",
+        "Bava Metzia 23a:3..Bava Metzia 119a:6 (2938)"
+      ],
+      "snapshot_sha256": "6ae7d3ff84f60aa050dc89331a3732f5f46a68198f19a09b7e9b93ca9ceb4312",
+      "matches_ledger20": true,
+      "owner": "/root/bava_metzia",
+      "epoch": 2,
+      "proposals_accepted": 8,
+      "valid_records": 636,
+      "superseded_records": 27,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 6,
+      "zero_result_cells_total": 148,
+      "zero_result_reconciliation_cells": 84,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L02",
+      "job_id": "bavli_sanhedrin",
+      "tractate": "Sanhedrin",
+      "denom": 4171,
+      "completed_intersection": 38,
+      "per_pass_counts": {
+        "structure": 38,
+        "utterances": 38,
+        "claims": 38,
+        "attributions": 38,
+        "questions": 38,
+        "positions": 38,
+        "edges": 38,
+        "reconciliation": 38
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 4133,
+      "first_missing_ref": "Sanhedrin 3b:3",
+      "covered_ranges": [
+        "Sanhedrin 2a:1..Sanhedrin 3b:2 (38)"
+      ],
+      "missing_ranges": [
+        "Sanhedrin 3b:3..Sanhedrin 113b:4 (4133)"
+      ],
+      "snapshot_sha256": "fdce751c391e8f9effb24929e895c62da53f02d2f5ae0539f173dc662bd25e1e",
+      "matches_ledger20": true,
+      "owner": "/root/sanhedrin",
+      "epoch": 2,
+      "proposals_accepted": 5,
+      "valid_records": 479,
+      "superseded_records": 19,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 3,
+      "zero_result_cells_total": 31,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L02",
+      "job_id": "bavli_gittin",
+      "tractate": "Gittin",
+      "denom": 2992,
+      "completed_intersection": 110,
+      "per_pass_counts": {
+        "structure": 110,
+        "utterances": 110,
+        "claims": 110,
+        "attributions": 110,
+        "questions": 110,
+        "positions": 110,
+        "edges": 110,
+        "reconciliation": 110
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 2882,
+      "first_missing_ref": "Gittin 6a:6",
+      "covered_ranges": [
+        "Gittin 2a:1..Gittin 6a:5 (110)"
+      ],
+      "missing_ranges": [
+        "Gittin 6a:6..Gittin 90b:8 (2882)"
+      ],
+      "snapshot_sha256": "980fbd002f92e68441688e2cf0f73959187bea2f256f97280ec512cad72b67ca",
+      "matches_ledger20": true,
+      "owner": "/root/L02_gittin",
+      "epoch": 2,
+      "proposals_accepted": 6,
+      "valid_records": 769,
+      "superseded_records": 0,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 4,
+      "zero_result_cells_total": 73,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L02",
+      "job_id": "bavli_sotah",
+      "tractate": "Sotah",
+      "denom": 1635,
+      "completed_intersection": 101,
+      "per_pass_counts": {
+        "structure": 101,
+        "utterances": 101,
+        "claims": 101,
+        "attributions": 101,
+        "questions": 101,
+        "positions": 101,
+        "edges": 101,
+        "reconciliation": 101
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 1534,
+      "first_missing_ref": "Sotah 4a:13",
+      "covered_ranges": [
+        "Sotah 2a:1..Sotah 4a:12 (101)"
+      ],
+      "missing_ranges": [
+        "Sotah 4a:13..Sotah 49b:20 (1534)"
+      ],
+      "snapshot_sha256": "caf1a0e2d7565c91718f41cdf910c84261f7942f22758e6135d52666f3280de1",
+      "matches_ledger20": true,
+      "owner": "/root/sanhedrin",
+      "epoch": 2,
+      "proposals_accepted": 8,
+      "valid_records": 912,
+      "superseded_records": 1,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 1,
+      "zero_result_cells_total": 93,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L02",
+      "job_id": "bavli_keritot",
+      "tractate": "Keritot",
+      "denom": 1211,
+      "completed_intersection": 100,
+      "per_pass_counts": {
+        "structure": 100,
+        "utterances": 100,
+        "claims": 100,
+        "attributions": 100,
+        "questions": 100,
+        "positions": 100,
+        "edges": 100,
+        "reconciliation": 100
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 1111,
+      "first_missing_ref": "Keritot 4a:2",
+      "covered_ranges": [
+        "Keritot 2a:1..Keritot 4a:1 (100)"
+      ],
+      "missing_ranges": [
+        "Keritot 4a:2..Keritot 28b:9 (1111)"
+      ],
+      "snapshot_sha256": "b400520affcd9a6f33d511b9e9f11883f64f6aa11f6d11816b4306fcb529871b",
+      "matches_ledger20": true,
+      "owner": "/root/bava_metzia",
+      "epoch": 2,
+      "proposals_accepted": 6,
+      "valid_records": 637,
+      "superseded_records": 0,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 3,
+      "zero_result_cells_total": 182,
+      "zero_result_reconciliation_cells": 100,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L03",
+      "job_id": "bavli_rosh_hashanah",
+      "tractate": "Rosh Hashanah",
+      "denom": 1025,
+      "completed_intersection": 342,
+      "per_pass_counts": {
+        "structure": 342,
+        "utterances": 342,
+        "claims": 342,
+        "attributions": 342,
+        "questions": 342,
+        "positions": 342,
+        "edges": 342,
+        "reconciliation": 342
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 683,
+      "first_missing_ref": "Rosh Hashanah 14b:9",
+      "covered_ranges": [
+        "Rosh Hashanah 2a:1..Rosh Hashanah 14b:8 (342)"
+      ],
+      "missing_ranges": [
+        "Rosh Hashanah 14b:9..Rosh Hashanah 35a:13 (683)"
+      ],
+      "snapshot_sha256": "6feb53957c9784820f923333f6bf0db5c7ca6e1ed28f346be08b849ab4ea6241",
+      "matches_ledger20": true,
+      "owner": "L03/rosh_hashanah",
+      "epoch": 3,
+      "proposals_accepted": 26,
+      "valid_records": 2830,
+      "superseded_records": 78,
+      "lookahead_record_count": 20,
+      "lookahead_distinct_refs_count": 1,
+      "open_tails_count": 1,
+      "zero_result_cells_total": 728,
+      "zero_result_reconciliation_cells": 342,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L03",
+      "job_id": "bavli_yevamot",
+      "tractate": "Yevamot",
+      "denom": 3869,
+      "completed_intersection": 278,
+      "per_pass_counts": {
+        "structure": 278,
+        "utterances": 278,
+        "claims": 278,
+        "attributions": 278,
+        "questions": 278,
+        "positions": 278,
+        "edges": 278,
+        "reconciliation": 278
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 3591,
+      "first_missing_ref": "Yevamot 11b:16",
+      "covered_ranges": [
+        "Yevamot 2a:1..Yevamot 11b:15 (278)"
+      ],
+      "missing_ranges": [
+        "Yevamot 11b:16..Yevamot 122b:12 (3591)"
+      ],
+      "snapshot_sha256": "594954a6c1ba3993a2939285347c4f384e20eafdece9ddefeb635ad941b27013",
+      "matches_ledger20": true,
+      "owner": "L03/yevamot",
+      "epoch": 2,
+      "proposals_accepted": 18,
+      "valid_records": 2183,
+      "superseded_records": 95,
+      "lookahead_record_count": 85,
+      "lookahead_distinct_refs_count": 10,
+      "open_tails_count": 1,
+      "zero_result_cells_total": 208,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L03",
+      "job_id": "bavli_eruvin",
+      "tractate": "Eruvin",
+      "denom": 3646,
+      "completed_intersection": 190,
+      "per_pass_counts": {
+        "structure": 190,
+        "utterances": 190,
+        "claims": 190,
+        "attributions": 190,
+        "questions": 190,
+        "positions": 190,
+        "edges": 190,
+        "reconciliation": 190
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 3456,
+      "first_missing_ref": "Eruvin 8a:4",
+      "covered_ranges": [
+        "Eruvin 2a:1..Eruvin 8a:3 (190)"
+      ],
+      "missing_ranges": [
+        "Eruvin 8a:4..Eruvin 105a:12 (3456)"
+      ],
+      "snapshot_sha256": "df4ad109009f8b87e1a943329b1bdb43c56ba33b9ebf501a7abfdd18fe9ac4c8",
+      "matches_ledger20": true,
+      "owner": "L03/eruvin",
+      "epoch": 2,
+      "proposals_accepted": 14,
+      "valid_records": 1483,
+      "superseded_records": 42,
+      "lookahead_record_count": 62,
+      "lookahead_distinct_refs_count": 12,
+      "open_tails_count": 1,
+      "zero_result_cells_total": 234,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L03",
+      "job_id": "bavli_kiddushin",
+      "tractate": "Kiddushin",
+      "denom": 2406,
+      "completed_intersection": 90,
+      "per_pass_counts": {
+        "structure": 90,
+        "utterances": 90,
+        "claims": 90,
+        "attributions": 90,
+        "questions": 90,
+        "positions": 90,
+        "edges": 90,
+        "reconciliation": 90
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 2316,
+      "first_missing_ref": "Kiddushin 5a:18",
+      "covered_ranges": [
+        "Kiddushin 2a:1..Kiddushin 5a:17 (90)"
+      ],
+      "missing_ranges": [
+        "Kiddushin 5a:18..Kiddushin 82b:6 (2316)"
+      ],
+      "snapshot_sha256": "66bd6c70d196f134d85cede76da2543693d7d7f57fb9f62d284b3e54bce052c0",
+      "matches_ledger20": true,
+      "owner": "/root/lead_l01_l03",
+      "epoch": 1,
+      "proposals_accepted": 7,
+      "valid_records": 918,
+      "superseded_records": 41,
+      "lookahead_record_count": 74,
+      "lookahead_distinct_refs_count": 11,
+      "open_tails_count": 1,
+      "zero_result_cells_total": 41,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L03",
+      "job_id": "bavli_nazir",
+      "tractate": "Nazir",
+      "denom": 1299,
+      "completed_intersection": 110,
+      "per_pass_counts": {
+        "structure": 110,
+        "utterances": 110,
+        "claims": 110,
+        "attributions": 110,
+        "questions": 110,
+        "positions": 110,
+        "edges": 110,
+        "reconciliation": 110
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 1189,
+      "first_missing_ref": "Nazir 5b:7",
+      "covered_ranges": [
+        "Nazir 2a:1..Nazir 5b:6 (110)"
+      ],
+      "missing_ranges": [
+        "Nazir 5b:7..Nazir 66b:5 (1189)"
+      ],
+      "snapshot_sha256": "14cfbbf5c198d0c1f35306dd5e66b29ba4555d5a091b8ac1ea6fb79c70abc85f",
+      "matches_ledger20": true,
+      "owner": "/root/lead_l01_l03",
+      "epoch": 1,
+      "proposals_accepted": 7,
+      "valid_records": 1015,
+      "superseded_records": 84,
+      "lookahead_record_count": 108,
+      "lookahead_distinct_refs_count": 20,
+      "open_tails_count": 1,
+      "zero_result_cells_total": 76,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L03",
+      "job_id": "bavli_arakhin",
+      "tractate": "Arakhin",
+      "denom": 1183,
+      "completed_intersection": 130,
+      "per_pass_counts": {
+        "structure": 130,
+        "utterances": 130,
+        "claims": 130,
+        "attributions": 130,
+        "questions": 130,
+        "positions": 130,
+        "edges": 130,
+        "reconciliation": 130
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 1053,
+      "first_missing_ref": "Arakhin 5a:14",
+      "covered_ranges": [
+        "Arakhin 2a:1..Arakhin 5a:13 (130)"
+      ],
+      "missing_ranges": [
+        "Arakhin 5a:14..Arakhin 34a:9 (1053)"
+      ],
+      "snapshot_sha256": "99b811d162090043bdac43c53fe144f7b9f31a3ea6ed1ea72dc020efc43c5c66",
+      "matches_ledger20": true,
+      "owner": "/root/export_repair_20261130",
+      "epoch": 2,
+      "proposals_accepted": 10,
+      "valid_records": 1219,
+      "superseded_records": 34,
+      "lookahead_record_count": 9,
+      "lookahead_distinct_refs_count": 1,
+      "open_tails_count": 1,
+      "zero_result_cells_total": 212,
+      "zero_result_reconciliation_cells": 130,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L03",
+      "job_id": "bavli_tamid",
+      "tractate": "Tamid",
+      "denom": 207,
+      "completed_intersection": 207,
+      "per_pass_counts": {
+        "structure": 207,
+        "utterances": 207,
+        "claims": 207,
+        "attributions": 207,
+        "questions": 207,
+        "positions": 207,
+        "edges": 207,
+        "reconciliation": 207
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 0,
+      "first_missing_ref": null,
+      "covered_ranges": [
+        "Tamid 25b:1..Tamid 33b:12 (207)"
+      ],
+      "missing_ranges": [],
+      "snapshot_sha256": "13f03ad8af8ed3056ea3517a84a1a487cfd5a017e96dbc9b5fc9abb295946fe3",
+      "matches_ledger20": true,
+      "owner": "/root/export_repair_20261130",
+      "epoch": 3,
+      "proposals_accepted": 18,
+      "valid_records": 2328,
+      "superseded_records": 41,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 259,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L04",
+      "job_id": "bavli_taanit",
+      "tractate": "Taanit",
+      "denom": 895,
+      "completed_intersection": 721,
+      "per_pass_counts": {
+        "structure": 721,
+        "utterances": 721,
+        "claims": 721,
+        "attributions": 721,
+        "questions": 721,
+        "positions": 721,
+        "edges": 721,
+        "reconciliation": 721
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 174,
+      "first_missing_ref": "Taanit 25b:4",
+      "covered_ranges": [
+        "Taanit 2a:1..Taanit 25b:3 (721)"
+      ],
+      "missing_ranges": [
+        "Taanit 25b:4..Taanit 31a:10 (174)"
+      ],
+      "snapshot_sha256": "13b774a3766f6b05e5f389181b3c07eebd62a4f48698a95c300b80f64a6d20b9",
+      "matches_ledger20": true,
+      "owner": "L04/taanit_resume_20261126",
+      "epoch": 3,
+      "proposals_accepted": 59,
+      "valid_records": 9548,
+      "superseded_records": 185,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 1294,
+      "zero_result_reconciliation_cells": 721,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L04",
+      "job_id": "bavli_bava_batra",
+      "tractate": "Bava Batra",
+      "denom": 3804,
+      "completed_intersection": 317,
+      "per_pass_counts": {
+        "structure": 317,
+        "utterances": 317,
+        "claims": 317,
+        "attributions": 317,
+        "questions": 317,
+        "positions": 317,
+        "edges": 317,
+        "reconciliation": 317
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 3487,
+      "first_missing_ref": "Bava Batra 13a:2",
+      "covered_ranges": [
+        "Bava Batra 2a:1..Bava Batra 13a:1 (317)"
+      ],
+      "missing_ranges": [
+        "Bava Batra 13a:2..Bava Batra 176b:3 (3487)"
+      ],
+      "snapshot_sha256": "ee2e62cbfe215a12296b48c06f4aee841b358f41f2f652cf53fea1343706660f",
+      "matches_ledger20": true,
+      "owner": "L04/bava_batra_resume_20261126",
+      "epoch": 3,
+      "proposals_accepted": 36,
+      "valid_records": 4812,
+      "superseded_records": 33,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 552,
+      "zero_result_reconciliation_cells": 317,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L04",
+      "job_id": "bavli_pesachim",
+      "tractate": "Pesachim",
+      "denom": 3519,
+      "completed_intersection": 236,
+      "per_pass_counts": {
+        "structure": 236,
+        "utterances": 236,
+        "claims": 236,
+        "attributions": 236,
+        "questions": 236,
+        "positions": 236,
+        "edges": 236,
+        "reconciliation": 236
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 3283,
+      "first_missing_ref": "Pesachim 9b:10",
+      "covered_ranges": [
+        "Pesachim 2a:1..Pesachim 9b:9 (236)"
+      ],
+      "missing_ranges": [
+        "Pesachim 9b:10..Pesachim 121b:3 (3283)"
+      ],
+      "snapshot_sha256": "ecb3dc24813b3635bbd1b9c61c96b44acafd94ed133d5cd8641d001b1efb36e5",
+      "matches_ledger20": true,
+      "owner": "L04/pesachim_resume_20261126",
+      "epoch": 3,
+      "proposals_accepted": 15,
+      "valid_records": 2541,
+      "superseded_records": 6,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 418,
+      "zero_result_reconciliation_cells": 236,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L04",
+      "job_id": "bavli_avodah_zarah",
+      "tractate": "Avodah Zarah",
+      "denom": 2131,
+      "completed_intersection": 195,
+      "per_pass_counts": {
+        "structure": 195,
+        "utterances": 195,
+        "claims": 195,
+        "attributions": 195,
+        "questions": 195,
+        "positions": 195,
+        "edges": 195,
+        "reconciliation": 195
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 1936,
+      "first_missing_ref": "Avodah Zarah 8a:5",
+      "covered_ranges": [
+        "Avodah Zarah 2a:1..Avodah Zarah 8a:4 (195)"
+      ],
+      "missing_ranges": [
+        "Avodah Zarah 8a:5..Avodah Zarah 76b:5 (1936)"
+      ],
+      "snapshot_sha256": "645f4014fe2302172a05550c12c5580518f107ba703d09ada268cf8ad5e19a06",
+      "matches_ledger20": true,
+      "owner": "L04/avodah_zarah_resume_20261126",
+      "epoch": 3,
+      "proposals_accepted": 19,
+      "valid_records": 2492,
+      "superseded_records": 0,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 4,
+      "zero_result_cells_total": 328,
+      "zero_result_reconciliation_cells": 195,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L04",
+      "job_id": "bavli_nedarim",
+      "tractate": "Nedarim",
+      "denom": 1509,
+      "completed_intersection": 1105,
+      "per_pass_counts": {
+        "structure": 1105,
+        "utterances": 1105,
+        "claims": 1105,
+        "attributions": 1105,
+        "questions": 1105,
+        "positions": 1105,
+        "edges": 1105,
+        "reconciliation": 1105
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 404,
+      "first_missing_ref": "Nedarim 64a:1",
+      "covered_ranges": [
+        "Nedarim 2a:1..Nedarim 63b:9 (1105)"
+      ],
+      "missing_ranges": [
+        "Nedarim 64a:1..Nedarim 91b:7 (404)"
+      ],
+      "snapshot_sha256": "7d9b6947557eaf3b807e913f1acde3c82ca39e9124610980288d993b33f1fa3b",
+      "matches_ledger20": true,
+      "owner": "L04/nedarim_resume_20261126",
+      "epoch": 3,
+      "proposals_accepted": 72,
+      "valid_records": 10597,
+      "superseded_records": 276,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 2387,
+      "zero_result_reconciliation_cells": 1105,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L04",
+      "job_id": "bavli_moed_katan",
+      "tractate": "Moed Katan",
+      "denom": 1026,
+      "completed_intersection": 512,
+      "per_pass_counts": {
+        "structure": 512,
+        "utterances": 512,
+        "claims": 512,
+        "attributions": 512,
+        "questions": 512,
+        "positions": 512,
+        "edges": 512,
+        "reconciliation": 512
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 514,
+      "first_missing_ref": "Moed Katan 16a:3",
+      "covered_ranges": [
+        "Moed Katan 2a:1..Moed Katan 16a:2 (512)"
+      ],
+      "missing_ranges": [
+        "Moed Katan 16a:3..Moed Katan 29a:7 (514)"
+      ],
+      "snapshot_sha256": "74e823dfebc019ed21e3a5706bd2e8fbbeccb9272268637b1c506e4d7b8acc26",
+      "matches_ledger20": true,
+      "owner": "L04/moed_katan_resume_20261126",
+      "epoch": 3,
+      "proposals_accepted": 47,
+      "valid_records": 5549,
+      "superseded_records": 246,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 954,
+      "zero_result_reconciliation_cells": 512,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L04",
+      "job_id": "bavli_makkot",
+      "tractate": "Makkot",
+      "denom": 709,
+      "completed_intersection": 253,
+      "per_pass_counts": {
+        "structure": 253,
+        "utterances": 253,
+        "claims": 253,
+        "attributions": 253,
+        "questions": 253,
+        "positions": 253,
+        "edges": 253,
+        "reconciliation": 253
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 456,
+      "first_missing_ref": "Makkot 10a:10",
+      "covered_ranges": [
+        "Makkot 2a:1..Makkot 10a:9 (253)"
+      ],
+      "missing_ranges": [
+        "Makkot 10a:10..Makkot 24b:5 (456)"
+      ],
+      "snapshot_sha256": "90a507d4df2957cc379bc87c2c1902af9d7ae902c31d1e2abbc1ab063e3faf13",
+      "matches_ledger20": true,
+      "owner": "/root/makkot_correction_20261129",
+      "epoch": 4,
+      "proposals_accepted": 23,
+      "valid_records": 2235,
+      "superseded_records": 120,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 264,
+      "zero_result_reconciliation_cells": 14,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L05",
+      "job_id": "bavli_chullin",
+      "tractate": "Chullin",
+      "denom": 4393,
+      "completed_intersection": 168,
+      "per_pass_counts": {
+        "structure": 168,
+        "utterances": 168,
+        "claims": 168,
+        "attributions": 168,
+        "questions": 168,
+        "positions": 168,
+        "edges": 168,
+        "reconciliation": 168
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 4225,
+      "first_missing_ref": "Chullin 7b:10",
+      "covered_ranges": [
+        "Chullin 2a:1..Chullin 7b:9 (168)"
+      ],
+      "missing_ranges": [
+        "Chullin 7b:10..Chullin 142a:10 (4225)"
+      ],
+      "snapshot_sha256": "a793725cea224a926264c75516c12c50daa083fce14e7c9fce9d677fc985f106",
+      "matches_ledger20": true,
+      "owner": "L05/chullin",
+      "epoch": 2,
+      "proposals_accepted": 14,
+      "valid_records": 1725,
+      "superseded_records": 30,
+      "lookahead_record_count": 80,
+      "lookahead_distinct_refs_count": 7,
+      "open_tails_count": 6,
+      "zero_result_cells_total": 165,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L05",
+      "job_id": "bavli_shabbat",
+      "tractate": "Shabbat",
+      "denom": 3778,
+      "completed_intersection": 119,
+      "per_pass_counts": {
+        "structure": 119,
+        "utterances": 119,
+        "claims": 119,
+        "attributions": 119,
+        "questions": 119,
+        "positions": 119,
+        "edges": 119,
+        "reconciliation": 119
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 3659,
+      "first_missing_ref": "Shabbat 6b:8",
+      "covered_ranges": [
+        "Shabbat 2a:1..Shabbat 6b:7 (119)"
+      ],
+      "missing_ranges": [
+        "Shabbat 6b:8..Shabbat 157b:3 (3659)"
+      ],
+      "snapshot_sha256": "1a55238a1574c00d1c956f94415c7b199230e69c7dcbe1e06b1a7fd7e7856cec",
+      "matches_ledger20": true,
+      "owner": "L05/shabbat",
+      "epoch": 2,
+      "proposals_accepted": 7,
+      "valid_records": 1006,
+      "superseded_records": 24,
+      "lookahead_record_count": 107,
+      "lookahead_distinct_refs_count": 15,
+      "open_tails_count": 1,
+      "zero_result_cells_total": 143,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L05",
+      "job_id": "bavli_yoma",
+      "tractate": "Yoma",
+      "denom": 2271,
+      "completed_intersection": 180,
+      "per_pass_counts": {
+        "structure": 180,
+        "utterances": 180,
+        "claims": 180,
+        "attributions": 180,
+        "questions": 180,
+        "positions": 180,
+        "edges": 180,
+        "reconciliation": 180
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 2091,
+      "first_missing_ref": "Yoma 10a:3",
+      "covered_ranges": [
+        "Yoma 2a:1..Yoma 10a:2 (180)"
+      ],
+      "missing_ranges": [
+        "Yoma 10a:3..Yoma 88a:12 (2091)"
+      ],
+      "snapshot_sha256": "819a5e04756cae383719b35be694e08e4a410e6b8074c99a428da109a1b66f83",
+      "matches_ledger20": true,
+      "owner": "L05/yoma",
+      "epoch": 2,
+      "proposals_accepted": 15,
+      "valid_records": 1561,
+      "superseded_records": 20,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 6,
+      "zero_result_cells_total": 202,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L05",
+      "job_id": "bavli_shevuot",
+      "tractate": "Shevuot",
+      "denom": 1555,
+      "completed_intersection": 97,
+      "per_pass_counts": {
+        "structure": 97,
+        "utterances": 97,
+        "claims": 97,
+        "attributions": 97,
+        "questions": 97,
+        "positions": 97,
+        "edges": 97,
+        "reconciliation": 97
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 1458,
+      "first_missing_ref": "Shevuot 5b:6",
+      "covered_ranges": [
+        "Shevuot 2a:1..Shevuot 5b:5 (97)"
+      ],
+      "missing_ranges": [
+        "Shevuot 5b:6..Shevuot 49b:16 (1458)"
+      ],
+      "snapshot_sha256": "6863d72f624e0f04cdd0d6f48d70de9c2dc6a260c0a84fad007659a66fabd2ab",
+      "matches_ledger20": true,
+      "owner": "L05/shevuot",
+      "epoch": 2,
+      "proposals_accepted": 7,
+      "valid_records": 853,
+      "superseded_records": 4,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 2,
+      "zero_result_cells_total": 113,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L05",
+      "job_id": "bavli_temurah",
+      "tractate": "Temurah",
+      "denom": 1150,
+      "completed_intersection": 104,
+      "per_pass_counts": {
+        "structure": 104,
+        "utterances": 104,
+        "claims": 104,
+        "attributions": 104,
+        "questions": 104,
+        "positions": 104,
+        "edges": 104,
+        "reconciliation": 104
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 1046,
+      "first_missing_ref": "Temurah 5b:3",
+      "covered_ranges": [
+        "Temurah 2a:1..Temurah 5b:2 (104)"
+      ],
+      "missing_ranges": [
+        "Temurah 5b:3..Temurah 34a:21 (1046)"
+      ],
+      "snapshot_sha256": "2337a2f0e5463093b74bedb777428667824c3c0d6ed7c1f914a8ae0346b0e670",
+      "matches_ledger20": true,
+      "owner": "L05/temurah",
+      "epoch": 2,
+      "proposals_accepted": 7,
+      "valid_records": 862,
+      "superseded_records": 3,
+      "lookahead_record_count": 73,
+      "lookahead_distinct_refs_count": 13,
+      "open_tails_count": 1,
+      "zero_result_cells_total": 104,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L05",
+      "job_id": "bavli_horayot",
+      "tractate": "Horayot",
+      "denom": 451,
+      "completed_intersection": 161,
+      "per_pass_counts": {
+        "structure": 161,
+        "utterances": 161,
+        "claims": 161,
+        "attributions": 161,
+        "questions": 161,
+        "positions": 161,
+        "edges": 161,
+        "reconciliation": 161
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 290,
+      "first_missing_ref": "Horayot 6a:5",
+      "covered_ranges": [
+        "Horayot 2a:1..Horayot 6a:4 (161)"
+      ],
+      "missing_ranges": [
+        "Horayot 6a:5..Horayot 14a:7 (290)"
+      ],
+      "snapshot_sha256": "ac774de113c151bbbb0774381c319c07cadd2e37116d09b6eac0d48920fc57f3",
+      "matches_ledger20": true,
+      "owner": "/root/horayot_prepare_20261130",
+      "epoch": 3,
+      "proposals_accepted": 10,
+      "valid_records": 1195,
+      "superseded_records": 78,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 5,
+      "zero_result_cells_total": 238,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": false
+    },
+    {
+      "lane_id": "L06",
+      "job_id": "bavli_bava_kamma",
+      "tractate": "Bava Kamma",
+      "denom": 4314,
+      "completed_intersection": 404,
+      "per_pass_counts": {
+        "structure": 404,
+        "utterances": 404,
+        "claims": 404,
+        "attributions": 404,
+        "questions": 404,
+        "positions": 404,
+        "edges": 404,
+        "reconciliation": 404
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 3910,
+      "first_missing_ref": "Bava Kamma 12b:4",
+      "covered_ranges": [
+        "Bava Kamma 2a:1..Bava Kamma 12b:3 (404)"
+      ],
+      "missing_ranges": [
+        "Bava Kamma 12b:4..Bava Kamma 119b:21 (3910)"
+      ],
+      "snapshot_sha256": "adc586989a2082a28ebbbaca1c988efa2d71c2b71751449d6f26fe98ae640d7b",
+      "matches_ledger20": true,
+      "owner": "/root/bava_kamma_owner",
+      "epoch": 2,
+      "proposals_accepted": 25,
+      "valid_records": 2493,
+      "superseded_records": 2,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 8,
+      "zero_result_cells_total": 457,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L06",
+      "job_id": "bavli_menachot",
+      "tractate": "Menachot",
+      "denom": 3783,
+      "completed_intersection": 540,
+      "per_pass_counts": {
+        "structure": 540,
+        "utterances": 540,
+        "claims": 540,
+        "attributions": 540,
+        "questions": 540,
+        "positions": 540,
+        "edges": 540,
+        "reconciliation": 540
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 3243,
+      "first_missing_ref": "Menachot 16b:30",
+      "covered_ranges": [
+        "Menachot 2a:1..Menachot 16b:29 (540)"
+      ],
+      "missing_ranges": [
+        "Menachot 16b:30..Menachot 110a:24 (3243)"
+      ],
+      "snapshot_sha256": "a658b8487b6b4a2023742076a56bd091c19422fbdcb0349f1ba8c97c045e78c9",
+      "matches_ledger20": true,
+      "owner": "/root/menachot_owner",
+      "epoch": 2,
+      "proposals_accepted": 28,
+      "valid_records": 2170,
+      "superseded_records": 4,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 534,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L06",
+      "job_id": "bavli_niddah",
+      "tractate": "Niddah",
+      "denom": 2665,
+      "completed_intersection": 215,
+      "per_pass_counts": {
+        "structure": 215,
+        "utterances": 215,
+        "claims": 215,
+        "attributions": 215,
+        "questions": 215,
+        "positions": 215,
+        "edges": 215,
+        "reconciliation": 215
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 2450,
+      "first_missing_ref": "Niddah 8b:9",
+      "covered_ranges": [
+        "Niddah 2a:1..Niddah 8b:8 (215)"
+      ],
+      "missing_ranges": [
+        "Niddah 8b:9..Niddah 73a:16 (2450)"
+      ],
+      "snapshot_sha256": "40da8586a9045dc0898a9f4ae8a1d60b7378c4189b093d9d3171e4e363b67d34",
+      "matches_ledger20": true,
+      "owner": "/root/l06_niddah",
+      "epoch": 2,
+      "proposals_accepted": 17,
+      "valid_records": 1410,
+      "superseded_records": 8,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 4,
+      "zero_result_cells_total": 181,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L06",
+      "job_id": "bavli_megillah",
+      "tractate": "Megillah",
+      "denom": 1213,
+      "completed_intersection": 320,
+      "per_pass_counts": {
+        "structure": 320,
+        "utterances": 320,
+        "claims": 320,
+        "attributions": 320,
+        "questions": 320,
+        "positions": 320,
+        "edges": 320,
+        "reconciliation": 320
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 893,
+      "first_missing_ref": "Megillah 9b:15",
+      "covered_ranges": [
+        "Megillah 2a:1..Megillah 9b:14 (320)"
+      ],
+      "missing_ranges": [
+        "Megillah 9b:15..Megillah 32a:18 (893)"
+      ],
+      "snapshot_sha256": "48e96c4e3cad6c86dfe097a72762d23baa90fe739557b5af876bddd51f268d46",
+      "matches_ledger20": true,
+      "owner": "/root/bava_kamma_owner",
+      "epoch": 2,
+      "proposals_accepted": 28,
+      "valid_records": 2332,
+      "superseded_records": 2,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 4,
+      "zero_result_cells_total": 304,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L06",
+      "job_id": "bavli_beitzah",
+      "tractate": "Beitzah",
+      "denom": 1151,
+      "completed_intersection": 412,
+      "per_pass_counts": {
+        "structure": 412,
+        "utterances": 412,
+        "claims": 412,
+        "attributions": 412,
+        "questions": 412,
+        "positions": 412,
+        "edges": 412,
+        "reconciliation": 412
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 739,
+      "first_missing_ref": "Beitzah 15b:1",
+      "covered_ranges": [
+        "Beitzah 2a:1..Beitzah 15a:15 (412)"
+      ],
+      "missing_ranges": [
+        "Beitzah 15b:1..Beitzah 40b:4 (739)"
+      ],
+      "snapshot_sha256": "fc1f68b58184357bca6012862dd0444332b1e4cc9fb078f8ed9cef662cfac585",
+      "matches_ledger20": true,
+      "owner": "/root/menachot_owner",
+      "epoch": 2,
+      "proposals_accepted": 27,
+      "valid_records": 1762,
+      "superseded_records": 5,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 0,
+      "zero_result_cells_total": 400,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": true
+    },
+    {
+      "lane_id": "L06",
+      "job_id": "bavli_meilah",
+      "tractate": "Meilah",
+      "denom": 515,
+      "completed_intersection": 416,
+      "per_pass_counts": {
+        "structure": 416,
+        "utterances": 416,
+        "claims": 416,
+        "attributions": 416,
+        "questions": 416,
+        "positions": 416,
+        "edges": 416,
+        "reconciliation": 416
+      },
+      "all_8_sets_identical": true,
+      "non_completed_cells": 0,
+      "remaining": 99,
+      "first_missing_ref": "Meilah 18a:8",
+      "covered_ranges": [
+        "Meilah 2a:1..Meilah 18a:7 (416)"
+      ],
+      "missing_ranges": [
+        "Meilah 18a:8..Meilah 22a:4 (99)"
+      ],
+      "snapshot_sha256": "5d0604aa078ca757868e5ebe6b4283836518dec0a677c461b71d2cdf837ba91b",
+      "matches_ledger20": true,
+      "owner": "/root/l06_meilah",
+      "epoch": 2,
+      "proposals_accepted": 28,
+      "valid_records": 2298,
+      "superseded_records": 6,
+      "lookahead_record_count": 0,
+      "lookahead_distinct_refs_count": 0,
+      "open_tails_count": 5,
+      "zero_result_cells_total": 511,
+      "zero_result_reconciliation_cells": 0,
+      "in_lane_pr_head": true
+    }
+  ]
+}

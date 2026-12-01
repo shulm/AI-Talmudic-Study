@@ -1,0 +1,163 @@
+{
+  "artifact_kind": "independent_reviewer_blind_source_first_freeze",
+  "audit_date": "2026-12-01",
+  "run_id": "run_20261125_01",
+  "exposure_declaration": {
+    "status_at_creation": "STRICTLY_BLIND_TO_PRODUCER_ANNOTATIONS_FOR_SELECTED_TRACTATES",
+    "prior_session_20261130_exposed_tractates_excluded": [
+      "Berakhot",
+      "Chagigah",
+      "Gittin",
+      "Eruvin",
+      "Arakhin",
+      "Avodah Zarah",
+      "Makkot",
+      "Tamid",
+      "Horayot",
+      "Beitzah",
+      "Megillah"
+    ],
+    "selected_unexposed_tractates": [
+      "Zevachim (L01)",
+      "Sotah (L02)",
+      "Yevamot (L03)",
+      "Pesachim (L04)",
+      "Yoma (L05)",
+      "Menachot (L06)"
+    ],
+    "selection_method": "Deterministic source-only scan over F:/Sefaria-Export-master within completed prefix ceilings using risk-marker filter and SHA-256 tie-break seed 'audit_20261201_blind_sample_v1', reading zero producer files, snapshots, or release tables for these six tractates prior to freezing this file.",
+    "subsequent_review_rule": "Once producer snapshots/tables for these six windows are opened after hashing this file, all subsequent comparison and defect evaluation is explicitly classified as NONBLIND."
+  },
+  "readings": [
+    {
+      "lane": "L01",
+      "tractate": "Zevachim",
+      "core_window": "Zevachim 3a:10..Zevachim 3a:16",
+      "continuation_inspected": "Zevachim 3a:6..Zevachim 3a:17",
+      "sugya_structure": "Continuation of anonymous/narrated challenge series (ורמא מילתא אחריתי, parallel to 3a:8 תו רמי מילתא אחריתי by Rabbah/anonymous challenger from earlier sugya) questioning Rav Yehudah in the name of Rav's distinction in chatat slaughtered for chullin vs. olah.",
+      "expected_layers_and_distinctions": {
+        "attributions_and_roles": [
+          "3a:11 'מי אמר רב יהודה אמר רב': Rav Yehudah = transmitter ('רב יהודה'); Rav = quoted_authority / position_holder ('רב'), transmission_chain = ['רב יהודה', 'רב']. Must NOT conflate Rav Yehudah as position holder or omit Rav Yehudah.",
+          "3a:10 'ושני', 3a:11 'ורמא מילתא אחריתי', 3a:13 'ושני': Narrated dialectical moves referring back to the named challenger/responder of the sequence (must check 2b-3a opening speaker or mark anonymous/referential narrator voice with explicit scope uncertainty if antecedent lies before 3a:6).",
+          "3a:14-15 'דתנן... ורבי אליעזר מטהר': Tannaitic Mishnah (Kelim 8:1 / 8:3 composite citation); Tanna Kamma (anonymous Mishnah) declares oven/food impure; Rabbi Eliezer ('רבי אליעזר') holds purifying position ('מטהר') when reptile is in oven.",
+          "3a:16 'אמר רבי אליעזר קל וחומר...': Rabbi Eliezer = speaker & position_holder advancing a kal va-chomer argument; 3a:17 'אמרו לו לא' shows Sages ('חכמים' / 'אמרו לו') immediately objecting/refuting the kal va-chomer."
+        ],
+        "claims_modes_and_negatives": [
+          "3a:10: Asserted distinction between get (removing 'for a gentile woman' leaves stam get, which is invalid: 'סתמא פסול' — asserted negative/invalidity) vs. kodashim (removing 'for chullin' leaves stam kodashim, which are valid: 'סתמא כשירים').",
+          "3a:11: Quoted doctrine of Rav (via Rav Yehudah): chatat slaughtered leshem olah is invalid ('פסולה'), leshem chullin is valid ('כשירה'), plus inferred principle ('אלמא דמינה מחריב בה דלא מינה לא מחריב בה' — asserted negative 'לא מחריב בה' as inferred general rule being tested/challenged by 'מי אמר').",
+          "3a:12 'והתניא תוכו ולא תוך תוכו ואפי' כלי שטף מציל': Baraita cited as contradiction/objection (non-homogeneous rinseable vessel inside earthenware oven DOES interpose/affect, challenging 'דלא מינה לא מחריב').",
+          "3a:13: Resolution ('ושני'): Rabbinic/halakhic treatment ('עשו חולין אצל קדשים כמחיצה אצל תנור') — chullin intent relative to kodashim is wholly ineffective ('לא מהניא ליה כלל'), analogous to a partition in an oven.",
+          "3a:14-16: Supporting Mishnah proof for oven partition ineffectiveness, plus R. Eliezer's dissenting leniency and kal va-chomer (challenged at 3a:17)."
+        ],
+        "edges": [
+          "3a:10 answers 3a:9 objection; 3a:12 objects to 3a:11 principle; 3a:13 answers 3a:12; 3a:14 supports 3a:13; 3a:15-16 R. Eliezer disputes Tanna Kamma and supports his purity ruling with kal va-chomer (challenged at 3a:17)."
+        ]
+      }
+    },
+    {
+      "lane": "L02",
+      "tractate": "Sotah",
+      "core_window": "Sotah 2a:9..Sotah 2b:2",
+      "continuation_inspected": "Sotah 2a:8..Sotah 2b:5",
+      "sugya_structure": "SUGYA BOUNDARY INSIDE WINDOW: 2a:9 closes the opening aggadic sugya on matchmaking (2a:8-9), while 2a:10 ('ר\"א אומר מקנא לה על פי שנים וכו'') opens a distinct halakhic sugya on Mishnah Sotah 1:1 (witnesses for kinnui, setirah, and tum'ah).",
+      "expected_layers_and_distinctions": {
+        "attributions_and_roles": [
+          "2a:9 'והא אמר רב יהודה אמר רב': Rav Yehudah = transmitter; Rav = quoted_authority / position_holder (40 days before formation of fetus, bat kol proclaims match). Anonymous Gemara raises 'איני' objection against Resh Lakish (2a:8) and resolves via 'לא קשיא הא בזוג ראשון הא בזוג שני'.",
+          "2a:10: Lemma quote from Mishnah ('ר\"א אומר מקנא לה על פי שנים וכו''), followed by anonymous Gemara scoping statement ('עד כאן לא פליגי אלא בקינוי וסתירה אבל בטומאה עד אחד מהימן').",
+          "2a:11 'ותנן נמי': Anonymous Gemara citing Mishnah (Sotah 6:2) supporting single-witness credibility for tum'ah.",
+          "2a:12-2b:1 'דתנו רבנן': Baraita expounding Numbers 5:13 ('ועד אין בה בשנים הכתוב מדבר') via binyan av from Deuteronomy 19:15 ('לא יקום עד אחד באיש').",
+          "2b:2 'ואמר רחמנא תרי לית בה אלא חד והיא לא נתפשה אסורה': Anonymous Talmudic completion of the scriptural derivation (which itself is immediately challenged at 2b:3-5 'אלא טעמא דכתיב... איצטריך סד\"א')."
+        ],
+        "claims_modes_and_negatives": [
+          "2a:9: Resolution ('לא קשיא') distinguishes first marriage (predestined by bat kol — Rav) vs. second marriage (matched according to deeds — Resh Lakish). Neither view is rejected; they are harmonized by scope qualification.",
+          "2a:10 'עד כאן לא פליגי אלא...': Crucial 'לא פליגי' boundary — dispute is restricted to kinnui and setirah; for actual defilement ('טומאה'), all agree one witness is believed.",
+          "2a:13 'או אינו אלא אפילו באחד': Explicitly hypothetical/queried exegetical alternative ('או אינו אלא') REJECTED by 'ת\"ל לא יקום עד אחד באיש'. Must NOT be marked as an asserted maintained position!",
+          "2b:1: Exegetical question ('מה ת\"ל אחד') answered by binyan av ('כל מקום שנאמר עד הרי כאן שנים עד שיפרוט לך הכתוב אחד').",
+          "2b:2: Derived rule that where there are not two witnesses but one, and she was not forced ('לא נתפשה'), she is forbidden ('אסורה')."
+        ]
+      }
+    },
+    {
+      "lane": "L03",
+      "tractate": "Yevamot",
+      "core_window": "Yevamot 8a:18..Yevamot 8b:5",
+      "continuation_inspected": "Yevamot 8a:16..Yevamot 8b:5",
+      "sugya_structure": "Continuous halakhic-exegetical sugya explaining why Leviticus 18:18 ('לצרור' / 'עליה' / 'בחייה') is needed regarding rival wives (tzarah) and forbidden relatives (ervah).",
+      "expected_layers_and_distinctions": {
+        "attributions_and_roles": [
+          "8a:18: Anonymous Gemara question ('ומאי שנא ערוה דלא צריכא קרא... צרה נמי לא תיבעי קרא').",
+          "8a:19-8b:1 'א\"ל רב אחא בר ביבי מר לרבינא ה\"ק משמיה דרבא': Rav Acha bar Bibi Mar = speaker & transmitter; Ravina = addressee (NOT position holder or speaker of this claim!); Rava ('רבא') = quoted_authority / position_holder ('משמיה דרבא'). Note: substring 'משמיה דרב' matched inside 'משמיה דרבא' — speaker is RAVA ('רבא'), NOT Rav ('רב')!",
+          "8b:2-3 'א\"ל רמי בר חמא לרבא... אמר ליה... אמר ליה': Direct dialogue between Rami bar Chama (questioner/challenger advancing hypothetical kal va-chomer) and Rava (responder: first 'אמר ליה צרה תוכיח' = Rava; then 'אמר ליה עליך אמר קרא בחייה' — need careful pronoun/turn tracking: either Rava giving decisive verse answer after Rami's implicit/explicit pushback or second answer; pronoun ambiguity in consecutive 'אמר ליה' must be handled carefully without over-claiming!).",
+          "8b:4-5: Anonymous Gemara objection ('האי בחייה מיבעי ליה למעוטי לאחר מיתה') and resolution ('ההיא מואשה אל אחותה נפקא... אי מואשה אל אחותה ה\"א נתגרשה שריא ת\"ל בחייה')."
+        ],
+        "claims_modes_and_negatives": [
+          "8a:19-8b:1: Asserted negative ('צרה נמי לא איצטריך קרא' — tzarah in the place of mitzvah indeed needs no verse) + positive purpose ('כי איצטריך קרא למישרי צרה שלא במקום מצוה').",
+          "8b:2 'אימא ערוה גופיה שלא במקום מצוה תישתרי ולאו קל וחומר הוא': Challenged/hypothetical proposal raised as an objection ('אימא...'), refuted in 8b:3 by 'צרה תוכיח' and Leviticus 18:18 'בחייה'.",
+          "8b:5 'אי מואשה אל אחותה ה\"א נתגרשה שריא': Explicit hava amina ('ה\"א') = rejected/counterfactual hypothesis, defeated by 'ת\"ל בחייה... דאע\"ג דנתגרשה לא'."
+        ]
+      }
+    },
+    {
+      "lane": "L04",
+      "tractate": "Pesachim",
+      "core_window": "Pesachim 7a:15..7b:5",
+      "continuation_inspected": "Pesachim 7a:15..7b:13",
+      "sugya_structure": "SUGYA BOUNDARY INSIDE WINDOW: 7a:15 concludes the prior sugya (three amoraic okimtot by Rav Nachman bar Yitzchak, Rav Zevid, Rav Pappa ending with ':'); 7a:16 opens the new sugya on the blessing for bedikat chametz, which continues through 7b:8 ('והלכתא על ביעור חמץ') and 7b:9-12 ('עובר לעשייתן').",
+      "expected_layers_and_distinctions": {
+        "attributions_and_roles": [
+          "7a:15: Rav Nachman bar Yitzchak, Rav Zevid, Rav Pappa — three distinct speakers/position_holders giving alternative case-constructions ('הכא במאי עסקינן').",
+          "7a:16: Rav Yehudah = speaker & position_holder ('הבודק צריך שיברך'). Then anonymous question 'מאי מברך'. Then TWO conflicting traditions in the name of RAVA ('משמיה דרבא' — Rava, NOT Rav!): (1) Rav Papi ('רב פפי') = transmitter of Rava ('לבער חמץ'); note parenthetical variant '(אומר)' in text; (2) Rav Pappa ('רב פפא') = transmitter of Rava ('על ביעור חמץ'). Must keep Rav Papi and Rav Pappa distinct, both transmitting Rava!",
+          "7a:16-7b:1 'בלבער כולי עלמא לא פליגי... כי פליגי בעל ביעור מר סבר מעיקרא משמע ומ\"ס להבא משמע': Anonymous Gemara scoping the dispute ('לא פליגי' on 'לבער' = future; dispute is whether 'על ביעור' implies past ['מעיקרא' — Rav Papi's reason for rejecting it] or future ['להבא' — Rav Pappa's defense]).",
+          "7b:2-5: Two anonymous 'מיתיבי' baraita/liturgical objections ('על המילה', 'על השחיטה') challenging the claim that 'על...' implies past, with anonymous deflections ('התם היכי נימא... לא סגיא דלאו איהו מהיל/שחט') and counter-challenges ('אבי הבן / פסח וקדשים מאי איכא למימר') conceded via 'אין הכי נמי'!",
+          "CONTINUATION ENDPOINT (7b:8): The sugya concludes at 7b:8 with explicit anonymous psak: 'והלכתא על ביעור חמץ' (ruling in accordance with Rav Pappa's report in the name of Rava)."
+        ],
+        "claims_modes_and_negatives": [
+          "7a:16 'בלבער כולי עלמא לא פליגי דודאי להבא משמע': Consensus premise.",
+          "7b:3 & 7b:5 'נימא למול לא סגיא דלאו איהו מהיל' / 'נימא לשחוט לא סגיא...': Proposed distinction that is PARTIALLY DEFEATED as a universal explanation when challenged by 'אבי הבן' / 'פסח וקדשים', forcing 'אין הכי נמי' (conceding that for the father / pesach-owner 'על' indeed functions prospectively!)."
+        ]
+      }
+    },
+    {
+      "lane": "L05",
+      "tractate": "Yoma",
+      "core_window": "Yoma 6b:3..6b:9",
+      "continuation_inspected": "Yoma 6b:3..7a:5",
+      "sugya_structure": "SUGYA BOUNDARY INSIDE WINDOW: 6b:3 ('ת\"ש דתני רבי חייא... תיובתא') is the closing refutation of the preceding sugya on immersion time; 6b:4 ('ועד שאתה מפרישו מטומאת ביתו...') opens a major new sugya on whether corpse-impurity is permitted ('הותרה') or merely overridden ('דחויה') for communal offerings, continuing onto 7a-7b.",
+      "expected_layers_and_distinctions": {
+        "attributions_and_roles": [
+          "6b:3: Rabbi Chiyya ('רבי חייא') = transmitter/compiler of baraita ('דתני רבי חייא'); anonymous Gemara concludes 'תיובתא' (decisive refutation of prior view).",
+          "6b:4: Rav Tachlifa father of Rav Huna (with bracketed/parenthetical lineage '(בר תחליפא)') = speaker & transmitter ('משמיה דרבא'); Rava ('רבא', NOT Rav!) = quoted_authority / position_holder inferring 'טומאת המת הותרה היא בציבור'.",
+          "6b:5: Ravina ('רבינא') = speaker & position_holder rejecting the necessity of Rava's inference ('אפילו תימא טומאת המת דחויה היא בצבור טומאת המת לא שכיחא טומאת ביתו שכיחא').",
+          "6b:6-8: Independent amoraic dispute ('איתמר'): Rav Nachman ('הותרה היא בציבור' -> 'ולא מהדרינן') vs. Rav Sheshet ('דחויה היא בציבור' -> 'ומהדרינן'), scoped at 6b:7 by 'כולי עלמא לא פליגי' (when pure and impure priests are in the same beit av, pure ones serve and impure ones do not).",
+          "6b:9-7a:1 'איכא דאמרי': Alternative tradition ('איכא דאמרי') reporting a more radical version of Rav Nachman's position: even when both pure and impure priests are present in the same beit av, Rav Nachman holds impure priests may also perform the service ('עבדי נמי טמאין'). And at 7a:3 Rav Nachman later states a crucial qualification: 'אמר רב נחמן מודינא היכא דאיכא שיריים לאכילה'."
+        ],
+        "claims_modes_and_negatives": [
+          "Must keep the two versions of Rav Nachman (6b:7-8 first version agreeing inside same beit av vs. 6b:9 'איכא דאמרי' disputing even inside same beit av) explicitly distinct without flattening!",
+          "6b:5 Ravina's 'אפילו תימא... דחויה היא בצבור' is a dialectical deflection/neutralization of the proof ('even if you say it is dechuyah, the Mishnah still makes sense because corpse-impurity is uncommon'), not necessarily Ravina's standalone ruling between hutrah and dechuyah."
+        ]
+      }
+    },
+    {
+      "lane": "L06",
+      "tractate": "Menachot",
+      "core_window": "Menachot 5a:1..5a:7",
+      "continuation_inspected": "Menachot 4a:21..5a:17",
+      "sugya_structure": "5a:1-2 concludes two strands from 4a:21-4b:13: 5a:1 ('דאמר מר גילח על א' משלשתן יצא') completes Rav Pappa's support on 4b:13, and 5a:2 ('מיתיבי אשם מצורע... תיובתא דרב') refutes Rav's 4a:21/4b:5 ruling on asham metzora; then 5a:3 ('ורשב\"ל אמר...') pivots back to the parallel dispute on minchat ha-omer (against Rav at 4a:21), continuing through 5a:17.",
+      "expected_layers_and_distinctions": {
+        "attributions_and_roles": [
+          "5a:1 'דאמר מר': Anonymous citation of tannaitic master ('מר', Mishnah Nazir 6:6) supporting Rav Pappa's claim on 4b:13.",
+          "5a:2 'מיתיבי... תיובתא דרב': Anonymous Gemara cites baraita on asham metzora slaughtered she-lo lishmo and concludes 'תיובתא דרב' — explicit refutation of Rav ('רב', from 4a:21/4b:1/4b:5).",
+          "5a:3: Rabbi Shimon ben Lakish ('רשב\"ל' / 'ר\"ל') = speaker & position_holder ('מנחת העומר שקמצה שלא לשמה כשירה ושיריה אין נאכלין...'), disputing Rav (4a:21).",
+          "5a:4: Anonymous Gemara objection ('מקרב היכי קרבה ממשקה ישראל מן המותר לישראל') — note parenthetical text '(ששיריה אין נאכלין עד שתביא מנחת העומר אחרת)' in Wikisource.",
+          "5a:5: Rav Adda bar Ahavah ('רב אדא בר אהבה') = speaker proposing an interpretive rationale for Resh Lakish ('קסבר ר\"ל אין מחוסר זמן לבו ביום') — Resh Lakish is attributed position_holder under Rav Adda bar Ahavah's reconstruction.",
+          "5a:6-10: Rav Adda breih de-Rav Yitzchak ('רב אדא בריה דרב יצחק' — MUST NOT be conflated with Rav Adda bar Ahavah!) raises a multi-segment baraita objection ('מתיב רב אדא בריה דרב יצחק') spanning 5a:6-10, answered anonymously at 5a:11.",
+          "CRITICAL CONTINUATION REVERSAL (5a:15-17): Rav Adda bar Ahavah's attribution of 'אין מחוסר זמן לבו ביום' to Resh Lakish (5a:5) is ABANDONED/SUPERSEDED at 5a:17 ('אלא אמר רב פפא היינו טעמא דר\"ל דקסבר האיר מזרח מתיר') after Rav Pappa's objection on 5a:15-16!"
+        ],
+        "claims_modes_and_negatives": [
+          "Rav's ruling on asham metzora is refuted ('תיובתא דרב') at 5a:2.",
+          "Rav Adda bar Ahavah's explanation at 5a:5 is asserted locally at 5a:5, defended at 5a:11 and 5a:14, but ultimately replaced ('אלא') by Rav Pappa at 5a:17 — continuation awareness must not treat 5a:5 as the unchallenged final rationale of Resh Lakish!"
+        ]
+      }
+    }
+  ]
+}
