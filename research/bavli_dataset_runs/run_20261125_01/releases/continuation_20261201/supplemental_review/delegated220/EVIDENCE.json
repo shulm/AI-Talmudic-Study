@@ -1,0 +1,529 @@
+{
+  "artifact_kind": "independent_nonblind_candidate_only_source_recheck",
+  "reviewer": "/root/compare_tamid203",
+  "prepared_by": "/root/independent_gate_verify_20261130",
+  "candidate_sha256": "7b1834f6f2b54feea37e5680f5e396999e3ade229db844e96f99920c72df4db3",
+  "base_sha256": "13f03ad8af8ed3056ea3517a84a1a487cfd5a017e96dbc9b5fc9abb295946fe3",
+  "proposal_sha256": "a7db38ad94bde3e02c38ee13522ba74bbd3ae2fbc37cb44291c413dcad5b7258",
+  "source_context": [
+    {
+      "ref": "Tamid 26b:5",
+      "segment_id": "seg_052775535bba021e0e6c",
+      "start_char": 0,
+      "end_char": 28,
+      "quote": "בית המוקד כיפה ובית גדול היה",
+      "text_sha256": "adfb869ef5662cd0e0a68f63dfff6866fc887af095c3e97d0617fbde7debe09f"
+    },
+    {
+      "ref": "Tamid 26b:6",
+      "segment_id": "seg_0b655f910a2813cb0241",
+      "start_char": 0,
+      "end_char": 228,
+      "quote": "וחד שומר הוא דהוה בבית המוקד ורמינהי שני שערים היו בבית המוקד אחד פתוח לחיל ואחד פתוח לעזרה א\"ר יהודה בזה שנכנסין לעזרה פשפש קטן היה לו שבו נכנסין לבלוש העזרה אמר אביי כיון דגבי הדדי הוו קיימי סגי להו בחד שומר דוי להכא ודוי להכא",
+      "text_sha256": "b3bd4e7b762dc3305c0e3011781dbc597ebab32a9a6a08f03773f8cca14746c8"
+    },
+    {
+      "ref": "Tamid 26b:7",
+      "segment_id": "seg_700849410b93b39a1ce8",
+      "start_char": 0,
+      "end_char": 137,
+      "quote": "מוקף רובדין של אבן רובדין מאי ניהו גזרתא דאצטבתא דסלקי בהו לאצטבתא ומי הוו מיפלגי אבנים והכתיב (מלכים א' ו ז) והבית בהבנותו אבן שלמה וגו'",
+      "text_sha256": "31fe57741c50e56201db9fa997791673c8896aedb827755e9a1a93a811a9c099"
+    },
+    {
+      "ref": "Tamid 26b:8",
+      "segment_id": "seg_9fadbb6dd1102f714990",
+      "start_char": 0,
+      "end_char": 93,
+      "quote": "אמר אביי דמתקני ומייתי מעיקרא אבני זוטרתא ואבני רברבתא כדכתיב אבני עשר אמות ואבני שמונה אמות:",
+      "text_sha256": "4a56d4cf51b1b6e73bf8a3d50a2920141d5408d5660027acadc00b8203b4635b"
+    }
+  ],
+  "new_edge": {
+    "content": {
+      "explicitness": "source_explicit",
+      "relation": "objection",
+      "source_id": "tam002.two_gates",
+      "target_id": "tam002.single_guard"
+    },
+    "evidence": [
+      {
+        "end_char": 61,
+        "quote": "וחד שומר הוא דהוה בבית המוקד ורמינהי שני שערים היו בבית המוקד",
+        "segment_id": "seg_0b655f910a2813cb0241",
+        "start_char": 0
+      }
+    ],
+    "id": "tamrepair203_two_gate_objection",
+    "layer": "edges",
+    "links": [
+      "tam002.two_gates",
+      "tam002.single_guard"
+    ],
+    "ml_eligible": false,
+    "origin": "source_paraphrase",
+    "release_state": "valid",
+    "review_state": "unreviewed",
+    "supersedes": null,
+    "uncertainty": [
+      "This records the locally raised two-gate objection, resolved by Abaye through adjacency and one guard looking in both directions; not a maintained disagreement."
+    ]
+  },
+  "new_edge_record_sha256": "ced4d539254944f38ddd77f29b21c386f04d1e52d0ceed271dfc2de5ef2e531c",
+  "dependencies": [
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [],
+          "proposition": "Beit Hamoked had two gates.",
+          "scope": "Temple watch interpretation and architecture; local argument stage"
+        },
+        "evidence": [
+          {
+            "end_char": 61,
+            "quote": "שני שערים היו בבית המוקד",
+            "segment_id": "seg_0b655f910a2813cb0241",
+            "start_char": 37
+          }
+        ],
+        "id": "tam002.two_gates",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "record_sha256": "4553434e850ca8b56c157730e1d9793749273108ffa08d1351435a6d2505b5c1"
+    },
+    {
+      "record": {
+        "content": {
+          "answer_set_status": "partial",
+          "conditions": [],
+          "formulation": "How can Beit Hamoked have one guard given the following two-gate teaching?",
+          "question_origin": "explicit"
+        },
+        "evidence": [
+          {
+            "end_char": 36,
+            "quote": "וחד שומר הוא דהוה בבית המוקד ורמינהי",
+            "segment_id": "seg_0b655f910a2813cb0241",
+            "start_char": 0
+          }
+        ],
+        "id": "tam002.single_guard",
+        "layer": "questions",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "record_sha256": "db38fca970c4ef0938e11580fa0e5517cbae13237749b2aea936929e45eef87f"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [],
+          "proposition": "Abaye explains that the gates stood adjacent to each other.",
+          "scope": "Temple watch interpretation and architecture; local argument stage"
+        },
+        "evidence": [
+          {
+            "end_char": 192,
+            "quote": "כיון דגבי הדדי הוו קיימי",
+            "segment_id": "seg_0b655f910a2813cb0241",
+            "start_char": 168
+          }
+        ],
+        "id": "tam002.adjacent",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "record_sha256": "9d6c9606ea0ebb3f26540867ab4c4e29860cfea41c6243e840498baff6e26dbe"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [
+            "The two gates are adjacent"
+          ],
+          "proposition": "One guard suffices by looking this way and that.",
+          "scope": "Temple watch interpretation and architecture; local argument stage"
+        },
+        "evidence": [
+          {
+            "end_char": 228,
+            "quote": "סגי להו בחד שומר דוי להכא ודוי להכא",
+            "segment_id": "seg_0b655f910a2813cb0241",
+            "start_char": 193
+          }
+        ],
+        "id": "tam002.one_sufficient",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "record_sha256": "3a9bad8776bdcb8880b7743140ce3529f59b1ed7eb7686632ccecd068446c480"
+    },
+    {
+      "record": {
+        "content": {
+          "explicitness": "source_explicit",
+          "relation": "support",
+          "source_id": "tam002.adjacent",
+          "target_id": "tam002.one_sufficient"
+        },
+        "evidence": [
+          {
+            "end_char": 228,
+            "quote": "וחד שומר הוא דהוה בבית המוקד ורמינהי שני שערים היו בבית המוקד אחד פתוח לחיל ואחד פתוח לעזרה א\"ר יהודה בזה שנכנסין לעזרה פשפש קטן היה לו שבו נכנסין לבלוש העזרה אמר אביי כיון דגבי הדדי הוו קיימי סגי להו בחד שומר דוי להכא ודוי להכא",
+            "segment_id": "seg_0b655f910a2813cb0241",
+            "start_char": 0
+          }
+        ],
+        "id": "tam002.adjacent_support",
+        "layer": "edges",
+        "links": [
+          "tam002.adjacent",
+          "tam002.one_sufficient"
+        ],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "record_sha256": "9e94a4250e811bc7a30259b9169c5170a7623a5009dee13fdd6b137aacbb760e"
+    },
+    {
+      "record": {
+        "content": {
+          "explicitness": "source_explicit",
+          "relation": "answer",
+          "source_id": "tam002.one_sufficient",
+          "target_id": "tam002.single_guard"
+        },
+        "evidence": [
+          {
+            "end_char": 228,
+            "quote": "וחד שומר הוא דהוה בבית המוקד ורמינהי שני שערים היו בבית המוקד אחד פתוח לחיל ואחד פתוח לעזרה א\"ר יהודה בזה שנכנסין לעזרה פשפש קטן היה לו שבו נכנסין לבלוש העזרה אמר אביי כיון דגבי הדדי הוו קיימי סגי להו בחד שומר דוי להכא ודוי להכא",
+            "segment_id": "seg_0b655f910a2813cb0241",
+            "start_char": 0
+          }
+        ],
+        "id": "tam002.one_answer",
+        "layer": "edges",
+        "links": [
+          "tam002.one_sufficient",
+          "tam002.single_guard"
+        ],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "record_sha256": "d3707ac37d5b702c34269fe8e79c8786860110e1eec29c267d7a82abaa3898e9"
+    },
+    {
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [],
+          "proposition": "Rabbi Judah states that the courtyard entrance had a small wicket through which they entered to inspect the courtyard.",
+          "scope": "Temple watch interpretation and architecture; local argument stage"
+        },
+        "evidence": [
+          {
+            "end_char": 158,
+            "quote": "א\"ר יהודה בזה שנכנסין לעזרה פשפש קטן היה לו שבו נכנסין לבלוש העזרה",
+            "segment_id": "seg_0b655f910a2813cb0241",
+            "start_char": 92
+          }
+        ],
+        "id": "tam002.wicket",
+        "layer": "claims",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "record_sha256": "fc2b53f28a2db403b430f0add7536b4979dbfc320f4c18cea468092737c300cb"
+    },
+    {
+      "record": {
+        "content": {
+          "claim_id": "tam002.wicket",
+          "conditions": [],
+          "holder_candidates": [
+            "Rabbi Judah"
+          ],
+          "local_status": "asserted at this source stage; no external ruling inferred",
+          "question_id": null
+        },
+        "evidence": [
+          {
+            "end_char": 158,
+            "quote": "א\"ר יהודה בזה שנכנסין לעזרה פשפש קטן היה לו שבו נכנסין לבלוש העזרה",
+            "segment_id": "seg_0b655f910a2813cb0241",
+            "start_char": 92
+          }
+        ],
+        "id": "tam002.wicket.p",
+        "layer": "positions",
+        "links": [
+          "tam002.wicket"
+        ],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "record_sha256": "0bfece9f635b7ddb01063be8a2175bdb450d4e9a5e82af61b929ba6e7322e76a"
+    },
+    {
+      "record": {
+        "content": {
+          "candidates": [
+            "Rabbi Judah"
+          ],
+          "role": "speaker",
+          "scope": "Small wicket in gate opening to courtyard",
+          "surface": "א\"ר יהודה",
+          "transmission_chain": []
+        },
+        "evidence": [
+          {
+            "end_char": 101,
+            "quote": "א\"ר יהודה",
+            "segment_id": "seg_0b655f910a2813cb0241",
+            "start_char": 92
+          }
+        ],
+        "id": "tam002.judah.a",
+        "layer": "attributions",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "record_sha256": "00ac8def2d692958c80a45c1af102ef385911e44921fb5336559dde02b242758"
+    },
+    {
+      "record": {
+        "content": {
+          "candidates": [
+            "Abaye"
+          ],
+          "role": "speaker",
+          "scope": "One guard suffices for adjacent gates",
+          "surface": "אמר אביי",
+          "transmission_chain": []
+        },
+        "evidence": [
+          {
+            "end_char": 167,
+            "quote": "אמר אביי",
+            "segment_id": "seg_0b655f910a2813cb0241",
+            "start_char": 159
+          }
+        ],
+        "id": "tam002.abaye.a",
+        "layer": "attributions",
+        "links": [],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "record_sha256": "bfa6dbb6b57f808fdf17d8e805572689704e4c0902173cebfe6a663a955c41f5"
+    },
+    {
+      "record": {
+        "content": {
+          "claim_id": "tam002.two_gates",
+          "conditions": [],
+          "holder_candidates": [
+            "anonymous cited Mishnah"
+          ],
+          "local_status": "asserted at this source stage; no external ruling inferred",
+          "question_id": null
+        },
+        "evidence": [
+          {
+            "end_char": 61,
+            "quote": "שני שערים היו בבית המוקד",
+            "segment_id": "seg_0b655f910a2813cb0241",
+            "start_char": 37
+          }
+        ],
+        "id": "tam002.two_gates.p",
+        "layer": "positions",
+        "links": [
+          "tam002.two_gates"
+        ],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": []
+      },
+      "record_sha256": "3f9ad331c253d71ccb9b8f7129cecf7ce390abd4d84f45e7f17dbf95cf5f8f9e"
+    }
+  ],
+  "changed_cells": [
+    {
+      "segment_id": "seg_0b655f910a2813cb0241",
+      "layer": "edges",
+      "before": {
+        "extraction_result": "records_found",
+        "extraction_state": "completed",
+        "layer": "edges",
+        "proposal_execution": {
+          "agent_id": "/root",
+          "model_id": null,
+          "route": "interactive_agent"
+        },
+        "rationale": "Both gates, Rabbi Judah wicket, Abaye adjacency and conditional one-guard answer retained separately. Actual edges pass and omission reread; surrounding context through28a10 read. Only ten new cores counted.",
+        "record_ids": [
+          "tam002.adjacent_support",
+          "tam002.one_answer"
+        ],
+        "segment_id": "seg_0b655f910a2813cb0241"
+      },
+      "after": {
+        "extraction_result": "records_found",
+        "extraction_state": "completed",
+        "layer": "edges",
+        "proposal_execution": {
+          "agent_id": "/root/independent_gate_verify_20261130",
+          "model_id": null,
+          "route": "interactive_agent"
+        },
+        "rationale": "Both gates, Rabbi Judah wicket, Abaye adjacency and conditional one-guard answer retained separately. Actual edges pass and omission reread; surrounding context through28a10 read. Only ten new cores counted. | Bounded nonblind correction 203-P1: original ורמינהי explicitly brings the two-gate premise against the one-guard issue. Added tamrepair203_two_gate_objection; preserved the gate premises, Rabbi Judah wicket detail, Abaye adjacency support and resolved answer. No new source coverage or independent review claim.",
+        "record_ids": [
+          "tam002.adjacent_support",
+          "tam002.one_answer",
+          "tamrepair203_two_gate_objection"
+        ],
+        "segment_id": "seg_0b655f910a2813cb0241"
+      },
+      "before_sha256": "c941d0f86c85d3872058d16a6f0aff350f961cad999287f0c27a6b78d42b12f5",
+      "after_sha256": "227da78cc9a22715b34a92df83f023f963e101e15f005f7a7383668ba5e9630a"
+    },
+    {
+      "segment_id": "seg_0b655f910a2813cb0241",
+      "layer": "reconciliation",
+      "before": {
+        "extraction_result": "records_found",
+        "extraction_state": "completed",
+        "layer": "reconciliation",
+        "proposal_execution": {
+          "agent_id": "/root",
+          "model_id": null,
+          "route": "interactive_agent"
+        },
+        "rationale": "Both gates, Rabbi Judah wicket, Abaye adjacency and conditional one-guard answer retained separately. Actual reconciliation pass and omission reread; surrounding context through28a10 read. Only ten new cores counted.",
+        "record_ids": [
+          "tam002.moked",
+          "tam002.u18",
+          "tam002.a18",
+          "tam002.judah.a",
+          "tam002.abaye.a",
+          "tam002.single_guard",
+          "tam002.two_gates",
+          "tam002.two_gates.p",
+          "tam002.heil_gate",
+          "tam002.heil_gate.p",
+          "tam002.courtyard_gate",
+          "tam002.courtyard_gate.p",
+          "tam002.wicket",
+          "tam002.wicket.p",
+          "tam002.adjacent",
+          "tam002.adjacent.p",
+          "tam002.one_sufficient",
+          "tam002.one_sufficient.p",
+          "tam002.adjacent_support",
+          "tam002.one_answer"
+        ],
+        "segment_id": "seg_0b655f910a2813cb0241"
+      },
+      "after": {
+        "extraction_result": "records_found",
+        "extraction_state": "completed",
+        "layer": "reconciliation",
+        "proposal_execution": {
+          "agent_id": "/root/independent_gate_verify_20261130",
+          "model_id": null,
+          "route": "interactive_agent"
+        },
+        "rationale": "Both gates, Rabbi Judah wicket, Abaye adjacency and conditional one-guard answer retained separately. Actual reconciliation pass and omission reread; surrounding context through28a10 read. Only ten new cores counted. | Bounded nonblind correction 203-P1: original ורמינהי explicitly brings the two-gate premise against the one-guard issue. Added tamrepair203_two_gate_objection; preserved the gate premises, Rabbi Judah wicket detail, Abaye adjacency support and resolved answer. No new source coverage or independent review claim.",
+        "record_ids": [
+          "tam002.moked",
+          "tam002.u18",
+          "tam002.a18",
+          "tam002.judah.a",
+          "tam002.abaye.a",
+          "tam002.single_guard",
+          "tam002.two_gates",
+          "tam002.two_gates.p",
+          "tam002.heil_gate",
+          "tam002.heil_gate.p",
+          "tam002.courtyard_gate",
+          "tam002.courtyard_gate.p",
+          "tam002.wicket",
+          "tam002.wicket.p",
+          "tam002.adjacent",
+          "tam002.adjacent.p",
+          "tam002.one_sufficient",
+          "tam002.one_sufficient.p",
+          "tam002.adjacent_support",
+          "tam002.one_answer",
+          "tamrepair203_two_gate_objection"
+        ],
+        "segment_id": "seg_0b655f910a2813cb0241"
+      },
+      "before_sha256": "38f1d8c9c1c069d0be5fb7f91f1a4be922ee6913487b82205fcc168be5e72fd7",
+      "after_sha256": "cc4286aff99a77595b09c30a029c70179c1333656c6fa664d001115641aa24aa"
+    }
+  ],
+  "independent_assessment": {
+    "source_extent": "The new evidence is exact 26b:6 code points [0,61): opening one-guard challenge, urminhi marker, and two-gates premise. It does not improperly extend Rabbi Judah's wicket detail or Abaye's answer into the objecting voice.",
+    "direction_and_target": "two_gates is the counter-premise; single_guard is a question-form record of the challenged one-guard issue. Objection from this premise to that issue is coherent under the schema allowing edge endpoints to question records. It does not assert that the question itself is a false maintained proposition.",
+    "resolution": "The rest of 26b:6 explicitly says Abaye: adjacent gates suffice with one guard looking both ways. Unchanged adjacent_support and one_answer retain this resolution, and the new uncertainty explicitly excludes maintained disagreement.",
+    "attribution": "The objecting frame is anonymous; Rabbi Judah holds wicket detail and Abaye adjacency/sufficiency. No Rav/Rabbi Judah conflation or newly assigned named objector is introduced.",
+    "context": "26b:5 is the repeated Moked lemma; 26b:7 begins the separate stone-tier inquiry, answered in 26b:8. No boundary expansion is needed for this edge.",
+    "reader_errors": "203-R1 cockcrow overspecificity,203-R2 mixed holder lists,203-R3 omitted atomic twenty-two challenge remain preserved. Repair does not revise those frozen readings.",
+    "scope": "Exactly one edge and two existing coverage cells; no claim, position, question, structure, source coverage, historical record, or eligibility changed.",
+    "outcome": "203-P1 is substantively remedied in this detached candidate only."
+  },
+  "historical_restrictions": [
+    "203 original REWORK_TARGETED verdict remains immutable and true of base snapshot",
+    "No Yoma parallel narrative supplied; frozen abbreviated-export uncertainty preserved",
+    "Other177 review and any UYoma restriction are outside this repair and unchanged",
+    "No new source or comparison credit",
+    "No promotion authorization, admission, or eligibility"
+  ]
+}
