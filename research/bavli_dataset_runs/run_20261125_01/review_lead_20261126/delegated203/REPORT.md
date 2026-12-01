@@ -1,0 +1,13 @@
+# Tamid initial 30 — delegated203
+
+**REWORK_TARGETED**, bound to snapshot `13f03ad8af8ed3056ea3517a84a1a487cfd5a017e96dbc9b5fc9abb295946fe3`. All 30 initial cores (25b:1–27a:7) were compared across eight layers against the preserved source-first reading. This comparator is nonblind. Candidate comparison credit is 30 only after root intake; new source credit is zero.
+
+The frozen reading SHA `6c18c9845856d5c04b2e57c0770d79e4a054137abd13eadcaec8264ad3bdc3db` matches its sidecar and validation007. All 105 quoted occurrences and core span hashes match the pinned original. Runner, contract, packet manifest and snapshot pins passed; a read-only `validate_apply` replay reproduced all 18 accepted proposals and the exact snapshot. No producer mutation or lock-file write occurred.
+
+One producer omission remains: at **26b:6**, the explicit two-gate objection introduced by ורמינהי lacks an argument edge. Existing records retain the two-gate premise, question, adjacency support and answer. Add an objection relation or equivalent explicit representation, then update and independently recheck the affected edges/reconciliation cells. This is not a lost passage or a maintained dispute.
+
+All 63 frozen atomic items have explicit record correspondence; two are question-shaped and map to questions. Reader corrections remain visible: the translation “cockcrow” is overspecific here; mixed holder fields conflate cited Mishnah/Rabbi Judah/Abaye and anonymous challenge/Abaye; the twenty-two objection at 27a:6 is absent from the atomic list but present in production. The terse Moses analogy remains uncertain. The frozen reading's broad summaries and free-text relations are not a complete seven-layer gold standard; do not derive a recall percentage from it.
+
+`COMPARISON.json` records all 240 cells, exact coverage/proposal/record bindings, complete segment evidence, substantive per-layer observations, zero-cell dispositions, 63 correspondences, and all discrepancies. Thirty context refs were read to retain garment, count and lottery continuations; they receive no added core/comparison credit. Quoted lemmas retained in utterance evidence were not mechanically forced into redundant claims. No attribution error was established in the current producer scope.
+
+No admission was run, no human certification is claimed, and ML eligibility remains false. Remaining177 applicability belongs to a separate review. Production source-pass logs and task-specific policy prerequisites remain separate; this review does not manufacture them. Root must intake the evidence and preserve the open defect before any correction or later admission work.
