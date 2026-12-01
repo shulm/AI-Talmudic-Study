@@ -1,0 +1,11 @@
+{
+  "candidate_manifest_sha256": "3b9357f06b29f91b5626eceb44b6d0f5bc872e2a741087a51710227324b16cac",
+  "candidate_files_verified": 8,
+  "old_code_sha256": {
+    "research\\bavli_integration_release_v2\\admission.py": "85f4deb9c8a7b4c4a08f386dd680d1610441cdcdd922e50e008e633f6ea2c9e3",
+    "research\\bavli_integration_release_v2\\successor.py": "613ba03a3a6f0ffa4375c761497a955e34d02f5436dcfe42c23875657d09e43a",
+    "research\\bavli_integration_release_v2_1\\admission21.py": "40448264b6fe52b301925fd911215aefacd3311c7a6f7b5d0ff7471a36876207",
+    "research\\bavli_integration_release_v2_1\\successor.py": "b8c860bde427f057afc46c9824af9c2d7a774dcd6df42900280d7c4f1c71e7e9"
+  },
+  "adapter_normalized_diff": "--- \n+++ \n@@ -6,7 +6,7 @@\n import hashlib\n import json\n from pathlib import Path\n-import admission21 as admission\n+import admission211 as admission\n \n \n def require(ok, message):\n@@ -314,7 +314,7 @@\n     physical = {entry['path']: files[entry['path']] for entry in manifest['files']}\n     require(not (physical.keys() & generated.keys()), 'Successor file collision')\n     physical.update(generated)\n-    result = dict(manifest, format_version='2.1', base_output_manifest_sha256=sha(manifest_raw),\n+    result = dict(manifest, format_version='2.1.1', base_output_manifest_sha256=sha(manifest_raw),\n         successor_code_sha256=sha(Path(__file__).read_bytes()), restriction_overlay_sha256=sha(overlay_raw),\n         admission_gateway_code_sha256=sha(Path(admission.__file__).read_bytes()), admission_bundle_sha256=bundle_hash,\n         full_tractates_admitted=len(admissions), task_eligible_records=0,\n"
+}

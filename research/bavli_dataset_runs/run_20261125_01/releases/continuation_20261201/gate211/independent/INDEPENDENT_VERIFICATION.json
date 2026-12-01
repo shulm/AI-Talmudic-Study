@@ -1,0 +1,85 @@
+{
+  "status": "PASS_BOUNDED_INDEPENDENT_ENGINEERING_REVIEW",
+  "reviewer": "/root/independent_gate_verify_20261130",
+  "date": "2026-12-01",
+  "candidate_gateway_sha256": "11d075b6c1298ebc5891b89979ed6df8b95859c2d4003248f4eb65ed19a147c4",
+  "candidate_adapter_sha256": "22539019de8e10ddf6dae236f17ddc02e14bc848fc0f446e10b1003825cd41cd",
+  "policy_inputs": {
+    "research/bavli_multiplatform_launch_v1/COMMON_EXECUTION_CONTRACT.md": "3d46c2721b3cd15f5e6348061537ce8f576d42877930c3ffd420ec149f4222ae",
+    "research/bavli_dataset_runs/run_20261125_01/RUN_CONTRACT.json": "6e6f3bb4c0095a47cb7e5b07b1e296e76dd7d67fdbea34995054354c914c5174",
+    "research/bavli_dataset_program_v2/QA_AND_RELEASE.md": "fd7633c4ca68f370ab9daec40c9262be66404b7f271c9db8d4d9d920595d846c",
+    "research/bavli_dataset_program_v2/INDEPENDENT_REVIEW_PROMPT.md": "f193ded3d00c0a7bdaf6b1e554dd3c8a5492319d93b2c6e438c33d2b5d8b3ab2",
+    "research/bavli_production_v1/PROTOCOL.md": "ee727cd4cb9f19f893a2d4f2232c7df0e9e323647d7336c6eae3edbc86b1ceb2"
+  },
+  "actual_checks": {
+    "test_suite": {
+      "independently_executed": true,
+      "passed": 46,
+      "elapsed_seconds": 31.38
+    },
+    "independent_selected_mutations": {
+      "rejected": 7,
+      "qualified_synthetic_positive": 1,
+      "cases": [
+        "wrong-layer uncertainty",
+        "missing source cells",
+        "non-retained restriction disposition",
+        "stale restriction snapshot",
+        "missing independent reading",
+        "missing independent comparison",
+        "unapproved restriction origin"
+      ]
+    },
+    "real_adapter": {
+      "status": "PASS_INDEPENDENT_REAL_ADAPTER_NO_BUNDLE",
+      "base_manifest_sha256": "70e6b539b06d244635c4bb801fe10dc6bacfa293034bba5da88aedc04347d29f",
+      "physical_listed_files": 1847,
+      "jobs": 37,
+      "counts": {
+        "included_active": 98438,
+        "contextual_unique": 97888,
+        "contextual_memberships": 100106,
+        "pending_context": 550,
+        "complete_accounting": true,
+        "coverage_credit_added": 0,
+        "contextual_overlap_allowed": true
+      },
+      "actual_admissions": 0,
+      "scope": "Hash verified listed frozen artifacts, actual accounting and no-bundle adapter path; not a full successor build or actual positive admission."
+    },
+    "pins": {
+      "candidate_manifest_sha256": "3b9357f06b29f91b5626eceb44b6d0f5bc872e2a741087a51710227324b16cac",
+      "candidate_files_verified": 8,
+      "old_code_sha256": {
+        "research\\bavli_integration_release_v2\\admission.py": "85f4deb9c8a7b4c4a08f386dd680d1610441cdcdd922e50e008e633f6ea2c9e3",
+        "research\\bavli_integration_release_v2\\successor.py": "613ba03a3a6f0ffa4375c761497a955e34d02f5436dcfe42c23875657d09e43a",
+        "research\\bavli_integration_release_v2_1\\admission21.py": "40448264b6fe52b301925fd911215aefacd3311c7a6f7b5d0ff7471a36876207",
+        "research\\bavli_integration_release_v2_1\\successor.py": "b8c860bde427f057afc46c9824af9c2d7a774dcd6df42900280d7c4f1c71e7e9"
+      },
+      "adapter_normalized_diff": "--- \n+++ \n@@ -6,7 +6,7 @@\n import hashlib\n import json\n from pathlib import Path\n-import admission21 as admission\n+import admission211 as admission\n \n \n def require(ok, message):\n@@ -314,7 +314,7 @@\n     physical = {entry['path']: files[entry['path']] for entry in manifest['files']}\n     require(not (physical.keys() & generated.keys()), 'Successor file collision')\n     physical.update(generated)\n-    result = dict(manifest, format_version='2.1', base_output_manifest_sha256=sha(manifest_raw),\n+    result = dict(manifest, format_version='2.1.1', base_output_manifest_sha256=sha(manifest_raw),\n         successor_code_sha256=sha(Path(__file__).read_bytes()), restriction_overlay_sha256=sha(overlay_raw),\n         admission_gateway_code_sha256=sha(Path(admission.__file__).read_bytes()), admission_bundle_sha256=bundle_hash,\n         full_tractates_admitted=len(admissions), task_eligible_records=0,\n"
+    }
+  },
+  "F02_adjudication": {
+    "abstention_gap": "Confirmed and fixed in candidate: completed ambiguous cells require exact version source observation and retained uncertainty bound to the exact source coordinate and layer. Any empty-record completed cell also requires evidence.",
+    "producer_observer": "Not a defect under original policy. Producer-authored production observation is permitted; integrator-approved evidence inventory and separately planned independent source-only reading/exact-version comparison remain required. No independent census requirement invented.",
+    "probe_limitation": "Original audit probe combines abstention and producer identity; ft2 default fixture uses census despite report unsampled wording. Candidate tests independently reproduce missing observation on sampled one-of-two coordinates.",
+    "native_validation": "Additional empty-record defense does not replace schema and native runner replay; synthetic empty records_found fixtures are not valid native production claims."
+  },
+  "blocking_findings": [],
+  "limitations": [
+    "Engineering test, not scholarly certification or actual tractate admission.",
+    "Real adapter check used no admission bundle; no positive real admission and no full successor build performed.",
+    "Source observation truth, observer provenance and approved policy appropriateness require coordinator evidence audit; hashes alone do not prove them.",
+    "Old v2 and v2.1 hashes unchanged; no retroactive clearance or adoption."
+  ],
+  "verification_harness_failure": "First independent smoke invocation used wrong verified_files signature (two arguments); TypeError before smoke validation. Corrected reviewer script to actual one-argument interface; rerun passed. Candidate code unchanged.",
+  "actual_admissions": 0,
+  "canonical_writes": 0,
+  "adoption_authorized_by_this_receipt": false,
+  "evidence": {
+    "ADVERSARIAL.json": "fa75225308160156688b983422b0d084a045b7fe8bca91c623a23dea46fab445",
+    "PINS.json": "fefd9d916eb7bb65072d6b04556670cbdef0e263906c0f9bfd79c32db58eca92",
+    "REAL_ADAPTER.json": "2aa02ffeeb52b1ff1b2d473ddc2322b004eac9a537c3a2b5c8633da6493a536d",
+    "verify.py": "e3ded5031f895de6ea9cb39367422f09773d487b33f355cd4fc2719449ba050f"
+  }
+}
