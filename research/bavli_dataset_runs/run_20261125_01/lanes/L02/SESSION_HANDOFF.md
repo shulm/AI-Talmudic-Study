@@ -1,5 +1,10 @@
 # L02 resumable partial production checkpoint
 
+2026-12-02: `SOTAH_PROMOTION_20261202.md` records the authorized epoch4 Sotah
+continuation, now121segments per pass. Next4b:12 needs separate exact authorization.
+Earlier lane-wide counts and owner records below are historical; refresh the
+coordinator ledger and canonical pointers before any further production.
+
 Latest bounded wave: `WAVE_20261127.md`; 413/13,669 per required layer.
 Keritot advanced to4a:1 and Gittin's directed-relation correction was independently
 rechecked at its exact new snapshot. All prior packets below remain historical.
