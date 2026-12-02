@@ -1,0 +1,246 @@
+{
+  "status": "REVISIONS_REQUIRED_DETACHED_ONLY",
+  "scope": "Exact20 and all8 schema passes; bounded comparator findings, not full-tractate certification",
+  "findings": [
+    {
+      "id": "P1",
+      "status": "required_revision",
+      "kind": "omitted_argument_relation",
+      "refs": [
+        "Megillah 10a:6"
+      ],
+      "layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "producer_ids": [
+        "mg29d_c_tannaiticproposal",
+        "mg29d_c_mari",
+        "mg29d_c_othermishnah"
+      ],
+      "source_evidence": [
+        {
+          "ref": "Megillah 10a:6",
+          "segment_id": "seg_ec4f033733266ad55a88",
+          "start_char": 0,
+          "end_char": 8,
+          "quote": "תנאי היא"
+        }
+      ],
+      "reader_pointer": "/records/10",
+      "explanation": "The zero edge cell says no further explicit argumentative link, but תנאי היא is a proposed tannaitic response to the preceding objection, not a detached declaration. The claim preserves the proposal; the response relation is absent.",
+      "required_change": "Add a source-grounded provisional answer/resolution relation to the preceding objection or reconstructed underlying question. Keep subsequent Ravina challenge and replacement tannaitic evidence; do not mark this as final success. Regenerate edge coverage and observation."
+    },
+    {
+      "id": "P2",
+      "status": "required_revision",
+      "kind": "non_atomic_claim_with_distinct_conditions",
+      "refs": [
+        "Megillah 10a:7"
+      ],
+      "layers": [
+        "claims",
+        "positions",
+        "edges",
+        "reconciliation"
+      ],
+      "producer_ids": [
+        "mg29d_c_yehoshuafood",
+        "mg29d_p_yehoshuafood",
+        "mg29d_e_foodreason"
+      ],
+      "source_evidence": [
+        {
+          "ref": "Megillah 10a:7",
+          "segment_id": "seg_8dc77c8a4b86159235e6",
+          "start_char": 40,
+          "end_char": 73,
+          "quote": "אוכלין קדשי קדשים אע\"פ שאין קלעים"
+        },
+        {
+          "ref": "Megillah 10a:7",
+          "segment_id": "seg_8dc77c8a4b86159235e6",
+          "start_char": 74,
+          "end_char": 109,
+          "quote": "קדשים קלים ומעשר שני אע\"פ שאין חומה"
+        }
+      ],
+      "reader_pointer": "/records/11",
+      "explanation": "One claim and one position bundle two eating permissions with distinct object classes and absent-boundary conditions. The text is paraphrased faithfully, but separate atomic claim/condition extraction is not achieved.",
+      "required_change": "Split most-sacred offerings despite absent curtains from lesser-sacred offerings/second tithe despite absent wall. Preserve Rabbi Yehoshua attribution, explicit conditions and enduring-sanctity support for both. Retain original record through explicit supersession; update dependencies and reconciliation."
+    },
+    {
+      "id": "P3",
+      "status": "required_revision",
+      "kind": "omitted_repeated_objection_occurrence",
+      "refs": [
+        "Megillah 10a:10"
+      ],
+      "layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "producer_ids": [
+        "mg29d_e_secondwording",
+        "mg29d_c_secondwording",
+        "mg29d_c_firstcities",
+        "mg29d_e_sameauthority"
+      ],
+      "source_evidence": [
+        {
+          "ref": "Megillah 10a:10",
+          "segment_id": "seg_bca00ab94c2438c93ee3",
+          "start_char": 0,
+          "end_char": 7,
+          "quote": "ורמינהו"
+        },
+        {
+          "ref": "Megillah 10b:2",
+          "segment_id": "seg_16a13ff1fd5af113021b",
+          "start_char": 151,
+          "end_char": 178,
+          "quote": "קשיא דר' ישמעאל אדר' ישמעאל"
+        }
+      ],
+      "reader_pointer": "/records/14",
+      "explanation": "The initial ורמינהו introduces the contrasting report as an objection. The only edge grounded at 10a:10 is the reply to why cities were enumerated; mg29d_e_sameauthority records only the later 10b:2 contradiction. The earlier explicit objection occurrence is absent as an argument relation.",
+      "required_change": "Represent the 10a:10 introductory objection with its exact occurrence, linked to the first report and the contrasting report completed/corrected through 10b:2. Keep the later 10b:2 occurrence separate. Do not present the provisional וקידשום wording itself as the contrary doctrine."
+    }
+  ],
+  "checks": {
+    "frozen_input_hashes_match": true,
+    "source_sha256": "1867903e8e200a22b7931d936bfdd6cc2fb9fc032c425427cba695944650fd87",
+    "core_count": 20,
+    "core_codepoint_count": 2505,
+    "core_coverage_cells": 160,
+    "proposal_records": 176,
+    "producer_layer_counts": {
+      "structure": 4,
+      "utterances": 20,
+      "attributions": 31,
+      "claims": 38,
+      "positions": 38,
+      "questions": 12,
+      "edges": 33
+    },
+    "zero_record_cells": 18,
+    "zero_cells_accepted": 17,
+    "zero_cells_revision_required": 1,
+    "observation_files": 38,
+    "observation_file_hashes_match": true,
+    "observation_source_spans_match": true,
+    "observation_coverage_and_record_hashes_match": true,
+    "dependency_hashes_and_links_match": true,
+    "structure_exact_partition": true,
+    "source_evidence_slices_match": true,
+    "reader_evidence_slices_match": true,
+    "reader_original_corrected_records_identical": true,
+    "nonempty_cells_revision_required": 7,
+    "native_uncertainties_preserved": 15,
+    "canonical_changes": 0,
+    "comparison_check_correction": "Initial local checker used proposal-only record hashes and bare coverage hashes; corrected to candidate snapshot records and coverage with proposal_execution. This was comparator-checker format error, not producer hash failure; original inputs unchanged."
+  },
+  "reader_review": {
+    "original_inventory_sha256": "8dd55e68761bf8197956d4a82c29a9650fc8dff19bd27c61b274c2a08f846b24",
+    "original_manifest_sha256": "6fd27f38be24c182af812aceb10f11375ec7c919743dbaccf22b19e58411efd6",
+    "corrected_inventory_sha256": "eba432e9acfe7c76c31cc7a078936c16e2c42d9d49f65413b79a506d34d06b78",
+    "corrected_manifest_sha256": "34173a4b763f916c29f74c8e0e44048ee47df1bf62301e97502785280335bbd8",
+    "source_records_identical": true,
+    "changed_top_level_keys": [
+      "correction_record",
+      "dispatch_and_exposure_provenance",
+      "explicit_zeroes",
+      "passes"
+    ],
+    "core_source_reading_errors_found": [],
+    "limitations": [
+      "Eight descriptive global pass headings do not constitute the schema eight-layer 160-cell matrix: utterances are folded into prose and conditions receive a separate heading. This comparator supplies its own explicit 160-cell mapping, not retroactive reader pass certification.",
+      "Reader context list has 100 total read references including 20 core; context-only count is 80, not 100.",
+      "Reader context-only Rav/Shmuel remarks beyond 10b:13 are outside comparator scope and were not independently reviewed here.",
+      "Freshness is reader self-report plus coordinator dispatch evidence; this comparator does not independently certify fork parameters."
+    ],
+    "original_files_modified": false,
+    "producer_errors_not_imputed_to_reader": true
+  },
+  "exposure": {
+    "role": "independent_comparator_not_producer",
+    "prior_context_overlap_refs": [
+      "Megillah 9b:15",
+      "Megillah 9b:16",
+      "Megillah 9b:17",
+      "Megillah 9b:18",
+      "Megillah 9b:19",
+      "Megillah 10a:1",
+      "Megillah 10a:2",
+      "Megillah 10a:3",
+      "Megillah 10a:4",
+      "Megillah 10a:5",
+      "Megillah 10a:6",
+      "Megillah 10a:7",
+      "Megillah 10a:8",
+      "Megillah 10a:9",
+      "Megillah 10a:10",
+      "Megillah 10a:11"
+    ],
+    "prior_context_overlap_count": 16,
+    "previously_unread_core_refs": [
+      "Megillah 10b:1",
+      "Megillah 10b:2",
+      "Megillah 10b:3",
+      "Megillah 10b:4"
+    ],
+    "fresh_source_only_review_credit": 0,
+    "explanation": "All comparison follows frozen output exchange; four previously unread core segments do not turn this label-exposed comparison into a fresh source-only reading. Global review lead deduplicates all credit.",
+    "current_source_read_refs": [
+      "Megillah 9b:14",
+      "Megillah 9b:15",
+      "Megillah 9b:16",
+      "Megillah 9b:17",
+      "Megillah 9b:18",
+      "Megillah 9b:19",
+      "Megillah 10a:1",
+      "Megillah 10a:2",
+      "Megillah 10a:3",
+      "Megillah 10a:4",
+      "Megillah 10a:5",
+      "Megillah 10a:6",
+      "Megillah 10a:7",
+      "Megillah 10a:8",
+      "Megillah 10a:9",
+      "Megillah 10a:10",
+      "Megillah 10a:11",
+      "Megillah 10b:1",
+      "Megillah 10b:2",
+      "Megillah 10b:3",
+      "Megillah 10b:4",
+      "Megillah 10b:5",
+      "Megillah 10b:6",
+      "Megillah 10b:7",
+      "Megillah 10b:8",
+      "Megillah 10b:9",
+      "Megillah 10b:10",
+      "Megillah 10b:11",
+      "Megillah 10b:12",
+      "Megillah 10b:13"
+    ],
+    "producer_label_access": "authorized after both freezes",
+    "reader_access": "both preserved original and corrected versions inspected",
+    "canonical_writes": 0
+  },
+  "boundary": {
+    "declared_core_end": "Megillah 10b:4",
+    "semantic_tail": "open_right",
+    "read_continuation_end": "Megillah 10b:13",
+    "safe_unit_end": "Megillah 10b:12",
+    "next_declared_unprocessed_start": "Megillah 10b:5",
+    "no_core_enlargement": true
+  },
+  "uncertainties": [
+    "No textual-witness or commentary comparison performed.",
+    "P1 targets may use a reconstructed question if marked editorial; do not fabricate a literal question.",
+    "P3 initial objection points to the complete contrasting report; initial corrected wording alone is not the contradiction.",
+    "Composite utterances are permitted by schema; generic utterance labels are low-specificity but are not treated as failed atomic claims.",
+    "Some other compound claims could be refined, but P2 isolates the clear independently conditioned pair; no claim of exhaustive optimal atomization.",
+    "No new review state, ML eligibility, approval, promotion, or unique-topic credit assigned."
+  ]
+}
