@@ -1,0 +1,16 @@
+{
+  "artifact_kind": "neutral_common_existing_graph_contract",
+  "authority": "Existing pinned production runner validate_apply; supplement clarifies constraints not expressed by schema alone.",
+  "runner_sha256": "b929c6bb529eb27c306d925bc234cfa051ea199fd7dcbce4be0a3be4673f8dc0",
+  "rules": [
+    "continuation edges require both source and target to be structure records.",
+    "Every other edge requires each endpoint to be a claims,utterances,questions,or positions record.",
+    "Every link and typed foreign key must refer to an existing active record; active records may not depend on superseded records.",
+    "positions.claim_id references claims; non-null positions.question_id references questions.",
+    "open_tails must be unique IDs exactly equal to all active structure records whose boundary is not closed, including applicable context records; prose notes belong in separate uncertainty metadata.",
+    "Coverage record IDs must be active, same layer except reconciliation, and have evidence in the covered segment.",
+    "Source evidence offsets use Unicode codepoints and exact original strings; primary structures must partition each core segment without gaps or overlap.",
+    "Preserve original interpretations and validation claims; corrections use separate versioned files and explicit changes, never overwrite frozen originals."
+  ],
+  "scope": "Neutral structural rules only; no source interpretations, identities, labels, producer outputs or suggested conclusions."
+}
