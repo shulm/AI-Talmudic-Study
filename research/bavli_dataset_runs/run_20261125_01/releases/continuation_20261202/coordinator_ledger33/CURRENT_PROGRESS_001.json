@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-02",
+  "scope": "Durable resume snapshot; live work may advance after ledger33. Historical releases unchanged.",
+  "live": {
+    "ledger_revision": 33,
+    "completed_each_pass": 12036,
+    "source_denominator": 81793,
+    "remaining_each_pass": 69757,
+    "increase_from_assignment_baseline": 120,
+    "increments_by_tractate": {
+      "Sotah": 40,
+      "Horayot": 60,
+      "Arakhin": 20
+    },
+    "remaining_jobs_file": "REMAINING_JOBS_001.json"
+  },
+  "published_partial_release": {
+    "path": "releases/assembled_20261202_01",
+    "commit": "bedd1979cfbfb8ecfb4c4e7eea9bc83a714002a3",
+    "publication_claim_authority": "Coordinator reports published; commit exists locally. No new remote publication recheck in this packet.",
+    "manifest_sha256": "dc5a9bdff3a6028b85e2db129c23e375c2c0cd00eaabd2898189d0bae45d42af",
+    "cutoff": "ledger29/review049",
+    "completed_each_pass": 11956,
+    "source_denominator": 81793,
+    "tractates": 37,
+    "two_successor_builds_files_each": 3461,
+    "two_build_determinism": "PASS per exact external receipt",
+    "independent_integrity": "PASS",
+    "source_reconstruction": "37 tractates/81793 PASS per candidate receipt",
+    "active_records": 99814,
+    "contextual_records": 99264,
+    "pending_context": 550,
+    "historical_record_versions": 101605,
+    "exclusions": 49,
+    "typed_restrictions": 114,
+    "exact_bindings": 30,
+    "stale_or_unmatched_bindings_blocked": 84,
+    "evidence": [
+      {
+        "path": "F:\\Sefaria_QA\\rolling_assembly_ledger29_review048_20261202\\DETERMINISTIC_SUCCESSOR_BUILD_001.json",
+        "sha256": "20064eb1fe5313d6d8c522675ec7769832a4ead7e0a43081272cdbc6086d9cf1"
+      },
+      {
+        "path": "F:\\Sefaria_QA\\rolling_assembly_ledger29_review048_20261202\\INDEPENDENT_ASSEMBLY_OUTPUT_REVIEW_001.json",
+        "sha256": "4e560b683b3d54d4f65d3c0f1bec31b2ee04364fc6ed8d0f8ce9528a00142871"
+      },
+      {
+        "path": "F:\\Sefaria_QA\\rolling_assembly_ledger29_review048_20261202\\ACTUAL_PARTIAL_CANDIDATE_001.json",
+        "sha256": "7d0b50254c5cb04320542983e2a3cde5454957d659dbc659de0b56d315843cc9"
+      }
+    ]
+  },
+  "imported_review": {
+    "delivery": "054",
+    "commit": "3ed70b16d555247e918810f9781933cddf6df5d5",
+    "source_coordinates": 2656,
+    "reported_comparisons": 1547,
+    "mapped_comparisons": 1541,
+    "historical_unmapped": 6,
+    "manifest_sha256": "da42ae9fdc8446cb9653d399716f8aa6b298ed0881998027a1dd87ba7d540f4e"
+  },
+  "pending_review_delivery": {
+    "reading": "291",
+    "new_unique_source": 19,
+    "prospective_source_total": 2675,
+    "status": "Await next immutable delivery; not imported054 count"
+  },
+  "horayot_cycle3": {
+    "publication_commit_reported_by_coordinator": "552b45f",
+    "mandatory_qualification_ids": [
+      "287-U1",
+      "287-U2",
+      "287-U3"
+    ],
+    "authority": "HORAYOT_CYCLE3_PROMOTION_AUTHORIZATION_006.json",
+    "encoding_failure_history": "Retain original failed publication/encoding attempt and recovery evidence; no silent overwrite.",
+    "qualification": "ACCEPT_WITH_QUALIFICATIONS; no forced lexical identity, joint attribution or chain; preserve speaker/verse endpoint limitations."
+  },
+  "active_work": {
+    "Arakhin": "297 independent repair recheck",
+    "Sotah": "301 comparison queued",
+    "Horayot": "300 fresh reading for next scope; producer capacity acknowledgment pending"
+  },
+  "tamid": {
+    "attempt": "002",
+    "status": "UNADMITTED",
+    "remaining_requirements": 13,
+    "no_new_clearance": true
+  },
+  "full_tractates_admitted": 0,
+  "ml_eligible": false,
+  "human_certified": false,
+  "resume": [
+    "Complete exact active comparison/recheck before separate canonical promotion authority.",
+    "Import next immutable delivery before advancing published review counts.",
+    "Keep frozen ledger29/review049 release separate from liveledger33 and later reviews.",
+    "Preserve all287 qualifications and failed encoding history.",
+    "Resume remaining37 jobs from exact ledger owners/epochs; do not transfer ownership without coordinator."
+  ]
+}

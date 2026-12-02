@@ -1,3 +1,5 @@
+> **2026-12-02 current resume state (ledger33):** Read [CURRENT_PROGRESS_001.json](releases/continuation_20261202/coordinator_ledger33/CURRENT_PROGRESS_001.json). Live production12036/pass; published partial release remains ledger29/review049. Imported review054 and later pending work are distinct. Prior text below is preserved.
+
 > **2026-12-02 current integration state:** Read [CURRENT_PROGRESS_001.json](releases/continuation_20261202/coordinator_ledger30/CURRENT_PROGRESS_001.json) before resuming. Ledger30:11,976 per pass; imported review050. Later review and ledger29 assembly remain pending as recorded. Earlier text below is preserved.
 
 # Production run 20261125_01
