@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-02",
+  "scope": "Durable ledger35 resume snapshot; pending057 excluded. Earlier packets and frozen release unchanged.",
+  "live": {
+    "ledger_revision": 35,
+    "completed_each_pass": 12096,
+    "source_denominator": 81793,
+    "remaining_each_pass": 69697,
+    "increase_from_assignment_baseline": 180,
+    "increments_by_tractate": {
+      "Sotah": 60,
+      "Horayot": 80,
+      "Arakhin": 40
+    },
+    "remaining_jobs_file": "REMAINING_JOBS_001.json",
+    "ledger_commit": "a263297f"
+  },
+  "published_partial_release": {
+    "path": "releases/assembled_20261202_01",
+    "commit": "bedd1979cfbfb8ecfb4c4e7eea9bc83a714002a3",
+    "publication_claim_authority": "Coordinator reports published; commit exists locally. No new remote publication recheck in this packet.",
+    "manifest_sha256": "dc5a9bdff3a6028b85e2db129c23e375c2c0cd00eaabd2898189d0bae45d42af",
+    "cutoff": "ledger29/review049",
+    "completed_each_pass": 11956,
+    "source_denominator": 81793,
+    "tractates": 37,
+    "two_successor_builds_files_each": 3461,
+    "two_build_determinism": "PASS per exact external receipt",
+    "independent_integrity": "PASS",
+    "source_reconstruction": "37 tractates/81793 PASS per candidate receipt",
+    "active_records": 99814,
+    "contextual_records": 99264,
+    "pending_context": 550,
+    "historical_record_versions": 101605,
+    "exclusions": 49,
+    "typed_restrictions": 114,
+    "exact_bindings": 30,
+    "stale_or_unmatched_bindings_blocked": 84,
+    "evidence": [
+      {
+        "path": "F:\\Sefaria_QA\\rolling_assembly_ledger29_review048_20261202\\DETERMINISTIC_SUCCESSOR_BUILD_001.json",
+        "sha256": "20064eb1fe5313d6d8c522675ec7769832a4ead7e0a43081272cdbc6086d9cf1"
+      },
+      {
+        "path": "F:\\Sefaria_QA\\rolling_assembly_ledger29_review048_20261202\\INDEPENDENT_ASSEMBLY_OUTPUT_REVIEW_001.json",
+        "sha256": "4e560b683b3d54d4f65d3c0f1bec31b2ee04364fc6ed8d0f8ce9528a00142871"
+      },
+      {
+        "path": "F:\\Sefaria_QA\\rolling_assembly_ledger29_review048_20261202\\ACTUAL_PARTIAL_CANDIDATE_001.json",
+        "sha256": "7d0b50254c5cb04320542983e2a3cde5454957d659dbc659de0b56d315843cc9"
+      }
+    ]
+  },
+  "imported_review": {
+    "delivery": "056",
+    "publication_commit": "c8e32e7f",
+    "source_coordinates": 2695,
+    "source_increase_above2525": 170,
+    "reported_comparisons": 1567,
+    "mapped_comparisons": 1561,
+    "mapped_increase_above1401": 160,
+    "historical_unmapped": 6,
+    "manifest_sha256": "2c7a747ce4b21d8fe0d6b960da3feeb4869f1ea7b1c44857a6abb1e3aa1fa90b",
+    "files": 1795,
+    "bytes": 281554803,
+    "import_receipt_sha256": "0db270cdafbc537d18ae44a9688c625cc5c7f24eb327b8f6ec9ba974f885dd8e"
+  },
+  "pending_review_delivery": {
+    "delivery": "057",
+    "receipt": "314 Horayot comparison",
+    "comparison_increment": 20,
+    "prospective_reported_comparisons": 1587,
+    "status": "Accepted globally per coordinator, but not imported057; excluded from056 counts. No fresh-source increment or exact-current applicability count inferred."
+  },
+  "horayot_cycle3": {
+    "publication_commit_reported_by_coordinator": "552b45f",
+    "mandatory_qualification_ids": [
+      "287-U1",
+      "287-U2",
+      "287-U3"
+    ],
+    "authority": "HORAYOT_CYCLE3_PROMOTION_AUTHORIZATION_006.json",
+    "encoding_failure_history": "Retain original failed publication/encoding attempt and recovery evidence; no silent overwrite.",
+    "qualification": "ACCEPT_WITH_QUALIFICATIONS; no forced lexical identity, joint attribution or chain; preserve speaker/verse endpoint limitations."
+  },
+  "active_work": {
+    "Sotah": {
+      "status": "161 each pass canonical; publication finishing; independent actual successor/publication verification pending.",
+      "authority": "SOTAH_CYCLE3_PROMOTION_AUTHORIZATION_008.json",
+      "authority_sha256": "336fb9093cb9b40d67ac16f8cf6ac7ffab4a8ffc44bc18240dd8820b2f2f6445",
+      "exact_scope": "Sotah5a14–5b12 exact20",
+      "owner": "/root/sanhedrin",
+      "epoch": 4,
+      "current_snapshot_sha256": "dd0882d98b12fd664931943d42991dd71a64ebd6c4627e428356cf514b39f32a",
+      "authorization_base_snapshot_sha256": "b357bcab4904703d5b35d52803d8557e2a5873acbad9bc3ece7965a9c7e861e9",
+      "next_unprocessed_by_pass": {
+        "attributions": "Sotah 6a:1",
+        "claims": "Sotah 6a:1",
+        "edges": "Sotah 6a:1",
+        "positions": "Sotah 6a:1",
+        "questions": "Sotah 6a:1",
+        "reconciliation": "Sotah 6a:1",
+        "structure": "Sotah 6a:1",
+        "utterances": "Sotah 6a:1"
+      },
+      "qualification": "Keep exact authorization conditions and prior uncertainties; completed source and review counts do not grant admission."
+    },
+    "Horayot": {
+      "status": "261 each pass canonical; PR28 publication e519b166 reported; independent actual successor/publication verification pending.",
+      "authority": "HORAYOT_CYCLE4_PROMOTION_AUTHORIZATION_009.json",
+      "authority_sha256": "a394180be6e6238a1a0125667452f0d0c62b337d81f78cf9d6cb57cad0ddd4e3",
+      "exact_scope": "Horayot8a21–9a5 exact20",
+      "owner": "/root/horayot_prepare_20261130",
+      "epoch": 3,
+      "current_snapshot_sha256": "17f4da252a28ff3d9f9499d320f5032fa1c16ddc1a91cea6f81f0f38e68e30b1",
+      "authorization_base_snapshot_sha256": "be7a41b7a58c36ff4e4cc62f2340c450845d09e5d36d145f27f467d4975b151a",
+      "next_unprocessed_by_pass": {
+        "attributions": "Horayot 9a:6",
+        "claims": "Horayot 9a:6",
+        "edges": "Horayot 9a:6",
+        "positions": "Horayot 9a:6",
+        "questions": "Horayot 9a:6",
+        "reconciliation": "Horayot 9a:6",
+        "structure": "Horayot 9a:6",
+        "utterances": "Horayot 9a:6"
+      },
+      "qualification": "Keep exact authorization conditions and prior uncertainties; completed source and review counts do not grant admission."
+    },
+    "Arakhin": {
+      "status": "170 each pass published0a09588d; independent297 actual successor PASS reported. Next exact20 producer active.",
+      "authority": "ARAKHIN_CYCLE3_DETACHED_AUTHORIZATION.json",
+      "authority_sha256": "0fd930cb8aee27964dcb5432def15ae107f9cae4801f16ef84f0c2f9aba5b7a0",
+      "exact_scope": "Arakhin6a13–6b16 exact20",
+      "owner": "L03/arakhin",
+      "epoch": 3,
+      "current_snapshot_sha256": "3289d15bfa56629841b58438a1f8a8ad51515f225c08ac67ede756e6d5161eb6",
+      "authorization_base_snapshot_sha256": "3289d15bfa56629841b58438a1f8a8ad51515f225c08ac67ede756e6d5161eb6",
+      "next_unprocessed_by_pass": {
+        "attributions": "Arakhin 6a:13",
+        "claims": "Arakhin 6a:13",
+        "edges": "Arakhin 6a:13",
+        "positions": "Arakhin 6a:13",
+        "questions": "Arakhin 6a:13",
+        "reconciliation": "Arakhin 6a:13",
+        "structure": "Arakhin 6a:13",
+        "utterances": "Arakhin 6a:13"
+      },
+      "qualification": "Keep exact authorization conditions and prior uncertainties; completed source and review counts do not grant admission."
+    },
+    "Bekhorot": {
+      "status": "15b:2–16a:8 detached producer and fresh reader active; no canonical promotion authorized.",
+      "authority": "BEKHOROT_NEXT20_DETACHED_AUTHORIZATION_001.json",
+      "authority_sha256": "b060fcedd9eb16e9b2c047677f5768feb2277b171634f471975c3baababab128",
+      "exact_scope": [
+        "Bekhorot 15b:2",
+        "Bekhorot 15b:3",
+        "Bekhorot 15b:4",
+        "Bekhorot 15b:5",
+        "Bekhorot 15b:6",
+        "Bekhorot 15b:7",
+        "Bekhorot 15b:8",
+        "Bekhorot 15b:9",
+        "Bekhorot 15b:10",
+        "Bekhorot 15b:11",
+        "Bekhorot 15b:12",
+        "Bekhorot 15b:13",
+        "Bekhorot 16a:1",
+        "Bekhorot 16a:2",
+        "Bekhorot 16a:3",
+        "Bekhorot 16a:4",
+        "Bekhorot 16a:5",
+        "Bekhorot 16a:6",
+        "Bekhorot 16a:7",
+        "Bekhorot 16a:8"
+      ],
+      "owner": "/root/l01_bekhorot",
+      "epoch": 2,
+      "current_snapshot_sha256": "e485048c56fd9c25e5c843aaa61f93f304785b0b6120f0822c721fdb1774f360",
+      "authorization_base_snapshot_sha256": "e485048c56fd9c25e5c843aaa61f93f304785b0b6120f0822c721fdb1774f360",
+      "next_unprocessed_by_pass": {
+        "attributions": "Bekhorot 15b:2",
+        "claims": "Bekhorot 15b:2",
+        "edges": "Bekhorot 15b:2",
+        "positions": "Bekhorot 15b:2",
+        "questions": "Bekhorot 15b:2",
+        "reconciliation": "Bekhorot 15b:2",
+        "structure": "Bekhorot 15b:2",
+        "utterances": "Bekhorot 15b:2"
+      },
+      "qualification": "Keep exact authorization conditions and prior uncertainties; completed source and review counts do not grant admission."
+    },
+    "Megillah": {
+      "status": "9b:15–10b:4 producer and source reader both frozen; independent comparator active; no canonical promotion authorized.",
+      "authority": "MEGILLAH_NEXT20_DETACHED_AUTHORIZATION_001.json",
+      "authority_sha256": "7e3d95294b46ed4c97b60a0123abbd4eca69bb43f2ed45c6797777a17f98d02e",
+      "exact_scope": [
+        "Megillah 9b:15",
+        "Megillah 9b:16",
+        "Megillah 9b:17",
+        "Megillah 9b:18",
+        "Megillah 9b:19",
+        "Megillah 10a:1",
+        "Megillah 10a:2",
+        "Megillah 10a:3",
+        "Megillah 10a:4",
+        "Megillah 10a:5",
+        "Megillah 10a:6",
+        "Megillah 10a:7",
+        "Megillah 10a:8",
+        "Megillah 10a:9",
+        "Megillah 10a:10",
+        "Megillah 10a:11",
+        "Megillah 10b:1",
+        "Megillah 10b:2",
+        "Megillah 10b:3",
+        "Megillah 10b:4"
+      ],
+      "owner": "/root/bava_kamma_owner",
+      "epoch": 2,
+      "current_snapshot_sha256": "48e96c4e3cad6c86dfe097a72762d23baa90fe739557b5af876bddd51f268d46",
+      "authorization_base_snapshot_sha256": "48e96c4e3cad6c86dfe097a72762d23baa90fe739557b5af876bddd51f268d46",
+      "next_unprocessed_by_pass": {
+        "attributions": "Megillah 9b:15",
+        "claims": "Megillah 9b:15",
+        "edges": "Megillah 9b:15",
+        "positions": "Megillah 9b:15",
+        "questions": "Megillah 9b:15",
+        "reconciliation": "Megillah 9b:15",
+        "structure": "Megillah 9b:15",
+        "utterances": "Megillah 9b:15"
+      },
+      "qualification": "Keep exact authorization conditions and prior uncertainties; completed source and review counts do not grant admission."
+    }
+  },
+  "tamid": {
+    "attempt": "002",
+    "status": "UNADMITTED",
+    "remaining_requirements": 13,
+    "no_new_clearance": true
+  },
+  "full_tractates_admitted": 0,
+  "ml_eligible": false,
+  "human_certified": false,
+  "resume": [
+    "Recheck latest authoritative ledger and canonical owner/epoch before resuming; preserve this ledger35 historical packet.",
+    "Obtain and import exact actual-successor/publication verification for Sotah008 and Horayot009; preserve R301 qualifications and both287/305 uncertainty sets.",
+    "Arakhin may continue only authorized6a13–6b16 detached20; preserve297 qualifications,13 inherited updates,15 earlier repairs,four Rava evaluations and charity tail.",
+    "Complete Bekhorot separately frozen producer/source-only outputs and independent exact-version comparison; complete Megillah comparator against both existing freezes. No canonical promotion without separate exact authority.",
+    "Import immutable057 before advancing review056 totals;314 comparison +20 remains separate pending delivery.",
+    "L04 quota block remains reported until Dec4 12:49PM; recheck actual availability, no invented execution.",
+    "Keep bedd1979 ledger29/review049 release11956/pass unchanged; live12096/pass and later reviews are distinct.",
+    "Tamid002 remains UNADMITTED with four provenance and nine chronology requirements; no inferred clearance or fabricated times.",
+    "All37 tractates remain unadmitted and ML eligibility false; preserve source evidence, initial judgments and uncertainties. Keep draft PRs unmerged."
+  ],
+  "exact_pins": {
+    "ledger_sha256": "4f32328e5ecf53b03f1c6bf2645f4b51ce6fca8aaf383d0e77b994391e5a01c5",
+    "active_run_sha256": "330600c40cb809ee8fbdfce33aea86a4b12417dadb4ffadfcdc5104ce5cf9265",
+    "contract_sha256": "6e6f3bb4c0095a47cb7e5b07b1e296e76dd7d67fdbea34995054354c914c5174",
+    "production_git_commit": "15bba19d80273232b4554dfe507ceb37e97843a2",
+    "authorizations": {
+      "SOTAH_CYCLE3_PROMOTION_AUTHORIZATION_008.json": "336fb9093cb9b40d67ac16f8cf6ac7ffab4a8ffc44bc18240dd8820b2f2f6445",
+      "HORAYOT_CYCLE4_PROMOTION_AUTHORIZATION_009.json": "a394180be6e6238a1a0125667452f0d0c62b337d81f78cf9d6cb57cad0ddd4e3",
+      "ARAKHIN_CYCLE3_DETACHED_AUTHORIZATION.json": "0fd930cb8aee27964dcb5432def15ae107f9cae4801f16ef84f0c2f9aba5b7a0",
+      "BEKHOROT_NEXT20_DETACHED_AUTHORIZATION_001.json": "b060fcedd9eb16e9b2c047677f5768feb2277b171634f471975c3baababab128",
+      "MEGILLAH_NEXT20_DETACHED_AUTHORIZATION_001.json": "7e3d95294b46ed4c97b60a0123abbd4eca69bb43f2ed45c6797777a17f98d02e"
+    }
+  },
+  "capacity_blockers": {
+    "L04": {
+      "status": "Known quota block",
+      "reported_reset": "December4 12:49PM",
+      "timezone": "Not specified in capacity report; do not infer.",
+      "resume": "Recheck actual availability after stated reset; no coverage credit while blocked."
+    }
+  },
+  "count_interpretation": "Source-reading unique coordinates, reported comparison effort, mapped comparisons and current exact-version applicability are distinct. Imported1561 mapped comparisons are not asserted to apply to all latest producer versions; no tractate admission follows.",
+  "source_access_limitations": "Exact pinned corpus remains external at F:/Sefaria-Export-master. Public release contains coordinates, limited quotations and reconstruction helper, not complete source copies or all frozen native inputs. Full rebuild requires exact external capture and matching source/schema hashes; no new remote-platform access asserted."
+}
