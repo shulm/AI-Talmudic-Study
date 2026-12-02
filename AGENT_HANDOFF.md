@@ -1,3 +1,5 @@
+> **2026-12-02 current integration state:** Read [CURRENT_PROGRESS_001.json](research/bavli_dataset_runs/run_20261125_01/releases/continuation_20261202/coordinator_ledger30/CURRENT_PROGRESS_001.json) before resuming. Ledger30:11,976 per pass; imported review050. Later review and ledger29 assembly remain pending as recorded. Earlier text below is preserved.
+
 # Research handoff — updated 2026-11-24
 
 ## Audit continuation — 2026-12-01
