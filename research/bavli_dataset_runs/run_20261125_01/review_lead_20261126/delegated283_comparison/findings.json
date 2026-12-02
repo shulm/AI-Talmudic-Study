@@ -1,0 +1,94 @@
+[
+  {
+    "id": "A283-P01",
+    "severity": "targeted_rework",
+    "refs": [
+      "Arakhin 5b:13",
+      "Arakhin 5b:17",
+      "Arakhin 5b:18"
+    ],
+    "records": [
+      "ar.e3.b008.context.yehuda_why",
+      "ar.e3.b008.context.yehuda_verse_q",
+      "ar.e3.b008.context.meila_q"
+    ],
+    "issue": "Three inherited question records newly used for core coverage leave the comparative case implicit. The first omits the non-Jewish fixed-valuation case and Rabbi Yehuda; the second names Rabbi Yehuda and a verse fragment but omits his non-Jewish declaring capacity being challenged; the third says only If so and does not identify Avimi’s stored-away valuation payment or its hypothetical no-meila consequence.",
+    "source_assessment": "These referents are explicit across 5b:13–19. Evidence quotations and producer coverage prose supply them, but the structured question formulations/conditions omit them. This is a bounded question-comparability defect, not an omitted source passage or schema-validation failure.",
+    "request": "Create immutable successors with explicit case, branch and condition: (1) why Yehuda includes a non-Jew as fixed-valuation declarer but excludes that person as subject; (2) how that declaring capacity accords with the building-exclusion verse; (3) if the non-Jew’s valuation payment is put away as Avimi proposed, should it consequently lack meila liability? Preserve the hypothetical challenge and the distinct 5b:19 counter-baraita question. Update all dependent edges, coverage and observation bindings; preserve originals.",
+    "evidence": [
+      {
+        "ref": "Arakhin 5b:13",
+        "segment_id": "seg_494310301d3da97c0fe9",
+        "start_char": 0,
+        "end_char": 182,
+        "quote": "אמר רבי יהודה וכי מאחר שמקרא אחד מרבה ומקרא אחד ממעט מפני מה אני אומר עובד כוכבים מעריך ולא נערך מפני שריבה הכתוב במעריכין יותר מבנערכין שהרי טומטום ואנדרוגינוס מעריכין אבל לא נערכין"
+      },
+      {
+        "ref": "Arakhin 5b:17",
+        "segment_id": "seg_5729c45e486c7bbc11df",
+        "start_char": 0,
+        "end_char": 72,
+        "quote": "ורבי יהודה האי לא לכם ולנו מאי עביד ליה אמר רב חסדא אמר אבימי וערכו נגנז"
+      },
+      {
+        "ref": "Arakhin 5b:18",
+        "segment_id": "seg_20d4f725c23c5e247c42",
+        "start_char": 0,
+        "end_char": 84,
+        "quote": "אלא מעתה לא ימעלו בו דתנן חמש חטאות המתות ומעות ההולכות לים המלח לא נהנין ולא מועלין"
+      }
+    ]
+  },
+  {
+    "id": "A283-P02",
+    "severity": "targeted_rework",
+    "refs": [
+      "Arakhin 5b:15",
+      "Arakhin 5b:16",
+      "Arakhin 5b:17",
+      "Arakhin 5b:20"
+    ],
+    "records": [
+      "ar.e3.b008.context.ezra",
+      "ar.e3.b008.context.ezra.p",
+      "ar.e3.b008.context.meir_outcome_basis",
+      "ar.e3.b008.context.yehuda_outcome_objection",
+      "ar.e3.b009.ezra_yehuda_evaluation",
+      "ar.e3.b008.context.discouragement",
+      "ar.e3.b008.context.replacement"
+    ],
+    "issue": "The replacement explains the building exclusion as discouragement, but the earlier Ezra-based valuation objection remains represented as an unqualified asserted proof. The graph corrects Avimi’s stored-away answer and answers the verse question; it does not connect the replacement to the earlier use of that same verse as the valuation objection.",
+    "source_assessment": "5b:17 asks how Yehuda handles the verse; 5b:20 replaces the storage answer with משום רפיון ידים. This qualifies the force of the earlier verse-based objection. It does not explicitly retract every one of Rava’s four evaluations, and no such wholesale retraction is requested.",
+    "request": "Retain the original Ezra argument as an initial argument; add a supported qualification relation from the discouragement explanation to that argument and clarify the local status of the affected argument/position. Preserve Rava’s separate outcome/rationale evaluations and uncertainty about any broader retraction. Use immutable successors/dependency closure where existing records change; do not rewrite the initial interpretation out of the record.",
+    "evidence": [
+      {
+        "ref": "Arakhin 5b:15",
+        "segment_id": "seg_a56b40a092b089401580",
+        "start_char": 0,
+        "end_char": 158,
+        "quote": "הלכתיה דרבי מאיר מסתברא דכתיב (עזרא ד, ג) לא לכם ולנו לבנות (את) בית אלהינו טעמיה לא מסתברא דקא מייתי ליה מחרש שוטה וקטן שאני חרש שוטה וקטן דלאו בני דעה נינהו"
+      },
+      {
+        "ref": "Arakhin 5b:16",
+        "segment_id": "seg_70440a67c3fb135cc4fa",
+        "start_char": 0,
+        "end_char": 152,
+        "quote": "טעמא דרבי יהודה מסתברא דקא מייתי ליה מטומטום ואנדרוגינוס דאף על גב דבני דעה נינהו מעטינהו רחמנא הלכתיה לא מסתברא דכתיב לא לכם ולנו לבנות (את) בית אלהינו"
+      },
+      {
+        "ref": "Arakhin 5b:17",
+        "segment_id": "seg_5729c45e486c7bbc11df",
+        "start_char": 0,
+        "end_char": 72,
+        "quote": "ורבי יהודה האי לא לכם ולנו מאי עביד ליה אמר רב חסדא אמר אבימי וערכו נגנז"
+      },
+      {
+        "ref": "Arakhin 5b:20",
+        "segment_id": "seg_bc620895cfa4303beb36",
+        "start_char": 0,
+        "end_char": 101,
+        "quote": "אלא אמר רבא משום רפיון ידים הוא דכתיב (עזרא ד, ד) ויהי עם הארץ מרפין ידי עם יהודה ומבהלים אותם לבנות:"
+      }
+    ]
+  }
+]
