@@ -1,0 +1,336 @@
+{
+  "artifact_kind": "additive_source_only_corrections",
+  "recorded_at_utc": "2026-12-02T20:15:18.281576+00:00",
+  "initial_manifest_sha256": "1f6fde90f8f4eb90d16d21c3b92882b0404a9b17100e60e4daeabd21a12d0f9f",
+  "origin": "Final source-only omission/atomicity/relation check; no producer or prior-review comparison.",
+  "changes": [
+    {
+      "category": "relation_direction",
+      "original_id": "s349.e.king.service",
+      "replacement_id": "s349.e.king.service.v2",
+      "reason": "The cited verse supports the inference of prior service; the inference does not support the verse narrative."
+    },
+    {
+      "category": "atomicity",
+      "original_id": "s349.c.ship.provisions",
+      "replacement_ids": [
+        "s349.c.ship.provisions.v2",
+        "s349.c.ship.yehoshua.provisions.v2"
+      ],
+      "reason": "Split the two travellers’ provision reports into separate claims; corresponding shared utterance explicitly composite."
+    },
+    {
+      "category": "omitted_atomic_premise",
+      "new_id": "s349.c.priest.sin.before.departure.v2",
+      "reason": "Premise was present inside a larger inference but now has a separate atomic claim."
+    },
+    {
+      "category": "omitted_atomic_premise",
+      "new_id": "s349.c.ruler.unwitting.action.v2",
+      "reason": "Premise was present inside a larger inference but now has a separate atomic claim."
+    }
+  ],
+  "new_or_replacement_records": [
+    {
+      "id": "s349.e.king.service.v2",
+      "layer": "edges",
+      "evidence": [
+        {
+          "segment_id": "seg_65fe336f2f53d661171d",
+          "start_char": 211,
+          "end_char": 229,
+          "quote": "מדקאמר בבית החפשית"
+        }
+      ],
+      "content": {
+        "source_id": "s349.c.king.leprosy.verse",
+        "target_id": "s349.c.king.servant",
+        "relation": "support",
+        "explicitness": "source_explicit"
+      },
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "links": [
+        "s349.c.king.leprosy.verse",
+        "s349.c.king.servant"
+      ],
+      "supersedes": "s349.e.king.service"
+    },
+    {
+      "id": "s349.c.ship.provisions.u.v2",
+      "layer": "utterances",
+      "evidence": [
+        {
+          "segment_id": "seg_1d9f6960950b30903071",
+          "start_char": 45,
+          "end_char": 100,
+          "quote": "בהדי דר' גמליאל הוה פיתא בהדי רבי יהושע הוה פיתא וסולתא"
+        }
+      ],
+      "content": {
+        "textual_voice": "anonymous narrator",
+        "discourse_role": "claim: asserted",
+        "composition": "composite"
+      },
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "links": [],
+      "supersedes": "s349.c.ship.provisions.u"
+    },
+    {
+      "id": "s349.c.ship.provisions.v2",
+      "layer": "claims",
+      "evidence": [
+        {
+          "segment_id": "seg_1d9f6960950b30903071",
+          "start_char": 45,
+          "end_char": 69,
+          "quote": "בהדי דר' גמליאל הוה פיתא"
+        }
+      ],
+      "content": {
+        "proposition": "Gamliel carried bread.",
+        "conditions": [],
+        "scope": "Horayot 10a:19; local discussion",
+        "assertion_mode": "asserted"
+      },
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "links": [
+        "s349.c.ship.provisions.u.v2"
+      ],
+      "supersedes": "s349.c.ship.provisions"
+    },
+    {
+      "id": "s349.c.ship.provisions.p.v2",
+      "layer": "positions",
+      "evidence": [
+        {
+          "segment_id": "seg_1d9f6960950b30903071",
+          "start_char": 45,
+          "end_char": 69,
+          "quote": "בהדי דר' גמליאל הוה פיתא"
+        }
+      ],
+      "content": {
+        "holder_candidates": [
+          "anonymous narrator"
+        ],
+        "claim_id": "s349.c.ship.provisions.v2",
+        "question_id": null,
+        "conditions": [],
+        "local_status": "asserted locally; not a practical halakhic ruling"
+      },
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "links": [
+        "s349.c.ship.provisions.v2"
+      ],
+      "supersedes": "s349.c.ship.provisions.p"
+    },
+    {
+      "id": "s349.c.ship.yehoshua.provisions.v2",
+      "layer": "claims",
+      "evidence": [
+        {
+          "segment_id": "seg_1d9f6960950b30903071",
+          "start_char": 70,
+          "end_char": 100,
+          "quote": "בהדי רבי יהושע הוה פיתא וסולתא"
+        }
+      ],
+      "content": {
+        "proposition": "Yehoshua carried bread and fine flour.",
+        "conditions": [],
+        "scope": "Horayot 10a:19; local discussion",
+        "assertion_mode": "asserted"
+      },
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "links": [
+        "s349.c.ship.provisions.u.v2"
+      ],
+      "supersedes": null
+    },
+    {
+      "id": "s349.c.ship.yehoshua.provisions.v2.p",
+      "layer": "positions",
+      "evidence": [
+        {
+          "segment_id": "seg_1d9f6960950b30903071",
+          "start_char": 70,
+          "end_char": 100,
+          "quote": "בהדי רבי יהושע הוה פיתא וסולתא"
+        }
+      ],
+      "content": {
+        "holder_candidates": [
+          "anonymous narrator"
+        ],
+        "claim_id": "s349.c.ship.yehoshua.provisions.v2",
+        "question_id": null,
+        "conditions": [],
+        "local_status": "asserted locally; not a practical halakhic ruling"
+      },
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "links": [
+        "s349.c.ship.yehoshua.provisions.v2"
+      ],
+      "supersedes": null
+    },
+    {
+      "evidence": [
+        {
+          "segment_id": "seg_ee299427bc412e23abad",
+          "start_char": 122,
+          "end_char": 154,
+          "quote": "גבי משיח [חטא ואח\"כ עבר] מביא פר"
+        }
+      ],
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "supersedes": null,
+      "id": "s349.c.priest.sin.before.departure.v2.u",
+      "layer": "utterances",
+      "content": {
+        "textual_voice": "anonymous dialectic citing Mishnah",
+        "discourse_role": "asserted premise",
+        "composition": "atomic"
+      },
+      "links": []
+    },
+    {
+      "evidence": [
+        {
+          "segment_id": "seg_ee299427bc412e23abad",
+          "start_char": 122,
+          "end_char": 154,
+          "quote": "גבי משיח [חטא ואח\"כ עבר] מביא פר"
+        }
+      ],
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "supersedes": null,
+      "id": "s349.c.priest.sin.before.departure.v2",
+      "layer": "claims",
+      "content": {
+        "proposition": "An anointed priest who sins and then leaves office brings a bull.",
+        "conditions": [
+          "Sin while anointed; later departure from office"
+        ],
+        "scope": "Horayot 10a:1; local discussion",
+        "assertion_mode": "asserted"
+      },
+      "links": [
+        "s349.c.priest.sin.before.departure.v2.u"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "segment_id": "seg_ee299427bc412e23abad",
+          "start_char": 122,
+          "end_char": 154,
+          "quote": "גבי משיח [חטא ואח\"כ עבר] מביא פר"
+        }
+      ],
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "supersedes": null,
+      "id": "s349.c.priest.sin.before.departure.v2.p",
+      "layer": "positions",
+      "content": {
+        "holder_candidates": [
+          "anonymous dialectic citing Mishnah"
+        ],
+        "claim_id": "s349.c.priest.sin.before.departure.v2",
+        "question_id": null,
+        "conditions": [
+          "Sin while anointed; later departure from office"
+        ],
+        "local_status": "Locally stated premise; no practical-halakhic certification"
+      },
+      "links": [
+        "s349.c.priest.sin.before.departure.v2"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "segment_id": "seg_2aeca039540a55cdb602",
+          "start_char": 23,
+          "end_char": 44,
+          "quote": "נשיא שמביא בשגגת מעשה"
+        }
+      ],
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "supersedes": null,
+      "id": "s349.c.ruler.unwitting.action.v2.u",
+      "layer": "utterances",
+      "content": {
+        "textual_voice": "anonymous baraita",
+        "discourse_role": "asserted premise",
+        "composition": "atomic"
+      },
+      "links": []
+    },
+    {
+      "evidence": [
+        {
+          "segment_id": "seg_2aeca039540a55cdb602",
+          "start_char": 23,
+          "end_char": 44,
+          "quote": "נשיא שמביא בשגגת מעשה"
+        }
+      ],
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "supersedes": null,
+      "id": "s349.c.ruler.unwitting.action.v2",
+      "layer": "claims",
+      "content": {
+        "proposition": "A ruler’s special offering can be brought for unwitting action alone.",
+        "conditions": [
+          "Ruler; unwitting action; contrast with priest requiring erroneous ruling"
+        ],
+        "scope": "Horayot 10a:3; local discussion",
+        "assertion_mode": "asserted"
+      },
+      "links": [
+        "s349.c.ruler.unwitting.action.v2.u"
+      ]
+    },
+    {
+      "evidence": [
+        {
+          "segment_id": "seg_2aeca039540a55cdb602",
+          "start_char": 23,
+          "end_char": 44,
+          "quote": "נשיא שמביא בשגגת מעשה"
+        }
+      ],
+      "origin": "source_paraphrase",
+      "uncertainty": [],
+      "supersedes": null,
+      "id": "s349.c.ruler.unwitting.action.v2.p",
+      "layer": "positions",
+      "content": {
+        "holder_candidates": [
+          "anonymous baraita"
+        ],
+        "claim_id": "s349.c.ruler.unwitting.action.v2",
+        "question_id": null,
+        "conditions": [
+          "Ruler; unwitting action; contrast with priest requiring erroneous ruling"
+        ],
+        "local_status": "Locally stated premise; no practical-halakhic certification"
+      },
+      "links": [
+        "s349.c.ruler.unwitting.action.v2"
+      ]
+    }
+  ],
+  "initial_files_preserved": true
+}
