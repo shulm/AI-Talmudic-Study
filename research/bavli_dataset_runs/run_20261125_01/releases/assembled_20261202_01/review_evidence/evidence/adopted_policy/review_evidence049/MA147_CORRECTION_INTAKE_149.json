@@ -1,0 +1,113 @@
+{
+  "artifact_kind": "externally_performed_exact_correction_intake",
+  "verdict": "PASS_BOUNDED_CORRECTIONS_WITH_RESTRICTIONS",
+  "comparator": "/root/compare_makkot139",
+  "role": "NONBLIND",
+  "root_verified_final_file_hashes": 5,
+  "receipt_sha256": "00fa4508331c6da12ed702c7a77440c0cf7f41d21f56611982e50fa98be958a0",
+  "verdict_sha256": "8617cbaecd3e0300a1fa5b8c28e9a4bedbf223c77d7449fbba6fe1bb2d90aac6",
+  "validation_sha256": "5db7d0e35e5d02ba4ce769b9e4e7013cccf77f630abef5a58bec7c87bffcf0ca",
+  "exact_snapshot_sha256": "90a507d4df2957cc379bc87c2c1902af9d7ae902c31d1e2abbc1ab063e3faf13",
+  "proposal_sha256": "92460deeeec53d24b7f0e10ef25f2572a2d15bbcb0b0b437e942b796af7d2e96",
+  "closed_findings": [
+    "MA139-E1",
+    "MA139-E2",
+    "MA139-A1"
+  ],
+  "preserved_restrictions": [
+    {
+      "id": "MA139-R1",
+      "category": "reader_local_status_error",
+      "refs": [
+        "Makkot 6b:1",
+        "Makkot 6b:7",
+        "Makkot 6b:8"
+      ],
+      "reader_ids": [
+        "b1kill.p",
+        "ctx8",
+        "ctxe8"
+      ],
+      "producer_ids": [
+        "ma.r011.result.p",
+        "ma.r011.zutraq.objection",
+        "ma.r011.problem.outcome"
+      ],
+      "finding": "Reader b1kill.p calls the Mishnah rule challenged by Rav Zutra. The actual objection targets Rav Nahman\u2019s monetary-validity inference, using the Mishnah as counterevidence. Reader ctxe8 has the correct target; the position wording can reverse the argument. Producer has the correct objection and unresolved-outcome targets.",
+      "action": "Qualify reader status: Mishnah cited against Rav Nahman, whose account ends \u05e7\u05e9\u05d9\u05d0; do not mark the Mishnah refuted.",
+      "evidence": [
+        {
+          "ref": "Makkot 6b:1",
+          "quote": "<big><strong>\u05de\u05ea\u05e0\u05d9\u05f3</strong></big> \u05d4\u05d9\u05d5 \u05e9\u05e0\u05d9\u05dd \u05e8\u05d5\u05d0\u05d9\u05df \u05d0\u05d5\u05ea\u05d5 \u05de\u05d7\u05dc\u05d5\u05df \u05d6\u05d4 \u05d5\u05e9\u05e0\u05d9\u05dd \u05e8\u05d5\u05d0\u05d9\u05df \u05d0\u05d5\u05ea\u05d5 \u05de\u05d7\u05dc\u05d5\u05df \u05d6\u05d4 \u05d5\u05d0\u05d7\u05d3 \u05de\u05ea\u05e8\u05d4 \u05d1\u05d5 \u05d1\u05d0\u05de\u05e6\u05e2 \u05d1\u05d6\u05de\u05df \u05e9\u05de\u05e7\u05e6\u05ea\u05df \u05e8\u05d5\u05d0\u05d9\u05df \u05d0\u05dc\u05d5 \u05d0\u05ea \u05d0\u05dc\u05d5 \u05d4\u05e8\u05d9 \u05d0\u05dc\u05d5 \u05e2\u05d3\u05d5\u05ea \u05d0\u05d7\u05ea \u05d5\u05d0\u05dd \u05dc\u05d0\u05d5 \u05d4\u05e8\u05d9 \u05d0\u05dc\u05d5 \u05e9\u05ea\u05d9 \u05e2\u05d3\u05d9\u05d5\u05ea \u05dc\u05e4\u05d9\u05db\u05da \u05d0\u05dd \u05e0\u05de\u05e6\u05d0\u05ea \u05d0\u05d7\u05ea \u05de\u05d4\u05df \u05d6\u05d5\u05de\u05de\u05ea \u05d4\u05d5\u05d0 \u05d5\u05d4\u05df \u05e0\u05d4\u05e8\u05d2\u05d9\u05df \u05d5\u05d4\u05e9\u05e0\u05d9\u05d4 \u05e4\u05d8\u05d5\u05e8\u05d4"
+        },
+        {
+          "ref": "Makkot 6b:7",
+          "quote": "\u05d0\u05de\u05e8 \u05e8\u05d1 \u05e0\u05d7\u05de\u05df \u05e2\u05d3\u05d5\u05ea \u05de\u05d9\u05d5\u05d7\u05d3\u05ea \u05db\u05e9\u05d9\u05e8\u05d4 \u05d1\u05d3\u05d9\u05e0\u05d9 \u05de\u05de\u05d5\u05e0\u05d5\u05ea \u05d3\u05db\u05ea\u05d9\u05d1 \u05dc\u05d0 \u05d9\u05d5\u05de\u05ea \u05e2\u05dc \u05e4\u05d9 \u05e2\u05d3 \u05d0\u05d7\u05d3 \u05d1\u05d3\u05d9\u05e0\u05d9 \u05e0\u05e4\u05e9\u05d5\u05ea \u05d4\u05d5\u05d0 \u05d3\u05d0\u05d9\u05df \u05db\u05e9\u05d9\u05e8\u05d4 \u05d0\u05d1\u05dc \u05d1\u05d3\u05d9\u05e0\u05d9 \u05de\u05de\u05d5\u05e0\u05d5\u05ea \u05db\u05e9\u05d9\u05e8\u05d4"
+        },
+        {
+          "ref": "Makkot 6b:8",
+          "quote": "\u05de\u05ea\u05e7\u05d9\u05e3 \u05dc\u05d4 \u05e8\u05d1 \u05d6\u05d5\u05d8\u05e8\u05d0 \u05d0\u05dc\u05d0 \u05de\u05e2\u05ea\u05d4 \u05d1\u05d3\u05d9\u05e0\u05d9 \u05e0\u05e4\u05e9\u05d5\u05ea \u05ea\u05e6\u05d9\u05dc \u05d0\u05dc\u05de\u05d4 \u05ea\u05e0\u05df \u05d4\u05d5\u05d0 \u05d5\u05d4\u05df \u05e0\u05d4\u05e8\u05d2\u05d9\u05df \u05e7\u05e9\u05d9\u05d0:"
+        }
+      ]
+    },
+    {
+      "id": "MA139-U1",
+      "category": "supported_interpretation_requires_editorial_label",
+      "refs": [
+        "Makkot 6b:5"
+      ],
+      "reader_ids": [
+        "b5answer.p"
+      ],
+      "producer_ids": [
+        "ma.r011.sexual.c"
+      ],
+      "finding": "Producer scope explains that each successive observer can see a legally relevant act. This is a plausible explanation of the intercourse answer, but the cited base text says only \u05dc\u05d0 \u05e0\u05e6\u05e8\u05db\u05d0 \u05d0\u05dc\u05d0 \u05dc\u05d1\u05d5\u05e2\u05dc \u05d0\u05ea \u05d4\u05e2\u05e8\u05d5\u05d4. Reader explicitly preserves this explanatory limit.",
+      "action": "Separate explanatory inference from direct source paraphrase; no claim that the explanation is false.",
+      "evidence": [
+        {
+          "ref": "Makkot 6b:5",
+          "quote": "\u05d0\u05de\u05e8 \u05dc\u05d9\u05d4 \u05e8\u05d1 \u05e4\u05e4\u05d0 \u05dc\u05d0\u05d1\u05d9\u05d9 \u05d4\u05e9\u05ea\u05d0 \u05d5\u05de\u05d4 \u05d0\u05d7\u05d3 \u05de\u05d7\u05dc\u05d5\u05df \u05d6\u05d4 \u05d5\u05d0\u05d7\u05d3 \u05de\u05d7\u05dc\u05d5\u05df \u05d6\u05d4 \u05d3\u05d4\u05d0\u05d9 \u05e7\u05d0 \u05d7\u05d6\u05d9 \u05db\u05d5\u05dc\u05d5 \u05de\u05e2\u05e9\u05d4 \u05d5\u05d4\u05d0\u05d9 \u05e7\u05d0 \u05d7\u05d6\u05d9 \u05db\u05d5\u05dc\u05d5 \u05de\u05e2\u05e9\u05d4 \u05d0\u05de\u05e8\u05ea \u05dc\u05d0 \u05de\u05e6\u05d8\u05e8\u05e4\u05d9 \u05d1\u05d6\u05d4 \u05d0\u05d7\u05e8 \u05d6\u05d4 \u05d3\u05d4\u05d0\u05d9 \u05d7\u05d6\u05d9 \u05e4\u05dc\u05d2\u05d0 \u05d3\u05de\u05e2\u05e9\u05d4 \u05d5\u05d4\u05d0\u05d9 \u05d7\u05d6\u05d9 \u05e4\u05dc\u05d2\u05d0 \u05d3\u05de\u05e2\u05e9\u05d4 \u05de\u05d9\u05d1\u05e2\u05d9\u05d0 \u05d0\"\u05dc \u05dc\u05d0 \u05e0\u05e6\u05e8\u05db\u05d0 \u05d0\u05dc\u05d0 \u05dc\u05d1\u05d5\u05e2\u05dc \u05d0\u05ea \u05d4\u05e2\u05e8\u05d5\u05d4"
+        }
+      ]
+    },
+    {
+      "id": "MA139-U2",
+      "category": "unresolved_relation_scope",
+      "refs": [
+        "Makkot 6b:4",
+        "Makkot 6b:6"
+      ],
+      "reader_ids": [
+        "eb6see",
+        "eb6seen"
+      ],
+      "producer_ids": [
+        "ma.r011.warner.qualifies",
+        "ma.r011.joined.c",
+        "ma.r011.bar.c"
+      ],
+      "finding": "Reader applies the visual-link qualification to the baraita\u2019s two isolated witnesses; producer links it to Mishnah two-pair testimony. The local sentence has no explicit antecedent naming either target. Producer source_explicit overstates certainty of the chosen cross-record target.",
+      "action": "Retain actual either-direction rule; mark selected endpoint as reconstructed and leave two-pair versus single-witness applicability unresolved without further commentary. Reader endpoint is not automatically a producer omission.",
+      "evidence": [
+        {
+          "ref": "Makkot 6b:4",
+          "quote": "\u05ea\u05e0\u05d9\u05d0 \u05e0\u05de\u05d9 \u05d4\u05db\u05d9 \u05dc\u05d0 \u05d9\u05d5\u05de\u05ea \u05e2\u05dc \u05e4\u05d9 \u05e2\u05d3 \u05d0\u05d7\u05d3 \u05dc\u05d4\u05d1\u05d9\u05d0 \u05e9\u05e0\u05d9\u05dd \u05e9\u05e8\u05d5\u05d0\u05d9\u05dd \u05d0\u05d5\u05ea\u05d5 \u05d0\u05d7\u05d3 \u05de\u05d7\u05dc\u05d5\u05df \u05d6\u05d4 \u05d5\u05d0\u05d7\u05d3 \u05de\u05d7\u05dc\u05d5\u05df \u05d6\u05d4 \u05d5\u05d0\u05d9\u05df \u05e8\u05d5\u05d0\u05d9\u05df \u05d6\u05d4 \u05d0\u05ea \u05d6\u05d4 \u05e9\u05d0\u05d9\u05df \u05de\u05e6\u05d8\u05e8\u05e4\u05d9\u05df \u05d5\u05dc\u05d0 \u05e2\u05d5\u05d3 \u05d0\u05dc\u05d0 \u05d0\u05e4\u05d9\u05dc\u05d5 \u05d1\u05d6\u05d4 \u05d0\u05d7\u05e8 \u05d6\u05d4 \u05d1\u05d7\u05dc\u05d5\u05df \u05d0\u05d7\u05d3 \u05d0\u05d9\u05df \u05de\u05e6\u05d8\u05e8\u05e4\u05d9\u05df"
+        },
+        {
+          "ref": "Makkot 6b:6",
+          "quote": "\u05d0\u05de\u05e8 \u05e8\u05d1\u05d0 \u05d0\u05dd \u05d4\u05d9\u05d5 \u05e8\u05d5\u05d0\u05d9\u05df \u05d0\u05ea \u05d4\u05de\u05ea\u05e8\u05d4 \u05d0\u05d5 \u05d4\u05de\u05ea\u05e8\u05d4 \u05e8\u05d5\u05d0\u05d4 \u05d0\u05d5\u05ea\u05df \u05de\u05e6\u05d8\u05e8\u05e4\u05d9\u05df \u05d0\u05de\u05e8 \u05e8\u05d1\u05d0 \u05de\u05ea\u05e8\u05d4 \u05e9\u05d0\u05de\u05e8\u05d5 \u05d0\u05e4\u05d9\u05dc\u05d5 \u05de\u05e4\u05d9 \u05e2\u05e6\u05de\u05d5 \u05d5\u05d0\u05e4\u05d9\u05dc\u05d5 \u05de\u05e4\u05d9 \u05d4\u05e9\u05d3"
+        }
+      ]
+    }
+  ],
+  "validation_scope": "Root previously verified186packagehashes; independent comparator performed23proposal replay and bounded semantic recheck. Root did not repeat those checks.",
+  "chronology": "Own package/hash/contract/replay validation completed and presemantic_validation.json saved before correction content assessment; read original reader and source evidence after validation.",
+  "coverage_credit": 0,
+  "source_advance": 0,
+  "full_tractate_admission": false,
+  "task_eligibility_change": false,
+  "human_scholarly_certification": false,
+  "initial139_preserved": true,
+  "current015_unchanged": true
+}

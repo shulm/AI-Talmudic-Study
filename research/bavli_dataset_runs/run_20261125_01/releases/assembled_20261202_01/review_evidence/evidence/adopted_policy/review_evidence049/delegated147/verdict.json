@@ -1,0 +1,336 @@
+{
+  "artifact_kind": "bounded_exact_version_correction_recheck",
+  "agent": "/root/compare_makkot139",
+  "mode": "NONBLIND_RECHECK",
+  "verdict": "PASS_BOUNDED_CORRECTIONS_WITH_RESTRICTIONS",
+  "initial_comparison_sha256": "ac34178c5aeaa62a329e1b16878d3a7b92285194aca417a6ba0641816310baab",
+  "initial_verdict_sha256": "9bd7c64c3047034238f0d38e36d3e64907694c574b8fe05cf0654691acf755c3",
+  "initial_reading_sha256": "70a0e6cd1078033a7cfdadf2ecae72b3d5d4f688f14b8cce15c7797a9d79b060",
+  "packet_manifest_sha256": "3b6adb959ab3f0f64d39e0836a03a3186414720693878f669c1686416a8e106b",
+  "correction_proposal_sha256": "92460deeeec53d24b7f0e10ef25f2572a2d15bbcb0b0b437e942b796af7d2e96",
+  "exact_corrected_snapshot_sha256": "90a507d4df2957cc379bc87c2c1902af9d7ae902c31d1e2abbc1ab063e3faf13",
+  "closed_findings": [
+    "MA139-E1",
+    "MA139-E2",
+    "MA139-A1"
+  ],
+  "record_assessments": [
+    {
+      "record_id": "ma.r010.actor.a.ma139fix",
+      "finding": "MA139-A1",
+      "assessment": "PASS_BOUNDED_CORRECTION",
+      "content": {
+        "candidates": [
+          "רב פפא"
+        ],
+        "role": "speaker",
+        "scope": "ma.r010.actor.u",
+        "surface": "הורג ורובע יצילו",
+        "transmission_chain": []
+      },
+      "evidence": [
+        {
+          "end_char": 16,
+          "quote": "הורג ורובע יצילו",
+          "segment_id": "seg_48ec1f925465ed4be3ff",
+          "start_char": 0
+        },
+        {
+          "end_char": 65,
+          "quote": "אמר ליה רב פפא לאביי",
+          "segment_id": "seg_4f4c81184a8f2cd9e315",
+          "start_char": 45
+        }
+      ],
+      "supersedes": "ma.r010.actor.a",
+      "assessment_reason": "Candidate contains only the source personal name; contextual attribution or transmitter/quoted-authority role is separated explicitly. Existing holder positions and transmission chain remain coherent."
+    },
+    {
+      "record_id": "ma.r010.ravaparties.a.ma139fix",
+      "finding": "MA139-A1",
+      "assessment": "PASS_BOUNDED_CORRECTION",
+      "content": {
+        "candidates": [
+          "רבא"
+        ],
+        "role": "speaker",
+        "scope": "ma.r010.ravaparties.u",
+        "surface": "רבא",
+        "transmission_chain": []
+      },
+      "evidence": [
+        {
+          "end_char": 97,
+          "quote": "כי אתא לקמיה דרבא אמר ליה (דברים יט, טו) יקום דבר במקיימי דבר הכתוב מדבר:",
+          "segment_id": "seg_48ec1f925465ed4be3ff",
+          "start_char": 24
+        }
+      ],
+      "supersedes": "ma.r010.ravaparties.a",
+      "assessment_reason": "Candidate contains only the source personal name; contextual attribution or transmitter/quoted-authority role is separated explicitly. Existing holder positions and transmission chain remain coherent."
+    },
+    {
+      "record_id": "ma.r010.shmuel.a.ma139fix",
+      "finding": "MA139-A1",
+      "assessment": "PASS_BOUNDED_CORRECTION",
+      "content": {
+        "candidates": [
+          "רב יהודה"
+        ],
+        "role": "transmitter",
+        "scope": "ma.r010.shmuel.u",
+        "surface": "רב יהודה",
+        "transmission_chain": [
+          "רב יהודה",
+          "שמואל"
+        ]
+      },
+      "evidence": [
+        {
+          "end_char": 42,
+          "quote": "איתמר אמר רב יהודה אמר שמואל הלכה כר' יוסי",
+          "segment_id": "seg_b92204b034fb775105a3",
+          "start_char": 0
+        }
+      ],
+      "supersedes": "ma.r010.shmuel.a",
+      "assessment_reason": "Candidate contains only the source personal name; contextual attribution or transmitter/quoted-authority role is separated explicitly. Existing holder positions and transmission chain remain coherent."
+    },
+    {
+      "record_id": "ma.r011.rav.a.ma139fix",
+      "finding": "MA139-A1",
+      "assessment": "PASS_BOUNDED_CORRECTION",
+      "content": {
+        "candidates": [
+          "רב זוטרא בר טוביא"
+        ],
+        "role": "transmitter",
+        "scope": "ma.r011.rav.u",
+        "surface": "רב זוטרא בר טוביא",
+        "transmission_chain": [
+          "רב זוטרא בר טוביא",
+          "רב"
+        ]
+      },
+      "evidence": [
+        {
+          "end_char": 130,
+          "quote": "אמר רב זוטרא בר טוביא אמר רב מנין לעדות מיוחדת שהיא פסולה שנאמר (דברים יז, ו) לא יומת על פי עד אחד",
+          "segment_id": "seg_748f36578edde4db9014",
+          "start_char": 32
+        }
+      ],
+      "supersedes": "ma.r011.rav.a",
+      "assessment_reason": "Candidate contains only the source personal name; contextual attribution or transmitter/quoted-authority role is separated explicitly. Existing holder positions and transmission chain remain coherent."
+    },
+    {
+      "record_id": "ma.r010.shmuel.a.ma139authority",
+      "finding": "MA139-A1",
+      "assessment": "PASS_BOUNDED_CORRECTION",
+      "content": {
+        "candidates": [
+          "שמואל"
+        ],
+        "role": "quoted_authority",
+        "scope": "ma.r010.shmuel.u",
+        "surface": "שמואל",
+        "transmission_chain": [
+          "רב יהודה",
+          "שמואל"
+        ]
+      },
+      "evidence": [
+        {
+          "end_char": 42,
+          "quote": "איתמר אמר רב יהודה אמר שמואל הלכה כר' יוסי",
+          "segment_id": "seg_b92204b034fb775105a3",
+          "start_char": 0
+        }
+      ],
+      "supersedes": null,
+      "assessment_reason": "Candidate contains only the source personal name; contextual attribution or transmitter/quoted-authority role is separated explicitly. Existing holder positions and transmission chain remain coherent."
+    },
+    {
+      "record_id": "ma.r011.rav.a.ma139authority",
+      "finding": "MA139-A1",
+      "assessment": "PASS_BOUNDED_CORRECTION",
+      "content": {
+        "candidates": [
+          "רב"
+        ],
+        "role": "quoted_authority",
+        "scope": "ma.r011.rav.u",
+        "surface": "רב",
+        "transmission_chain": [
+          "רב זוטרא בר טוביא",
+          "רב"
+        ]
+      },
+      "evidence": [
+        {
+          "end_char": 130,
+          "quote": "אמר רב זוטרא בר טוביא אמר רב מנין לעדות מיוחדת שהיא פסולה שנאמר (דברים יז, ו) לא יומת על פי עד אחד",
+          "segment_id": "seg_748f36578edde4db9014",
+          "start_char": 32
+        }
+      ],
+      "supersedes": null,
+      "assessment_reason": "Candidate contains only the source personal name; contextual attribution or transmitter/quoted-authority role is separated explicitly. Existing holder positions and transmission chain remain coherent."
+    },
+    {
+      "record_id": "ma.ma139fix.pappa.objection",
+      "finding": "MA139-E1",
+      "assessment": "PASS_BOUNDED_CORRECTION",
+      "content": {
+        "explicitness": "source_explicit",
+        "relation": "objection",
+        "source_id": "ma.r011.pappaq.q",
+        "target_id": "ma.r011.success.c"
+      },
+      "evidence": [
+        {
+          "end_char": 173,
+          "quote": "אמר ליה רב פפא לאביי השתא ומה אחד מחלון זה ואחד מחלון זה דהאי קא חזי כולו מעשה והאי קא חזי כולו מעשה אמרת לא מצטרפי בזה אחר זה דהאי חזי פלגא דמעשה והאי חזי פלגא דמעשה מיבעיא",
+          "segment_id": "seg_29f1245ab50575e28a5c",
+          "start_char": 0
+        }
+      ],
+      "supersedes": null,
+      "assessment_reason": "The מיבעיא challenge explicitly questions novelty of ma.r011.success.c, not its legal truth. The new question-to-claim objection captures this correctly; source conditions remain in the endpoint records."
+    },
+    {
+      "record_id": "ma.ma139fix.sexual.qualification",
+      "finding": "MA139-E2",
+      "assessment": "PASS_BOUNDED_CORRECTION",
+      "content": {
+        "explicitness": "source_explicit",
+        "relation": "qualification",
+        "source_id": "ma.r011.sexual.c",
+        "target_id": "ma.r011.success.c"
+      },
+      "evidence": [
+        {
+          "end_char": 205,
+          "quote": "לא נצרכא אלא לבועל את הערוה",
+          "segment_id": "seg_29f1245ab50575e28a5c",
+          "start_char": 178
+        }
+      ],
+      "supersedes": null,
+      "assessment_reason": "לא נצרכא אלא לבועל את הערוה explicitly restricts the additional successive-window case. The new qualification targets ma.r011.success.c and retains the existing answer edge; it does not certify the explanatory inference flagged U1."
+    }
+  ],
+  "preserved_restrictions": [
+    {
+      "id": "MA139-R1",
+      "category": "reader_local_status_error",
+      "refs": [
+        "Makkot 6b:1",
+        "Makkot 6b:7",
+        "Makkot 6b:8"
+      ],
+      "reader_ids": [
+        "b1kill.p",
+        "ctx8",
+        "ctxe8"
+      ],
+      "producer_ids": [
+        "ma.r011.result.p",
+        "ma.r011.zutraq.objection",
+        "ma.r011.problem.outcome"
+      ],
+      "finding": "Reader b1kill.p calls the Mishnah rule challenged by Rav Zutra. The actual objection targets Rav Nahman’s monetary-validity inference, using the Mishnah as counterevidence. Reader ctxe8 has the correct target; the position wording can reverse the argument. Producer has the correct objection and unresolved-outcome targets.",
+      "action": "Qualify reader status: Mishnah cited against Rav Nahman, whose account ends קשיא; do not mark the Mishnah refuted.",
+      "evidence": [
+        {
+          "ref": "Makkot 6b:1",
+          "quote": "<big><strong>מתני׳</strong></big> היו שנים רואין אותו מחלון זה ושנים רואין אותו מחלון זה ואחד מתרה בו באמצע בזמן שמקצתן רואין אלו את אלו הרי אלו עדות אחת ואם לאו הרי אלו שתי עדיות לפיכך אם נמצאת אחת מהן זוממת הוא והן נהרגין והשניה פטורה"
+        },
+        {
+          "ref": "Makkot 6b:7",
+          "quote": "אמר רב נחמן עדות מיוחדת כשירה בדיני ממונות דכתיב לא יומת על פי עד אחד בדיני נפשות הוא דאין כשירה אבל בדיני ממונות כשירה"
+        },
+        {
+          "ref": "Makkot 6b:8",
+          "quote": "מתקיף לה רב זוטרא אלא מעתה בדיני נפשות תציל אלמה תנן הוא והן נהרגין קשיא:"
+        }
+      ]
+    },
+    {
+      "id": "MA139-U1",
+      "category": "supported_interpretation_requires_editorial_label",
+      "refs": [
+        "Makkot 6b:5"
+      ],
+      "reader_ids": [
+        "b5answer.p"
+      ],
+      "producer_ids": [
+        "ma.r011.sexual.c"
+      ],
+      "finding": "Producer scope explains that each successive observer can see a legally relevant act. This is a plausible explanation of the intercourse answer, but the cited base text says only לא נצרכא אלא לבועל את הערוה. Reader explicitly preserves this explanatory limit.",
+      "action": "Separate explanatory inference from direct source paraphrase; no claim that the explanation is false.",
+      "evidence": [
+        {
+          "ref": "Makkot 6b:5",
+          "quote": "אמר ליה רב פפא לאביי השתא ומה אחד מחלון זה ואחד מחלון זה דהאי קא חזי כולו מעשה והאי קא חזי כולו מעשה אמרת לא מצטרפי בזה אחר זה דהאי חזי פלגא דמעשה והאי חזי פלגא דמעשה מיבעיא א\"ל לא נצרכא אלא לבועל את הערוה"
+        }
+      ]
+    },
+    {
+      "id": "MA139-U2",
+      "category": "unresolved_relation_scope",
+      "refs": [
+        "Makkot 6b:4",
+        "Makkot 6b:6"
+      ],
+      "reader_ids": [
+        "eb6see",
+        "eb6seen"
+      ],
+      "producer_ids": [
+        "ma.r011.warner.qualifies",
+        "ma.r011.joined.c",
+        "ma.r011.bar.c"
+      ],
+      "finding": "Reader applies the visual-link qualification to the baraita’s two isolated witnesses; producer links it to Mishnah two-pair testimony. The local sentence has no explicit antecedent naming either target. Producer source_explicit overstates certainty of the chosen cross-record target.",
+      "action": "Retain actual either-direction rule; mark selected endpoint as reconstructed and leave two-pair versus single-witness applicability unresolved without further commentary. Reader endpoint is not automatically a producer omission.",
+      "evidence": [
+        {
+          "ref": "Makkot 6b:4",
+          "quote": "תניא נמי הכי לא יומת על פי עד אחד להביא שנים שרואים אותו אחד מחלון זה ואחד מחלון זה ואין רואין זה את זה שאין מצטרפין ולא עוד אלא אפילו בזה אחר זה בחלון אחד אין מצטרפין"
+        },
+        {
+          "ref": "Makkot 6b:6",
+          "quote": "אמר רבא אם היו רואין את המתרה או המתרה רואה אותן מצטרפין אמר רבא מתרה שאמרו אפילו מפי עצמו ואפילו מפי השד"
+        }
+      ]
+    }
+  ],
+  "scope": {
+    "changed_records": 8,
+    "superseded_old_records": 4,
+    "new_core_review_credit": 0,
+    "new_context_review_credit": 0,
+    "new_comparison_coordinate_credit": 0,
+    "source_advance": false,
+    "completed_segments_each_of_eight_layers": 253
+  },
+  "limits": [
+    "Only E1/E2/A1 eight-record correction checked. This does not transfer prior acceptance or review to unchanged records or later versions.",
+    "R1 remains a frozen reader status error: Mishnah is counterevidence against Rav Nahman. No reader file repaired.",
+    "U1 remains: the sufficiency explanation in ma.r011.sexual.c is interpretive, not explicit in the brief source reply. New edge uncertainty correctly preserves this.",
+    "U2 remains: the selected warning-visibility qualification endpoint is not resolved by these corrections.",
+    "Own checks: package 186 files, contract hashes, original source/inventory, exact 23-proposal replay, both prefix and corrected snapshots, eight records and nine evidence spans, completed coordinates, original preservation, and byte equality of 77 delivered export pairs.",
+    "Did not independently regenerate exports; equality of delivered pairs is independently checked, export-generation reproducibility is producer-reported.",
+    "Epoch4 proposal verified; replay is technical validation, not independent organizational authorization authentication."
+  ],
+  "failed_correction_attempts_observed": [],
+  "failed_correction_limit": "No failed correction is present in this manifest; no assertion about unprovided attempts.",
+  "full_tractate_admission": false,
+  "task_eligibility_change": false,
+  "human_scholarly_certification": false,
+  "acceptance_transfer": false,
+  "producer_mutated": false,
+  "initial139_artifacts_mutated": false
+}

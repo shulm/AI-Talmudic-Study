@@ -1,0 +1,46 @@
+{
+  "artifact_kind": "scoped_review_capacity_assessment",
+  "status": "PENDING_CAPACITY_NOT_PRODUCTION_CLEARANCE",
+  "actual_available_concurrency": 4,
+  "occupied": [
+    "root reviewlead/intake",
+    "fresh source-only Tamid161 seventycores",
+    "fresh source-only Tamid162 seventycores",
+    "nonblind restriction evidence164"
+  ],
+  "candidate_windows": [
+    {
+      "job": "bavli_sanhedrin",
+      "owner": "/root/sanhedrin",
+      "epoch": 2,
+      "base_snapshot": "b4575728a42e6d57296e8b079cdd84fea74831dfacbaa9d7f15aff767daf79c7",
+      "refs": [
+        "Sanhedrin 2b:3",
+        "Sanhedrin 3b:2"
+      ],
+      "actual_source_cores": 20,
+      "original_plan_intersection": 0,
+      "review_cohort_if_dispatched": "20risk-targeted expansion cores, never original probability completion"
+    },
+    {
+      "job": "bavli_horayot",
+      "owner": "L05/horayot",
+      "epoch": 2,
+      "base_snapshot": "5ede66ab9a33ec18fb422bf558f8e085f79127d27cfb6a10d3b59e8300d9cfaf",
+      "refs": [
+        "Horayot 5b:2",
+        "Horayot 6a:4"
+      ],
+      "actual_source_cores": 20,
+      "original_plan_intersection": 10,
+      "review_cohort_if_dispatched": "10original planned coordinates plus10separately identified targeted expansion coordinates; deduplicate before credit"
+    }
+  ],
+  "concrete_blocker": "All four local execution slots currently occupied. No source-only reader or paired comparator assigned to either proposed20core window yet.",
+  "next_capacity_action": "After restriction evidence164 completes, assess one fresh20core reader slot while retaining Tamid census comparison priority; source freeze plus actual comparator availability required before review-capacity clearance. Recheck existing readings/overlap first.",
+  "authority": "Reviewlead assessment only; coordinator prospectivegate/owner/base/epoch authorization stillrequired.",
+  "production_dispatch_authorized": false,
+  "promotion_authorized": false,
+  "hold160_preserved": true,
+  "no_new_credit": true
+}

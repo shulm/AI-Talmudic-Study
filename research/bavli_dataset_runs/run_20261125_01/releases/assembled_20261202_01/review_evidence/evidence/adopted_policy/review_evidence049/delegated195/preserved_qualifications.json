@@ -1,0 +1,97 @@
+{
+  "R01": {
+    "status": "UNCHANGED_READER_ONLY_ENDPOINT_DEFECT",
+    "reader_record": "h179.18.e",
+    "finding": {
+      "id": "H184-R01",
+      "refs": [
+        "Horayot 6a:1"
+      ],
+      "kind": "reader_defect",
+      "category": "reader_runner_endpoint_contract",
+      "severity": "medium",
+      "reader_record_ids": [
+        "h179.18.e"
+      ],
+      "producer_record_ids": [
+        "horprep20261130_6a_1_edges_1"
+      ],
+      "evidence": [
+        {
+          "ref": "Horayot 6a:1",
+          "start_char": 0,
+          "end_char": 16,
+          "quote": "אף חטאת לא נאכלת"
+        }
+      ],
+      "initial_interpretation": "Frozen reader uses continuation with claims endpoints. Pinned runner validate_apply requires structure endpoints for continuation. JSON schema alone permits this, but reader validation_receipt and intake183 blanket typed-edge pass overstate runner compatibility. Producer continuation is correctly structure-to-structure.",
+      "final_interpretation": "Frozen reader uses continuation with claims endpoints. Pinned runner validate_apply requires structure endpoints for continuation. JSON schema alone permits this, but reader validation_receipt and intake183 blanket typed-edge pass overstate runner compatibility. Producer continuation is correctly structure-to-structure.",
+      "correction_history": [],
+      "resolution_state": "preserved_nonproducer_observation",
+      "proposed_action": "Append an explicit reader/intake erratum; preserve original bytes. A future corrected reader graph can connect structure records for continuation. Do not penalize producer or silently rewrite frozen reader.",
+      "affected_layers": [
+        "edges"
+      ],
+      "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+    },
+    "explanation": "Pinned runner requires continuation structure-to-structure; frozen reader claims-to-claims edge remains unchanged. No producer repair is expected to alter reader bytes; no blanket source-evidence invalidity."
+  },
+  "U01": {
+    "status": "PRESERVED_SOURCE_AMBIGUITY_EXPLICITLY_PROPAGATED",
+    "finding": {
+      "id": "H184-U01",
+      "refs": [
+        "Horayot 6a:2"
+      ],
+      "kind": "unresolved_source_ambiguity",
+      "category": "quotation_boundary_uncertainty",
+      "severity": "low",
+      "reader_record_ids": [
+        "h179.19.a1",
+        "h179.19.c1"
+      ],
+      "producer_record_ids": [
+        "horprep20261130_6a_2_attributions_1",
+        "horprep20261130_6a_2_attributions_2"
+      ],
+      "evidence": [
+        {
+          "ref": "Horayot 6a:2",
+          "start_char": 0,
+          "end_char": 21,
+          "quote": "כיוצא בו אמר רבי יוסי"
+        },
+        {
+          "ref": "Horayot 6a:2",
+          "start_char": 107,
+          "end_char": 125,
+          "quote": "הכל עולה סלקא דעתך"
+        }
+      ],
+      "initial_interpretation": "The introductory Yosei attribution is clear; the exact quoted-speech versus anonymous rhetorical-gloss boundary is not. Producer direct attribution is plausible but less cautious than the reader; no false attribution is established by this uncertainty alone.",
+      "final_interpretation": "The introductory Yosei attribution is clear; the exact quoted-speech versus anonymous rhetorical-gloss boundary is not. Producer direct attribution is plausible but less cautious than the reader; no false attribution is established by this uncertainty alone.",
+      "correction_history": [],
+      "resolution_state": "preserved_nonproducer_observation",
+      "proposed_action": "Retain boundary uncertainty when exporting exact speaker spans. No historical identity reassignment without evidence.",
+      "affected_layers": [
+        "attributions",
+        "utterances"
+      ],
+      "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+    },
+    "revised_uncertainty_record_ids": [
+      "horrepair184_rev_6a_2_claims_1",
+      "horrepair184_rev_6a_2_positions_1",
+      "horrepair184_rev_6a_2_utterances_1",
+      "horrepair184_rev_6a_2_claims_2",
+      "horrepair184_rev_6a_2_attributions_1",
+      "horrepair184_rev_6a_2_attributions_2",
+      "horrepair184_rev_6a_2_positions_2"
+    ]
+  },
+  "5b13": "Majority is the Meir doctrinal premise; sages-identification deduction is narrator reasoning. Do not present full combined claim as verbatim Meir speech.",
+  "6a3": "Court-only distinction repaired. General bull terminology cannot turn local idolatry sin-offering goats into bulls;5a:2 preserves both offerings.",
+  "source_reading_credit_change": 0,
+  "comparison_credit_change": 0,
+  "eligibility_change": false
+}

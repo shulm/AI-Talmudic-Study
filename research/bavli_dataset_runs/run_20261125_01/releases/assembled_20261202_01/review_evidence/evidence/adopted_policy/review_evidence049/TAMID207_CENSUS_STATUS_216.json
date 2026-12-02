@@ -1,0 +1,44 @@
+{
+  "artifact_kind": "exact_version_tamid_census_review_status",
+  "snapshot_sha256": "13f03ad8af8ed3056ea3517a84a1a487cfd5a017e96dbc9b5fc9abb295946fe3",
+  "source_reading_census": 207,
+  "current_version_review_evidence_union": 207,
+  "components": [
+    {
+      "kind": "historicalcomparisonapplicability",
+      "count": 177,
+      "receipt": "TAMID202_APPLICABILITY_INTAKE_212.json",
+      "equivalent_closures": 162,
+      "delta_affected_checked": 15,
+      "not_full_semantic_reread": true
+    },
+    {
+      "kind": "new_NONBLINDcomparison",
+      "count": 30,
+      "receipt": "TAMID203_COMPARISON_INTAKE_215.json",
+      "verdict": "REWORK_TARGETED"
+    }
+  ],
+  "set_evidence": "delegated202/core_refs.json exact177+30disjoint207;215matchesremaining30",
+  "governing_status": "REWORK_TARGETED_NOT_ADMITTED",
+  "open_producer_finding": "203-P1 Tamid26b6two-gate objection relation absent; question/premise/answer retained. Exactauthorizedrepair/recheckrequired ifaccepted.",
+  "retained": [
+    "174P1withdrawal",
+    "152/174/177/203readerdefects",
+    "lexical/attribution uncertainty",
+    "externalYomaabbreviationcontext",
+    "source-onlyinitial30granularitylimit"
+  ],
+  "admission_prerequisites": [
+    "Resolve203P1 through source-supported immutablecorrection andindependentrecheck or supportedadjudication",
+    "Applicablecurrentrecord/cellrestriction ledger and taskuseconstraints",
+    "Actualapprovedproductionobservationinventory for466identifiedcandidatecells; do notassumeabsent orfabricate;gatecellhash includesproposal_execution",
+    "Adoptedcompletionpolicy/exposure/sessionprovenance/evidenceadapters andindependentverifier",
+    "Gate211 realcompleteevidencerun; producerobservationspermittedseparatefromindependentcensusreview"
+  ],
+  "no_forced_pass": true,
+  "full_admission": false,
+  "ml_eligible": false,
+  "human_certification": false,
+  "eligibility_change": false
+}

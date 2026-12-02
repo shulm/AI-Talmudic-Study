@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "validation_scope": "Common JSON schema; exact original Unicode offsets/quotes; unique IDs, links and typed edge endpoints; core span hashes and primary exact partitions; 70 cores x 8 bounded layer pass entries. Does not validate scholarly truth, production replay, ownership or eligibility.",
+  "core_ref_count": 70,
+  "context_refs_read_count": 10,
+  "record_counts": {
+    "structure": 71,
+    "utterances": 235,
+    "claims": 203,
+    "positions": 205,
+    "attributions": 235,
+    "questions": 31,
+    "edges": 63
+  },
+  "record_count": 1043,
+  "evidence_count": 1043,
+  "coverage_entries": 560,
+  "reading_sha256": "a024111a3add8acfd10c27983c3d5b7a68abbc56fc9c03a88f605ae9a4436b18",
+  "exposure_sha256": "8e4943c31ea0f406e67d3584670b27b021dfa11d6afa6159cd023a1947720a6a",
+  "job_sha256": "88828389e5403069c2e890c0c175c67e634ea74c24f509f5f23254d98e8cd6a0",
+  "source_sha256": "d37fab6314d84a21da855c5b5d8b91f8bfc594b336817e13393e383ffdcd453d",
+  "schema_sha256": "43638e2127e40eeb33124f5e884c980bcf8bd7a6a84ba37896b1c8f65cd7f7aa",
+  "protocol_sha256": "ee727cd4cb9f19f893a2d4f2232c7df0e9e323647d7336c6eae3edbc86b1ceb2",
+  "original_schema_sha256": "22f679c21fa0c12eab0e3a686a4069b0a628415290b7204e57ac92d368de60f9",
+  "frozen_plan_hash_from_job_not_independently_read": "ea6f083d85b1e49a42c135878c628dea969ea2f01527ea1669ba07019a0d448e",
+  "neutral_plan_sha256_from_job": "d62a91891511999a043beadd3bf8973017c7c0c8e4ab3970a1b2b82900821ec7",
+  "utc": "2026-11-30T19:55:34.733762+00:00",
+  "failures_retained": [
+    {
+      "attempt": "build_v2.py",
+      "failure": "Manual clause boundary בית המטבחיים matched an earlier mention in 30b:8, detected by monotonicity assertion before artifacts were written",
+      "correction": "build_v3.py locates manually specified starts sequentially; initial scripts retained"
+    },
+    {
+      "attempt": "build.py",
+      "failure": "UnicodeEncodeError printing source metadata under cp1252 console after successful hashes",
+      "correction": "build_v2.py sets stdout UTF-8; initial script retained unchanged"
+    }
+  ]
+}

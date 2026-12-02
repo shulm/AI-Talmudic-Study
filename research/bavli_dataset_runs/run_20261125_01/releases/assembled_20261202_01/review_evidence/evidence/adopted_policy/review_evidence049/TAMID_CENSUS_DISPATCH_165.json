@@ -1,0 +1,30 @@
+{
+  "artifact_kind": "actual_independent_reader_dispatch_checkpoint",
+  "source_coordinate_receipt": "TAMID_PLAN_INTERSECTION_163.json",
+  "active_readers": [
+    {
+      "agent": "/root/reader_tamid161",
+      "fork_turns": "none",
+      "job": "jobs/bavli_tamid_census161.json",
+      "cores": 70,
+      "output": "delegated161"
+    },
+    {
+      "agent": "/root/reader_tamid162",
+      "fork_turns": "none",
+      "job": "jobs/bavli_tamid_census162.json",
+      "cores": 70,
+      "output": "delegated162"
+    }
+  ],
+  "input_scope": "Neutral source/common only; no annotations or producer histories. Disjoint140missing plannedcores; existing67 preserved.",
+  "active_nonblind_evidence_worker": {
+    "agent": "/root/compare_tamid152",
+    "output": "delegated164",
+    "scope": "Existing restriction exactrecordbindings, no newsemanticreview or readerdraftaccess"
+  },
+  "new_credit": 0,
+  "production_hold": "REVIEW_HOLD_DISPOSITION_160.json retained",
+  "comparison_gate": "Freeze/intake each reading before separate comparison against66c1f86a; no CURRENT substitution",
+  "remaining_global_plan_accounting": "Do not infer globalplannedmissing from totals; actual all37 intersections stillpending."
+}

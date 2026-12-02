@@ -1,0 +1,7 @@
+# Technical intake246 — Horayot237
+
+PASS mechanical bindings; preserve REWORK_TARGETED. Recommend20 new comparison coordinates, subject to root acceptance. All20cores/160cells,45core+3context claim maps,218reader inventories, source and record hashes,586quote-offset occurrences, reader/producer zero dispositions, both reader freezes and the open-tails-only correction were checked. Preserved uncertainty metadata and237-P1/P2/U1/U2 remain unresolved.
+
+Exact prior union is1,421 mapped coordinates: delegated1991,351 already includes all20Horayot184 coordinates; Tamid203 adds30, Horayot218 adds20, Sotah233 adds20. The initial dispatch redundantly listed184; root acknowledged this dispatch-only error. No global-count correction is needed. audit.json positively enumerates those20historical duplicate coordinates and every added coordinate. The20Horayot237 coordinates have zero duplicates against that union. If accepted, totals become1,441 mapped /1,447 reported, including the same6unmapped historical Berakhot credits. Source union remains2,576; source credit0.
+
+No semantic reread or runner replay was performed here; those statements remain attributed to comparator237. Mechanical validity is not scholarly certification. No admission, promotion or eligibility follows. Frozen inputs were not modified and no mutating builder was run. INPUT_HASHES.json binds36read artifacts; MANIFEST.json freezes this additive intake.

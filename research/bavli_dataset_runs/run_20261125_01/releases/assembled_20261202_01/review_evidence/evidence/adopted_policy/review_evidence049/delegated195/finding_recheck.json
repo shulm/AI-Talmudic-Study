@@ -1,0 +1,1132 @@
+{
+  "mode": "NONBLIND independent bounded recheck",
+  "scope": "14 original producer finding rows and changed/dependent records only",
+  "external_independent_review_read": false,
+  "findings": [
+    {
+      "original_finding_id": "H184-P01",
+      "original_finding_unchanged": {
+        "id": "H184-P01",
+        "refs": [
+          "Horayot 5b:7"
+        ],
+        "kind": "producer_error",
+        "category": "transmitter_holder_conflation",
+        "severity": "high",
+        "reader_record_ids": [
+          "h179.7.a",
+          "h179.7.a2",
+          "h179.7.c2.p"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_5b_7_attributions_2",
+          "horprep20261130_5b_7_positions_2",
+          "horprep20261130_5b_7_attributions_3"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 5b:7",
+            "start_char": 88,
+            "end_char": 110,
+            "quote": "ר\"ש בן אלעזר אומר משמו"
+          },
+          {
+            "ref": "Horayot 5a:7",
+            "start_char": 0,
+            "end_char": 13,
+            "quote": "רבי מאיר אומר"
+          },
+          {
+            "ref": "Horayot 5a:8",
+            "start_char": 0,
+            "end_char": 28,
+            "quote": "רבי שמעון בן אלעזר אומר משמו"
+          }
+        ],
+        "initial_interpretation": "Transmission record correctly identifies Meir contextually, but separate holder records still assign the transmitted rule to Shimon ben Elazar without qualification. The source establishes him as transmitter, not an independently attested holder of this report.",
+        "final_interpretation": "Transmission record correctly identifies Meir contextually, but separate holder records still assign the transmitted rule to Shimon ben Elazar without qualification. The source establishes him as transmitter, not an independently attested holder of this report.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Revise holder attribution and position consistently with the contextual Meir antecedent, or explicitly retain unresolved reported holder; preserve transmitter and antecedent uncertainty. Quarantine affected scholar-position exports pending recheck.",
+        "affected_layers": [
+          "attributions",
+          "positions",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Holder is now Rabbi Meir, contextually resolved through5a:7–8; Shimon ben Elazar remains transmitter. Revised attribution and position both disclose antecedent uncertainty; no independently maintained transmitter view is asserted.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_rev_5b_7_attributions_2",
+        "horrepair184_rev_5b_7_positions_2",
+        "horrepair184_rev_5b_7_attributions_3"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_5b_7_claims_2",
+        "horprep20261130_5b_7_questions_1",
+        "horrepair184_rev_5b_7_attributions_2",
+        "horrepair184_rev_5b_7_attributions_3",
+        "horrepair184_rev_5b_7_positions_2"
+      ],
+      "original_record_successors": {
+        "horprep20261130_5b_7_attributions_2": "horrepair184_rev_5b_7_attributions_2",
+        "horprep20261130_5b_7_positions_2": "horrepair184_rev_5b_7_positions_2",
+        "horprep20261130_5b_7_attributions_3": "horrepair184_rev_5b_7_attributions_3"
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 5b:7",
+          "start_char": 88,
+          "end_char": 110,
+          "quote": "ר\"ש בן אלעזר אומר משמו"
+        },
+        {
+          "ref": "Horayot 5a:7",
+          "start_char": 0,
+          "end_char": 13,
+          "quote": "רבי מאיר אומר"
+        },
+        {
+          "ref": "Horayot 5a:8",
+          "start_char": 0,
+          "end_char": 28,
+          "quote": "רבי שמעון בן אלעזר אומר משמו"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P02-5",
+      "original_finding_unchanged": {
+        "id": "H184-P02-5",
+        "refs": [
+          "Horayot 5b:5"
+        ],
+        "kind": "producer_error",
+        "category": "typed_claim_omission",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h179.5.c3",
+          "h179.5.c4"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_5b_5_claims_1",
+          "horprep20261130_5b_5_claims_2",
+          "horprep20261130_5b_5_claims_3"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 5b:5",
+            "start_char": 81,
+            "end_char": 94,
+            "quote": "ר\"ש תמניא בעי"
+          },
+          {
+            "ref": "Horayot 5b:5",
+            "start_char": 136,
+            "end_char": 153,
+            "quote": "רבי שמעון לית ליה"
+          }
+        ],
+        "initial_interpretation": "Two independently found elimination premises are absent from claims/positions. Reconciliation mentions them, so full-proposal recall differs from typed-layer recall.",
+        "final_interpretation": "Two independently found elimination premises are absent from claims/positions. Reconciliation mentions them, so full-proposal recall differs from typed-layer recall.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Add source-anchored seven-to-eight conditional premise and tribal-court exclusion with Rabbi Shimon attribution, conditions and their eliminative role. Preserve both occurrences.",
+        "affected_layers": [
+          "claims",
+          "positions",
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Both missing premises now exist as conditional claims with positions and attributions: seven sinning tribes require eight bulls for Rabbi Shimon, and tribal-court instruction does not incur this bull liability. Eliminative answer edges narrow the setting question; they do not make the failed proof successful.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_5b_5_seven_eight_c",
+        "horrepair184_5b_5_seven_eight_p",
+        "horrepair184_5b_5_seven_eight_a",
+        "horrepair184_5b_5_seven_eliminates",
+        "horrepair184_5b_5_tribal_exclusion_c",
+        "horrepair184_5b_5_tribal_exclusion_p",
+        "horrepair184_5b_5_tribal_exclusion_a",
+        "horrepair184_5b_5_tribal_eliminates"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_5b_5_questions_1",
+        "horprep20261130_5b_5_utterances_1",
+        "horrepair184_5b_5_seven_eight_a",
+        "horrepair184_5b_5_seven_eight_c",
+        "horrepair184_5b_5_seven_eight_p",
+        "horrepair184_5b_5_seven_eliminates",
+        "horrepair184_5b_5_tribal_eliminates",
+        "horrepair184_5b_5_tribal_exclusion_a",
+        "horrepair184_5b_5_tribal_exclusion_c",
+        "horrepair184_5b_5_tribal_exclusion_p"
+      ],
+      "original_record_successors": {
+        "horprep20261130_5b_5_claims_1": null,
+        "horprep20261130_5b_5_claims_2": null,
+        "horprep20261130_5b_5_claims_3": null
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 5b:5",
+          "start_char": 81,
+          "end_char": 94,
+          "quote": "ר\"ש תמניא בעי"
+        },
+        {
+          "ref": "Horayot 5b:5",
+          "start_char": 136,
+          "end_char": 153,
+          "quote": "רבי שמעון לית ליה"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P02-11",
+      "original_finding_unchanged": {
+        "id": "H184-P02-11",
+        "refs": [
+          "Horayot 5b:11"
+        ],
+        "kind": "producer_error",
+        "category": "typed_claim_omission",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h179.11.c3",
+          "h179.11.c4"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_5b_11_claims_1",
+          "horprep20261130_5b_11_claims_2",
+          "horprep20261130_5b_11_claims_3"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 5b:11",
+            "start_char": 90,
+            "end_char": 103,
+            "quote": "שמנה פרים בעי"
+          },
+          {
+            "ref": "Horayot 5b:11",
+            "start_char": 150,
+            "end_char": 167,
+            "quote": "רבי שמעון לית ליה"
+          }
+        ],
+        "initial_interpretation": "Two independently found elimination premises are absent from claims/positions. Reconciliation mentions them, so full-proposal recall differs from typed-layer recall.",
+        "final_interpretation": "Two independently found elimination premises are absent from claims/positions. Reconciliation mentions them, so full-proposal recall differs from typed-layer recall.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Add source-anchored seven-to-eight conditional premise and tribal-court exclusion with Rabbi Shimon attribution, conditions and their eliminative role. Preserve both occurrences.",
+        "affected_layers": [
+          "claims",
+          "positions",
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Repeated occurrence independently gains both premises and their eliminative roles. It is not deduplicated into5b:5. Existing rejection by5b:12 remains; later successful proof13 is distinct.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_5b_11_seven_eight_c",
+        "horrepair184_5b_11_seven_eight_p",
+        "horrepair184_5b_11_seven_eight_a",
+        "horrepair184_5b_11_seven_eliminates",
+        "horrepair184_5b_11_tribal_exclusion_c",
+        "horrepair184_5b_11_tribal_exclusion_p",
+        "horrepair184_5b_11_tribal_exclusion_a",
+        "horrepair184_5b_11_tribal_eliminates"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_5b_11_questions_1",
+        "horprep20261130_5b_11_utterances_1",
+        "horrepair184_5b_11_seven_eight_a",
+        "horrepair184_5b_11_seven_eight_c",
+        "horrepair184_5b_11_seven_eight_p",
+        "horrepair184_5b_11_seven_eliminates",
+        "horrepair184_5b_11_tribal_eliminates",
+        "horrepair184_5b_11_tribal_exclusion_a",
+        "horrepair184_5b_11_tribal_exclusion_c",
+        "horrepair184_5b_11_tribal_exclusion_p"
+      ],
+      "original_record_successors": {
+        "horprep20261130_5b_11_claims_1": null,
+        "horprep20261130_5b_11_claims_2": null,
+        "horprep20261130_5b_11_claims_3": null
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 5b:11",
+          "start_char": 90,
+          "end_char": 103,
+          "quote": "שמנה פרים בעי"
+        },
+        {
+          "ref": "Horayot 5b:11",
+          "start_char": 150,
+          "end_char": 167,
+          "quote": "רבי שמעון לית ליה"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P03",
+      "original_finding_unchanged": {
+        "id": "H184-P03",
+        "refs": [
+          "Horayot 5b:13"
+        ],
+        "kind": "producer_error",
+        "category": "typed_claim_omission",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h179.13.c2"
+        ],
+        "producer_record_ids": [],
+        "evidence": [
+          {
+            "ref": "Horayot 5b:13",
+            "start_char": 74,
+            "end_char": 98,
+            "quote": "אילימא רבי מאיר רובא בעי"
+          }
+        ],
+        "initial_interpretation": "Meir majority premise is present only in reconciliation/raw source, absent from typed claims.",
+        "final_interpretation": "Meir majority premise is present only in reconciliation/raw source, absent from typed claims.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Add the elimination premise with local one-tribe scope and relation to sages identification.",
+        "affected_layers": [
+          "claims",
+          "positions",
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR_WITH_USE_QUALIFICATION",
+      "own_source_assessment": "Typed majority premise is restored and supports identification of the sages. Proposition also contains the anonymous narrator conclusion that Meir is not the sages here. Meir holder metadata is accepted only for the doctrinal majority premise; the combined sentence is not verbatim Meir speech or a claim that he identified himself. This qualification remains necessary for use.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_5b_13_meir_majority_c",
+        "horrepair184_5b_13_meir_majority_p",
+        "horrepair184_5b_13_meir_majority_a",
+        "horrepair184_5b_13_majority_supports_identification"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_5b_13_claims_1",
+        "horprep20261130_5b_13_questions_1",
+        "horprep20261130_5b_13_utterances_1",
+        "horrepair184_5b_13_majority_supports_identification",
+        "horrepair184_5b_13_meir_majority_a",
+        "horrepair184_5b_13_meir_majority_c",
+        "horrepair184_5b_13_meir_majority_p"
+      ],
+      "original_record_successors": {},
+      "source_evidence": [
+        {
+          "ref": "Horayot 5b:13",
+          "start_char": 74,
+          "end_char": 98,
+          "quote": "אילימא רבי מאיר רובא בעי"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P04",
+      "original_finding_unchanged": {
+        "id": "H184-P04",
+        "refs": [
+          "Horayot 6a:3"
+        ],
+        "kind": "producer_error",
+        "category": "typed_claim_omission",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h179.20.c4"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_6a_3_questions_1"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 6a:3",
+            "start_char": 224,
+            "end_char": 262,
+            "quote": "לרבי מאיר דאמר בית דין מביאין ולא צבור"
+          }
+        ],
+        "initial_interpretation": "Meir court-only premise is correctly mentioned in the question but absent as a typed doctrinal claim; it is not another hypothetical chronology.",
+        "final_interpretation": "Meir court-only premise is correctly mentioned in the question but absent as a typed doctrinal claim; it is not another hypothetical chronology.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Add the asserted court-versus-public premise without turning the anonymous twelve-sins scenario into Meir's historical report.",
+        "affected_layers": [
+          "claims",
+          "positions",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR_WITH_USE_QUALIFICATION",
+      "own_source_assessment": "Asserted court-only doctrinal premise restored separately from anonymous hypothetical twelve-sin scenario. Added word פר is supported as general Meir doctrine by5a:7, but local6a:3 accounting is twelve sin-offering goats in an idolatry setting (5a:2). Do not relabel those goats as bulls; prefer source-neutral קרבן in any future wording refinement. The repaired court-versus-public distinction is correct.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_6a_3_meir_court_only_c",
+        "horrepair184_6a_3_meir_court_only_p",
+        "horrepair184_6a_3_meir_court_only_a",
+        "horrepair184_6a_3_court_premise_question"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_6a_3_questions_1",
+        "horprep20261130_6a_3_utterances_1",
+        "horrepair184_6a_3_court_premise_question",
+        "horrepair184_6a_3_meir_court_only_a",
+        "horrepair184_6a_3_meir_court_only_c",
+        "horrepair184_6a_3_meir_court_only_p"
+      ],
+      "original_record_successors": {
+        "horprep20261130_6a_3_questions_1": null
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 6a:3",
+          "start_char": 224,
+          "end_char": 262,
+          "quote": "לרבי מאיר דאמר בית דין מביאין ולא צבור"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P05-5b_2",
+      "original_finding_unchanged": {
+        "id": "H184-P05-5b_2",
+        "refs": [
+          "Horayot 5b:2"
+        ],
+        "kind": "producer_error",
+        "category": "negation_status_scope",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h179.2.c1",
+          "h179.2.c2",
+          "h179.2.c3",
+          "h179.2.c4"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_5b_2_claims_1",
+          "horprep20261130_5b_2_claims_2",
+          "horprep20261130_5b_2_positions_1",
+          "horprep20261130_5b_2_positions_2"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 5b:2",
+            "start_char": 75,
+            "end_char": 98,
+            "quote": "להכי כתיב לכל העם בשגגה"
+          }
+        ],
+        "initial_interpretation": "The producer proposition states the rejection/exclusion itself, yet assertion_mode and position status label that whole proposition rejected. At5b:2 each proposition also bundles hypothetical and accepted exclusion. Prose is informative but typed truth/status is inconsistent.",
+        "final_interpretation": "The producer proposition states the rejection/exclusion itself, yet assertion_mode and position status label that whole proposition rejected. At5b:2 each proposition also bundles hypothetical and accepted exclusion. Prose is informative but typed truth/status is inconsistent.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Separate rejected hypothesis from accepted rebuttal, or keep the existing negative proposition and mark its own asserted status. Revalidate positions and edges against the revised propositions.",
+        "affected_layers": [
+          "claims",
+          "positions",
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Two rejected hypotheses now have their own narrower claims; two new asserted rebuttals state each verse exclusion. Revised positions and attribution scope align. Rebuttal-to-hypothesis objection edges and rebuttal-to-question answers preserve both branches.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_rev_5b_2_claims_1",
+        "horrepair184_rev_5b_2_positions_1",
+        "horrepair184_rev_5b_2_attributions_1",
+        "horrepair184_rev_5b_2_edges_1",
+        "horrepair184_rev_5b_2_claims_2",
+        "horrepair184_rev_5b_2_positions_2",
+        "horrepair184_rev_5b_2_attributions_2",
+        "horrepair184_rev_5b_2_edges_2",
+        "horrepair184_5b_2_rebuttal1_c",
+        "horrepair184_5b_2_rebuttal1_p",
+        "horrepair184_5b_2_rebuttal1_a",
+        "horrepair184_5b_2_rebuttal1_objection",
+        "horrepair184_5b_2_rebuttal2_c",
+        "horrepair184_5b_2_rebuttal2_p",
+        "horrepair184_5b_2_rebuttal2_a",
+        "horrepair184_5b_2_rebuttal2_objection"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_5b_2_questions_1",
+        "horprep20261130_5b_2_utterances_1",
+        "horrepair184_5b_2_rebuttal1_a",
+        "horrepair184_5b_2_rebuttal1_c",
+        "horrepair184_5b_2_rebuttal1_objection",
+        "horrepair184_5b_2_rebuttal1_p",
+        "horrepair184_5b_2_rebuttal2_a",
+        "horrepair184_5b_2_rebuttal2_c",
+        "horrepair184_5b_2_rebuttal2_objection",
+        "horrepair184_5b_2_rebuttal2_p",
+        "horrepair184_rev_5b_2_attributions_1",
+        "horrepair184_rev_5b_2_attributions_2",
+        "horrepair184_rev_5b_2_claims_1",
+        "horrepair184_rev_5b_2_claims_2",
+        "horrepair184_rev_5b_2_edges_1",
+        "horrepair184_rev_5b_2_edges_2",
+        "horrepair184_rev_5b_2_positions_1",
+        "horrepair184_rev_5b_2_positions_2"
+      ],
+      "original_record_successors": {
+        "horprep20261130_5b_2_claims_1": "horrepair184_rev_5b_2_claims_1",
+        "horprep20261130_5b_2_claims_2": "horrepair184_rev_5b_2_claims_2",
+        "horprep20261130_5b_2_positions_1": "horrepair184_rev_5b_2_positions_1",
+        "horprep20261130_5b_2_positions_2": "horrepair184_rev_5b_2_positions_2"
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 5b:2",
+          "start_char": 75,
+          "end_char": 98,
+          "quote": "להכי כתיב לכל העם בשגגה"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P05-5b_17",
+      "original_finding_unchanged": {
+        "id": "H184-P05-5b_17",
+        "refs": [
+          "Horayot 5b:17"
+        ],
+        "kind": "producer_error",
+        "category": "negation_status_scope",
+        "severity": "high",
+        "reader_record_ids": [
+          "h179.17.c1",
+          "h179.17.c2",
+          "h179.17.c3"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_5b_17_claims_1",
+          "horprep20261130_5b_17_claims_2",
+          "horprep20261130_5b_17_positions_1",
+          "horprep20261130_5b_17_positions_2"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 5b:17",
+            "start_char": 53,
+            "end_char": 83,
+            "quote": "אם ללמד שהם שנים והלא כבר נאמר"
+          }
+        ],
+        "initial_interpretation": "The producer proposition states the rejection/exclusion itself, yet assertion_mode and position status label that whole proposition rejected. At5b:2 each proposition also bundles hypothetical and accepted exclusion. Prose is informative but typed truth/status is inconsistent.",
+        "final_interpretation": "The producer proposition states the rejection/exclusion itself, yet assertion_mode and position status label that whole proposition rejected. At5b:2 each proposition also bundles hypothetical and accepted exclusion. Prose is informative but typed truth/status is inconsistent.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Separate rejected hypothesis from accepted rebuttal, or keep the existing negative proposition and mark its own asserted status. Revalidate positions and edges against the revised propositions.",
+        "affected_layers": [
+          "claims",
+          "positions",
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Existing negative exclusion propositions now asserted, with corresponding accepted local statuses. New rejected numerical-only and edibility hypotheses remain explicitly nonfinal possibilities within Rabbi Shimon exposition. They are not affirmative maintained rulings. Continued conclusion6a:1 and structural continuation preserved.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_rev_5b_17_claims_1",
+        "horrepair184_rev_5b_17_positions_1",
+        "horrepair184_rev_5b_17_edges_1",
+        "horrepair184_rev_5b_17_claims_2",
+        "horrepair184_rev_5b_17_positions_2",
+        "horrepair184_rev_5b_17_edges_2",
+        "horrepair184_rev_5b_17_attributions_1",
+        "horrepair184_rev_5b_17_attributions_2",
+        "horrepair184_5b_17_numeric_hypothesis_c",
+        "horrepair184_5b_17_numeric_hypothesis_p",
+        "horrepair184_5b_17_numeric_hypothesis_a",
+        "horrepair184_5b_17_numeric_hypothesis_rebutted",
+        "horrepair184_5b_17_edibility_hypothesis_c",
+        "horrepair184_5b_17_edibility_hypothesis_p",
+        "horrepair184_5b_17_edibility_hypothesis_a",
+        "horrepair184_5b_17_edibility_hypothesis_rebutted"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_5b_17_questions_1",
+        "horprep20261130_5b_17_utterances_1",
+        "horrepair184_5b_17_edibility_hypothesis_a",
+        "horrepair184_5b_17_edibility_hypothesis_c",
+        "horrepair184_5b_17_edibility_hypothesis_p",
+        "horrepair184_5b_17_edibility_hypothesis_rebutted",
+        "horrepair184_5b_17_numeric_hypothesis_a",
+        "horrepair184_5b_17_numeric_hypothesis_c",
+        "horrepair184_5b_17_numeric_hypothesis_p",
+        "horrepair184_5b_17_numeric_hypothesis_rebutted",
+        "horrepair184_rev_5b_17_attributions_1",
+        "horrepair184_rev_5b_17_attributions_2",
+        "horrepair184_rev_5b_17_claims_1",
+        "horrepair184_rev_5b_17_claims_2",
+        "horrepair184_rev_5b_17_edges_1",
+        "horrepair184_rev_5b_17_edges_2",
+        "horrepair184_rev_5b_17_positions_1",
+        "horrepair184_rev_5b_17_positions_2"
+      ],
+      "original_record_successors": {
+        "horprep20261130_5b_17_claims_1": "horrepair184_rev_5b_17_claims_1",
+        "horprep20261130_5b_17_claims_2": "horrepair184_rev_5b_17_claims_2",
+        "horprep20261130_5b_17_positions_1": "horrepair184_rev_5b_17_positions_1",
+        "horprep20261130_5b_17_positions_2": "horrepair184_rev_5b_17_positions_2"
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 5b:17",
+          "start_char": 53,
+          "end_char": 83,
+          "quote": "אם ללמד שהם שנים והלא כבר נאמר"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P05-6a_2",
+      "original_finding_unchanged": {
+        "id": "H184-P05-6a_2",
+        "refs": [
+          "Horayot 6a:2"
+        ],
+        "kind": "producer_error",
+        "category": "negation_status_scope",
+        "severity": "high",
+        "reader_record_ids": [
+          "h179.19.c1"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_6a_2_claims_1",
+          "horprep20261130_6a_2_positions_1"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 6a:2",
+            "start_char": 107,
+            "end_char": 155,
+            "quote": "הכל עולה סלקא דעתך אפשר שחטאת עולה אלא הכל כעולה"
+          }
+        ],
+        "initial_interpretation": "The producer proposition states the rejection/exclusion itself, yet assertion_mode and position status label that whole proposition rejected. At5b:2 each proposition also bundles hypothetical and accepted exclusion. Prose is informative but typed truth/status is inconsistent.",
+        "final_interpretation": "The producer proposition states the rejection/exclusion itself, yet assertion_mode and position status label that whole proposition rejected. At5b:2 each proposition also bundles hypothetical and accepted exclusion. Prose is informative but typed truth/status is inconsistent.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Separate rejected hypothesis from accepted rebuttal, or keep the existing negative proposition and mark its own asserted status. Revalidate positions and edges against the revised propositions.",
+        "affected_layers": [
+          "claims",
+          "positions",
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Negative identity proposition is now asserted, position states accepted rejection of sin-offering/burnt-offering identity, and answer edge follows the revised claim. Yosei versus anonymous gloss uncertainty propagates through utterance, both relevant claims, positions and attributions.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_rev_6a_2_claims_1",
+        "horrepair184_rev_6a_2_positions_1",
+        "horrepair184_rev_6a_2_edges_1",
+        "horrepair184_rev_6a_2_utterances_1",
+        "horrepair184_rev_6a_2_claims_2",
+        "horrepair184_rev_6a_2_attributions_1",
+        "horrepair184_rev_6a_2_attributions_2",
+        "horrepair184_rev_6a_2_positions_2",
+        "horrepair184_rev_6a_2_edges_3",
+        "horrepair184_rev_6a_2_edges_4",
+        "horrepair184_rev_6a_2_claims_3",
+        "horrepair184_rev_6a_2_claims_4",
+        "horrepair184_rev_6a_2_edges_2",
+        "horrepair184_rev_6a_2_positions_3",
+        "horrepair184_rev_6a_2_positions_4",
+        "horrepair184_rev_6a_2_attributions_3",
+        "horrepair184_rev_6a_2_attributions_4",
+        "horrepair184_6a_2_explicit_analogy"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_6a_1_claims_1",
+        "horprep20261130_6a_2_questions_1",
+        "horrepair184_6a_2_explicit_analogy",
+        "horrepair184_rev_6a_2_attributions_1",
+        "horrepair184_rev_6a_2_attributions_2",
+        "horrepair184_rev_6a_2_attributions_3",
+        "horrepair184_rev_6a_2_attributions_4",
+        "horrepair184_rev_6a_2_claims_1",
+        "horrepair184_rev_6a_2_claims_2",
+        "horrepair184_rev_6a_2_claims_3",
+        "horrepair184_rev_6a_2_claims_4",
+        "horrepair184_rev_6a_2_edges_1",
+        "horrepair184_rev_6a_2_edges_2",
+        "horrepair184_rev_6a_2_edges_3",
+        "horrepair184_rev_6a_2_edges_4",
+        "horrepair184_rev_6a_2_positions_1",
+        "horrepair184_rev_6a_2_positions_2",
+        "horrepair184_rev_6a_2_positions_3",
+        "horrepair184_rev_6a_2_positions_4",
+        "horrepair184_rev_6a_2_utterances_1"
+      ],
+      "original_record_successors": {
+        "horprep20261130_6a_2_claims_1": "horrepair184_rev_6a_2_claims_1",
+        "horprep20261130_6a_2_positions_1": "horrepair184_rev_6a_2_positions_1"
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 6a:2",
+          "start_char": 107,
+          "end_char": 155,
+          "quote": "הכל עולה סלקא דעתך אפשר שחטאת עולה אלא הכל כעולה"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P06",
+      "original_finding_unchanged": {
+        "id": "H184-P06",
+        "refs": [
+          "Horayot 5b:14"
+        ],
+        "kind": "producer_error",
+        "category": "argument_relation_endpoint",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h179.14.e1"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_5b_14_edges_1"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 5b:14",
+            "start_char": 48,
+            "end_char": 91,
+            "quote": "אמרי דכתיב ויעמד יהושפט בקהל יהודה וירושלים"
+          }
+        ],
+        "initial_interpretation": "The offered verse answers the source inquiry; its later challenge does not make it an objection to that inquiry.",
+        "final_interpretation": "The offered verse answers the source inquiry; its later challenge does not make it an objection to that inquiry.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Revise the specific edge to a supported endpoint/relation, or omit an unsupported duplicate edge while preserving the real argument. Recheck linked views.",
+        "affected_layers": [
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Offered congregation verse now answers the composite question, instead of objecting to the very request for a source. Later challenge remains correctly preserved at15. Partial answer to one branch of a composite question is allowed.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_rev_5b_14_edges_1"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_5b_14_claims_1",
+        "horprep20261130_5b_14_questions_1",
+        "horrepair184_rev_5b_14_edges_1"
+      ],
+      "original_record_successors": {
+        "horprep20261130_5b_14_edges_1": "horrepair184_rev_5b_14_edges_1"
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 5b:14",
+          "start_char": 48,
+          "end_char": 91,
+          "quote": "אמרי דכתיב ויעמד יהושפט בקהל יהודה וירושלים"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P07",
+      "original_finding_unchanged": {
+        "id": "H184-P07",
+        "refs": [
+          "Horayot 5b:15"
+        ],
+        "kind": "producer_error",
+        "category": "argument_relation_endpoint",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h179.15.e3"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_5b_15_edges_2"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 5b:15",
+            "start_char": 63,
+            "end_char": 85,
+            "quote": "אלא אמר רב אחא בר יעקב"
+          }
+        ],
+        "initial_interpretation": "The replacement verse proof answers the one-tribe source inquiry in14, not the local question whether Jerusalem differs because of Benjamin.",
+        "final_interpretation": "The replacement verse proof answers the one-tribe source inquiry in14, not the local question whether Jerusalem differs because of Benjamin.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Revise the specific edge to a supported endpoint/relation, or omit an unsupported duplicate edge while preserving the real argument. Recheck linked views.",
+        "affected_layers": [
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Replacement Benjamin proof now targets the source inquiry in14, rather than local Jerusalem objection in15. Rav Aha bar Yaakov attribution retained; later12-tribe objection remains visible.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_rev_5b_15_edges_2"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_5b_14_questions_1",
+        "horprep20261130_5b_15_claims_2",
+        "horrepair184_rev_5b_15_edges_2"
+      ],
+      "original_record_successors": {
+        "horprep20261130_5b_15_edges_2": "horrepair184_rev_5b_15_edges_2"
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 5b:15",
+          "start_char": 63,
+          "end_char": 85,
+          "quote": "אלא אמר רב אחא בר יעקב"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P08",
+      "original_finding_unchanged": {
+        "id": "H184-P08",
+        "refs": [
+          "Horayot 5b:16"
+        ],
+        "kind": "producer_error",
+        "category": "argument_relation_endpoint",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h179.16.e1"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_5b_16_edges_1"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 5b:16",
+            "start_char": 20,
+            "end_char": 39,
+            "quote": "דלמא הכי קא\"ל רחמנא"
+          }
+        ],
+        "initial_interpretation": "The twelve-tribes alternative objects to15's inference; it does not object to the identical alternative formulated as its own question.",
+        "final_interpretation": "The twelve-tribes alternative objects to15's inference; it does not object to the identical alternative formulated as its own question.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Revise the specific edge to a supported endpoint/relation, or omit an unsupported duplicate edge while preserving the real argument. Recheck linked views.",
+        "affected_layers": [
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Twelve-tribe alternative now objects to15 replacement proof. Rav Sheva and Rav Kahana remain distinct. The separate rhetorical reply answers the alternative; no self-objection remains.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_rev_5b_16_edges_1"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_5b_15_claims_2",
+        "horprep20261130_5b_16_claims_1",
+        "horrepair184_rev_5b_16_edges_1"
+      ],
+      "original_record_successors": {
+        "horprep20261130_5b_16_edges_1": "horrepair184_rev_5b_16_edges_1"
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 5b:16",
+          "start_char": 20,
+          "end_char": 39,
+          "quote": "דלמא הכי קא\"ל רחמנא"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P09",
+      "original_finding_unchanged": {
+        "id": "H184-P09",
+        "refs": [
+          "Horayot 6a:2"
+        ],
+        "kind": "producer_error",
+        "category": "argument_relation_endpoint",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h179.19.c2",
+          "h179.19.c3"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_6a_2_edges_3",
+          "horprep20261130_6a_2_edges_4"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 6a:2",
+            "start_char": 190,
+            "end_char": 233,
+            "quote": "דתניא רבי יהודה אומר על עבודת כוכבים הביאום"
+          }
+        ],
+        "initial_interpretation": "Identifying the sin and historical period does not answer how sin offerings can be called burnt offerings. The proper wording answer is the non-consumption analogy.",
+        "final_interpretation": "Identifying the sin and historical period does not answer how sin offerings can be called burnt offerings. The proper wording answer is the non-consumption analogy.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Revise the specific edge to a supported endpoint/relation, or omit an unsupported duplicate edge while preserving the real argument. Recheck linked views.",
+        "affected_layers": [
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Idolatry claim now linked by quotation from the composite utterance; Zedekiah specification qualifies the idolatry claim. Neither is an answer edge to burnt-offering wording. Position question IDs remain broad contextual associations, not independently typed answer edges; no schema rule forces a null association. Tanna Rabbi Yehuda, transmitter Rav Yehuda and holder Shmuel remain separate.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_rev_6a_2_claims_1",
+        "horrepair184_rev_6a_2_positions_1",
+        "horrepair184_rev_6a_2_edges_1",
+        "horrepair184_rev_6a_2_utterances_1",
+        "horrepair184_rev_6a_2_claims_2",
+        "horrepair184_rev_6a_2_attributions_1",
+        "horrepair184_rev_6a_2_attributions_2",
+        "horrepair184_rev_6a_2_positions_2",
+        "horrepair184_rev_6a_2_edges_3",
+        "horrepair184_rev_6a_2_edges_4",
+        "horrepair184_rev_6a_2_claims_3",
+        "horrepair184_rev_6a_2_claims_4",
+        "horrepair184_rev_6a_2_edges_2",
+        "horrepair184_rev_6a_2_positions_3",
+        "horrepair184_rev_6a_2_positions_4",
+        "horrepair184_rev_6a_2_attributions_3",
+        "horrepair184_rev_6a_2_attributions_4",
+        "horrepair184_6a_2_explicit_analogy"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_6a_1_claims_1",
+        "horprep20261130_6a_2_questions_1",
+        "horrepair184_6a_2_explicit_analogy",
+        "horrepair184_rev_6a_2_attributions_1",
+        "horrepair184_rev_6a_2_attributions_2",
+        "horrepair184_rev_6a_2_attributions_3",
+        "horrepair184_rev_6a_2_attributions_4",
+        "horrepair184_rev_6a_2_claims_1",
+        "horrepair184_rev_6a_2_claims_2",
+        "horrepair184_rev_6a_2_claims_3",
+        "horrepair184_rev_6a_2_claims_4",
+        "horrepair184_rev_6a_2_edges_1",
+        "horrepair184_rev_6a_2_edges_2",
+        "horrepair184_rev_6a_2_edges_3",
+        "horrepair184_rev_6a_2_edges_4",
+        "horrepair184_rev_6a_2_positions_1",
+        "horrepair184_rev_6a_2_positions_2",
+        "horrepair184_rev_6a_2_positions_3",
+        "horrepair184_rev_6a_2_positions_4",
+        "horrepair184_rev_6a_2_utterances_1"
+      ],
+      "original_record_successors": {
+        "horprep20261130_6a_2_edges_3": "horrepair184_rev_6a_2_edges_3",
+        "horprep20261130_6a_2_edges_4": "horrepair184_rev_6a_2_edges_4"
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 6a:2",
+          "start_char": 190,
+          "end_char": 233,
+          "quote": "דתניא רבי יהודה אומר על עבודת כוכבים הביאום"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P10",
+      "original_finding_unchanged": {
+        "id": "H184-P10",
+        "refs": [
+          "Horayot 6a:4"
+        ],
+        "kind": "producer_error",
+        "category": "argument_relation_endpoint",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h179.21.e"
+        ],
+        "producer_record_ids": [
+          "horprep20261130_6a_4_edges_1"
+        ],
+        "evidence": [
+          {
+            "ref": "Horayot 6a:4",
+            "start_char": 0,
+            "end_char": 24,
+            "quote": "והא מייתי להו הנהו דחטאו"
+          }
+        ],
+        "initial_interpretation": "The death objection challenges the offered account; a proposition restating that objection does not object to its own equivalent question.",
+        "final_interpretation": "The death objection challenges the offered account; a proposition restating that objection does not object to its own equivalent question.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Revise the specific edge to a supported endpoint/relation, or omit an unsupported duplicate edge while preserving the real argument. Recheck linked views.",
+        "affected_layers": [
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Death objection now targets the exiles idolatry offering account in6a:2, not a restatement of itself. Cross-utterance objection to previous accounting is preserved.6a:5–10 supplies public/individual distinction, examined proofs, survivors and exceptional temporary ruling; no final refutation or practical generalization is inferred.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_rev_6a_4_edges_1"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_6a_4_claims_1",
+        "horrepair184_rev_6a_2_claims_3",
+        "horrepair184_rev_6a_4_edges_1"
+      ],
+      "original_record_successors": {
+        "horprep20261130_6a_4_edges_1": "horrepair184_rev_6a_4_edges_1"
+      },
+      "source_evidence": [
+        {
+          "ref": "Horayot 6a:4",
+          "start_char": 0,
+          "end_char": 24,
+          "quote": "והא מייתי להו הנהו דחטאו"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    },
+    {
+      "original_finding_id": "H184-P11",
+      "original_finding_unchanged": {
+        "id": "H184-P11",
+        "refs": [
+          "Horayot 6a:2"
+        ],
+        "kind": "producer_error",
+        "category": "argument_relation_omission",
+        "severity": "medium",
+        "reader_record_ids": [
+          "h179.19.e2"
+        ],
+        "producer_record_ids": [],
+        "evidence": [
+          {
+            "ref": "Horayot 6a:2",
+            "start_char": 0,
+            "end_char": 21,
+            "quote": "כיוצא בו אמר רבי יוסי"
+          },
+          {
+            "ref": "Horayot 6a:1",
+            "start_char": 0,
+            "end_char": 16,
+            "quote": "אף חטאת לא נאכלת"
+          }
+        ],
+        "initial_interpretation": "Explicit analogous non-consumption case is retained in source text but lacks a typed analogy relation to the preceding case.",
+        "final_interpretation": "Explicit analogous non-consumption case is retained in source text but lacks a typed analogy relation to the preceding case.",
+        "correction_history": [],
+        "resolution_state": "open_rework",
+        "proposed_action": "Add an analogy edge between the appropriate non-consumption claims/utterances with exact evidence; do not infer identity of legal circumstances.",
+        "affected_layers": [
+          "edges",
+          "reconciliation"
+        ],
+        "producer_snapshot_sha256": "7b80d7a1e22851aca7f799fb6310422fc03b897499e650af8cbf4bec81568cb3"
+      },
+      "disposition": "RESOLVED_IN_EXACT_SUCCESSOR",
+      "own_source_assessment": "Explicit analogy edge now connects returned-exile non-consumption to preceding Levite non-consumption. Comparison is only the stated non-consumption analogy, not identity of legal setting or authorization of general practice.",
+      "record_ids_changed_in_affected_refs": [
+        "horrepair184_rev_6a_2_claims_1",
+        "horrepair184_rev_6a_2_positions_1",
+        "horrepair184_rev_6a_2_edges_1",
+        "horrepair184_rev_6a_2_utterances_1",
+        "horrepair184_rev_6a_2_claims_2",
+        "horrepair184_rev_6a_2_attributions_1",
+        "horrepair184_rev_6a_2_attributions_2",
+        "horrepair184_rev_6a_2_positions_2",
+        "horrepair184_rev_6a_2_edges_3",
+        "horrepair184_rev_6a_2_edges_4",
+        "horrepair184_rev_6a_2_claims_3",
+        "horrepair184_rev_6a_2_claims_4",
+        "horrepair184_rev_6a_2_edges_2",
+        "horrepair184_rev_6a_2_positions_3",
+        "horrepair184_rev_6a_2_positions_4",
+        "horrepair184_rev_6a_2_attributions_3",
+        "horrepair184_rev_6a_2_attributions_4",
+        "horrepair184_6a_2_explicit_analogy"
+      ],
+      "active_dependency_record_ids": [
+        "horprep20261130_6a_1_claims_1",
+        "horprep20261130_6a_2_questions_1",
+        "horrepair184_6a_2_explicit_analogy",
+        "horrepair184_rev_6a_2_attributions_1",
+        "horrepair184_rev_6a_2_attributions_2",
+        "horrepair184_rev_6a_2_attributions_3",
+        "horrepair184_rev_6a_2_attributions_4",
+        "horrepair184_rev_6a_2_claims_1",
+        "horrepair184_rev_6a_2_claims_2",
+        "horrepair184_rev_6a_2_claims_3",
+        "horrepair184_rev_6a_2_claims_4",
+        "horrepair184_rev_6a_2_edges_1",
+        "horrepair184_rev_6a_2_edges_2",
+        "horrepair184_rev_6a_2_edges_3",
+        "horrepair184_rev_6a_2_edges_4",
+        "horrepair184_rev_6a_2_positions_1",
+        "horrepair184_rev_6a_2_positions_2",
+        "horrepair184_rev_6a_2_positions_3",
+        "horrepair184_rev_6a_2_positions_4",
+        "horrepair184_rev_6a_2_utterances_1"
+      ],
+      "original_record_successors": {},
+      "source_evidence": [
+        {
+          "ref": "Horayot 6a:2",
+          "start_char": 0,
+          "end_char": 21,
+          "quote": "כיוצא בו אמר רבי יוסי"
+        },
+        {
+          "ref": "Horayot 6a:1",
+          "start_char": 0,
+          "end_char": 16,
+          "quote": "אף חטאת לא נאכלת"
+        }
+      ],
+      "new_source_or_comparison_credit": 0
+    }
+  ],
+  "all_14_addressed": true,
+  "original184_preserved": true
+}

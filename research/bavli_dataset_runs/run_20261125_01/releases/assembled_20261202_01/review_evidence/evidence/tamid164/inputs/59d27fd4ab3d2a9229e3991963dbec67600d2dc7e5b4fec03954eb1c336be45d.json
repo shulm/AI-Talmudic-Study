@@ -1,0 +1,334 @@
+{
+  "status": "IMMUTABLE_ADJUDICATION_ADDENDUM",
+  "original_comparison_sha256": "545367f6c703a45a8cc58760070964ebe1429ffa7a5c72d319b930aa3e19bb83",
+  "original_verdict_sha256": "3903d8eb3f6520a61dd589d46ea0cd2b46b1152707d3bbf408c80a70bc531cfe",
+  "protocol_sha256": "ee727cd4cb9f19f893a2d4f2232c7df0e9e323647d7336c6eae3edbc86b1ceb2",
+  "schema_sha256": "43638e2127e40eeb33124f5e884c980bcf8bd7a6a84ba37896b1c8f65cd7f7aa",
+  "rule_citations": [
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\source_only_common\\PROTOCOL.md",
+      "line": 5,
+      "quote": "Read complete relevant continuations. Preserve anonymous alternatives, uncertainty, conditions, local status, transmitter/holder distinctions, and repeat occurrences."
+    },
+    {
+      "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\source_only_common\\schema.json",
+      "json_pointer": "/properties/records/items/allOf",
+      "extracted_applicable_schemas": [
+        {
+          "layer": "claims",
+          "content_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "proposition": {
+                "type": "string"
+              },
+              "conditions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "scope": {
+                "type": "string"
+              },
+              "assertion_mode": {
+                "enum": [
+                  "asserted",
+                  "hypothetical",
+                  "queried",
+                  "challenged",
+                  "rejected",
+                  "retracted",
+                  "conditional",
+                  "reconciled",
+                  "unresolved"
+                ]
+              }
+            },
+            "required": [
+              "proposition",
+              "conditions",
+              "scope",
+              "assertion_mode"
+            ]
+          }
+        },
+        {
+          "layer": "positions",
+          "content_schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "holder_candidates": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "claim_id": {
+                "type": "string"
+              },
+              "question_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "conditions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "local_status": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "holder_candidates",
+              "claim_id",
+              "question_id",
+              "conditions",
+              "local_status"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "adjudications": [
+    {
+      "finding": "152-P2",
+      "effective_status": "OPTIONAL_REPRESENTATIONAL_ENHANCEMENT_NOT_MANDATORY_DEFECT",
+      "reason": "question_id is a required key whose value expressly permits null. The protocol does not require a non-null position link for every answer. Existing explicit answer edges already connect eye, dust and circuit_start claims to their respective questions. Comparability is established by that graph; no missing-answer or mandatory-link defect is supported.",
+      "recommendation": "A non-null position link may improve direct position-table queries, but is not required for bounded acceptance."
+    },
+    {
+      "finding": "152-P3",
+      "effective_status": "STRUCTURED_CONDITION_RECOMMENDATION_NOT_ESTABLISHED_LOSS",
+      "reason": "The protocol requires preservation of conditions but specifies no mandatory duplication into a nonempty conditions array when proposition wording already restricts the event. Schema requires an array, permits it empty, and supplies no extraction-completeness constraint. The proposition explicitly says Incense spilled into the spoon, preserving the relevant case. Initial mandatory status exceeded demonstrated evidence.",
+      "recommendation": "Populate conditions for consistent downstream querying if desired; until then consumers must read proposition plus evidence, not treat an empty array as unconditional applicability."
+    }
+  ],
+  "effective_verdict": {
+    "status": "BOUNDED_REQUIRES_TARGETED_CORRECTIONS",
+    "mandatory_producer_findings": [
+      "152-P1"
+    ],
+    "optional_recommendations": [
+      "152-P2",
+      "152-P3"
+    ],
+    "shared_scope_followup": [
+      "152-S1"
+    ],
+    "note": "P1 concerns dedicated attribution/edges coverage, not loss of the preserved narrative claims. All original findings and verdict remain byte-preserved. No new full review or admission."
+  },
+  "exact_evidence": [
+    {
+      "finding_id": "152-P1",
+      "initial_source_quote_status": "Composite excerpt/paraphrase separator field, NOT a single exact continuous quotation. Superseded for evidentiary quotation by these per-ref exact spans.",
+      "spans": [
+        {
+          "ref": "Tamid 32b:3",
+          "start_char": 0,
+          "end_char": 268,
+          "quote": "איכא דאמרי שקל מהנהו מיא טרא באפיה איכא דאמרי אידלי כוליה עד דמטא לפתחא דגן עדן רמא קלא פתחו לי בבא אמרו ליה (תהלים קיח, כ) זה השער לה' וגו' אמר להון אנא נמי מלכא אנא מיחשב חשיבנא הבו לי מידי יהבו ליה גולגלתא חדא אתייה תקליה לכוליה דהבא וכספא דידיה בהדיה לא הוה מתקליה",
+          "quote_sha256_utf8": "dfcc05a89f94ec17e3a8480523ab5f39373b9b5fab5a3590b7292d94a6602935"
+        }
+      ]
+    },
+    {
+      "finding_id": "152-P2",
+      "initial_source_quote_status": "Composite excerpt/paraphrase separator field, NOT a single exact continuous quotation. Superseded for evidentiary quotation by these per-ref exact spans.",
+      "spans": [
+        {
+          "ref": "Tamid 32b:4",
+          "start_char": 0,
+          "end_char": 165,
+          "quote": "אמר להון לרבנן מאי האי אמרי גולגלתא לעינא דבישרא ודמא דלא קא שבע אמר להו ממאי דהכי הוא שקלי קלילי עפרא וכסייה לאלתר תקלא דכתיב (משלי כז כ) שאול ואבדון לא תשבענה וגו'",
+          "quote_sha256_utf8": "3de183f566481e4346ae81cbba2ff889819b92b6621d426f13041a644fd2e7cc"
+        },
+        {
+          "ref": "Tamid 33b:8",
+          "start_char": 0,
+          "end_char": 114,
+          "quote": "בא לו להקיף את המזבח מהיכן הוא מתחיל מקרן דרומית מזרחית מזרחית צפונית צפונית מערבית מערבית דרומית נתנו לו יין לנסך",
+          "quote_sha256_utf8": "d5674dcce2c8633c79d191af6be70375e3065562d20f2d16f8aba088a09d1e95"
+        }
+      ]
+    },
+    {
+      "finding_id": "152-P3",
+      "initial_source_quote_status": "Composite excerpt/paraphrase separator field, NOT a single exact continuous quotation. Superseded for evidentiary quotation by these per-ref exact spans.",
+      "spans": [
+        {
+          "ref": "Tamid 33a:11",
+          "start_char": 0,
+          "end_char": 173,
+          "quote": "<big><strong>ג</strong></big> מי שזכה בקטרת היה נוטל את הבזך מתוך הכף ונותנו לאוהבו או לקרובו נתפזר ממנו לתוכו נותנו לו בחפניו ומלמדים אותו הוי זהיר שמא תתחיל מפניך שלא תכוה",
+          "quote_sha256_utf8": "beca985f9a72255c3dc0a5bde3d70ae555455f5e8d5be6e6eec2a5fcf5ac44ca"
+        }
+      ]
+    },
+    {
+      "finding_id": "152-R1",
+      "initial_source_quote_status": "Composite excerpt/paraphrase separator field, NOT a single exact continuous quotation. Superseded for evidentiary quotation by these per-ref exact spans.",
+      "spans": [
+        {
+          "ref": "Tamid 33b:10",
+          "start_char": 0,
+          "end_char": 239,
+          "quote": "באו ועמדו אצל בן ארזא אחד מימינו ואחד משמאלו שחה לנסך והניף הסגן בסודרים והקיש בן ארזא בצלצל ודברו הלוים בשיר הגיעו לפרק תקעו והשתחוו העם על כל פרק תקיעה ועל כל תקיעה השתחויה זהו סדר התמיד לעבודת בית אלהינו יהי רצון שיבנה במהרה בימינו אמן:",
+          "quote_sha256_utf8": "c73c32af7b284294a21cf0ccb77d0e549e1431e2d97efda22b51207d2f919e5b"
+        }
+      ]
+    },
+    {
+      "finding_id": "152-R2",
+      "initial_source_quote_status": "Composite excerpt/paraphrase separator field, NOT a single exact continuous quotation. Superseded for evidentiary quotation by these per-ref exact spans.",
+      "spans": [
+        {
+          "ref": "Tamid 33a:3",
+          "start_char": 0,
+          "end_char": 139,
+          "quote": "ובשבת כופין עליהם פסכתר ופסכתר הייתה כלי גדול מחזקת לתך ושתי שרשרות היו בה אחת שהוא מושך בה ויורד ואחת שהוא אוחז בה מלמעלן בשביל שלא תתגלגל",
+          "quote_sha256_utf8": "f954967bf9398b387bfd339bace7bdcf66977c16c0f64152c4912c8f6fe6d60f"
+        },
+        {
+          "ref": "Tamid 33a:9",
+          "start_char": 0,
+          "end_char": 204,
+          "quote": "מי שזכה בדישון המנורה נכנס ומצא שתי נרות מערביים דולקין מדשן את המזרחי ומניח את המערבי דולק שממנו היה מדליק את המנורה של בין הערבים מצאו שכבה מדשנו ומדליקו ממזבח העולה נטל את הכוז ממעלה שניה והשתחוה ויצא:",
+          "quote_sha256_utf8": "01d9d3e637a67658dbee04f795f2bf66342af7243ae5d9bede31b9514656adad"
+        },
+        {
+          "ref": "Tamid 33a:11",
+          "start_char": 0,
+          "end_char": 173,
+          "quote": "<big><strong>ג</strong></big> מי שזכה בקטרת היה נוטל את הבזך מתוך הכף ונותנו לאוהבו או לקרובו נתפזר ממנו לתוכו נותנו לו בחפניו ומלמדים אותו הוי זהיר שמא תתחיל מפניך שלא תכוה",
+          "quote_sha256_utf8": "beca985f9a72255c3dc0a5bde3d70ae555455f5e8d5be6e6eec2a5fcf5ac44ca"
+        },
+        {
+          "ref": "Tamid 33a:12",
+          "start_char": 0,
+          "end_char": 107,
+          "quote": "התחיל מרדדן ויוצא לא היה המקטיר מקטיר עד שהממונה אומר לו הקטר ואם היה כ\"ג הממונה אומר לו אישי כהן גדול הקטר",
+          "quote_sha256_utf8": "8f9e71dd3b7b5755136cebead8f7915efd7a3fb0aad2adcf8569debda9214480"
+        },
+        {
+          "ref": "Tamid 33b:4",
+          "start_char": 0,
+          "end_char": 116,
+          "quote": "וברכו את העם ברכה אחת אלא שבמדינה אומרים אותה שלש ברכות ובמקדש ברכה אחת במקדש היו אומרים את השם ככתבו ובמדינה בכנויו",
+          "quote_sha256_utf8": "7480e9124dd97bef277840e492d00992964d9ce16fd07f43c0244c3c0485a0bf"
+        },
+        {
+          "ref": "Tamid 33b:5",
+          "start_char": 0,
+          "end_char": 216,
+          "quote": "במדינה הכהנים נושאים את ידיהם כנגד כתפיהם ובמקדש על גבי ראשיהן חוץ מכהן גדול שאין מגביה את ידיו למעלה מן הציץ ר' יהודה אומר אף כהן גדול מגביה את ידיו למעלה מן הציץ שנאמר (ויקרא ט, כב) וישא אהרן את ידיו אל העם ויברכם:",
+          "quote_sha256_utf8": "4d1c8ca689df52f9dd4952db42bcd9b6095a106a4a2b6f1ab51e32de36be3a60"
+        }
+      ]
+    },
+    {
+      "finding_id": "152-S1",
+      "initial_source_quote_status": "Composite excerpt/paraphrase separator field, NOT a single exact continuous quotation. Superseded for evidentiary quotation by these per-ref exact spans.",
+      "spans": [
+        {
+          "ref": "Tamid 33a:3",
+          "start_char": 0,
+          "end_char": 139,
+          "quote": "ובשבת כופין עליהם פסכתר ופסכתר הייתה כלי גדול מחזקת לתך ושתי שרשרות היו בה אחת שהוא מושך בה ויורד ואחת שהוא אוחז בה מלמעלן בשביל שלא תתגלגל",
+          "quote_sha256_utf8": "f954967bf9398b387bfd339bace7bdcf66977c16c0f64152c4912c8f6fe6d60f"
+        },
+        {
+          "ref": "Tamid 33a:4",
+          "start_char": 0,
+          "end_char": 97,
+          "quote": "ושלושה דברים הייתה משמשת כופין אותה על גבי גחלים ועל השרץ בשבת ומורידין בה את הדשן מעל גבי המזבח:",
+          "quote_sha256_utf8": "9e6290fae29321e7d77ac8aba8ea920e29a191c8d88dcab8ca965fe9264f40ae"
+        }
+      ]
+    },
+    {
+      "finding_id": "152-U1",
+      "initial_source_quote_status": "Composite excerpt/paraphrase separator field, NOT a single exact continuous quotation. Superseded for evidentiary quotation by these per-ref exact spans.",
+      "spans": [
+        {
+          "ref": "Tamid 32b:5",
+          "start_char": 0,
+          "end_char": 54,
+          "quote": "תנא דבי אליהו גיהנם למעלה מן הרקיע וי\"א לאחורי הרי חשך",
+          "quote_sha256_utf8": "61ae3ad13c6599914da43e4da8ca09a6143c14eac129bbcd27de5d50402f9cd7"
+        },
+        {
+          "ref": "Tamid 32b:6",
+          "start_char": 0,
+          "end_char": 227,
+          "quote": "תנא רבי חייא כל העוסק בתורה בלילה שכינה כנגדו שנאמר (איכה ב יט) קומי רוני בלילה לראש אשמורות שפכי כמים לבך נכח פני ה' (וגו') אמר ר\"א בן עזריה תלמידי חכמים מרבים שלום בעולם שנאמר (ישעיהו נד, יג) וכל בניך לימודי ה' ורב שלום בניך:",
+          "quote_sha256_utf8": "a590f8eb4a6e1df2c2ec51eb5d879bb6374841133c4344a2f061046a779295f7"
+        },
+        {
+          "ref": "Tamid 32b:10",
+          "start_char": 0,
+          "end_char": 195,
+          "quote": "<big><strong>ב</strong></big> אמר להם חדשים לקטרת בואו והפיסו זכה מי שזכה אמר להם חדשים עם ישנים בואו והפיסו מי מעלה אברים מן הכבש למזבח ר\"א בן יעקב אומר המעלה אברים לכבש הוא מעלה אותן ע\"ג המזבח:",
+          "quote_sha256_utf8": "95ede5b63cba61e89456e8c609051d35ecdb43d471fec7ed989022042f7c13ca"
+        },
+        {
+          "ref": "Tamid 33b:5",
+          "start_char": 0,
+          "end_char": 216,
+          "quote": "במדינה הכהנים נושאים את ידיהם כנגד כתפיהם ובמקדש על גבי ראשיהן חוץ מכהן גדול שאין מגביה את ידיו למעלה מן הציץ ר' יהודה אומר אף כהן גדול מגביה את ידיו למעלה מן הציץ שנאמר (ויקרא ט, כב) וישא אהרן את ידיו אל העם ויברכם:",
+          "quote_sha256_utf8": "4d1c8ca689df52f9dd4952db42bcd9b6095a106a4a2b6f1ab51e32de36be3a60"
+        }
+      ]
+    },
+    {
+      "finding_id": "152-U2",
+      "initial_source_quote_status": "Composite excerpt/paraphrase separator field, NOT a single exact continuous quotation. Superseded for evidentiary quotation by these per-ref exact spans.",
+      "spans": [
+        {
+          "ref": "Tamid 32b:3",
+          "start_char": 0,
+          "end_char": 268,
+          "quote": "איכא דאמרי שקל מהנהו מיא טרא באפיה איכא דאמרי אידלי כוליה עד דמטא לפתחא דגן עדן רמא קלא פתחו לי בבא אמרו ליה (תהלים קיח, כ) זה השער לה' וגו' אמר להון אנא נמי מלכא אנא מיחשב חשיבנא הבו לי מידי יהבו ליה גולגלתא חדא אתייה תקליה לכוליה דהבא וכספא דידיה בהדיה לא הוה מתקליה",
+          "quote_sha256_utf8": "dfcc05a89f94ec17e3a8480523ab5f39373b9b5fab5a3590b7292d94a6602935"
+        },
+        {
+          "ref": "Tamid 33a:12",
+          "start_char": 0,
+          "end_char": 107,
+          "quote": "התחיל מרדדן ויוצא לא היה המקטיר מקטיר עד שהממונה אומר לו הקטר ואם היה כ\"ג הממונה אומר לו אישי כהן גדול הקטר",
+          "quote_sha256_utf8": "8f9e71dd3b7b5755136cebead8f7915efd7a3fb0aad2adcf8569debda9214480"
+        },
+        {
+          "ref": "Tamid 33b:2",
+          "start_char": 0,
+          "end_char": 120,
+          "quote": "וכיון ששמע הממונה קול רגליו של כ\"ג שהוא יוצא הגביה לו את הפרוכת נכנס (יוצא) והשתחוה ויצא נכנסו אחיו הכהנים השתחוו ויצאו:",
+          "quote_sha256_utf8": "9e302ef343ea10f10407cf39db4fc318da0c08016e8688a432dec06168245774"
+        }
+      ]
+    },
+    {
+      "finding_id": "152-U3",
+      "initial_source_quote_status": "Composite excerpt/paraphrase separator field, NOT a single exact continuous quotation. Superseded for evidentiary quotation by these per-ref exact spans.",
+      "spans": [
+        {
+          "ref": "Tamid 33b:11",
+          "start_char": 0,
+          "end_char": 552,
+          "quote": "<big><strong>ד</strong></big> השיר שהיו הלוים אומרים במקדש ביום הראשון היו אומרים (תהלים כד, א) לה' הארץ ומלואה תבל ויושבי בה בשני היו אומרים (תהלים מח, ב) גדול ה' ומהולל מאד בעיר אלהינו הר קדשו בשלישי היו אומרים (תהלים פב, א) אלהים נצב בעדת אל בקרב אלהים ישפוט ברביעי היו אומרים (תהלים צד, א) אל נקמות ה' אל נקמות הופיע בחמישי היו אומרים (תהלים פא, ב) הרנינו לאלהים עוזנו הריעו לאלהי יעקב בששי היו אומרים (תהלים צג, א) ה' מלך גאות לבש לבש וגומר בשבת היו אומרים (תהלים צב, א) מזמור שיר ליום השבת מזמור שיר לעתיד לבוא ליום שכולו שבת ומנוחה לחיי העולמים:",
+          "quote_sha256_utf8": "12a25893aab0735a6b3fb7a99bbd7ab06d73db39aa44bfad2332ec5f6cd8973e"
+        }
+      ]
+    }
+  ],
+  "full_admission": false,
+  "ml_eligible": false,
+  "human_certification": false
+}

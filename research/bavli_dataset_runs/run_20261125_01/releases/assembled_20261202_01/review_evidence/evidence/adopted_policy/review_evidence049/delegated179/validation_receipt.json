@@ -1,0 +1,58 @@
+{
+  "artifact_kind": "source_only_validation_receipt",
+  "status": "PASS_MECHANICAL_ONLY",
+  "semantic_status": "completed_source_only20core_passes_AI_provisional_unreviewed",
+  "core_count": 20,
+  "coverage_rows": 160,
+  "record_count": 263,
+  "core_record_count": 208,
+  "by_layer": {
+    "structure": 26,
+    "utterances": 30,
+    "claims": 57,
+    "attributions": 34,
+    "questions": 25,
+    "positions": 57,
+    "edges": 34
+  },
+  "checks": {
+    "pinned_hashes": true,
+    "json_schema": true,
+    "unicode_codepoint_spans": true,
+    "primary_exact_partitions": true,
+    "unique_ids": true,
+    "foreign_keys": true,
+    "position_claim_and_question_types": true,
+    "edge_endpoint_types": true,
+    "active_links_not_superseded": true
+  },
+  "edge_type_contract": "All edges link existing claims/questions; answer/local_resolution targets questions; objections may target claims/questions; support/analogy/correction/continuation connect claims; contextual qualification may use question-to-claim.",
+  "supersession_history": "No supersession or semantic revision; first artifact version only",
+  "failures_preserved": [
+    {
+      "stage": "console source inspection",
+      "error": "UnicodeEncodeError: cp1252 could not encode Hebrew",
+      "resolution": "Reran with PYTHONIOENCODING=utf-8; source unchanged"
+    },
+    {
+      "stage": "script construction",
+      "error": "Windows CreateProcess rejected command: filename or extension too long (os error206)",
+      "resolution": "No process or artifact created; used bounded apply_patch construction"
+    }
+  ],
+  "source_metadata": {
+    "versionTitle": "Wikisource Talmud Bavli",
+    "versionSource": "http://he.wikisource.org/wiki/%D7%AA%D7%9C%D7%9E%D7%95%D7%93_%D7%91%D7%91%D7%9C%D7%99",
+    "license": "CC-BY-SA"
+  },
+  "files": {
+    "reading.json": "f448765157c74a6f6ae83f52612184caf18f8e224ce7a9ba3c82035666ef50f7",
+    "exposure.json": "8cfbb0d40503289694afa9b630e565cd0d1bfa5097b59455363f69d4e5b559e8"
+  },
+  "not_checked": [
+    "Producer agreement",
+    "Production replay/exports",
+    "Scholarly certification",
+    "Task eligibility"
+  ]
+}

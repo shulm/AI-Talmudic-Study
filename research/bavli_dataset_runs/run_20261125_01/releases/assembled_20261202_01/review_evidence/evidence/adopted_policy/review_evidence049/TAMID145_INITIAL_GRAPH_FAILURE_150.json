@@ -1,0 +1,38 @@
+{
+  "artifact_kind": "source_only_initial_graph_failure",
+  "reading_sha256": "59f0858e97f9597aea22e6e3ead84511cd38767ff43f4569cbccb58394cc716a",
+  "initial_freeze_sha256": "74e8684b2233ca82756a6f9c17ed0a92f7a2821d730a631e88dee8bd6645e6c9",
+  "root_graph_status": "FAIL_LOCAL_RECORDS",
+  "affected_record": {
+    "id": "t145.edges.0340",
+    "layer": "edges",
+    "evidence": [
+      {
+        "segment_id": "Tamid 33a:1",
+        "start_char": 0,
+        "end_char": 14,
+        "quote": "מלא וגדוש קטרת"
+      }
+    ],
+    "content": {
+      "source_id": "t145.claims.0178",
+      "target_id": "t145.claims.0176",
+      "relation": "continuation",
+      "explicitness": "source_explicit"
+    },
+    "origin": "source_paraphrase",
+    "uncertainty": [],
+    "links": [
+      "t145.claims.0178",
+      "t145.claims.0176"
+    ]
+  },
+  "failure": "continuation endpoints must both be structure; initial local validator claimed typed endpoints passed but omitted this restriction",
+  "source_only_correction_requested": true,
+  "producer_exposure": false,
+  "comparison_launched": false,
+  "initial_artifacts_preserved": true,
+  "new_credit_pending_intake": 0,
+  "quarantine_scope": "t145.edges.0340 argument/continuation task eligibility; do not invalidate accurate source evidence wholesale",
+  "shared_failure_class": "Same structure-only continuation constraint previously flagged in ND081; this confirms another local reader-validator gap, not an unexamined dataset-wide count."
+}
