@@ -1,0 +1,9 @@
+# Source-only technical intake318 — L06 Megillah
+
+PASS for the bounded narrative source inventory, with explicit schema limits. Recommend20unique source-reading coordinate credits after root acceptance: no exact overlap with the independently reconstructed2,695accepted source union; proposed2,715. All20cores9b:15–10b:4 are original probability-plan members; endpoint0. Prior comparator context16of20 was not used as accepted core credit. Targeted reading is not a new probability draw.
+
+Verified both freezes, neutral job and exact corpus hashes,20full-segment core quotations,75total evidence-span occurrences,100declared read refs and8global pass declarations.80context-only refs earn0credit. Original/corrected20semantic records are byte-equivalent as JSON values; changes are limited to pass documentation, correction provenance, explicit zeroes and exposure documentation. Original files remain untouched.
+
+The neutral job requests a source inventory and supplies no production schema. This artifact has20narrative per-ref records, not160typed coverage cells. It lacks per-layer zero dispositions, atomic typed utterance/question/position records, graph endpoint/FK validation and primary-partition/open-tail ledgers. Global zeroes include textual claims and self-reported access/actions. Therefore this receipt does not certify standard all8typed-production completeness, semantic segmentation, scholarly correctness or exhaustive omission coverage.
+
+Parent fork:none/start statements are attributed parent reports; reader nonexposure is self-declared, not independently observed telemetry. No producer/comparator material or PARENT_DETACHED_VERIFICATION was read. No semantic reread, production replay, comparison credit, admission or eligibility. Exact evidence coordinates, correction delta, overlaps and limitations are frozen in audit.json.
