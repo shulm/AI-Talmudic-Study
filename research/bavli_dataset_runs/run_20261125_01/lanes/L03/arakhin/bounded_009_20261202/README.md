@@ -1,0 +1,11 @@
+# Arakhin bounded009 canonical delivery
+
+Authorized cycle2 v3, owner L03/arakhin epoch3:20 new cores5b:13–6a:12. Actual successor3289d15bfa56629841b58438a1f8a8ad51515f225c08ac67ede756e6d5161eb6. Coverage170/1183 each of eight layers,1013 remaining.173 proposal cells comprise160 new plus6 inherited structure,6 reconciliation and1 edge dependency update. No extra inherited credit.
+
+Native full replay, idempotent resubmit and two matching isolated exports pass. PROMOTION_RECEIPT.json and AUTHORIZATION.json bind exact approval/results. Original v1/v2 and v3, source observations, exact dependency revisions and original283 producer-safe requests retained. Review297 passes bounded exact v3 only. REVIEW_ORIGINALS_INVENTORY.json preserves hash identity of reviewer-owned273/283 evidence without interpreting it. Their uncertainty and alternative representations remain unresolved unless specifically addressed. No-reader-access is a producer declaration, not telemetry. No blanket approval of future changed records.
+
+All15prior repairs, four separate Rava outcome/rationale evaluations, original Ezra argument and its bounded later qualification remain. Structural closure does not resolve unrelated תיקו. Charity structure remains open; collector restrictions and alternate transmission are retained. No core admission, human certification or ML eligibility. This is not full tractate delivery.
+
+Replay canonical job with pinned research/bavli_production_v1/runner.py replay --job-dir F:/Sefaria_QA/bavli_production_run_20261125_01/L03/bavli_arakhin. Original source paths and immutable proposal chain are required. External cycle2_candidate_v3/verify_package.py is a prepromotion base-bound verifier; its unchanged-base check now intentionally fails because promotion occurred. Use canonical replay for the promoted state. Never overwrite prior checkpoints.
+
+Next20 readiness only: original ordinals170–189, starting6a:13. No new core production authorization. Obtain independent source-first review plan and separate coordinator authorization before starting. DraftPR22 stays unmerged; independent actual-successor/publication confirmation required. PUBLICATION_MANIFEST.json is exact portable inventory; included historical manifests describe their original external packages.
