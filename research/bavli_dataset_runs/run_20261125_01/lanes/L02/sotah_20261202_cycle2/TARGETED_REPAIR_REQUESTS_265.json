@@ -1,0 +1,65 @@
+{
+  "review": "delegated265 NONBLIND independent source comparison",
+  "verdict": "REWORK_TARGETED",
+  "proposal_sha256": "121615126653cc3e3f879700f04a7a183bbc5685b2dffb27082ea4b1630bfe7d",
+  "predicted_snapshot_sha256": "b09d3e4b6751e76c8bb917f63ca2b464c674b7e97abef8629c14d1f3c9126f9f",
+  "findings": [
+    {
+      "id": "S265-01",
+      "severity": "medium",
+      "type": "explicit_support_relation_omitted",
+      "records": [
+        "sot.c2.c24",
+        "sot.c2.c22"
+      ],
+      "reader_records": [
+        "s252.m.support",
+        "s252.m.support.e",
+        "s252.m.c"
+      ],
+      "evidence": {
+        "ref": "Sotah 5a:6",
+        "segment_id": "seg_d1589022ec0c8c4f4e92",
+        "source_text_sha256": "f51df4d1593ff54fee4cd9f02018e5f2942b5cb534b9db877652f962da25ba5c",
+        "start_char": 77,
+        "end_char": 132,
+        "quote": "בשלמא למאן דאמר כי סאסא דשיבלתא היינו דכתיב וכראש שבולת"
+      },
+      "finding": "The producer retains the concession as c24 but has no support edge from that explicit evaluation to c22. The distinction between alternatives is not the concession relation.",
+      "request": "Add an evidence-bound source_explicit support edge c24 -> c22; retain both unresolved holder candidates. Update only dependent edge coverage and links as required.",
+      "not_requested": "No named attribution, rejection of the other reading, or botanical identity resolution."
+    },
+    {
+      "id": "S265-02",
+      "severity": "medium",
+      "type": "position_question_condition_binding",
+      "records": [
+        "sot.c2.p22",
+        "sot.c2.p23",
+        "sot.c2.p25",
+        "sot.c2.c25",
+        "sot.c2.q22",
+        "sot.c2.q25",
+        "sot.c2.e25"
+      ],
+      "reader_records": [
+        "s252.m.p",
+        "s252.n.p",
+        "s252.o.p",
+        "s252.o.c"
+      ],
+      "evidence": {
+        "ref": "Sotah 5a:6",
+        "segment_id": "seg_d1589022ec0c8c4f4e92",
+        "source_text_sha256": "f51df4d1593ff54fee4cd9f02018e5f2942b5cb534b9db877652f962da25ba5c",
+        "start_char": 133,
+        "end_char": 257,
+        "quote": "אלא למאן דאמר כי שובלתא עצמה מאי וכראש שבולת אמר רב אסי וכן תנא דבי רבי ישמעאל משל לאדם שנכנס לתוך שדהו גבוהה גבוהה הוא מלקט"
+      },
+      "finding": "p22/p23/p25 have null question_id despite explicit source questions and answer edges. c25 and p25 have empty conditions although this answer explains the ear-itself reading; q25 preserves that restriction. A position-only comparison loses the explicit comparability and conditional scope.",
+      "request": "Bind p22 and p23 to q22, p25 to q25; preserve the ear-itself condition in c25 and p25. Maintain source-bounded question and answer evidence, Rav Asi plus school of Rabbi Ishmael attribution, and unresolved Huna/Hisda pair.",
+      "not_requested": "Do not invent a new question, force holder identities, or label either sheaf reading rejected."
+    }
+  ],
+  "scope": "Detached candidate repair only; originals retained. Recheck exact delta and full replay before any successor verdict."
+}

@@ -1,5 +1,11 @@
 # L02 resumable partial production checkpoint
 
+2026-12-02 cycle2: see `SOTAH_CYCLE2_20261202.md`. Actual Sotah snapshot
+`b357bcab4904703d5b35d52803d8557e2a5873acbad9bc3ece7965a9c7e861e9`,
+141 segments per pass, owner `/root/sanhedrin` epoch4. Next5a:14 readiness only.
+Earlier continuation counts below are historical. Independent actual publication
+verification remains pending; no tractate delivery or ML eligibility.
+
 2026-12-02: `SOTAH_PROMOTION_20261202.md` records the authorized epoch4 Sotah
 continuation, now121segments per pass. Next4b:12 needs separate exact authorization.
 Earlier lane-wide counts and owner records below are historical; refresh the
