@@ -1,0 +1,9 @@
+{
+  "original_validation_sha256": "7a2ceccbf445ed26e0206e305b9c1c9922c840858312805fbca0c0e2e5fabc71",
+  "affected_assertion": "links_and_typed_targets_valid",
+  "correction": "Original validation checked target existence and position types, but not edge relation endpoint layer restrictions. Its general typed-target success claim was overbroad. Original omitted required structural tail IDs; it did not test open_tails completeness.",
+  "original_preserved": true,
+  "remedy": "Two invalid continuation edges removed in additive active snapshot; 17 required structural tails enumerated; complete relation endpoint and active dependency checks now pass.",
+  "semantic_changes": "None to claims, source evidence, attributions, positions, or their local statuses.",
+  "new_credit": 0
+}

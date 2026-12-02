@@ -1,0 +1,69 @@
+{
+  "correction_manifest_sha256": "a5f870445b0583c9c277e4696ec8d2db3643fd83b5d36f832f9e4ad3d84b6b73",
+  "corrected_reading_sha256": "379e5b14066e0bb6c9ccc38cbebd65fbf77729863d456d2de32f6cc09999d91b",
+  "original_reading_sha256": "81c26ec2ae153c56cf3f9b31da5c73df79aa60386e3b9e6b8a0a715958b5e5dc",
+  "all203_surviving_records_exactly_unchanged": true,
+  "removed_reader_edge": "s228.edges.91",
+  "open_tails": [
+    "s228.structure.9",
+    "s228.structure.10"
+  ],
+  "mapped_corrected_reader_full_runner_validation": "PASS read-only",
+  "correction_receipt": {
+    "version": 2,
+    "original_reading_sha256": "81c26ec2ae153c56cf3f9b31da5c73df79aa60386e3b9e6b8a0a715958b5e5dc",
+    "original_manifest_sha256": "7d7d949e0ae4dd7a3d904dbf9a1e7da7d134258784df854bafcad170d2f701e6",
+    "original_validation_sha256": "7c7b00831d240997478c5954c351d78e079ccb25ca1279b7c15367c871f1f73e",
+    "changes": [
+      {
+        "operation": "remove",
+        "record_id": "s228.edges.91",
+        "original_record": {
+          "id": "s228.edges.91",
+          "layer": "edges",
+          "evidence": [
+            {
+              "segment_id": "Sotah 4b:1",
+              "start_char": 0,
+              "end_char": 37,
+              "quote": "בדחטי או בדשערי ברכיכא או באקושא תיקו"
+            }
+          ],
+          "content": {
+            "source_id": "s228.questions.90",
+            "target_id": "s228.questions.88",
+            "relation": "continuation",
+            "explicitness": "source_explicit"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "s228.questions.90",
+            "s228.questions.88"
+          ],
+          "supersedes": null
+        },
+        "rationale": "The original text continues Rav Ashi’s loaf-condition inquiry across 4a:21 and 4b:1, but continuation is reserved for structure endpoints. Removing this typed edge preserves both questions and the unresolved outcome without inventing a replacement relation."
+      },
+      {
+        "operation": "replace_metadata",
+        "field": "open_tails",
+        "original": [],
+        "replacement": [
+          "s228.structure.9",
+          "s228.structure.10"
+        ],
+        "rationale": "Exactly the two active open_both structure records must be inventoried; this is structural metadata, not unresolved semantic outcomes."
+      }
+    ],
+    "erratum": "Original validation reported schema/link/offset checks, but omitted endpoint typing and open-tail completeness. Its implied comprehensive validity was overbroad; original files and claims are preserved unchanged.",
+    "new_source_credit": 0,
+    "producer_access": false,
+    "scope": "Only relation removal, its coverage reference, and open_tails metadata; no other interpretation revised.",
+    "rules_provenance": "Neutral common graph rules supplied by coordinator from validate_apply runner SHA256 b929c6bb529eb27c306d925bc234cfa051ea199fd7dcbce4be0a3be4673f8dc0; no runner or producer read."
+  },
+  "semantic_comparison_effect": "Original204 mappings and initial defects retained; edge91 removed in corrected reading, and open-tail inventory corrected. Producer findings and remaining reader semantic caveats unchanged.",
+  "new_source_credit": 0,
+  "new_comparison_credit": 0,
+  "no_mutation": true
+}

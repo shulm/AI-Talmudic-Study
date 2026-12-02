@@ -1,0 +1,41 @@
+{
+  "artifact_kind": "shared_reader_validation_failure_scope",
+  "observed_affected_readings": [
+    228,
+    229,
+    230
+  ],
+  "failed_initial_claim": "Original validators did not establish full runner-compatible typed graph and open-tail invariants. Preserve initial claims as errata, not silent replacement.",
+  "specific_scope": {
+    "228": [
+      "question-to-question continuation s228.edges.91",
+      "missing2structuretails"
+    ],
+    "229": [
+      "prose open_tails instead of18structureIDs"
+    ],
+    "230": [
+      "claim-to-claim continuations blind230.e2b and blind230.e5c",
+      "missing17structuretails"
+    ]
+  },
+  "cause_qualification": "Common schema exposes relation enum; supplied common prose did not explicitly enumerate these runner-level constraints. This is an observed documentation/validation gap, not a proof of every historical reader failing.",
+  "governing_existing_runner": {
+    "path": "F:\\Sefaria_QA\\worktrees\\bavli-l04-production\\research\\bavli_production_v1\\runner.py",
+    "sha256": "b929c6bb529eb27c306d925bc234cfa051ea199fd7dcbce4be0a3be4673f8dc0",
+    "function": "validate_apply"
+  },
+  "neutral_existing_rules": [
+    "continuation source and target must both be structure records.",
+    "Every non-continuation edge source and target must each belong to claims,utterances,questions,positions.",
+    "All links and typed foreign keys must reference existing active records, not superseded records.",
+    "Position claim_id must reference claims; a non-null question_id must reference questions.",
+    "open_tails is the unique exact set of active structure IDs with boundary not closed, including applicable context records.",
+    "Coverage references active records of its layer except reconciliation, supported by evidence in the same segment."
+  ],
+  "remediation": "Original isolated readers produced additive narrow corrections, preserving original files, source evidence and uncertainty. Independent238reintake pending. Future neutral dispatches should include these existing rules without producer annotations.",
+  "quarantine_scope": "Invalid typed relations and tail metadata/overstated validation claims; not blanket rejection of valid original source observations.",
+  "new_engineering": false,
+  "new_credit": 0,
+  "eligibility_change": false
+}
