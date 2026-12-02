@@ -1,0 +1,77 @@
+{
+  "candidate_sha256": "8b5ad2f27693835a43a953f9dd4859670a38a83a0a68f01d4d1b477eb011c798",
+  "proposal_sha256": "25f6002169c82f2dd65f20d506b2164fd7a42befa38cac7954a6e6babf2780a2",
+  "requests": [
+    {
+      "id": "263-P1",
+      "severity": "targeted_repair",
+      "ref": "Horayot 7b:2",
+      "source_text": "סבר אביי למימר חטא בפני עצמו ועשה בפני עצמו היכי דמי דיתבי בשני מקומות וקא מורו בתרי איסורי אמר ליה רבא אטו שני מקומות גורמין אלא אפילו יתבי בחד מקום וכיון דקא מורו בתרי איסורי חטא בפני עצמו הוא:",
+      "records": [
+        {
+          "record": {
+            "content": {
+              "candidates": [],
+              "role": "anonymous",
+              "scope": "מהו המקרה של חטא ועשה בפני עצמו?",
+              "surface": "אביי",
+              "transmission_chain": []
+            },
+            "evidence": [
+              {
+                "end_char": 52,
+                "quote": "חטא בפני עצמו ועשה בפני עצמו היכי דמי",
+                "segment_id": "seg_3daf1ece1639e4c2762f",
+                "start_char": 15
+              }
+            ],
+            "id": "hor20261202c2_7b_2_q_case_a",
+            "layer": "attributions",
+            "links": [
+              "hor20261202c2_7b_2_q_case_u"
+            ],
+            "origin": "source_paraphrase",
+            "supersedes": null,
+            "uncertainty": []
+          },
+          "sha256": "4fd7b4ed07534ce90f02b44ba589299d3aadf68681700cf64293392d3be3470d"
+        },
+        {
+          "record": {
+            "content": {
+              "candidates": [],
+              "role": "anonymous",
+              "scope": "האם שני המקומות הם הגורמים להפרדת החטאים?",
+              "surface": "רבא",
+              "transmission_chain": []
+            },
+            "evidence": [
+              {
+                "end_char": 125,
+                "quote": "אמר ליה רבא אטו שני מקומות גורמין",
+                "segment_id": "seg_3daf1ece1639e4c2762f",
+                "start_char": 92
+              }
+            ],
+            "id": "hor20261202c2_7b_2_rava_question_a",
+            "layer": "attributions",
+            "links": [
+              "hor20261202c2_7b_2_rava_question_u"
+            ],
+            "origin": "source_paraphrase",
+            "supersedes": null,
+            "uncertainty": []
+          },
+          "sha256": "377cc4de18ed44f7b05502b903d890f674c8876dba8e6ff0fbad044d255e8200"
+        }
+      ],
+      "finding": "Named question voices are coded as anonymous with empty candidates. Rava is explicit in the record evidence אמר ליה רבא; both utterance voices and attribution surface fields name their speakers. This loses typed speaker attribution and is internally contradictory.",
+      "repair": "For Rava use supported named speaker attribution/candidate רבא. For Abaye reconcile סבר אביי למימר and question framing with the utterance: named speaker attribution is supported in current reading; if proposing anonymous editorial framing, explicitly qualify the ambiguity and align voice/surface/candidate fields with source evidence. Include the source attribution cue in evidence as needed. Preserve question contents, correction direction, and location-versus-prohibition distinction. Regenerate exact affected dependencies/coverage under contract; no forced maintained dispute.",
+      "affected_layers": [
+        "attributions",
+        "reconciliation"
+      ],
+      "preserve": "Initial reader256 and v1 producer freeze remain immutable. This request does not authorize canonical mutation."
+    }
+  ]
+}

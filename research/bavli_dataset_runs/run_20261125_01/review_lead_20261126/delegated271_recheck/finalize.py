@@ -1,0 +1,18 @@
+exec((__import__('pathlib').Path(__file__).parent/'verify.py').read_text(encoding='utf-8-sig'))
+assert len(obs1)==len(obs2)==20 and obs1[1:]==obs2[1:]
+x,y=obs1[0],obs2[0];assert set(y)-set(x)=={'repair_observation_v2'}
+assert all(x[k]==y[k] for k in x if k!='passes')
+changed=[]
+for old,new in zip(x['passes'],y['passes']):
+ if old!=new:changed.append(new['layer']);assert new['layer'] in ['attributions','reconciliation'];assert new['record_ids']==old['record_ids'];assert new['observation']==old['observation']+' '+y['repair_observation_v2']
+assert changed==['attributions','reconciliation'] and len(cd)==2
+for obs in obs2:
+ seg=segs[obs['segment_id']];assert obs['text_sha256']==seg['text_sha256'] and obs['ref']==seg['ref']
+ for ps in obs['passes']:
+  cov=next(c for c in b['coverage'] if c['segment_id']==obs['segment_id'] and c['layer']==ps['layer']);assert ps['record_ids']==cov['record_ids']
+  expected=[e['quote'] for i in ps['record_ids'] for e in bm[i]['evidence'] if e['segment_id']==obs['segment_id']];assert expected==ps['evidence_quotes']
+assert rd(J/'CURRENT.json')['snapshot_sha256']==bh
+save('VERDICT.json',dict(verdict='ACCEPT_BOUNDED_REPAIR_CANDIDATE_ONLY',request='263-P1',request_status='RESOLVED',proposal_sha256=h(V/'proposal.json'),candidate_sha256=h(V/'candidate_snapshot.json'),source_assessment=[dict(ref='Horayot 7b:2',quote='סבר אביי למימר חטא בפני עצמו ועשה בפני עצמו היכי דמי',observation='Expanded attribution evidence now includes Abaye cue. Attribution of the question framing within his reported proposal is supported and agrees with unchanged utterance voice; this is source paraphrase, not a claim of verbatim independent dialogue. No need to force anonymous editorial alternative.'),dict(ref='Horayot 7b:2',quote='אמר ליה רבא אטו שני מקומות גורמין',observation='Rava explicitly asks the objection. speaker with candidate רבא repairs the lost typed attribution, without confusing Rava with Rav.')],scope=dict(semantic_changes=2,dependency_only_remaps=7,unchanged_records=328,coverage_rationale_addenda=2,observation_pass_updates=['7b2 attributions','7b2 reconciliation'],observation_other19_refs_unchanged=True,all160_observation_inventories_and_quotes_verified=True,other_proposal_fields_unchanged=True,base_proposals=13,candidate_proposals=14,completed_each_layer=221),preserved=['Question contents, conditions, position statuses and correction/answer/objection directions unchanged. Rava corrects location necessity, not the two-prohibition criterion; no maintained dispute manufactured.','7b4–5 conditional/open alternatives and teiku unchanged.7b15–18 nondecisive omission inference, Rabbi/Sages distinction and agreements unchanged.','All263 initial reader disagreements and producer qualifications retained; source256 and263 original artifacts remain frozen.','Historical non-exposure is producer declaration of only safe request access; no independent attestation of internal exposure.','No new source or comparison credit, canonical mutation, promotion authorization, admission, eligibility or human certification. Actual submitted successor requires later identity/authority/chain confirmation.'],new_credit=0,canonical_mutations=0))
+v=rd(O/'VALIDATION.json');v.update(all_observations_verified=True,observation_cells=160,other19_observations_unchanged=True,canonical_pointer_unchanged=True);save('VALIDATION.json',v)
+save('MANIFEST.json',dict(artifact_kind='delegated271_frozen_bounded_recheck',files=[dict(path=f.name,sha256=h(f),bytes=f.stat().st_size) for f in sorted(O.iterdir()) if f.is_file() and f.name!='MANIFEST.json']))
+print('VERDICT '+h(O/'VERDICT.json'));print('MANIFEST '+h(O/'MANIFEST.json'))
