@@ -1,5 +1,10 @@
 # L02 resumable partial production checkpoint
 
+2026-12-02 cycle3: see `SOTAH_CYCLE3_20261202.md`. Actual Sotah snapshot
+`dd0882d98b12fd664931943d42991dd71a64ebd6c4627e428356cf514b39f32a`,
+161 segments per pass, owner `/root/sanhedrin` epoch4. Next6a:1 readiness only.
+Prior metrics below are historical. Actual independent publication check pending.
+
 2026-12-02 cycle2: see `SOTAH_CYCLE2_20261202.md`. Actual Sotah snapshot
 `b357bcab4904703d5b35d52803d8557e2a5873acbad9bc3ece7965a9c7e861e9`,
 141 segments per pass, owner `/root/sanhedrin` epoch4. Next5a:14 readiness only.

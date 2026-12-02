@@ -1,0 +1,157 @@
+{
+  "verdict": "REWORK_TARGETED",
+  "exposure": "NONBLIND same independent comparator has read source and producer; producer declaration of no285access is a declaration, not verified telemetry",
+  "scope_refs": [
+    "Sotah 5a:14",
+    "Sotah 5a:15",
+    "Sotah 5a:16",
+    "Sotah 5a:17",
+    "Sotah 5a:18",
+    "Sotah 5a:19",
+    "Sotah 5a:20",
+    "Sotah 5a:21",
+    "Sotah 5b:1",
+    "Sotah 5b:2",
+    "Sotah 5b:3",
+    "Sotah 5b:4",
+    "Sotah 5b:5",
+    "Sotah 5b:6",
+    "Sotah 5b:7",
+    "Sotah 5b:8",
+    "Sotah 5b:9",
+    "Sotah 5b:10",
+    "Sotah 5b:11",
+    "Sotah 5b:12"
+  ],
+  "counts": {
+    "core_refs": 20,
+    "cells": 160,
+    "new_producer_records": 238,
+    "inherited_records_preserved": 1389,
+    "reader_total_records": 261,
+    "reader_core_associated_records": 194,
+    "reader_context_only_records": 67,
+    "reader_claim_records_total": 43,
+    "reader_core_claims": 34
+  },
+  "findings": [
+    {
+      "id": "S301-01",
+      "severity": "medium",
+      "ref": "Sotah 5b:10",
+      "records": [
+        "sot.c3.p43",
+        "sot.c3.c43",
+        "sot.c3.e43",
+        "sot.c3.q38"
+      ],
+      "reader_records": [
+        "blind285.destroy.p",
+        "blind285.destroyanswer"
+      ],
+      "evidence": [
+        {
+          "ref": "Sotah 5b:7",
+          "segment_id": "seg_081fc7fd833815d66f5d",
+          "source_text_sha256": "f08eb6fec85965a4b8dff315fa582a6b3dc1a90db3fd26cf8f7365b9cbf2ff13",
+          "start_char": 13,
+          "end_char": 34,
+          "quote": "אמאי תתייבם נמי יבומי"
+        },
+        {
+          "ref": "Sotah 5b:10",
+          "segment_id": "seg_e554f4a95c7d391109e3",
+          "source_text_sha256": "a186263936a20a53041247a5daa7ba5a777bb172c7305ba41cc38beb20ba9acc",
+          "start_char": 0,
+          "end_char": 110,
+          "quote": "ואית דאמרי אמר רב יוסף רחמנא אמר ויצאה מביתו והלכה והיתה לאיש אחר דלא ליסתריה לביתיה ואת אמרת תתייבם נמי יבומי"
+        }
+      ],
+      "finding": "The second reported explanation answers the same yibbum question through e43, but p43.question_id is null. First-report p39 is bound to q38. Position-layer comparison therefore drops the alternate explanation from its explicit shared question.",
+      "request": "Bind p43.question_id to q38, update its links and dependent coverage/observations. Preserve the alternative-report status, source conditions, uncertainty and distinction from c39. No new question or change of substantive interpretation requested."
+    },
+    {
+      "id": "S301-02",
+      "severity": "medium",
+      "ref": "Sotah 5b:9",
+      "records": [
+        "sot.c3.a42",
+        "sot.c3.aq42",
+        "sot.c3.u42",
+        "sot.c3.uq42",
+        "sot.c3.p42",
+        "sot.c3.c42",
+        "sot.c3.q42"
+      ],
+      "reader_records": [
+        "blind285.get.a",
+        "blind285.get.c"
+      ],
+      "evidence": [
+        {
+          "ref": "Sotah 5b:8",
+          "segment_id": "seg_e1e214bb88e4ba12d9e1",
+          "source_text_sha256": "8df1283b6f68f7385b16ee8c28d96ace15d69b3f9cd2dc4f0269b96b4fc8b0c0",
+          "start_char": 0,
+          "end_char": 11,
+          "quote": "אמר רב יוסף"
+        },
+        {
+          "ref": "Sotah 5b:9",
+          "segment_id": "seg_5c44d23ddb3e58b6feb8",
+          "source_text_sha256": "a4599ee2ad426e8cda20022175209d95a9ec53df857cdf2e79e47f7dfa7a04ff",
+          "start_char": 0,
+          "end_char": 91,
+          "quote": "א\"ל אביי אלא מעתה חליצה נמי לא תיבעי א\"ל אילו איתיה לבעל מי לא בעיא גט השתא נמי תיבעי חליצה"
+        }
+      ],
+      "finding": "The reply is reasonably attributed to Rav Yosef by dialogue continuity, but a42/aq42 present surface Rav Yosef and have no uncertainty, while their quoted evidence contains only the reply and no name. The analogous 5b:12 reply correctly marks inferred identity. Literal source surface and inferred speaker are not separated here.",
+      "request": "Retain Rav Yosef as the contextual candidate, explicitly mark dialogue-inferred speaker rather than a newly named source speaker in a42/aq42 and linked reply utterance/position records as appropriate. Bind attribution evidence to the actual reply marker plus preceding named exchange (without fabricating Rav Yosef in 5b:9). Preserve the get/chalitzah analogy and its conditional force; no identity change or forced anonymous speaker requested."
+    }
+  ],
+  "preserved_disagreements_and_limitations": [
+    {
+      "id": "R301-01",
+      "scope": "5a:16-17",
+      "reader": "Reconstructs common pride question; producer retains explicit rhetorical q12 and direct objection c11->c07, without common editorial question.",
+      "adjudication": "Accept representation difference; no forced editorial question. Rav and Rava distinct; no invented numeric resolution of paired bans; no retraction assigned to Rav."
+    },
+    {
+      "id": "R301-02",
+      "scope": "5a:16 and5b:3",
+      "adjudication": "Reader botanical/appraisal glosses versus producer lexical restraint not treated as substantive omission. Unpointed al-tiqrei preserved without invented quoted vocalization."
+    },
+    {
+      "id": "R301-03",
+      "scope": "5b:4,5b:9,5b:11",
+      "adjudication": "Reader rejected/challenged propositions correspond to producer hypothetical or explicit questions with local-status context; no adopted legal ruling inferred from objections."
+    },
+    {
+      "id": "R301-04",
+      "scope": "5b:12-6a:8",
+      "adjudication": "Reader 261 total records includes 67 without core evidence. Core inventory194; 6a:1 completes core-bound reply, later6a2-8 are context only. Neither source overlap at5b12 nor context expansion determines comparison credit."
+    }
+  ],
+  "semantic_checks": "All8 layers compared for20core segments; source-driven proposition/warrant omissions, conditions, speaker vs quoted authority, Hiyya bar Ashi->Rav transmission, hypothetical vs adopted claims, explicit questions and answer dependencies, variants, structural continuation and reconciliation inspected. Substantive content present; two bounded representation repairs remain.",
+  "continuation": "5a12-13 antecedent; full20core;6a1-8 through local reply chain and6a9 Mishnah transition read. Third Yosef report and Rava explanation not silently collapsed into earlier variants or added as core.",
+  "preserved_uncertainty": [
+    "Hasda/Mar Ukva alternative attribution",
+    "Anonymous slander-target variant",
+    "Rava paired curses without unstated dosage",
+    "Anonymous shin variant does not reject initial text",
+    "Unpointed al-tiqrei",
+    "Parenthetical ולא כלום",
+    "Rav Yosef alternate reports not retractions",
+    "5b12 reply attribution inferred and6a1 completion context only"
+  ],
+  "technical_result": "Independent full11historical+candidate native replay equals exact predicted bytes; all source quotes and observation bindings verified;1389inheritedrecords exact; original pins and canonical unchanged during prepare. Mechanical PASS is separate from semantic REWORK.",
+  "credits": {
+    "source": 0,
+    "comparison": 0,
+    "repair": 0
+  },
+  "admission": false,
+  "eligibility": false,
+  "promotion": false,
+  "qualification": "Candidate-only bounded comparison; no whole-tractate closure, no independent probability draw, no inferred producer blinding or publication claim."
+}
