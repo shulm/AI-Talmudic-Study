@@ -1,0 +1,15 @@
+Tamid actual admission attempt — 2026-12-02
+
+The adopted2.1.1 gate ran against canonical55c5fe4bf5d2964648757971d5c798edec902a2637b5a4e0cdb5f2dcf67b8f4f with root-adopted policy and verified132-file evidence inventory. It returns UNADMITTED because the preserved exposure declarations do not satisfy observed_exposure. All207 source coordinates have eight completed extraction passes. ML eligibility and human certification remain false.
+
+Reproduce with `python -X utf8 F:/Sefaria_QA/tamid_admission_20261202/run_gate.py`. This verifies the authorized context and exact result without touching canonical jobs. Do not rerun inventory.py or assemble.py over frozen files; prepare additive successors.
+
+Continue from FINITE_REQUIREMENTS_v2.json. Its421 entries are unfinished preflight requirements, not421 separately reached gate errors:
+
+1. Coordinator and original review-session custodian: locate truthful observed session/input provenance for145,161,162 and initial30; four exact reader/cohort requirements are pinned. Existing declarations are evidence, not authenticated session observations. Do not fabricate retrospective telemetry.
+2. Original comparison/session custodians with integrator: establish nine chronology fields from actual evidence (start/end for four comparisons and initial30 reading freeze). Existing reading freezes for145/161/162 remain preserved. Do not substitute file mtimes for observed event times.
+3. Integrator/current Tamid evidence owner:408 exact source/pass/current-cell/proposal requirements have existing native evidence and prior comparison paths.304 have174/177 per-ref evidence;104 have152 batch evidence. Assess and faithfully adapt source-specific observations; where generic prose cannot substantiate a pass, obtain an actual bounded production observation. Producer-authored observations are permitted by209. This is not a claim that408 original observations are absent.
+4. Preserve the58 existing203 adapters and independently confirmed203-P1 repair. Preserve177 exact historical applicability and completed30 comparisons. Do not repeat30 merely because whole-snapshot hashes changed. No new source/comparison credit follows from adaptation.
+5. Submit exact additive adapters/authority evidence for independent review, extend the coordinator-approved inventory, rerun the unchanged adopted gate. Core admission may be claimed only on a real pass; ML eligibility remains false. No source corpus copies in Git, no canonical/ledger mutations or draft-PR merges.
+
+Policy retains400 native uncertainties and34 review entries, including optional152-P2/P3, withdrawn174-P1/177-P3, lexical/attribution uncertainty, externalYoma context limits, reader graph errors, method limits and all original judgments. Five correction receipts bind exact corrective records, dependency/coverage closures and hash-pinned semantic rechecks. v1 adapter mistakes remain preserved; v2 fixes30 reconciliation JSON pointers and precise correction-receipt closures without changing source judgments.

@@ -1,0 +1,55 @@
+{
+  "status": "REAL_GATE_ATTEMPT_COMPLETE_UNADMITTED",
+  "job_id": "bavli_tamid",
+  "snapshot_sha256": "55c5fe4bf5d2964648757971d5c798edec902a2637b5a4e0cdb5f2dcf67b8f4f",
+  "gateway_version": "prospective-admission-2.1.1",
+  "actual_error": "incorrect artifact kind: observed_exposure",
+  "extraction_complete": true,
+  "source_segments": 207,
+  "completed_required_layers": 8,
+  "review_evidence": {
+    "historical_applicable": 177,
+    "completed_comparison": 30,
+    "repeat_comparison": 0,
+    "actual203_repair_confirmed": true
+  },
+  "observation_evidence": {
+    "required_cells": 466,
+    "existing203_adapters": 58,
+    "existing_per_ref_evidence_cells_pending_adaptation": 304,
+    "existing_batch_evidence_cells_pending_adaptation": 104,
+    "missing_observations_claimed": null
+  },
+  "restrictions": {
+    "total": 434,
+    "native_uncertainty": 400,
+    "review_entries": 34
+  },
+  "remaining": {
+    "cell_adapter_work": 408,
+    "provenance_cohorts": 4,
+    "chronology_fields": 9,
+    "finite_preflight_requirements": 421
+  },
+  "qualification": "The actual gate stops at the first exposure requirement.421 identifies finite unfinished preflight work, not421 reached gate errors. Existing source readings/reviews and production observations are preserved; no unobserved telemetry or timestamps invented.",
+  "core_admitted": false,
+  "ml_eligible": false,
+  "human_certified": false,
+  "new_source_credit": 0,
+  "new_comparison_credit": 0,
+  "canonical_writes": 0,
+  "ledger_writes": 0,
+  "engineering_changes": 0,
+  "git_commits": 0,
+  "artifact_hashes": {
+    "ACTUAL_GATE_RESULT_001.json": "2ec0f9f2f65e03942cb4c53fae17a201dd239f7a13d1a03ae00183f6c77cd41a",
+    "CONTEXT_AUTHORIZED_001.json": "04c3a9533c9974c58e039c195f78ea02bb5844c736fb6637c2ec26422702befa",
+    "RECEIPT_proposed_v3.json": "d77610d49b3654ed04bc4b61c163a980baab5f9c48e3a9a490332fb7799a2164",
+    "FINITE_REQUIREMENTS_v2.json": "8543937f1f733c95184b1998ad3c74b52d54456d318fa4c075c4d8961eafba13",
+    "CELL_EVIDENCE_INVENTORY_v2.json": "f3eccabdeb4babb737ad782b1de03f0a6f7db9a303fc68fd62a0529be3816228",
+    "REVIEW_CURRENT_APPLICABILITY.json": "99b22e777e36eb068da2cf50a444ddaae5dd3c7bae16cb4186a30c9a564138d7",
+    "OBSERVATION_ADAPTER_203_RECEIPT.json": "a277d43433a05bdfe2cbc301b78d89533ed2ca8944f5d6c12a9f7d687ca65d91",
+    "TRUSTED_EVIDENCE_INVENTORY_PROPOSED.json": "2922a9c66d40d4c588a05e0a83606a9beeab68acda82f14c86e3c330b4eb13ef",
+    "run_gate.py": "f020b3851d5723fc2a35b379accc20e3f91bdb0924b0471c44f4bd5ff7a92b72"
+  }
+}
