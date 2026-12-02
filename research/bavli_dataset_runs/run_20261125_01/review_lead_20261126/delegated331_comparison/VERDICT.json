@@ -1,0 +1,93 @@
+{
+  "verdict": "REPAIR_REQUIRED_CANDIDATE_ONLY",
+  "blocking_findings": [
+    {
+      "id": "331-R1",
+      "severity": "blocking_semantic_evidence",
+      "ref": "Horayot 9a:10",
+      "segment_id": "seg_eaf4b7c23130247fab88",
+      "record_ids": [
+        "hor20261202c5_9a_10_certain_court_u",
+        "hor20261202c5_9a_10_certain_court",
+        "hor20261202c5_9a_10_certain_court_a",
+        "hor20261202c5_9a_10_certain_court_p"
+      ],
+      "problem": "All four definite-guilt-offering court-exemption records point to the first repeated phrase at [35,46), inside the conditional-guilt-offering clause. Literal quote identity passes but this is the wrong occurrence for their asham-vadai conditions.",
+      "source_text": "אשם תלוי היחיד והנשיא חייבין ומשיח וב\"ד פטורין אשם ודאי היחיד והנשיא והמשיח חייבין וב\"ד פטורין",
+      "incorrect_evidence": {
+        "start_char": 35,
+        "end_char": 46,
+        "quote": "וב\"ד פטורין"
+      },
+      "correct_evidence": {
+        "start_char": 83,
+        "end_char": 94,
+        "quote": "וב\"ד פטורין"
+      },
+      "preferred_context_evidence": {
+        "start_char": 47,
+        "end_char": 94,
+        "quote": "אשם ודאי היחיד והנשיא והמשיח חייבין וב\"ד פטורין"
+      },
+      "requested_action": "Create new IDs with explicit supersedes for all four records; anchor the definite-offering clause or its final court-exemption occurrence, update links, typed claim references, coverage and source-pass observations, repair dependency closure, and freeze a new detached candidate and receipt. Preserve all original artifacts. No source-only files are required for this repair.",
+      "acceptance": "All four new evidence spans address the final definite-offering clause; exact quote, active foreign keys, coverage, source observations and full native historical-plus-candidate replay pass. Inherited six qualifications remain unchanged."
+    }
+  ],
+  "qualifications": [
+    {
+      "id": "331-U1",
+      "refs": [
+        "Horayot 9a:9",
+        "Horayot 9a:11",
+        "Horayot 9a:13",
+        "Horayot 9b:2"
+      ],
+      "restriction": "Preserve literal כשבה ושעירה and unsettled boundary of דברי רבי שמעון. Poverty-tier reconciliation concerns priest; do not narrow court exemption or erase prince testimony exception from compressed clauses. Null position question_id at9a11 is not complete question-FK coverage, although answer edge exists."
+    },
+    {
+      "id": "331-U2",
+      "refs": [
+        "Horayot 9b:2",
+        "Horayot 9b:3",
+        "Horayot 9b:5",
+        "Horayot 9b:6",
+        "Horayot 9b:8",
+        "Horayot 9b:9"
+      ],
+      "restriction": "Reported-holder versus explanatory-speaker roles are represented differently and sometimes only in prose. Do not export absent local standalone attribution as a complete typed transmission graph. Preserve inferred turn-taking and continuation attribution as contextual. Unnamed reciter-to-Sheshet is recipient frame, not established lineage."
+    },
+    {
+      "id": "331-U3",
+      "refs": [
+        "Horayot 9b:1",
+        "Horayot 9b:8",
+        "Horayot 9b:9"
+      ],
+      "restriction": "9b1 apparent contradiction resolves at9b2;9b8 local close does not resolve9b9. Final קשיא has no answer despite producer answer_set_status partial. Rhetorical bull answer and identification rationale are compressed across layers; missing separate claim/position/support edge must remain visible, not counted as exact typed equivalence."
+    }
+  ],
+  "inherited_qualification_sha256": {
+    "287": "80269e874b39f7becbfbbb664f3d64f93c0b1771d405333d5d2b6d61ea1c6922",
+    "305": "60ce3682a0c3df609929ca1a525327f7bca85b37450fcb6c2a9110523e6e8527"
+  },
+  "core_count": 20,
+  "cells": 160,
+  "producer_records": 316,
+  "reader_initial_records": 216,
+  "reader_v2_records": 220,
+  "supersessions": 6,
+  "new_v2_records": 4,
+  "source_context_credit": 0,
+  "new_source_credit": 0,
+  "canonical_mutations": 0,
+  "promotion_authorized": false,
+  "admission": false,
+  "ml_eligible": false,
+  "comparison_effort_recommendation": "Bounded repair of four wrong-occurrence records and full dependency/coverage/observation/replay revalidation; no new source credit. Recompare only changed semantic family plus affected graph closure; preserve this failed candidate and all alternatives.",
+  "limitations": [
+    "NONBLIND comparison after both freezes",
+    "Exposure claims are declarations, not telemetry",
+    "No external commentary/textual-witness adjudication",
+    "No exact record-count equivalence; typed omissions/compressions disclosed"
+  ]
+}
