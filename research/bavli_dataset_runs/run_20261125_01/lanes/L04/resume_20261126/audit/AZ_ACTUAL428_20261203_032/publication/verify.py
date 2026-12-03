@@ -1,0 +1,15 @@
+from pathlib import Path
+import json,hashlib,subprocess,datetime
+O=Path(__file__).parent;A=O.parent;W=Path("C:/Users/David/.codex/worktrees/bavli-l04-production/AI Talmudic Study");P=W/"research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/packages/avodah_zarah/3939a7977c3a70a5a6ab6db2f227391d908b68ec6048b064c7e3fdf4ca9cb003";commit="4594a7da98a744c6073e2dd06f6e890449fb871b";checks=[]
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def rd(p):return json.loads(p.read_text(encoding="utf8"))
+def ck(n,b):checks.append({"check":n,"pass":bool(b)});assert b,n
+def git(*args):return subprocess.check_output(["git","-C",str(W),*args])
+def save(n,x):(O/n).write_text(json.dumps(x,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+ck("preliminary pin",sha(A/"PRELIMINARY_RECEIPT.json")=="271f8d3c55fe8a65291f034749e6e34f27da73fb354c75dffbfb3eaaab85ec38");ck("preliminary manifest pin",sha(A/"PRELIMINARY_MANIFEST.json")=="fbc0804339915c0fa5f33582dc0d1f760dea1d84dbbe1bae66f383ada441cbf2")
+for f,h in rd(A/"PRELIMINARY_MANIFEST.json")["files"].items():ck("preserved "+f,sha(A/f)==h)
+m=rd(P/"PACKAGE.json");ck("package pin",sha(P/"PACKAGE.json")=="519631783a73d49d788326105044e99b0b6ca5ad41e15b45804444abd1ee1931");files=dict(m["files"]);files["PACKAGE.json"]=sha(P/"PACKAGE.json")
+for f,h in files.items():
+ p=P/f;ck("local "+f,sha(p)==h);ck("Git blob "+f,hashlib.sha256(git("show",commit+":"+p.relative_to(W).as_posix())).hexdigest()==h)
+pre=rd(A/"PRELIMINARY_RECEIPT.json");ck("review identity",m["snapshot_sha256"]==pre["snapshot_sha256"]);pr=json.loads(subprocess.check_output(["gh","pr","view","29","--repo","shulm/AI-Talmudic-Study","--json","headRefOid,headRefName,isDraft,state,url"]));ck("PR29 exact draft unmerged",pr["headRefOid"]==commit and pr["state"]=="OPEN" and pr["isDraft"]);remote=git("ls-remote","origin","refs/heads/"+pr["headRefName"]).decode().strip();ck("remote exact",remote.split()[0]==commit)
+save("FINAL_RECEIPT.json",{"status":"QUALIFIED_PASS_ACTUAL_SUCCESSOR_AND_PUBLICATION","snapshot_sha256":pre["snapshot_sha256"],"commit":commit,"pr":pr,"remote_ls_remote":remote,"verified_package_blobs":len(files),"package_sha256":sha(P/"PACKAGE.json"),"preliminary_receipt_sha256":sha(A/"PRELIMINARY_RECEIPT.json"),"preliminary_manifest_sha256":sha(A/"PRELIMINARY_MANIFEST.json"),"checks":checks,"retained_limits":pre["limits"],"scope":"Only named AZ package verified; other packages in combined commit excluded.","publication":"Verified exact package Git blobs and remote draft open unmerged PR29; prior pending-publication status historical only.","downstream_enforcement":"Composite dedup and attribution-inheritance downstream enforcement remain UNTESTED.","new_credit":0,"admission":False,"eligibility":False,"canonical_writes":0,"utc":datetime.datetime.now(datetime.timezone.utc).isoformat()});save("MANIFEST.json",{"files":{p.name:sha(p) for p in O.iterdir() if p.is_file() and p.name!="MANIFEST.json"}});print("FINAL",sha(O/"FINAL_RECEIPT.json"));print("MANIFEST",sha(O/"MANIFEST.json"));print("BLOBS",len(files))

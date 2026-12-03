@@ -1,0 +1,72 @@
+{
+  "status": "PARTIAL_REQUIRED_WORK_REMAINS",
+  "utc": "2026-12-03T20:15:17.031372+00:00",
+  "supersedes_status_only": "NEXT_ACTIONS_041.json",
+  "canonical_coverage_each_layer": 3399,
+  "denominator": 13593,
+  "delivered": 0,
+  "eligible": 0,
+  "taanit": {
+    "status": "060_PRODUCER_FROZEN_READER_INITIAL_FROZEN_ADDITIVE_SELF_AUDIT_ACTIVE",
+    "snapshot": "4c9cce30eaac35e3d9c1c0e185f7f43823b955b289934edb34efb2ca3984d678",
+    "coverage_each_layer": 741,
+    "next": "26a:8",
+    "package": "packages/taanit/4c9cce30eaac35e3d9c1c0e185f7f43823b955b289934edb34efb2ca3984d678/PACKAGE.json",
+    "package_sha256": "4143b7b150e661bae4ce106a40e3bc06c49ef38bfae08a9e727c00bccafd4c3a",
+    "native_replay": "PASS_61_PROPOSALS",
+    "idempotency": "PASS_BOTH_NO_REGRESSION",
+    "deterministic_exports": "PASS_TWO_IDENTICAL",
+    "retained": "All inherited and reader-side qualifications; no whole-tractate acceptance",
+    "actual405_manifest": "audit/TA_ACTUAL405_20261203_023/FINAL_MANIFEST.json",
+    "next20_readiness": "audit/TA_NEXT20_READINESS_20261203_018",
+    "actual_starts": "audit/TA_NEXT20_READINESS_20261203_018/ACTUAL_STARTS.json",
+    "producer060_parent_verify": "PASS_NO_WRITES"
+  },
+  "bava_batra": {
+    "status": "ACTUAL031_AND_PUBLICATION423_PASS",
+    "canonical_coverage": 337,
+    "candidate_coverage": 337,
+    "repair038_recheck": "P01-P05/S02_CLOSED_THEN039_N03801_CLOSED",
+    "publication_scope": "Already frozen037 producer/reader provenance only",
+    "promotion_request": "audit/BB_RECHECK039_20261203_022/PROMOTION_REQUEST.json",
+    "technical_repair_intake": "audit/BB_REPAIR_INTAKE415_20261203_026/MANIFEST.json",
+    "snapshot": "e1262fdd4b215400f81d6c4771118d1ebfe72851c1e58d07b5eb6c6a0579327e",
+    "next": "14a:3",
+    "actual_preliminary_review": "audit/BB_ACTUAL423_20261203_031/MANIFEST_PRELIMINARY.json",
+    "actual_final_manifest": "audit/BB_ACTUAL423_20261203_031/MANIFEST_FINAL.json"
+  },
+  "avodah_zarah": {
+    "status": "ACTUAL032_AND_PUBLICATION428_QUALIFIED_PASS",
+    "canonical_coverage": 215,
+    "candidate_coverage": 215,
+    "comparison": "024_BOUNDED_RECHECK_PASS_WITH_EXCEPTIONS",
+    "publication_scope": "Readiness only in this publication",
+    "reproducibility": "ADDITIVE_DETERMINISTIC_NATIVE_VERIFY_PASS_ORIGINAL_FAILURE_PRESERVED",
+    "promotion_request": "audit/AZ_RECHECK024_20261203_024/PROMOTION_REQUEST.json",
+    "restrictions": "Reader findings,F07/F08/F11,declarative dedup downstream enforcement untested; noadmission",
+    "source_intake": "audit/AZ_SOURCE_INTAKE414_20261203_025/MANIFEST.json",
+    "snapshot": "3939a7977c3a70a5a6ab6db2f227391d908b68ec6048b064c7e3fdf4ca9cb003",
+    "next": "8b:7",
+    "actual_preliminary_review": "audit/AZ_ACTUAL428_20261203_032/PRELIMINARY_MANIFEST.json",
+    "actual_final_manifest": "audit/AZ_ACTUAL428_20261203_032/publication/MANIFEST.json"
+  },
+  "other_canonical_coverage": {
+    "pesachim": 236,
+    "nedarim": 1105,
+    "moed_katan": 512,
+    "makkot": 253
+  },
+  "authority": "Preserve Pesachim and Makkot epoch4 owners; no other canonical promotion authorized",
+  "next": [
+    "Freeze TA060reader additive audit; distinct reserved comparator next",
+    "ND exactauthority pending; preserve freshpairprobe-only and wait actualslots",
+    "BB next20 readiness only; no new semantic work",
+    "Continuequeue; no fulltractate delivery/admission"
+  ],
+  "canonical_package_selection": "LANE_CHECKPOINT_016.json",
+  "publication_commit": "4594a7da98a744c6073e2dd06f6e890449fb871b",
+  "readiness_only": {
+    "nedarim": "audit/ND_NEXT20_READINESS_20261203_027",
+    "bava_batra": "audit/BB_NEXT20_READINESS_20261203_030"
+  }
+}
