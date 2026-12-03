@@ -1,0 +1,153 @@
+{
+  "status": "CORRECTED_PRODUCER_BOUNDED_RECHECK_SUPPORTED_READER_CORRECTIONS_SEPARATE",
+  "candidate_sha256": "585e918f13040f128cbe91505c42475516fe5d3cb4755ef70b359a5d206bd540",
+  "typed_reader_sha256": "4d6ad2e579617f187894f429757aa39e64e9f3cb37cb0123c59f7d7ef73b7383",
+  "checks": {
+    "reader_records": 220,
+    "reader_core_owned_records": 211,
+    "reader_context_dependency_records": 9,
+    "producer_active_bounded_records": 182,
+    "core_segments": 20,
+    "reader_cells": 160,
+    "producer_cells": 160,
+    "reader_zero_cells": 37,
+    "reader_reconciliation_zero_cells": 20,
+    "producer_zero_cells": 17,
+    "all_literal_evidence_exact": true,
+    "reader_primary_partitions_exact": true,
+    "all_foreign_keys_resolve": true,
+    "dependency_FK_inventory_matches": true,
+    "human_ref_namespace_mapped_without_false_format_failure": true,
+    "prior_P1_P3_resolutions_preserved": true,
+    "new_required_producer_corrections": 0,
+    "reader_correction_findings": 3,
+    "canonical_mutations": 0
+  },
+  "reader_findings": [
+    {
+      "id": "R1",
+      "severity": "reader_semantic_status_correction",
+      "reader_ids": [
+        "readerL06.10a.2.claims.2",
+        "readerL06.10a.2.claims.3"
+      ],
+      "producer_ids": [
+        "mg29d_c_notidolatry",
+        "mg29d_c_temporary"
+      ],
+      "evidence": [
+        {
+          "ref": "Megillah 10a:2",
+          "canonical_segment_id": "seg_47a398864326b872e05a",
+          "start_char": 76,
+          "end_char": 160,
+          "quote": "קסבר בית חוניו לאו בית ע\"ז היא וקא סבר קדושה ראשונה קידשה לשעתה ולא קידשה לעתיד לבוא"
+        },
+        {
+          "ref": "Megillah 10a:5",
+          "canonical_segment_id": "seg_8693c0bde32f43604449",
+          "start_char": 0,
+          "end_char": 33,
+          "quote": "ומ\"ט קא הדר ביה משום קשיא דרב מרי"
+        }
+      ],
+      "finding": "Reader marks both inferred premises retracted. Source explicitly characterizes withdrawal of the practical teaching; it does not separately establish retraction of the non-idolatry premise or of each inferred premise. Preserve historical premises of the withdrawn argument and qualify their independent later status as unestablished. Do not import the reader retracted statuses into producer records."
+    },
+    {
+      "id": "R2",
+      "severity": "reader_relation_target_correction",
+      "reader_ids": [
+        "readerL06.10a.6.edges.1"
+      ],
+      "producer_ids": [
+        "mg29r_e_tannaitic_mari",
+        "mg29r_e_tannaitic_other"
+      ],
+      "evidence": [
+        {
+          "ref": "Megillah 10a:6",
+          "canonical_segment_id": "seg_ec4f033733266ad55a88",
+          "start_char": 0,
+          "end_char": 8,
+          "quote": "תנאי היא"
+        }
+      ],
+      "finding": "Reader answer targets the assertion explaining why Yitzhak retracted. The proposed tannaitic distinction responds to the legal objections rather than answering the already supplied historical retraction reason. Corrected producer targets the two objections explicitly and keeps provisional uncertainty."
+    },
+    {
+      "id": "R3",
+      "severity": "reader_omission",
+      "reader_ids": [
+        "readerL06.10a.10.edges.1",
+        "readerL06.10a.10.edges.2"
+      ],
+      "producer_ids": [
+        "mg29r_e_initial_contradiction",
+        "mg29d_e_sameauthority"
+      ],
+      "evidence": [
+        {
+          "ref": "Megillah 10a:10",
+          "canonical_segment_id": "seg_bca00ab94c2438c93ee3",
+          "start_char": 0,
+          "end_char": 7,
+          "quote": "ורמינהו"
+        },
+        {
+          "ref": "Megillah 10b:2",
+          "canonical_segment_id": "seg_16a13ff1fd5af113021b",
+          "start_char": 151,
+          "end_char": 178,
+          "quote": "קשיא דר' ישמעאל אדר' ישמעאל"
+        }
+      ],
+      "finding": "Reader prose acknowledges initial challenge, but typed edges at10a:10 represent only internal report questions/answers. Initial ורמינהו occurrence is not separately represented; later contradiction is. Repaired producer preserves both. Do not erase producer initial edge because no reader equivalent exists."
+    }
+  ],
+  "producer_findings": [],
+  "prior_repair_result": "P1_P3_RESOLVED_DETACHED_TYPED_ADDENDUM_PENDING retained as historical artifact; this new artifact supplies typed comparison only.",
+  "differences": [
+    {
+      "id": "D1",
+      "kind": "nonblocking_granularity",
+      "details": "Reader splits voluntary/nonvoluntary rule, Eliezer reconstruction clauses, historical retraction reason/quoted clauses, and city-rule/rationale more finely. Producer retains their content in broader claims or questions. Counts are not agreement scores; no new source-content omission inferred solely from these partitions."
+    },
+    {
+      "id": "D2",
+      "kind": "nonblocking_relation_density",
+      "details": "Reader adds distinction, continuation, quotation and support edges that producer expresses in paired claims, shared evidence, coverage or parallel_candidates. These descriptive relationships do not reverse the argument and are not automatically additional required core omissions."
+    },
+    {
+      "id": "D3",
+      "kind": "status_convention",
+      "details": "Reader uses challenged/retracted/unresolved on original stage claims while producer often retains asserted/hypothetical with explicit later edges/native uncertainty. Historical first readings remain on both; only independent premise retractions are disputed under R1."
+    },
+    {
+      "id": "D4",
+      "kind": "context_representation",
+      "details": "Reader9 context-dependency nodes and4 core-owned edges explicitly represent10b:8–11; producer uses outside-core source spans, open tail and native qualification on10b:4. Both preserve narrowing; no expanded core or missing core records claimed."
+    },
+    {
+      "id": "D5",
+      "kind": "transmission_direction_convention",
+      "details": "Reader lists R. Yitzhak→Rava in origin-to-reporter order; producer lists Rava→R. Yitzhak in reporting-to-source order. Both prose scopes explicitly say Rava learned from Yitzhak; schema does not specify array direction. Do not call a factual reversal or normalize silently."
+    },
+    {
+      "id": "D6",
+      "kind": "zero_cell_convention",
+      "details": "Reader reconciliation cells have no record IDs and source-specific omission-pass rationales; producer references the checked inventory. Reconciliation has no dedicated semantic record layer, so empty reader record lists are not by themselves an omitted source pass."
+    },
+    {
+      "id": "D7",
+      "kind": "limitation",
+      "details": "Broader atomic-granularity consistency is not certified. No full tractate review, independent dispatch authentication or scholarly final ruling inferred from this bounded comparison."
+    }
+  ],
+  "qualifications": [
+    "Reader R1–R3 remain uncorrected in the supplied freeze; do not certify exact agreement or overwrite source-only artifacts.",
+    "All20/all8 bounded cells compared; no extra core credit from9context dependency nodes,80previous context-only references,or16comparator prior overlaps.",
+    "Comparator fresh source-only credit remains0; global review lead assigns/deduplicates any review credit.",
+    "Reader self-report of no producer exposure is preserved; coordinator owns dispatch evidence.",
+    "No canonical promotion/admission, full-tractate completion, human certification or ML eligibility."
+  ]
+}
