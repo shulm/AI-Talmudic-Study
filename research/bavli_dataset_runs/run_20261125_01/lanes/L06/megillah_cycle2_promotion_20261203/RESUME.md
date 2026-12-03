@@ -1,0 +1,16 @@
+# Megillah cycle2 promoted evidence package
+
+Owner receipts report exact authorized canonical promotion complete: final snapshot 1f9256cc6f62dfc2ec2dbe14eaf44e0ed34b69de33a496e692b6d713e631f2a5, 31 proposals, 360 segments completed in all eight passes. Full31 native replay, idempotent resubmission and two byte-identical exports pass. Frozen promotion receipts and both exports are included under promotion/. This assembler verified receipt hashes and export byte identity; independent actual-canonical confirmation remains pending. producer/candidate_snapshot.json already contains the exact final snapshot bytes named by the submit receipt; no redundant snapshot is needed.
+
+L06 total reported by the coordinator is2347/13641 per pass. No tractate is complete. Next unprocessed Megillah core is10b:25; this package authorizes no new extraction. Publication, remote exact-byte verification and independent actual-successor confirmation remain pending for the parent. No git commit or push was performed here.
+
+The preparation-stage resume is preserved at preparation_stage/RESUME.md. PREPARATION_MANIFEST.json remains historical: its RESUME.md hash resolves to that archived file; all other original entries remain at their recorded paths. PACKAGE_MANIFEST.json describes the current complete package before publication.
+
+The authoritative proposal is producer/proposal_v2.json, SHA256 b8dffa210b45db200b98035fa027b7307a4b71ca9c1ad1f8b7246bd8c61488b4. The invalid original duplicate-David-ID proposal and failure receipt remain preserved. Expected successor is 1f9256cc6f62dfc2ec2dbe14eaf44e0ed34b69de33a496e692b6d713e631f2a5; authorization expects 360 completed segments per pass after promotion, not a preparation-stage observation of canonical state.
+
+Read comparison/BOUNDED_VERDICT.json together with UNPAIRED_RECONCILIATION_ADDENDUM.json and both freeze manifests. All 160 cells and 235 producer/402 reader records were compared; 21 producer and 41 reader zero cells retain their dispositions. Reader C2_R1 remains uncorrected in its original bytes: English Amos for אמוץ must be understood as Amoz/Amotz, distinct from עמוס. Producer wording is correct. Preserve historical R1–R3 and D1–D7 in historical_cycle1_comparison, including the additive receipt disclosing the earlier missed native graph/tail checks; do not imply retroactive completeness.
+
+Continuation arrows differ: producer later→earlier means continuation-of, reader earlier→later means continues-to. The native contract does not settle direction. Granularity, attribution roles, transitive argument compression and context dependency mappings are not automatic agreement or omission scores. Keep first readings, corrections, repetitions and both David occurrences. Context 10b:25–27 earns no core credit; safe semantic end is27, new topic28. Comparator's nine prior overlaps10b:5–13 earn no fresh-source-only credit. No admission, ML eligibility, human certification or full-tractate certification is claimed.
+
+
+No duplicate submit is required. The promoted final hash above has a31-proposal chain. Next readiness scope only: Megillah10b:25–30 and11a:1–14; no reading, comparison or production is authorized by this package.
