@@ -1,0 +1,125 @@
+{
+  "producer": {
+    "stage": "coverage construction before native validation",
+    "error": "KeyError ('14a:8', 'attributions')",
+    "cause": "Contextual speaker anchor replaced rather than supplemented local utterance evidence.",
+    "repair": "Retain local speech span plus literal speaker anchor; also explicitly span broken-tablet completion from14a:15 into14b:1.",
+    "originals": [
+      "PREFREEZE_ATTEMPT001_author.py",
+      "PREFREEZE_ATTEMPT001_helper.py"
+    ],
+    "semantic_judgments_erased": false,
+    "canonical_writes": 0
+  },
+  "reader_initial": {
+    "command": [
+      "C:\\Users\\David\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L04\\review_bava_batra_next20b_20261203\\verify_only.py",
+      "--initial-only"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L04\\review_bava_batra_next20b_20261203\\verify_only.py\", line 43, in <module>\n    assert scope in r['links'],('scope_link',rid)\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError: ('scope_link', 'bb040.read.a10.double.c')\n",
+    "purpose": "Reproduction of preserved initial extended-check failure; native initial validate_apply passes before the scope-link assertion. Original failed invocation preceded additive audit.",
+    "captured_utc": "2026-12-03T20:49:15.728891+00:00"
+  },
+  "reader_self_audit": {
+    "phase": "additive_self_audit_after_initial_freeze",
+    "actual_started_after": "2026-12-03 20:44:28 UTC",
+    "initial_receipt_sha256": "da859fd9b99626c06bdc05e9320a83634a83a15da7bb7ead66ba173f67c9cfa2",
+    "all20_source_strings_reread": true,
+    "events": [
+      {
+        "id": "A01",
+        "kind": "preserved_validation_failure",
+        "initial_native_validate_apply": "PASS",
+        "stronger_check": "FAIL",
+        "failure": "AssertionError: ('scope_link', 'bb040.read.a10.double.c')",
+        "cause": "Claim scopes existed and were type-valid but were omitted from generic links.",
+        "repair": "All claims explicitly link their typed structure scope; dependent records and coverage are revised using new IDs and supersedes. Entire initial graph retained."
+      },
+      {
+        "id": "A02",
+        "kind": "semantic_edge_correction",
+        "initial_ids": [
+          "bb040.read.e.a6example",
+          "bb040.read.e.a6success"
+        ],
+        "reason": "Narrative outcomes illustrate proportion attainment but do not independently support the normative prohibition.",
+        "repair": "Replace with source-explicit qualification edges from narrative result to narrative writing report."
+      },
+      {
+        "id": "A03",
+        "kind": "source_omission",
+        "refs": [
+          "Bava Batra 14a:7",
+          "Bava Batra 14b:4",
+          "Bava Batra 14b:7"
+        ],
+        "reason": "Quoted scriptural wording was present in parent utterance evidence but lacked a separately typed quoted voice.",
+        "repair": "Add utterance, claim, attribution and quotation edge for each."
+      },
+      {
+        "id": "A04",
+        "kind": "typed_question_link_enrichment",
+        "reason": "Initial answer edges were present but position.question_id remained null.",
+        "repair": "Attach exact extant question IDs for reviewed answer positions; no binary alternative generated."
+      },
+      {
+        "id": "A05",
+        "kind": "attribution_scope_enrichment",
+        "reason": "Rabbi Yehuda inherited baraita scope and several named citation roles were less explicit than the Rabbi Meir retrospective markers.",
+        "repair": "Add source-anchored position-holder, transmitter and quoted-authority records; mark anonymous on-behalf-of ascriptions editorial."
+      },
+      {
+        "id": "A06",
+        "kind": "local_status_correction",
+        "initial_id": "bb040.read.b4.hunaintro.c",
+        "reason": "Initial challenged status did not explicitly mark the application to Rabbi Meir as displaced after concession.",
+        "repair": "Revise to rejected application; retain Rav Huna’s exposition without retraction."
+      },
+      {
+        "id": "A07",
+        "kind": "technical_command_failure",
+        "reason": "One source reread print failed under Windows cp1252 when printing Hebrew.",
+        "repair": "Reran with python -X utf8; all20 exact source strings then displayed successfully."
+      },
+      {
+        "id": "A08",
+        "kind": "no_new_scope",
+        "reason": "Context remains three fully reviewed contextual segments plus boundary-only14b:8; incidental display remains inventoried.",
+        "repair": "Core denominator remains20segments/160cells, context_extra_credit=0."
+      }
+    ],
+    "no_comparison_exposure": true,
+    "records_added": 34,
+    "records_revised": 477,
+    "initial_mistakes_preserved": true
+  },
+  "inherited": {
+    "bindings": [
+      {
+        "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\bava_batra\\detached_20261203_037\\INHERITED_QUALIFICATIONS.json",
+        "sha256": "7351249e76a826de84a0d6f171f120bd50804acab6126609c7b4753b78d4fb7d"
+      },
+      {
+        "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\audit\\BB_COMPARISON_INTAKE408_20261203_019\\audit.json",
+        "sha256": "1b073e02f4a28d4e6acee5c2b6f8da075ac9826f294972f06554ebfaa1cd6bbb"
+      },
+      {
+        "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\audit\\BB_REPAIR_INTAKE415_20261203_026\\audit.json",
+        "sha256": "4ffbc87a0168ca464d79aff8acea3a6df920a8915f6916464e181d499dcc61ea"
+      },
+      {
+        "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\audit\\BB_ACTUAL423_20261203_031\\VERDICT_FINAL.json",
+        "sha256": "c6a93aaa3fff97cf5fdfda1044ab8e66e29180d4da42e09fc05d11e1337dcf17"
+      }
+    ],
+    "canonical_base_sha256": "e1262fdd4b215400f81d6c4771118d1ebfe72851c1e58d07b5eb6c6a0579327e",
+    "qualification": "Preserve original408 REWORK,038 N03801,039 correction; reader R01-R04,shared S01,reader-side S02,G01/G02, historical prose-scope and incomplete pairwise/full-snapshot semantic limits. No independent-review inheritance, admission or ML eligibility."
+  },
+  "note": "Original bytes remain at pinned input paths; native initial stronger-check failure reproduced separately. No historical regrading."
+}
