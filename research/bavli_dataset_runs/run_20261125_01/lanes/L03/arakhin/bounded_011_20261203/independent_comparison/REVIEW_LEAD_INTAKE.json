@@ -1,0 +1,212 @@
+{
+  "kind": "review_lead_source_intake",
+  "created_at_utc": "2026-12-03T19:41:13.221113+00:00",
+  "agent_id": "/root/arakhin_cycle4_comparator",
+  "intended_recipient": "separate review lead; not producer",
+  "source_reader": {
+    "proposal": {
+      "path": "F:\\Sefaria_QA\\readiness_20261203\\L03_arakhin_cycle4\\independent_source_reader\\independent_proposal.json",
+      "sha256": "6aacefcf929c477c550210e778bfeaa80a8d1eaf3c13a13c0ce62d0cf6e20953",
+      "bytes": 227843
+    },
+    "freeze_manifest": {
+      "path": "F:\\Sefaria_QA\\readiness_20261203\\L03_arakhin_cycle4\\independent_source_reader\\FREEZE_MANIFEST.json",
+      "sha256": "c23fbd124617c306ee5c0e450f23d9121e99c6786863869b277cb62bbe33d894",
+      "bytes": 1984
+    },
+    "native_validation": {
+      "path": "F:\\Sefaria_QA\\readiness_20261203\\L03_arakhin_cycle4\\independent_source_reader\\native_validation.json",
+      "sha256": "0540b9596282cef62a85cbaa48881fef6893c270a4bc8c83bfbf7c672d5e10ec",
+      "bytes": 566
+    },
+    "source_notes": {
+      "path": "F:\\Sefaria_QA\\readiness_20261203\\L03_arakhin_cycle4\\independent_source_reader\\source_reading_notes.json",
+      "sha256": "951e58f8cb11943d903e63420907b6675f0799e73d1302b82fc1b5e8dca84b89",
+      "bytes": 20358
+    },
+    "continuation_evidence": {
+      "path": "F:\\Sefaria_QA\\readiness_20261203\\L03_arakhin_cycle4\\independent_source_reader\\continuation_evidence.json",
+      "sha256": "46ef93f6fdf1e80c6df9d8281e321d760874ba5ccfe816e226ed90799ec74466",
+      "bytes": 4427
+    }
+  },
+  "comparison_manifest": {
+    "path": "F:\\Sefaria_QA\\readiness_20261203\\L03_arakhin_cycle4\\independent_comparison\\FREEZE_MANIFEST.json",
+    "sha256": "4bf9cd50fa8745533386825b7985fc9dbbd4fea2f5a9f75fd72997db851f54e3",
+    "bytes": 2742
+  },
+  "comparison_verdict": {
+    "path": "F:\\Sefaria_QA\\readiness_20261203\\L03_arakhin_cycle4\\independent_comparison\\VERDICT.json",
+    "sha256": "12556b8a52a9618cb9a805d5a71655aa30c4cfac9769f90b30019069811c8ffd",
+    "bytes": 1172
+  },
+  "private_findings": {
+    "path": "F:\\Sefaria_QA\\readiness_20261203\\L03_arakhin_cycle4\\independent_comparison\\FINDINGS_PRIVATE.json",
+    "sha256": "a9cd945aff5a6d3d05a98fa70a7c4662ee6261ad4e615ce96b587e92a4ec204a",
+    "bytes": 5651
+  },
+  "authority_sha256": "7c26e734ec4ec42964c5fe21b3ff02bb979315503a13916c3e26c647134978ed",
+  "source_sha256": "1a25d9524ec1d35eee64749794e158a24bfa10177bc9c6db56b4fca6adbc9ed4",
+  "source_scope": {
+    "cores": 20,
+    "cells": 160,
+    "original_ordinals": [
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209
+    ],
+    "first_ref": "Arakhin 6b:17",
+    "last_ref": "Arakhin 7a:18",
+    "context_earns_core_credit": false
+  },
+  "exposure_and_provenance_limits": [
+    "Reader declares source-only access before freeze, with no producer or review access; declaration is not independent access telemetry.",
+    "Comparator was capacity-only until exact root activation after both freezes; subsequent comparison is explicitly nonblind.",
+    "Reader proposal passed native validation independently; validation establishes schema, evidence offsets, graph foreign keys and partition constraints, not scholarly completeness.",
+    "Comparator independently replayed full producer history and candidate and reader native proposal; original frozen inputs remain unchanged.",
+    "This intake is a supplemental artifact outside the original comparison freeze; it does not amend or replace that manifest.",
+    "Producer receives only status/path/hash and producer-safe requests, not reader findings.",
+    "Prior353/import062/A3-U1–U5/297/344 and shared-reader-omission qualifications are preserved and not cleared by this20core comparison."
+  ],
+  "reader_specific_qualifications": [
+    {
+      "id": "R1",
+      "classification": "reader_defect",
+      "ordinals": [
+        191,
+        193,
+        194
+      ],
+      "layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "assessment": "Reader retains the exemption rationale and debt explanations in claims but omits supported court-standing-reason→exemption and the two branch-specific debt-basis→liability links. Continuation edges are not substitutes for argument links.",
+      "severity": "graph_omission"
+    },
+    {
+      "id": "R2",
+      "classification": "reader_defect",
+      "ordinals": [
+        198,
+        199
+      ],
+      "layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "assessment": "Reader conditions preserve prior slaughter in the two blood-permission claims, but graph lacks the explicit answer-to-permission qualification relations and no-delay-to-new-service-denial support relation.",
+      "severity": "graph_omission"
+    },
+    {
+      "id": "R3",
+      "classification": "reader_defect",
+      "ordinals": [
+        206
+      ],
+      "layers": [
+        "claims",
+        "positions",
+        "edges",
+        "reconciliation"
+      ],
+      "assessment": "Reader evidence contains the repeated birthstool lemma but its semantic records omit an independently represented quoted occurrence and its quotation relation to the Mishnah clause. Textual evidence alone is not an occurrence-level semantic mapping.",
+      "severity": "occurrence_omission"
+    },
+    {
+      "id": "R4",
+      "classification": "reader_defect",
+      "ordinals": [
+        194
+      ],
+      "layers": [
+        "edges"
+      ],
+      "record_ids": [
+        "ir4.194.edges.1"
+      ],
+      "assessment": "Rabbah alternative is encoded source_explicit objection to Rav Yosef. Distinction/alternative is explicit; labeling it an objection is editorial reconstruction, not an explicit objection formula or reported retraction.",
+      "severity": "explicitness_overstatement"
+    },
+    {
+      "id": "U1",
+      "classification": "alternative_encoding",
+      "ordinals": [
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209
+      ],
+      "layers": [
+        "structure",
+        "utterances",
+        "attributions",
+        "questions",
+        "positions"
+      ],
+      "assessment": "Producer uses three larger structures; reader has20 local primary structures and16 open tails. Granularity is not a boundary contradiction. Anonymous attribution records versus anonymous voice in utterances, split versus combined questions/claims, and graph-linked versus question_id-linked answers are not by themselves errors. No one-to-one equivalence asserted."
+    },
+    {
+      "id": "U2",
+      "classification": "uncertainty",
+      "ordinals": [
+        195,
+        205,
+        202,
+        207,
+        209
+      ],
+      "layers": [
+        "claims",
+        "positions"
+      ],
+      "assessment": "Terse patur subject is inferred from legal context; equality nature remains unspecified; hair interpretations remain alternatives; source physiology remains source description. Neither package establishes modern factual or halachic authority."
+    }
+  ],
+  "mapping_limits": [
+    "Reader20 local primary structures versus producer3 wider primary structures are not one-to-one.",
+    "Reader context notes versus producer context graph records cannot be equated structurally.",
+    "Semantic cell inventories and clause-group mappings are not numeric agreement statistics or a universal record bijection.",
+    "Reader source-first proposal remains AI provisional, not human-reviewed or ML-eligible; reader defects are not producer defects."
+  ],
+  "status": "SOURCE_INTAKE_WITH_READER_QUALIFICATIONS",
+  "canonical_mutation": false,
+  "producer_mutation": false,
+  "core_admitted": false,
+  "human_reviewed": false,
+  "ml_eligible": false,
+  "later_exact_root_approval_required": true
+}
