@@ -1,0 +1,102 @@
+{
+  "artifact_kind": "independent_continuation_gate_verification",
+  "date": "2026-11-30",
+  "reviewer": "/root/independent_gate_verify_20261130",
+  "status": "PASS_BOUNDED_PARTIAL_RELEASE_GATES_WITH_EXPLICIT_LIMITS",
+  "current_output_manifest_sha256": "70e6b539b06d244635c4bb801fe10dc6bacfa293034bba5da88aedc04347d29f",
+  "current_input_manifest_sha256": "782683caf27ab2b46dbb8a418b01872b309ef3756d0de78be32a4865a90abfc8",
+  "code_bindings": {
+    "successor.py": "613ba03a3a6f0ffa4375c761497a955e34d02f5436dcfe42c23875657d09e43a",
+    "admission.py": "85f4deb9c8a7b4c4a08f386dd680d1610441cdcdd922e50e008e633f6ea2c9e3",
+    "test_successor.py": "d5886cff1ca3e21eeab8cf9306a828a1dc8d8f15a5a2300204bcd167c71a2b60",
+    "test_admission.py": "9d0a50ecd742caaf2d4e4ff9c69941ebd441f8459271ad4512ca5381b3a478b7"
+  },
+  "evidence": [
+    {
+      "path": "independent_oldinput_verification_20261130.json",
+      "sha256": "2100972fa205abd5619acd97cd0fbcbe928def4aa90655583f00aa2e550baa2a",
+      "bytes": 1250
+    },
+    {
+      "path": "independent_oldinput_finalcode_verification_20261130.json",
+      "sha256": "848097bfc0c828ff19bb2dfa20fde0c344cdcb0651c3dd581a36b30850c7c607",
+      "bytes": 1328
+    },
+    {
+      "path": "independent_current_verification_20261130.json",
+      "sha256": "0ccab96d37632f36800e33d3f724f2050f41301df5586577e9df1f693eabc957",
+      "bytes": 1332
+    },
+    {
+      "path": "independent_actual_prerequisites_20261130.json",
+      "sha256": "7c4ea2bedc280ffaca5f5e83f03f74031b74176dd7bb0c1a990cecd24e534134",
+      "bytes": 19007
+    },
+    {
+      "path": "independent_admission_adversarial_20261130.json",
+      "sha256": "82110f4bbd0198f145ed69b0fce838f6da9dca779a1bf465e0b881f8750caae9",
+      "bytes": 1553
+    },
+    {
+      "path": "independent_rebuild_comparison_20261130.json",
+      "sha256": "00c8b7f5c7e822527a8f2e973423fd9b41eade024e1bd246e286e5f2e2b3cadc",
+      "bytes": 651
+    },
+    {
+      "path": "DETERMINISTIC_REBUILD.json",
+      "sha256": "8f0e951bbbaa68610d8ea6c4c850445eeaa089e7127e912061a9ee56e51d66f6",
+      "bytes": 678
+    },
+    {
+      "path": "ARAKHIN_DETACHED_INDEPENDENT_REVIEW.json",
+      "sha256": "311874bed11e06a705dd80ea2b272cd7077588e6443123353d5e9ed820a0d82a",
+      "bytes": 12808
+    }
+  ],
+  "executed_by_this_reviewer": [
+    "Ran final 30 implementation tests: all passed; included real frozen 577-record regression and synthetic admission/reader-registry gates.",
+    "Executed eight independently selected synthetic admission mutations: wrong source, stale snapshot, pending-context bypass, boolean-only claim, omitted existing-record checks, foreign key, reconciliation-only completion, wrong source quote. All rejected.",
+    "Independently verified all listed physical files and reconstructed history stream for old-input and current successor outputs, without importing successor implementation.",
+    "Confirmed all original base artifacts byte-identical, native active/history/exclusion/dependency sets reconciled; each active key contextual or pending, never both; pending exact record hashes/source coordinates and zero added coverage.",
+    "Checked all original auxiliary ledger row multisets conserved across active/history/unlinked; no superseded or excluded keys in active ledgers.",
+    "Current output has 98,438 active records = 97,888 contextual union + 550 pending, 100,090 historical versions, 114 exact restrictions including 21 independently resolved typed reader subjects.",
+    "Exact source evidence files and JSON-pointer node hashes verified for typed reader restrictions; reader errors remain separate from producer defects and do not acquire producer keys.",
+    "Independent actual-coordinate scan across 37 frozen snapshot hashes: 81,793 source denominator, 11,856 completed intersection, zero reconciliation prerequisites violations.",
+    "Directly enumerated and compared hashes/sizes of all 1,809 base and 1,848 successor files across coordinator rebuilds; every file identical.",
+    "Independently performed bounded nonblind source/semantic recheck of Arakhin detached repair, and separately verified owner/epoch-only rebinding. These are later than selected release capture, add no coverage/review-plan credit/admission."
+  ],
+  "reported_by_others_not_reexecuted_here": [
+    "Coordinator executed both full37-source replay base builds and successor builds; reviewer independently compared resulting files, not a third build.",
+    "Arakhin producer executed nine historic proposal replay, subsequent canonical submit/idempotence and export checks. Reviewer independently validated detached proposal application and exact metadata-only rebinding, not those later producer executions."
+  ],
+  "defects_found_and_resolution": [
+    {
+      "finding": "Admission accepted an unchecked existing record because empty record_checks had no expected scope",
+      "resolution": "Fixed: exact trusted record-source scope determines required checked keys; demonstrated bypass now rejected."
+    },
+    {
+      "finding": "Duplicate source-coordinate dictionary entries could silently overwrite",
+      "resolution": "Fixed: duplicate source coordinates rejected."
+    },
+    {
+      "finding": "Nonproducer reader subjects lacked validated adapters",
+      "resolution": "Fixed: evidence-bound typed subject registry with JSON pointer/canonical node hash; reader restriction stays distinct."
+    },
+    {
+      "finding": "Initial independent verifier assumed exclusion record_key instead of actual corpus_key",
+      "resolution": "Reviewer adapter corrected; initial run failed before receipt, no dataset changes and no premature PASS."
+    }
+  ],
+  "limits": [
+    "This is a bounded partial-release engineering audit, not whole-corpus scholarly certification or a claim all continuation tasks finished.",
+    "Overlay explicitly partial; prior review restrictions not fully mapped. No admission claim follows from absence of a listed restriction.",
+    "Pending context remains 550 records in current release; per-sugya exports alone are not complete.",
+    "Actual tractate admission receipt has not been supplied: synthetic positive fixtures prove gateway capability only. Core admission, human certification and ML eligibility remain false.",
+    "Admission authority context and observed provenance are externally governed trust roots; hashes prove identity, not truth or reviewer independence.",
+    "Later Arakhin correction is separately versioned and must not be silently inserted into this frozen release.",
+    "Existing production hold and scope-specific correction authority remain separate from successful engineering gates."
+  ],
+  "full_tractates_admitted": 0,
+  "ml_eligible_records": 0,
+  "human_certification": false
+}

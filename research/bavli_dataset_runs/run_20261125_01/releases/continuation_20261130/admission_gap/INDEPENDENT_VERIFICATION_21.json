@@ -1,0 +1,106 @@
+{
+  "status": "PASS_BOUNDED_CHANGED_INVARIANT_AND_REAL_EXPORT_AUDIT",
+  "reviewer": "/root/independent_gate_verify_20261130",
+  "date": "2026-11-30",
+  "code_sha256": {
+    "research/bavli_integration_release_v2/admission.py": "85f4deb9c8a7b4c4a08f386dd680d1610441cdcdd922e50e008e633f6ea2c9e3",
+    "research/bavli_integration_release_v2/successor.py": "613ba03a3a6f0ffa4375c761497a955e34d02f5436dcfe42c23875657d09e43a",
+    "research/bavli_integration_release_v2_1/admission21.py": "40448264b6fe52b301925fd911215aefacd3311c7a6f7b5d0ff7471a36876207",
+    "research/bavli_integration_release_v2_1/successor.py": "b8c860bde427f057afc46c9824af9c2d7a774dcd6df42900280d7c4f1c71e7e9"
+  },
+  "actual_checks": {
+    "unit_tests": {
+      "executed_independently": true,
+      "passed": 39
+    },
+    "reproducer": "Independently executed: old 2.0 accepts synthetic missing records_found reconciliation observation outside sample; 2.1 rejects; positive synthetic observation accepts.",
+    "adversarial_gateway_mutations": {
+      "rejected": 8,
+      "positive_accepted": 1
+    },
+    "adversarial_export_adapter_mutations": {
+      "rejected": 3
+    },
+    "review_mode": "Sampled review remains sampled (one planned/read/compared coordinate of two); no census conversion.",
+    "code_review": "Read admission21 and changed successor adapter: native proposal SHA chain pinned to snapshot, latest coverage cell reconstruction, source/snapshot/proposal/cell bindings, source quotes, exact source-coordinate record inventory, all seven preceding layers, and uncertainty restriction bindings.",
+    "real_export": {
+      "status": "PASS_BOUNDED_MECHANICAL_EXPORT_AUDIT",
+      "base_manifest_sha256": "545463bfdff518c78fba24af4e6d58530878cbe177ef384c291b27e296848fef",
+      "output_manifest_sha256": "034347c9c3a323ee2a2643b05e83bcf13f55b7579eab310ebe79ef4fab96cca9",
+      "physical_files": 1848,
+      "preserved_base_files": 1808,
+      "active_records": 98438,
+      "history_versions": 100090,
+      "contextual_union": 97888,
+      "pending_records": 550,
+      "restrictions": 114,
+      "registered_nonproducer_subjects": 21,
+      "exact_restriction_bindings": 114,
+      "auxiliary_accounting": {
+        "unresolved_ledger": {
+          "active": 6076,
+          "historical": 142,
+          "unlinked": 64
+        },
+        "entity_mentions": {
+          "active": 21246,
+          "historical": 402,
+          "unlinked": 0
+        },
+        "cross_link_proposals": {
+          "active": 31,
+          "historical": 2,
+          "unlinked": 0
+        },
+        "qualification_ledger": {
+          "active": 98438,
+          "historical": 0,
+          "unlinked": 0
+        },
+        "exclusion_ledger": {
+          "active": 0,
+          "historical": 13,
+          "unlinked": 0
+        }
+      },
+      "limitations": [
+        "No semantic certification",
+        "Does not establish complete review overlay or admission",
+        "Source-coordinate preservation checked against frozen base; original source hashes checked by separate capture"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "file": "admission21_independent_reproducer_20261130.json",
+      "sha256": "68c7d715a165a3824979212ada4620e6f0389cfc2bee6f4709936d1fab73fd24"
+    },
+    {
+      "file": "admission21_independent_adversarial_20261130.json",
+      "sha256": "24cdc45899718664633cd6ad820cb4e935b92f97701a984d468fc339419a0672"
+    },
+    {
+      "file": "admission21_independent_adapter_20261130.json",
+      "sha256": "c95850f45b3c0d349831b37fa7b41bf7a296299cdf0c3751abcefe2b8fb72e2d"
+    },
+    {
+      "file": "admission21_independent_smoke_20261130.json",
+      "sha256": "e59308a63ce6a5e7c2bb2bd4043a8d1749a08802968e743233b30b1053f83436"
+    },
+    {
+      "file": "admission21_independent_probe_20261130.py",
+      "sha256": "dfb421ed5e9be94acf1aa3b791a493ab5a2db9c35ad10c2fb7dc3b81b63e0ad4"
+    }
+  ],
+  "blocking_findings": [],
+  "actual_admissions_created": 0,
+  "limitations": [
+    "Synthetic gateway positives are not actual production authority receipts or scholarly admissions.",
+    "Real export smoke has no admission bundle. It verifies preservation/accounting, not an actual positive tractate admission.",
+    "Structured observation validation cannot independently certify the semantic truth or exhaustiveness of an agent observation.",
+    "No full scholarly certification, human certification, ML eligibility, or complete review-overlay claim.",
+    "Old v2 code remains hash-identical; its confirmed reconciliation evidence gap is not retroactively cleared. Published partial release had no admissions.",
+    "Full 37-tractate source replay was not repeated for this additive audit; the same frozen base was independently verified previously."
+  ],
+  "authority": "Coordinator controls adoption/publication; this receipt does not authorize production mutations."
+}

@@ -1,0 +1,19 @@
+{
+  "artifact_kind": "scoped_bounded_correction_authorization",
+  "authority": "GLOBAL_COORDINATOR /root",
+  "job_id": "bavli_sanhedrin",
+  "owner": "/root/sanhedrin",
+  "epoch": 2,
+  "base_snapshot_sha256": "a36e77f13437f5c466f508bf0c46bcbfff36ad06345d94a2c1e90c493e6f97a8",
+  "proposal_sha256": "302371bbbfd95925d888de37fe5cbd0946660ff72eead812a1a171f1f5965ad2",
+  "expected_snapshot_sha256": "fdce751c391e8f9effb24929e895c62da53f02d2f5ae0539f173dc662bd25e1e",
+  "independent_nonblind_review_sha256": "4aed3c73d7597778a9dd362a57c96f4d2c60637f22cb42dade3bdcc9c0333244",
+  "scope": "Only172-P1/P2/P3 and exactdependencylineage:23proposalrecords,7direct+9dependency supersessions+7new,38coordinatesunchanged",
+  "conditions": [
+    "Verify exact proposal/base/owner/epoch and pinned source/runtime before submit",
+    "Pinned dryrun and actual coordinate prerequisites before submit; full replay/idempotency/two exports afterward",
+    "Preserve U1\u2013U3 and limited Rava\u2192q07 omission; readerR1\u2013R3 remain separate",
+    "Publish boundedpacket to existingL02draftPR21; no source expansion or admission"
+  ],
+  "prospective_prerequisite_gate_sha256": "85f4deb9c8a7b4c4a08f386dd680d1610441cdcdd922e50e008e633f6ea2c9e3"
+}
