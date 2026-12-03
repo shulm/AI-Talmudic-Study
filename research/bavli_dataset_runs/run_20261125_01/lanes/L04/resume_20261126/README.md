@@ -1,5 +1,7 @@
 # L04 exact-version partial production checkpoint
 
+On 2026-12-03, read-only readiness checks found coordinator revision37 and newer epoch4 correction owners for Makkot and Pesachim. Checkpoint014 below is an immutable historical selection, not their latest canonical version. The interrupted MA132 reading was superseded by a later fresh reader and comparison; do not redispatch it. See [current resume](NEXT_ACTIONS_031.json) and the bound authority/readiness audits before continuing. Taanit next20 is only a readiness candidate; no new semantic reading or production is authorized by this note.
+
 Checkpoint 014 contains actual semantic annotations and preserved review evidence for **3,339 of 13,593 source segments**. **Zero of seven tractates are delivered.** Required extraction and independent review remain incomplete; all machine-learning and human-certification eligibility remains false. This is a resumable draft, not acceptance of the lane assignment.
 
 The selected package versions are in [LANE_CHECKPOINT_014.json](LANE_CHECKPOINT_014.json). [Checkpoint 001](LANE_CHECKPOINT_001.json) preserves the earlier 460-segment selection; [checkpoint 002](LANE_CHECKPOINT_002.json) preserves 829 segments. Later production may advance beyond these immutable packages. Earlier versions retain known pre-correction errors and are historical evidence, not preferred training inputs.
