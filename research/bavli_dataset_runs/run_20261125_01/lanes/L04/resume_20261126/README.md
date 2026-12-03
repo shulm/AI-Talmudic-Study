@@ -1,14 +1,12 @@
 # L04 exact-version partial production checkpoint
 
-On 2026-12-03, read-only readiness checks found coordinator revision37 and newer epoch4 correction owners for Makkot and Pesachim. Checkpoint014 below is an immutable historical selection, not their latest canonical version. The interrupted MA132 reading was superseded by a later fresh reader and comparison; do not redispatch it. See [current resume](NEXT_ACTIONS_031.json) and the bound authority/readiness audits before continuing. Taanit next20 is only a readiness candidate; no new semantic reading or production is authorized by this note.
+Current resume: [NEXT_ACTIONS_036.json](NEXT_ACTIONS_036.json). Taanit promotion022 accepted proposals058/059 under exact coordinator authorization. Its [versioned package](packages/taanit/4c9cce30eaac35e3d9c1c0e185f7f43823b955b289934edb34efb2ca3984d678/PACKAGE.json) contains the accepted 61-proposal prefix, native replay, and deterministic exports. Both idempotent resubmissions preserved the final pointer. Independent actual verification405 is pending.
 
-Checkpoint 014 contains actual semantic annotations and preserved review evidence for **3,339 of 13,593 source segments**. **Zero of seven tractates are delivered.** Required extraction and independent review remain incomplete; all machine-learning and human-certification eligibility remains false. This is a resumable draft, not acceptance of the lane assignment.
+Canonical coverage is **3,359 of 13,593 source segments in each of eight layers**. **Zero of seven tractates are delivered or eligible.** Coverage records production passes; it does not establish exhaustive recall, scholarly correctness, or full-tractate independent acceptance. All inherited and reader-side qualifications remain.
 
-The selected package versions are in [LANE_CHECKPOINT_014.json](LANE_CHECKPOINT_014.json). [Checkpoint 001](LANE_CHECKPOINT_001.json) preserves the earlier 460-segment selection; [checkpoint 002](LANE_CHECKPOINT_002.json) preserves 829 segments. Later production may advance beyond these immutable packages. Earlier versions retain known pre-correction errors and are historical evidence, not preferred training inputs.
-
-| Tractate | Covered in each of eight layers | Denominator | Next source |
+| Tractate | Covered per layer | Denominator | Next source |
 |---|---:|---:|---|
-| Taanit | 721 | 895 | 25b:4 |
+| Taanit | 741 | 895 | 26a:8 |
 | Bava Batra | 317 | 3,804 | 13a:2 |
 | Pesachim | 236 | 3,519 | 9b:10 |
 | Avodah Zarah | 195 | 2,131 | 8a:5 |
@@ -16,7 +14,11 @@ The selected package versions are in [LANE_CHECKPOINT_014.json](LANE_CHECKPOINT_
 | Moed Katan | 512 | 1,026 | 16a:3 |
 | Makkot | 253 | 709 | 10a:10 |
 
-Coverage means the producer recorded a source pass for structure, utterances, claims, attribution/transmission, questions, positions, edges, and reconciliation. It does not establish exhaustive recall or scholarly correctness. Reconciliation can correctly have zero records while retaining a source-reread rationale. Tables preserve superseded records; consumers must filter `release_state == "valid"` for the current graph. Per-sugya exports use segment-overlap context, not certified semantic containment.
+Bava Batra037 frozen producer/reader provenance and Avodah Zarah readiness are published as **DETACHED_UNPROMOTED** evidence only. BB repairs/comparison and the AZ candidate are separate pending work, without canonical, review-acceptance, or admission credit. Coordinator explicitly authorized this evidence publication alongside Taanit022 while withholding BB/AZ canonical promotion.
+
+[Checkpoint014](LANE_CHECKPOINT_014.json) is an immutable historical package selection. Pesachim and Makkot have newer epoch4 correction owners; preserve their current checkpoints and authority. Prior snapshots retain their original qualifications and known pre-correction errors.
+
+To reproduce the Taanit package, use the pinned implementation and source file recorded in PACKAGE.json and run `python research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/verify_packages.py --snapshot 4c9cce30eaac35e3d9c1c0e185f7f43823b955b289934edb34efb2ca3984d678`. The source corpus remains external. Frozen proposal authoring helpers guard their original base and are not post-promotion replay commands. Filter `release_state == "valid"` for the active graph; retained superseded rows preserve correction provenance. Reconciliation can have zero typed records while retaining source-reread rationales.
 
 ## Additive correction wave after review release015
 
