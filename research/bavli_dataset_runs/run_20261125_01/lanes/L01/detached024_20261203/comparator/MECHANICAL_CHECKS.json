@@ -1,0 +1,31 @@
+{
+  "hashes": {
+    "producer/PROPOSAL.json": true,
+    "producer/FREEZE.json": true,
+    "source_reader/SOURCE_ONLY_READING.json": true,
+    "reader_freeze_filename": true,
+    "source": true,
+    "base_snapshot": true
+  },
+  "producer": {
+    "errors": [],
+    "schema_pass": true,
+    "records": 204,
+    "cells": 160,
+    "zero_cells": 45,
+    "open_tail_count": 4,
+    "checks": "Exact raw Unicode quotes; 20 primary partitions; full160 grid; same-layer/same-segment coverage; graph endpoint types; positions FKs; links and open tails. Producer dependencies resolved against pinned accepted snapshot; reader context namespace mapped only for source text lookup, not native submission."
+  },
+  "reader_custom": {
+    "errors": [],
+    "schema_pass": true,
+    "records": 282,
+    "cells": 160,
+    "zero_cells": 15,
+    "open_tail_count": 25,
+    "checks": "Exact raw Unicode quotes; 20 primary partitions; full160 grid; same-layer/same-segment coverage; graph endpoint types; positions FKs; links and open tails. Producer dependencies resolved against pinned accepted snapshot; reader context namespace mapped only for source text lookup, not native submission."
+  },
+  "reader_native_original": "Not compatible: six context segment IDs are detached placeholders. Parent original native failure and mapped-only native success retained in BOTH_FREEZES_VERIFIED.json. Comparator independently validates source/ref mapping and graph here, does not claim original native replay.",
+  "base_snapshot_sha256": "7c1177a70785e137fc37f6d0ebaf407ec725642247ba1c8369202858ebffeb64",
+  "parent_mapped_validation_sha256": "d8347abbc6af4c94df7989b2bd993a16a7f628462fc62cd7ddec911ef887e25a"
+}

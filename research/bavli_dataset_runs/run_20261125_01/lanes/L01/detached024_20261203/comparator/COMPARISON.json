@@ -1,0 +1,53 @@
+{
+  "verdict": "REWORK_TARGETED",
+  "scope": "Bekhorot16a9–16b13 exact20,160cells",
+  "producer_sha256": "a9196408f52136a6399464b071371b469a3f55035224f7c5ad06e54eaa847f9b",
+  "reader_sha256": "f1149072fc578d78a6a920167d8104084b3e9fbcbdd92509c007dd318dd71cff",
+  "comparator": "/root/bek_next20_comparator_capacity",
+  "independence": "Distinct comparator. No producer/reader semantic exposure before both freezes; comparison is necessarily label-exposed and is not a third blind source reading. Reader blindness is declared in its receipt, not independently telemetered.",
+  "summary": "All160 cells and51 reader-derived core claims compared. No wholly missing reader-derived claim proposition observed after allowing merges/splits. Six producer findings and one reader condition finding require targeted repair. Layer omissions and wrong graph relations prevent clean acceptance despite passing mechanical checks.",
+  "structure": "Producer5 multi-segment structures and reader26 segment structures (20core+6context) partition every core character. Differences in fragments/open tails are legitimate; producer existing context tails retained and references resolve active accepted records.",
+  "omission_observations": "Both packets include per-segment actual source-specific omission observations rather than empty completion labels. These are process evidence, not successful omission guarantees: D04 remains despite producer reconciliation completion.",
+  "source_accounting": {
+    "core_reviewed": 20,
+    "cells_reviewed": 160,
+    "tractate_denominator": 1957,
+    "comparator_new_source_credit": 0,
+    "reader_declared_core_credit": 20,
+    "context_credit": 0,
+    "context_actually_read_by_comparator": [
+      "Bekhorot16a6–8",
+      "Bekhorot17a1–3"
+    ],
+    "duplicate_production_or_review_credit": false
+  },
+  "reasonable_differences": [
+    "Structure grouping and continuation fragments",
+    "Composite utterances versus split utterances",
+    "16b6 question-only versus meta-objection claims/positions, subject to D05 status repair",
+    "16b10 assertive refutation versus question representation",
+    "16b13 question completed in17a1 versus no new core-local question",
+    "Merged source claim/reason at16b1 and16b12; split species directions at16b2"
+  ],
+  "uncertainties_preserved": [
+    "Implicit risk-bearing actor16b5/8",
+    "Generational pronouns and bנה referent",
+    "אמר לך as reconstructed defense",
+    "Two variants17a2–3; no final victory from truncated16b13"
+  ],
+  "reader_conformance": "Not compatible: six context segment IDs are detached placeholders. Parent original native failure and mapped-only native success retained in BOTH_FREEZES_VERIFIED.json. Comparator independently validates source/ref mapping and graph here, does not claim original native replay.",
+  "boundaries": "No canonical submit, corrected producer output, human scholarly certification, tractate acceptance, promotion, or ML admission. Any changed record and dependent views require new finite recheck.",
+  "ml_eligible": false,
+  "task_eligible_counts": {
+    "scholar_choice": 0,
+    "demanding_QA": 0,
+    "argument_extraction_admitted": 0
+  },
+  "artifacts": [
+    "ALL_160_CELLS.json",
+    "CLAIM_OMISSION_CROSSWALK.json",
+    "DISCREPANCIES.json",
+    "MECHANICAL_CHECKS.json"
+  ],
+  "utc": "2026-12-03T20:00:06.755290+00:00"
+}
