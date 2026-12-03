@@ -1,0 +1,3177 @@
+[
+  {
+    "category": "relation_omission",
+    "comparison_nonblind": true,
+    "core_refs": [
+      "Taanit 26a:8"
+    ],
+    "evidence": [
+      {
+        "end_char": 139,
+        "quote": "ערב שבת במנחה לא היו נכנסין מפני כבוד השבת",
+        "ref": "Taanit 26a:8",
+        "source_text_sha256": "e23aa86b7c4c1d39b0ea5684730d88cfbd5b9fcf9d7c04a4385e093df20abc28",
+        "start_char": 97
+      }
+    ],
+    "id": "P01",
+    "judgment": "Friday Mincha is an explicit exception to entry for the maamad reading. Producer has the exception claim and its Sabbath-honor support but no directed qualification of the general reading claim. Reader initial also lacked this edge; ERRATA.001 adds it. This is a graph omission, not a missing rule or wrong condition.",
+    "producer": [
+      {
+        "id": "ta.det060.reading.times",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "The Mishnah lists Shacharit, Musaf and Mincha and oral reading like the Shema; the syntactic attachment of the times is clarified in 28a:2–3.",
+            "scope": "Taanit 26a:8 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 96,
+              "quote": "בשחרית במוסף ובמנחה נכנסין וקורין על פיהן כקורין את שמע",
+              "segment_id": "seg_1d2f382d772ed596f7c1",
+              "start_char": 41
+            }
+          ],
+          "id": "ta.det060.reading.times",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": [
+            "Unpunctuated surface does not by itself resolve whether Musaf is oral. Retain later explicit alternatives and baraita."
+          ]
+        }
+      },
+      {
+        "id": "ta.det060.reading.friday",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Friday Mincha"
+            ],
+            "proposition": "On Friday at Mincha they did not enter for the maamad reading.",
+            "scope": "Taanit 26a:8 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 124,
+              "quote": "ערב שבת במנחה לא היו נכנסין",
+              "segment_id": "seg_1d2f382d772ed596f7c1",
+              "start_char": 97
+            }
+          ],
+          "id": "ta.det060.reading.friday",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.reading.friday.support",
+        "record": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "support",
+            "source_id": "ta.det060.reading.friday.reason",
+            "target_id": "ta.det060.reading.friday"
+          },
+          "evidence": [
+            {
+              "end_char": 139,
+              "quote": "ערב שבת במנחה לא היו נכנסין מפני כבוד השבת",
+              "segment_id": "seg_1d2f382d772ed596f7c1",
+              "start_char": 97
+            }
+          ],
+          "id": "ta.det060.reading.friday.support",
+          "layer": "edges",
+          "links": [
+            "ta.det060.reading.friday.reason",
+            "ta.det060.reading.friday"
+          ],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      }
+    ],
+    "proposed_action": "Add source-bound qualification edge from Friday exception to reading-times claim; preserve existing reason edge.",
+    "reader_effective": [
+      {
+        "id": "ta060.ind.c.a8.times",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "maamad readings"
+            ],
+            "proposition": "The text lists Shacharit and Musaf, then describes entering at Mincha and reading orally like Shema.",
+            "scope": "Taanit 26a:8"
+          },
+          "evidence": [
+            {
+              "end_char": 96,
+              "quote": "בשחרית במוסף ובמנחה נכנסין וקורין על פיהן כקורין את שמע",
+              "segment_id": "seg_1d2f382d772ed596f7c1",
+              "start_char": 41
+            }
+          ],
+          "id": "ta060.ind.c.a8.times",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": [
+            "Unpunctuated sequence: attachment of בשחרית במוסף to preceding division versus oral-reading clause unresolved here; do not infer oral reading at every service."
+          ]
+        }
+      },
+      {
+        "id": "ta060.ind.c.a8.friday",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Friday Mincha"
+            ],
+            "proposition": "They did not enter at Friday Mincha, because of Shabbat honor.",
+            "scope": "Taanit 26a:8"
+          },
+          "evidence": [
+            {
+              "end_char": 139,
+              "quote": "ערב שבת במנחה לא היו נכנסין מפני כבוד השבת",
+              "segment_id": "seg_1d2f382d772ed596f7c1",
+              "start_char": 97
+            }
+          ],
+          "id": "ta060.ind.c.a8.friday",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.audit.e.a8.friday",
+        "record": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "qualification",
+            "source_id": "ta060.ind.c.a8.friday",
+            "target_id": "ta060.ind.c.a8.times"
+          },
+          "evidence": [
+            {
+              "end_char": 139,
+              "quote": "ערב שבת במנחה לא היו נכנסין מפני כבוד השבת",
+              "segment_id": "seg_1d2f382d772ed596f7c1",
+              "start_char": 97
+            }
+          ],
+          "id": "ta060.ind.audit.e.a8.friday",
+          "layer": "edges",
+          "links": [
+            "ta060.ind.c.a8.friday",
+            "ta060.ind.c.a8.times"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      }
+    ],
+    "reader_initial": [
+      {
+        "id": "ta060.ind.c.a8.times",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "maamad readings"
+            ],
+            "proposition": "The text lists Shacharit and Musaf, then describes entering at Mincha and reading orally like Shema.",
+            "scope": "Taanit 26a:8"
+          },
+          "evidence": [
+            {
+              "end_char": 96,
+              "quote": "בשחרית במוסף ובמנחה נכנסין וקורין על פיהן כקורין את שמע",
+              "segment_id": "seg_1d2f382d772ed596f7c1",
+              "start_char": 41
+            }
+          ],
+          "id": "ta060.ind.c.a8.times",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": [
+            "Unpunctuated sequence: attachment of בשחרית במוסף to preceding division versus oral-reading clause unresolved here; do not infer oral reading at every service."
+          ]
+        }
+      },
+      {
+        "id": "ta060.ind.c.a8.friday",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Friday Mincha"
+            ],
+            "proposition": "They did not enter at Friday Mincha, because of Shabbat honor.",
+            "scope": "Taanit 26a:8"
+          },
+          "evidence": [
+            {
+              "end_char": 139,
+              "quote": "ערב שבת במנחה לא היו נכנסין מפני כבוד השבת",
+              "segment_id": "seg_1d2f382d772ed596f7c1",
+              "start_char": 97
+            }
+          ],
+          "id": "ta060.ind.c.a8.friday",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      }
+    ],
+    "resolution_state": "OPEN_TARGETED",
+    "severity": "medium",
+    "side": "producer"
+  },
+  {
+    "category": "relation_omission",
+    "comparison_nonblind": true,
+    "core_refs": [
+      "Taanit 26b:9",
+      "Taanit 26b:10"
+    ],
+    "evidence": [
+      {
+        "end_char": 214,
+        "quote": "רבי יוסי אומר נעילה יש בה נשיאת כפים מנחה אין בה נשיאת כפים",
+        "ref": "Taanit 26b:9",
+        "source_text_sha256": "df69109d24f0cebc44ec3bb824b0217d8f10999c4f3a51bb915c8dcbe9b38e85",
+        "start_char": 155
+      },
+      {
+        "end_char": 12,
+        "quote": "במאי קמיפלגי",
+        "ref": "Taanit 26b:10",
+        "source_text_sha256": "f38bac0de7917fa445fc98fe86004a41b035cce8b140af047cc1728f573e5a1a",
+        "start_char": 0
+      }
+    ],
+    "id": "P02",
+    "judgment": "The three pairwise contrasts are text-supported: Meir/Yehuda on Mincha and Neila; Meir/Yosi on Mincha; Yehuda/Yosi on Neila. Producer has correct outcomes and reasons answering the dispute question, but no edges directly binding the contrary outcomes. Reader independently adds all three after initial freeze. No rivalry is inferred solely from nearby names.",
+    "producer": [
+      {
+        "id": "ta.det060.baraita.meir",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "listed fast occasions",
+              "all four prayers"
+            ],
+            "proposition": "Meir allows priestly blessing at all four listed prayers.",
+            "scope": "Taanit 26b:9 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 84,
+              "quote": "שחרית ומוסף מנחה ונעילה כולן יש בהן נשיאת כפים דברי ר\"מ",
+              "segment_id": "seg_dfe8543f3bc8dfe62ff0",
+              "start_char": 29
+            }
+          ],
+          "id": "ta.det060.baraita.meir",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.baraita.yehuda.afternoon",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Mincha and Neila"
+            ],
+            "proposition": "Yehuda disallows blessing at Mincha and Neila.",
+            "scope": "Taanit 26b:9 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 154,
+              "quote": "מנחה ונעילה אין בהן נשיאת כפים",
+              "segment_id": "seg_dfe8543f3bc8dfe62ff0",
+              "start_char": 124
+            }
+          ],
+          "id": "ta.det060.baraita.yehuda.afternoon",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det058.context.yosi",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Neila versus Mincha"
+            ],
+            "proposition": "Yosi permits priestly blessing at Neila but not Mincha.",
+            "scope": "Taanit 26b:9 local source occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 214,
+              "quote": "רבי יוסי אומר נעילה יש בה נשיאת כפים מנחה אין בה נשיאת כפים",
+              "segment_id": "seg_dfe8543f3bc8dfe62ff0",
+              "start_char": 155
+            }
+          ],
+          "id": "ta.det058.context.yosi",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.blessing.dispute.q",
+        "record": {
+          "content": {
+            "answer_set_status": "partial",
+            "conditions": [],
+            "formulation": "On what do these positions differ?",
+            "question_origin": "explicit"
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "במאי קמיפלגי",
+              "segment_id": "seg_86fc79239c6ed9e9255d",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.blessing.dispute.q",
+          "layer": "questions",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": [
+            "Local source question; no exhaustive mutually comparable answer-set eligibility inferred."
+          ]
+        }
+      }
+    ],
+    "proposed_action": "Add three distinction/objection edges with exact outcomes, service conditions, and source spans; do not add a disagreement over Shacharit/Musaf for Yosi.",
+    "reader_effective": [
+      {
+        "id": "ta060.ind.audit.e.b9.meir.yehuda",
+        "record": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "distinction",
+            "source_id": "ta060.ind.c.b9.meir",
+            "target_id": "ta060.ind.c.b9.yehuda.no"
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "במאי קמיפלגי",
+              "segment_id": "seg_86fc79239c6ed9e9255d",
+              "start_char": 0
+            }
+          ],
+          "id": "ta060.ind.audit.e.b9.meir.yehuda",
+          "layer": "edges",
+          "links": [
+            "ta060.ind.c.b9.meir",
+            "ta060.ind.c.b9.yehuda.no"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.audit.e.b9.yehuda.yosi",
+        "record": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "distinction",
+            "source_id": "ta060.ind.c.b9.yehuda.no",
+            "target_id": "ta060.ind.c.b9.yosi.yes"
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "במאי קמיפלגי",
+              "segment_id": "seg_86fc79239c6ed9e9255d",
+              "start_char": 0
+            }
+          ],
+          "id": "ta060.ind.audit.e.b9.yehuda.yosi",
+          "layer": "edges",
+          "links": [
+            "ta060.ind.c.b9.yehuda.no",
+            "ta060.ind.c.b9.yosi.yes"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.audit.e.b9.meir.yosi",
+        "record": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "distinction",
+            "source_id": "ta060.ind.c.b9.meir",
+            "target_id": "ta060.ind.c.b9.yosi.no"
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "במאי קמיפלגי",
+              "segment_id": "seg_86fc79239c6ed9e9255d",
+              "start_char": 0
+            }
+          ],
+          "id": "ta060.ind.audit.e.b9.meir.yosi",
+          "layer": "edges",
+          "links": [
+            "ta060.ind.c.b9.meir",
+            "ta060.ind.c.b9.yosi.no"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      }
+    ],
+    "reader_initial": [],
+    "resolution_state": "OPEN_TARGETED",
+    "severity": "medium",
+    "side": "producer"
+  },
+  {
+    "category": "anonymous_explanatory_voice_omission",
+    "comparison_nonblind": true,
+    "core_refs": [
+      "Taanit 26b:10",
+      "Taanit 26b:11",
+      "Taanit 26b:12"
+    ],
+    "evidence": [
+      {
+        "end_char": 25,
+        "quote": "רבי מאיר סבר",
+        "ref": "Taanit 26b:10",
+        "source_text_sha256": "f38bac0de7917fa445fc98fe86004a41b035cce8b140af047cc1728f573e5a1a",
+        "start_char": 13
+      },
+      {
+        "end_char": 13,
+        "quote": "רבי יהודה סבר",
+        "ref": "Taanit 26b:11",
+        "source_text_sha256": "2c23f779fe2d52052ffa2065d5ac43679e76f15b23e8114be2616a45df256326",
+        "start_char": 0
+      },
+      {
+        "end_char": 12,
+        "quote": "רבי יוסי סבר",
+        "ref": "Taanit 26b:12",
+        "source_text_sha256": "7d2942a76a71992c79b782771423a5f30a43d61dc2c88774887110049d888028",
+        "start_char": 0
+      }
+    ],
+    "id": "R01",
+    "judgment": "Reader correctly marks tannaim as position holders and records Gemara explanation in several conditions, but all ten utterances label textual_voice only with the named tanna and have no separate anonymous explanatory-voice attribution. These סבר passages are the Gemara account of reasoning, not direct אמר quotations. Producer expressly separates narrator from holder. This is a voice-layer omission; not a claim that the reader assigned the underlying views to the wrong tanna.",
+    "producer": [
+      {
+        "id": "ta.det060.meir.fast.u",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "asserted",
+            "textual_voice": "anonymous explanation of Meir"
+          },
+          "evidence": [
+            {
+              "end_char": 98,
+              "quote": "האידנא ליכא שכרות",
+              "segment_id": "seg_86fc79239c6ed9e9255d",
+              "start_char": 81
+            }
+          ],
+          "id": "ta.det060.meir.fast.u",
+          "layer": "utterances",
+          "links": [
+            "ta.det060.meir.fast"
+          ],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.meir.fast.narrator",
+        "record": {
+          "content": {
+            "candidates": [],
+            "role": "anonymous",
+            "scope": "ta.det060.meir.fast.u",
+            "surface": "anonymous Mishnah/Gemara",
+            "transmission_chain": []
+          },
+          "evidence": [
+            {
+              "end_char": 25,
+              "quote": "רבי מאיר סבר",
+              "segment_id": "seg_86fc79239c6ed9e9255d",
+              "start_char": 13
+            }
+          ],
+          "id": "ta.det060.meir.fast.narrator",
+          "layer": "attributions",
+          "links": [
+            "ta.det060.meir.fast.u"
+          ],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.yehuda.morning.reason.u",
+        "record": {
+          "content": {
+            "composition": "composite",
+            "discourse_role": "asserted",
+            "textual_voice": "anonymous explanation of Yehuda"
+          },
+          "evidence": [
+            {
+              "end_char": 65,
+              "quote": "שחרית ומוסף דכל יומא לא שכיח שכרות לא גזרו בהו רבנן",
+              "segment_id": "seg_08cfa7b0c24c7300073a",
+              "start_char": 14
+            }
+          ],
+          "id": "ta.det060.yehuda.morning.reason.u",
+          "layer": "utterances",
+          "links": [
+            "ta.det060.yehuda.morning.reason"
+          ],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.yehuda.morning.narrator",
+        "record": {
+          "content": {
+            "candidates": [],
+            "role": "anonymous",
+            "scope": "ta.det060.yehuda.morning.reason.u",
+            "surface": "anonymous Mishnah/Gemara",
+            "transmission_chain": []
+          },
+          "evidence": [
+            {
+              "end_char": 13,
+              "quote": "רבי יהודה סבר",
+              "segment_id": "seg_08cfa7b0c24c7300073a",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.yehuda.morning.narrator",
+          "layer": "attributions",
+          "links": [
+            "ta.det060.yehuda.morning.reason.u"
+          ],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.yosi.mincha.reason.u",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "asserted",
+            "textual_voice": "anonymous explanation of Yosi"
+          },
+          "evidence": [
+            {
+              "end_char": 45,
+              "quote": "מנחה דאיתה בכל יומא גזרו בה רבנן",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 13
+            }
+          ],
+          "id": "ta.det060.yosi.mincha.reason.u",
+          "layer": "utterances",
+          "links": [
+            "ta.det060.yosi.mincha.reason"
+          ],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.yosi.mincha.narrator",
+        "record": {
+          "content": {
+            "candidates": [],
+            "role": "anonymous",
+            "scope": "ta.det060.yosi.mincha.reason.u",
+            "surface": "anonymous Mishnah/Gemara",
+            "transmission_chain": []
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "רבי יוסי סבר",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.yosi.mincha.narrator",
+          "layer": "attributions",
+          "links": [
+            "ta.det060.yosi.mincha.reason.u"
+          ],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      }
+    ],
+    "proposed_action": "Revise ten utterance voices to anonymous explanation of the named holder and add linked anonymous voice attributions while preserving named holder records.",
+    "reader_effective": [
+      {
+        "id": "ta060.ind.u.b10.intox",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי מאיר"
+          },
+          "evidence": [
+            {
+              "end_char": 80,
+              "quote": "משום שכרות",
+              "segment_id": "seg_86fc79239c6ed9e9255d",
+              "start_char": 70
+            }
+          ],
+          "id": "ta060.ind.u.b10.intox",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b10.intox"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b10.today",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי מאיר"
+          },
+          "evidence": [
+            {
+              "end_char": 98,
+              "quote": "האידנא ליכא שכרות",
+              "segment_id": "seg_86fc79239c6ed9e9255d",
+              "start_char": 81
+            }
+          ],
+          "id": "ta060.ind.u.b10.today",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b10.today"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b11.early.fact",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יהודה"
+          },
+          "evidence": [
+            {
+              "end_char": 48,
+              "quote": "שחרית ומוסף דכל יומא לא שכיח שכרות",
+              "segment_id": "seg_08cfa7b0c24c7300073a",
+              "start_char": 14
+            }
+          ],
+          "id": "ta060.ind.u.b11.early.fact",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b11.early.fact"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b11.early.rule",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יהודה"
+          },
+          "evidence": [
+            {
+              "end_char": 65,
+              "quote": "לא גזרו בהו רבנן",
+              "segment_id": "seg_08cfa7b0c24c7300073a",
+              "start_char": 49
+            }
+          ],
+          "id": "ta060.ind.u.b11.early.rule",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b11.early.rule"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b11.late.fact",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יהודה"
+          },
+          "evidence": [
+            {
+              "end_char": 98,
+              "quote": "מנחה ונעילה דכל יומא שכיחא שכרות",
+              "segment_id": "seg_08cfa7b0c24c7300073a",
+              "start_char": 66
+            }
+          ],
+          "id": "ta060.ind.u.b11.late.fact",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b11.late.fact"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": [
+            "Do not infer daily Neila: 26b:12 expressly denies it; wording concerns intoxication rationale/time comparison."
+          ]
+        }
+      },
+      {
+        "id": "ta060.ind.u.b11.late.rule",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יהודה"
+          },
+          "evidence": [
+            {
+              "end_char": 112,
+              "quote": "גזרו בהו רבנן",
+              "segment_id": "seg_08cfa7b0c24c7300073a",
+              "start_char": 99
+            }
+          ],
+          "id": "ta060.ind.u.b11.late.rule",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b11.late.rule"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b12.mincha.fact",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יוסי"
+          },
+          "evidence": [
+            {
+              "end_char": 32,
+              "quote": "מנחה דאיתה בכל יומא",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 13
+            }
+          ],
+          "id": "ta060.ind.u.b12.mincha.fact",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b12.mincha.fact"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b12.mincha.rule",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יוסי"
+          },
+          "evidence": [
+            {
+              "end_char": 45,
+              "quote": "גזרו בה רבנן",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 33
+            }
+          ],
+          "id": "ta060.ind.u.b12.mincha.rule",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b12.mincha.rule"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b12.neila.fact",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יוסי"
+          },
+          "evidence": [
+            {
+              "end_char": 66,
+              "quote": "נעילה דליתה בכל יומא",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 46
+            }
+          ],
+          "id": "ta060.ind.u.b12.neila.fact",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b12.neila.fact"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b12.neila.rule",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יוסי"
+          },
+          "evidence": [
+            {
+              "end_char": 82,
+              "quote": "לא גזרו בה רבנן",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 67
+            }
+          ],
+          "id": "ta060.ind.u.b12.neila.rule",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b12.neila.rule"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      }
+    ],
+    "reader_initial": [
+      {
+        "id": "ta060.ind.u.b10.intox",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי מאיר"
+          },
+          "evidence": [
+            {
+              "end_char": 80,
+              "quote": "משום שכרות",
+              "segment_id": "seg_86fc79239c6ed9e9255d",
+              "start_char": 70
+            }
+          ],
+          "id": "ta060.ind.u.b10.intox",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b10.intox"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b10.today",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי מאיר"
+          },
+          "evidence": [
+            {
+              "end_char": 98,
+              "quote": "האידנא ליכא שכרות",
+              "segment_id": "seg_86fc79239c6ed9e9255d",
+              "start_char": 81
+            }
+          ],
+          "id": "ta060.ind.u.b10.today",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b10.today"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b11.early.fact",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יהודה"
+          },
+          "evidence": [
+            {
+              "end_char": 48,
+              "quote": "שחרית ומוסף דכל יומא לא שכיח שכרות",
+              "segment_id": "seg_08cfa7b0c24c7300073a",
+              "start_char": 14
+            }
+          ],
+          "id": "ta060.ind.u.b11.early.fact",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b11.early.fact"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b11.early.rule",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יהודה"
+          },
+          "evidence": [
+            {
+              "end_char": 65,
+              "quote": "לא גזרו בהו רבנן",
+              "segment_id": "seg_08cfa7b0c24c7300073a",
+              "start_char": 49
+            }
+          ],
+          "id": "ta060.ind.u.b11.early.rule",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b11.early.rule"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b11.late.fact",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יהודה"
+          },
+          "evidence": [
+            {
+              "end_char": 98,
+              "quote": "מנחה ונעילה דכל יומא שכיחא שכרות",
+              "segment_id": "seg_08cfa7b0c24c7300073a",
+              "start_char": 66
+            }
+          ],
+          "id": "ta060.ind.u.b11.late.fact",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b11.late.fact"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": [
+            "Do not infer daily Neila: 26b:12 expressly denies it; wording concerns intoxication rationale/time comparison."
+          ]
+        }
+      },
+      {
+        "id": "ta060.ind.u.b11.late.rule",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יהודה"
+          },
+          "evidence": [
+            {
+              "end_char": 112,
+              "quote": "גזרו בהו רבנן",
+              "segment_id": "seg_08cfa7b0c24c7300073a",
+              "start_char": 99
+            }
+          ],
+          "id": "ta060.ind.u.b11.late.rule",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b11.late.rule"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b12.mincha.fact",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יוסי"
+          },
+          "evidence": [
+            {
+              "end_char": 32,
+              "quote": "מנחה דאיתה בכל יומא",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 13
+            }
+          ],
+          "id": "ta060.ind.u.b12.mincha.fact",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b12.mincha.fact"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b12.mincha.rule",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יוסי"
+          },
+          "evidence": [
+            {
+              "end_char": 45,
+              "quote": "גזרו בה רבנן",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 33
+            }
+          ],
+          "id": "ta060.ind.u.b12.mincha.rule",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b12.mincha.rule"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b12.neila.fact",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יוסי"
+          },
+          "evidence": [
+            {
+              "end_char": 66,
+              "quote": "נעילה דליתה בכל יומא",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 46
+            }
+          ],
+          "id": "ta060.ind.u.b12.neila.fact",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b12.neila.fact"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b12.neila.rule",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבי יוסי"
+          },
+          "evidence": [
+            {
+              "end_char": 82,
+              "quote": "לא גזרו בה רבנן",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 67
+            }
+          ],
+          "id": "ta060.ind.u.b12.neila.rule",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b12.neila.rule"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      }
+    ],
+    "resolution_state": "OPEN_TARGETED",
+    "severity": "medium",
+    "side": "reader"
+  },
+  {
+    "category": "status_target_conflation",
+    "comparison_nonblind": true,
+    "core_refs": [
+      "Taanit 26b:7"
+    ],
+    "evidence": [
+      {
+        "end_char": 103,
+        "quote": "תעניות ומעמדות מי איכא מוסף",
+        "ref": "Taanit 26b:7",
+        "source_text_sha256": "c281a58be255eb7fd7a014847d0c9a8955b740a515693f14e84847d2e81e1b5a",
+        "start_char": 76
+      }
+    ],
+    "id": "R02",
+    "judgment": "Reader proposition describes the presence of an objection (the objection challenges counting Musaf) but assertion_mode/local_status are challenged. The objection occurrence is attested; the initially understood Mishnah is challenged. The question and reconstruction remain correct.",
+    "producer": [
+      {
+        "id": "ta.det058.context.musaf.q",
+        "record": {
+          "content": {
+            "answer_set_status": "partial",
+            "conditions": [],
+            "formulation": "Do fasts and maamadot have musaf?",
+            "question_origin": "explicit"
+          },
+          "evidence": [
+            {
+              "end_char": 103,
+              "quote": "תעניות ומעמדות מי איכא מוסף",
+              "segment_id": "seg_01e72c51dec2b536243d",
+              "start_char": 76
+            }
+          ],
+          "id": "ta.det058.context.musaf.q",
+          "layer": "questions",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": [
+            "Represented local answers only; no exhaustive or mutually comparable choice-set eligibility inferred."
+          ]
+        }
+      },
+      {
+        "id": "ta.det058.context.reconstruction",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "The Gemara reconstructs the Mishnah: on the three occasions they bless whenever they pray; some of these occasions have four prayers.",
+            "scope": "Taanit 26b:7 local source occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 278,
+              "quote": "חסורי מיחסרא והכי קתני בשלשה פרקים כהנים נושאין את כפיהן כל זמן שמתפללין ויש מהן ארבעה פעמים ביום שחרית ומוסף מנחה ונעילת שערים ואלו הן שלשה פרקים תעניות ומעמדות ויום הכפורים",
+              "segment_id": "seg_01e72c51dec2b536243d",
+              "start_char": 104
+            }
+          ],
+          "id": "ta.det058.context.reconstruction",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      }
+    ],
+    "proposed_action": "Use asserted for the meta-proposition or formulate the challenged premise itself explicitly, preserving the original record and the interrogative.",
+    "reader_effective": [
+      {
+        "id": "ta060.ind.c.b7.challenge",
+        "record": {
+          "content": {
+            "assertion_mode": "challenged",
+            "conditions": [],
+            "proposition": "The objection challenges counting Musaf among services of fasts and maamadot.",
+            "scope": "Taanit 26b:7"
+          },
+          "evidence": [
+            {
+              "end_char": 103,
+              "quote": "תעניות ומעמדות מי איכא מוסף",
+              "segment_id": "seg_01e72c51dec2b536243d",
+              "start_char": 76
+            }
+          ],
+          "id": "ta060.ind.c.b7.challenge",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.p.b7.challenge",
+        "record": {
+          "content": {
+            "claim_id": "ta060.ind.c.b7.challenge",
+            "conditions": [],
+            "holder_candidates": [],
+            "local_status": "challenged; local text only, not later practical adjudication",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 103,
+              "quote": "תעניות ומעמדות מי איכא מוסף",
+              "segment_id": "seg_01e72c51dec2b536243d",
+              "start_char": 76
+            }
+          ],
+          "id": "ta060.ind.p.b7.challenge",
+          "layer": "positions",
+          "links": [
+            "ta060.ind.c.b7.challenge",
+            "ta060.ind.a.b7.challenge"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      }
+    ],
+    "reader_initial": [
+      {
+        "id": "ta060.ind.c.b7.challenge",
+        "record": {
+          "content": {
+            "assertion_mode": "challenged",
+            "conditions": [],
+            "proposition": "The objection challenges counting Musaf among services of fasts and maamadot.",
+            "scope": "Taanit 26b:7"
+          },
+          "evidence": [
+            {
+              "end_char": 103,
+              "quote": "תעניות ומעמדות מי איכא מוסף",
+              "segment_id": "seg_01e72c51dec2b536243d",
+              "start_char": 76
+            }
+          ],
+          "id": "ta060.ind.c.b7.challenge",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.p.b7.challenge",
+        "record": {
+          "content": {
+            "claim_id": "ta060.ind.c.b7.challenge",
+            "conditions": [],
+            "holder_candidates": [],
+            "local_status": "challenged; local text only, not later practical adjudication",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 103,
+              "quote": "תעניות ומעמדות מי איכא מוסף",
+              "segment_id": "seg_01e72c51dec2b536243d",
+              "start_char": 76
+            }
+          ],
+          "id": "ta060.ind.p.b7.challenge",
+          "layer": "positions",
+          "links": [
+            "ta060.ind.c.b7.challenge",
+            "ta060.ind.a.b7.challenge"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      }
+    ],
+    "resolution_state": "OPEN_TARGETED",
+    "severity": "low",
+    "side": "reader"
+  },
+  {
+    "category": "unresolved_attribution_scope",
+    "comparison_nonblind": true,
+    "core_refs": [
+      "Taanit 26b:4"
+    ],
+    "evidence": [
+      {
+        "end_char": 23,
+        "quote": "אמר רבן שמעון בן גמליאל",
+        "ref": "Taanit 26b:4",
+        "source_text_sha256": "b260e73284008b66b9d3be10bd7ef9de02136253c45e34769a8248f0243c53a7",
+        "start_char": 0
+      },
+      {
+        "end_char": 157,
+        "quote": "כל הכלים טעונין טבילה",
+        "ref": "Taanit 26b:4",
+        "source_text_sha256": "b260e73284008b66b9d3be10bd7ef9de02136253c45e34769a8248f0243c53a7",
+        "start_char": 136
+      }
+    ],
+    "id": "U01",
+    "judgment": "The named opening certainly frames the festive-day report. Whether every following prescriptive clause, especially immersion, is a separately attributable Rabban Shimon ben Gamliel statement is not settled by a fresh name formula. Reader assigns him categorically; producer keeps anonymous tail with uncertainty. The plain continuation permits a broad scope reading, so this is unresolved rather than a certified false attribution.31a6 comments on the immersion lemma without resolving its Mishnah speaker.",
+    "producer": [
+      {
+        "id": "ta.det060.festival.immersion.a",
+        "record": {
+          "content": {
+            "candidates": [],
+            "role": "anonymous",
+            "scope": "ta.det060.festival.immersion",
+            "surface": "anonymous Mishnah/Gemara",
+            "transmission_chain": []
+          },
+          "evidence": [
+            {
+              "end_char": 157,
+              "quote": "כל הכלים טעונין טבילה",
+              "segment_id": "seg_c066711458bf70ef5c2b",
+              "start_char": 136
+            }
+          ],
+          "id": "ta.det060.festival.immersion.a",
+          "layer": "attributions",
+          "links": [
+            "ta.det060.festival.immersion"
+          ],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.festival.immersion.u",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "asserted",
+            "textual_voice": "anonymous Mishnah/Gemara"
+          },
+          "evidence": [
+            {
+              "end_char": 157,
+              "quote": "כל הכלים טעונין טבילה",
+              "segment_id": "seg_c066711458bf70ef5c2b",
+              "start_char": 136
+            }
+          ],
+          "id": "ta.det060.festival.immersion.u",
+          "layer": "utterances",
+          "links": [
+            "ta.det060.festival.immersion"
+          ],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": [
+            "Anonymous clause: scope after the named opening is retained without forcing independent historical speaker resolution."
+          ]
+        }
+      },
+      {
+        "id": "ta.det060.festival.shame.a",
+        "record": {
+          "content": {
+            "candidates": [],
+            "role": "anonymous",
+            "scope": "ta.det060.festival.shame",
+            "surface": "anonymous Mishnah/Gemara",
+            "transmission_chain": []
+          },
+          "evidence": [
+            {
+              "end_char": 135,
+              "quote": "שלא לבייש את מי שאין לו",
+              "segment_id": "seg_c066711458bf70ef5c2b",
+              "start_char": 112
+            }
+          ],
+          "id": "ta.det060.festival.shame.a",
+          "layer": "attributions",
+          "links": [
+            "ta.det060.festival.shame"
+          ],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      }
+    ],
+    "proposed_action": "Retain explicit attribution-scope uncertainty; exclude categorical scholar-choice use of the immersion clause unless separately resolved.",
+    "reader_effective": [
+      {
+        "id": "ta060.ind.a.b4.immerse",
+        "record": {
+          "content": {
+            "candidates": [
+              "רבן שמעון בן גמליאל"
+            ],
+            "role": "speaker",
+            "scope": "ta060.ind.c.b4.immerse",
+            "surface": "רבן שמעון בן גמליאל",
+            "transmission_chain": []
+          },
+          "evidence": [
+            {
+              "end_char": 157,
+              "quote": "כל הכלים טעונין טבילה",
+              "segment_id": "seg_c066711458bf70ef5c2b",
+              "start_char": 136
+            }
+          ],
+          "id": "ta060.ind.a.b4.immerse",
+          "layer": "attributions",
+          "links": [
+            "ta060.ind.c.b4.immerse",
+            "ta060.ind.u.b4.immerse"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b4.immerse",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבן שמעון בן גמליאל"
+          },
+          "evidence": [
+            {
+              "end_char": 157,
+              "quote": "כל הכלים טעונין טבילה",
+              "segment_id": "seg_c066711458bf70ef5c2b",
+              "start_char": 136
+            }
+          ],
+          "id": "ta060.ind.u.b4.immerse",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b4.immerse"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.p.b4.immerse",
+        "record": {
+          "content": {
+            "claim_id": "ta060.ind.c.b4.immerse",
+            "conditions": [
+              "garments of this practice"
+            ],
+            "holder_candidates": [
+              "רבן שמעון בן גמליאל"
+            ],
+            "local_status": "asserted; local text only, not later practical adjudication",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 157,
+              "quote": "כל הכלים טעונין טבילה",
+              "segment_id": "seg_c066711458bf70ef5c2b",
+              "start_char": 136
+            }
+          ],
+          "id": "ta060.ind.p.b4.immerse",
+          "layer": "positions",
+          "links": [
+            "ta060.ind.c.b4.immerse",
+            "ta060.ind.a.b4.immerse"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.a.b4.shame",
+        "record": {
+          "content": {
+            "candidates": [
+              "רבן שמעון בן גמליאל"
+            ],
+            "role": "speaker",
+            "scope": "ta060.ind.c.b4.shame",
+            "surface": "רבן שמעון בן גמליאל",
+            "transmission_chain": []
+          },
+          "evidence": [
+            {
+              "end_char": 135,
+              "quote": "שלא לבייש את מי שאין לו",
+              "segment_id": "seg_c066711458bf70ef5c2b",
+              "start_char": 112
+            }
+          ],
+          "id": "ta060.ind.a.b4.shame",
+          "layer": "attributions",
+          "links": [
+            "ta060.ind.c.b4.shame",
+            "ta060.ind.u.b4.shame"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      }
+    ],
+    "reader_initial": [
+      {
+        "id": "ta060.ind.a.b4.immerse",
+        "record": {
+          "content": {
+            "candidates": [
+              "רבן שמעון בן גמליאל"
+            ],
+            "role": "speaker",
+            "scope": "ta060.ind.c.b4.immerse",
+            "surface": "רבן שמעון בן גמליאל",
+            "transmission_chain": []
+          },
+          "evidence": [
+            {
+              "end_char": 157,
+              "quote": "כל הכלים טעונין טבילה",
+              "segment_id": "seg_c066711458bf70ef5c2b",
+              "start_char": 136
+            }
+          ],
+          "id": "ta060.ind.a.b4.immerse",
+          "layer": "attributions",
+          "links": [
+            "ta060.ind.c.b4.immerse",
+            "ta060.ind.u.b4.immerse"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.u.b4.immerse",
+        "record": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "source proposition; linked claim carries local status",
+            "textual_voice": "רבן שמעון בן גמליאל"
+          },
+          "evidence": [
+            {
+              "end_char": 157,
+              "quote": "כל הכלים טעונין טבילה",
+              "segment_id": "seg_c066711458bf70ef5c2b",
+              "start_char": 136
+            }
+          ],
+          "id": "ta060.ind.u.b4.immerse",
+          "layer": "utterances",
+          "links": [
+            "ta060.ind.c.b4.immerse"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.p.b4.immerse",
+        "record": {
+          "content": {
+            "claim_id": "ta060.ind.c.b4.immerse",
+            "conditions": [
+              "garments of this practice"
+            ],
+            "holder_candidates": [
+              "רבן שמעון בן גמליאל"
+            ],
+            "local_status": "asserted; local text only, not later practical adjudication",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 157,
+              "quote": "כל הכלים טעונין טבילה",
+              "segment_id": "seg_c066711458bf70ef5c2b",
+              "start_char": 136
+            }
+          ],
+          "id": "ta060.ind.p.b4.immerse",
+          "layer": "positions",
+          "links": [
+            "ta060.ind.c.b4.immerse",
+            "ta060.ind.a.b4.immerse"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.a.b4.shame",
+        "record": {
+          "content": {
+            "candidates": [
+              "רבן שמעון בן גמליאל"
+            ],
+            "role": "speaker",
+            "scope": "ta060.ind.c.b4.shame",
+            "surface": "רבן שמעון בן גמליאל",
+            "transmission_chain": []
+          },
+          "evidence": [
+            {
+              "end_char": 135,
+              "quote": "שלא לבייש את מי שאין לו",
+              "segment_id": "seg_c066711458bf70ef5c2b",
+              "start_char": 112
+            }
+          ],
+          "id": "ta060.ind.a.b4.shame",
+          "layer": "attributions",
+          "links": [
+            "ta060.ind.c.b4.shame",
+            "ta060.ind.u.b4.shame"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      }
+    ],
+    "resolution_state": "UNRESOLVED",
+    "severity": "medium",
+    "side": "both"
+  },
+  {
+    "category": "atomic_composite_granularity",
+    "comparison_nonblind": true,
+    "core_refs": [
+      "Taanit 26a:8",
+      "Taanit 26a:10",
+      "Taanit 26a:13",
+      "Taanit 26a:14",
+      "Taanit 26b:5",
+      "Taanit 26b:7",
+      "Taanit 26b:9",
+      "Taanit 26b:11",
+      "Taanit 26b:12"
+    ],
+    "evidence": [
+      {
+        "end_char": 174,
+        "quote": "שקר החן והבל היופי אשה יראת ה' היא תתהלל",
+        "ref": "Taanit 26b:5",
+        "source_text_sha256": "1f77856ea2adfee084e3caf165dd3fa2da17e891fa31a6fe874978ff48da745e",
+        "start_char": 134
+      },
+      {
+        "end_char": 45,
+        "quote": "מנחה דאיתה בכל יומא גזרו בה רבנן",
+        "ref": "Taanit 26b:12",
+        "source_text_sha256": "7d2942a76a71992c79b782771423a5f30a43d61dc2c88774887110049d888028",
+        "start_char": 13
+      }
+    ],
+    "id": "G01",
+    "judgment": "Composite versus constituent records change counts without proving omission: producer combines quoted verses and cause/rule pairs; reader splits several and retains both composite parent and children. Conversely producer separates Friday reason and 1Tevet reason that reader retains in composite claims. The explicit quantities, negations, reasons and clauses remain accessible.",
+    "producer": [
+      {
+        "id": "ta.det060.festival.proverbs1",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "Proverbs31:30: grace is deceptive, beauty vain, and a God-fearing woman is praised.",
+            "scope": "Taanit 26b:5 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 174,
+              "quote": "(משלי לא, ל) שקר החן והבל היופי אשה יראת ה' היא תתהלל",
+              "segment_id": "seg_2d080affe40a9c9bf6b0",
+              "start_char": 121
+            }
+          ],
+          "id": "ta.det060.festival.proverbs1",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.festival.proverbs2",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "Proverbs31:31: give her the fruit of her hands and let her deeds praise her at the gates.",
+            "scope": "Taanit 26b:5 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 232,
+              "quote": "ואומר (משלי לא, לא) תנו לה מפרי ידיה ויהללוה בשערים מעשיה",
+              "segment_id": "seg_2d080affe40a9c9bf6b0",
+              "start_char": 175
+            }
+          ],
+          "id": "ta.det060.festival.proverbs2",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det058.context.reconstruction",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "The Gemara reconstructs the Mishnah: on the three occasions they bless whenever they pray; some of these occasions have four prayers.",
+            "scope": "Taanit 26b:7 local source occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 278,
+              "quote": "חסורי מיחסרא והכי קתני בשלשה פרקים כהנים נושאין את כפיהן כל זמן שמתפללין ויש מהן ארבעה פעמים ביום שחרית ומוסף מנחה ונעילת שערים ואלו הן שלשה פרקים תעניות ומעמדות ויום הכפורים",
+              "segment_id": "seg_01e72c51dec2b536243d",
+              "start_char": 104
+            }
+          ],
+          "id": "ta.det058.context.reconstruction",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det058.context.yosi",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Neila versus Mincha"
+            ],
+            "proposition": "Yosi permits priestly blessing at Neila but not Mincha.",
+            "scope": "Taanit 26b:9 local source occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 214,
+              "quote": "רבי יוסי אומר נעילה יש בה נשיאת כפים מנחה אין בה נשיאת כפים",
+              "segment_id": "seg_dfe8543f3bc8dfe62ff0",
+              "start_char": 155
+            }
+          ],
+          "id": "ta.det058.context.yosi",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.yosi.mincha.reason",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Mincha"
+            ],
+            "proposition": "For Yosi, the Sages decreed against Mincha because it exists every day.",
+            "scope": "Taanit 26b:12 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 45,
+              "quote": "מנחה דאיתה בכל יומא גזרו בה רבנן",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 13
+            }
+          ],
+          "id": "ta.det060.yosi.mincha.reason",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      }
+    ],
+    "proposed_action": "Keep mapping and overlapping-parent caution; consider later atomic normalization only through new versions. Do not score record-count difference as recall.",
+    "reader_effective": [
+      {
+        "id": "ta060.ind.c.b5.vanity",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "The quoted verse declares charm deceptive and beauty vain.",
+            "scope": "Taanit 26b:5"
+          },
+          "evidence": [
+            {
+              "end_char": 152,
+              "quote": "שקר החן והבל היופי",
+              "segment_id": "seg_2d080affe40a9c9bf6b0",
+              "start_char": 134
+            }
+          ],
+          "id": "ta060.ind.c.b5.vanity",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.c.b5.fear",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "The quoted verse says a woman who fears the Lord is to be praised.",
+            "scope": "Taanit 26b:5"
+          },
+          "evidence": [
+            {
+              "end_char": 174,
+              "quote": "אשה יראת ה' היא תתהלל",
+              "segment_id": "seg_2d080affe40a9c9bf6b0",
+              "start_char": 153
+            }
+          ],
+          "id": "ta060.ind.c.b5.fear",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.audit.c.b5.charm",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "The quoted verse calls charm deceptive.",
+            "scope": "Taanit 26b:5"
+          },
+          "evidence": [
+            {
+              "end_char": 141,
+              "quote": "שקר החן",
+              "segment_id": "seg_2d080affe40a9c9bf6b0",
+              "start_char": 134
+            }
+          ],
+          "id": "ta060.ind.audit.c.b5.charm",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.audit.c.b5.beauty",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "The quoted verse calls beauty vain.",
+            "scope": "Taanit 26b:5"
+          },
+          "evidence": [
+            {
+              "end_char": 152,
+              "quote": "והבל היופי",
+              "segment_id": "seg_2d080affe40a9c9bf6b0",
+              "start_char": 142
+            }
+          ],
+          "id": "ta060.ind.audit.c.b5.beauty",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.c.b9.yosi.yes",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "three periods"
+            ],
+            "proposition": "Rabbi Yose allows priestly blessing at Neila.",
+            "scope": "Taanit 26b:9"
+          },
+          "evidence": [
+            {
+              "end_char": 191,
+              "quote": "רבי יוסי אומר נעילה יש בה נשיאת כפים",
+              "segment_id": "seg_dfe8543f3bc8dfe62ff0",
+              "start_char": 155
+            }
+          ],
+          "id": "ta060.ind.c.b9.yosi.yes",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.c.b9.yosi.no",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "three periods"
+            ],
+            "proposition": "Rabbi Yose disallows priestly blessing at Mincha.",
+            "scope": "Taanit 26b:9"
+          },
+          "evidence": [
+            {
+              "end_char": 214,
+              "quote": "מנחה אין בה נשיאת כפים",
+              "segment_id": "seg_dfe8543f3bc8dfe62ff0",
+              "start_char": 192
+            }
+          ],
+          "id": "ta060.ind.c.b9.yosi.no",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      }
+    ],
+    "reader_initial": [
+      {
+        "id": "ta060.ind.c.b5.vanity",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "The quoted verse declares charm deceptive and beauty vain.",
+            "scope": "Taanit 26b:5"
+          },
+          "evidence": [
+            {
+              "end_char": 152,
+              "quote": "שקר החן והבל היופי",
+              "segment_id": "seg_2d080affe40a9c9bf6b0",
+              "start_char": 134
+            }
+          ],
+          "id": "ta060.ind.c.b5.vanity",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.c.b5.fear",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "The quoted verse says a woman who fears the Lord is to be praised.",
+            "scope": "Taanit 26b:5"
+          },
+          "evidence": [
+            {
+              "end_char": 174,
+              "quote": "אשה יראת ה' היא תתהלל",
+              "segment_id": "seg_2d080affe40a9c9bf6b0",
+              "start_char": 153
+            }
+          ],
+          "id": "ta060.ind.c.b5.fear",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.c.b9.yosi.yes",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "three periods"
+            ],
+            "proposition": "Rabbi Yose allows priestly blessing at Neila.",
+            "scope": "Taanit 26b:9"
+          },
+          "evidence": [
+            {
+              "end_char": 191,
+              "quote": "רבי יוסי אומר נעילה יש בה נשיאת כפים",
+              "segment_id": "seg_dfe8543f3bc8dfe62ff0",
+              "start_char": 155
+            }
+          ],
+          "id": "ta060.ind.c.b9.yosi.yes",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.c.b9.yosi.no",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "three periods"
+            ],
+            "proposition": "Rabbi Yose disallows priestly blessing at Mincha.",
+            "scope": "Taanit 26b:9"
+          },
+          "evidence": [
+            {
+              "end_char": 214,
+              "quote": "מנחה אין בה נשיאת כפים",
+              "segment_id": "seg_dfe8543f3bc8dfe62ff0",
+              "start_char": 192
+            }
+          ],
+          "id": "ta060.ind.c.b9.yosi.no",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      }
+    ],
+    "resolution_state": "REASONABLE_GRANULARITY",
+    "severity": "informational",
+    "side": "both"
+  },
+  {
+    "category": "continuation_scope_asymmetry",
+    "comparison_nonblind": true,
+    "core_refs": [
+      "Taanit 26a:8",
+      "Taanit 26a:13",
+      "Taanit 26b:1",
+      "Taanit 26b:2",
+      "Taanit 26b:3",
+      "Taanit 26b:5"
+    ],
+    "evidence": [
+      {
+        "end_char": 71,
+        "quote": "בשחרית ובמוסף נכנסין לבית הכנסת וקורין כדרך שקורין כל השנה",
+        "ref": "Taanit 28a:3",
+        "source_text_sha256": "92b9c89448a9852f848bbdbc1182cb7bbbf9201f1ed62972b017f02ca1647b6f",
+        "start_char": 13
+      },
+      {
+        "end_char": 146,
+        "quote": "לא שנו אלא בסעודה המפסיק בה",
+        "ref": "Taanit 30a:4",
+        "source_text_sha256": "6c004737c54c008b9b5c5a905477b97b1fb43f8123cf3bbe524168ccee59d8fe",
+        "start_char": 119
+      },
+      {
+        "end_char": 99,
+        "quote": "חל להיות בערב שבת מותר לכבס בחמישי מפני כבוד השבת",
+        "ref": "Taanit 29b:9",
+        "source_text_sha256": "84baf63c00a05413f733aecb8020ca5da851f8a16548e112b1a9bd7a2323549d",
+        "start_char": 50
+      }
+    ],
+    "id": "C01",
+    "judgment": "Producer selected later chapter contexts clarify Musaf oral-reading attachment, first/second breach, ninth-to-tenth fire timing, final-meal/after-six-hours restrictions, week limits, bed disagreement, and differentiated vineyard speeches. Reader limits its fully read context to26a3–7 and26b14–27a2 and explicitly leaves later chapter unresolved. Producer context additions are not missing core occurrences in reader and cannot enlarge20core denominator. Neither side supplies complete eight-layer later-chapter extraction.",
+    "producer": [
+      {
+        "id": "ta.det060.context.reading.baraita",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Shacharit and Musaf"
+            ],
+            "proposition": "The cited baraita has Shacharit and Musaf read in the synagogue as throughout the year.",
+            "scope": "Taanit 28a:3 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 71,
+              "quote": "בשחרית ובמוסף נכנסין לבית הכנסת וקורין כדרך שקורין כל השנה",
+              "segment_id": "seg_667afc2429b775af07fd",
+              "start_char": 13
+            }
+          ],
+          "id": "ta.det060.context.reading.baraita",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.context.meal.conditions",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "eve of9Av",
+              "both restrictions read leniently per30a5"
+            ],
+            "proposition": "Rav Yehuda limits the meal restrictions to after six hours and to the meal with which one stops eating; before six hours or a non-final meal is permitted.",
+            "scope": "Taanit 30a:4 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 177,
+              "quote": "ערב תשעה באב לא יאכל אדם ב' תבשילין כו': אמר רב יהודה לא שנו אלא משש שעות ולמעלה אבל משש שעות ולמטה מותר ואמר רב יהודה לא שנו אלא בסעודה המפסיק בה אבל בסעודה שאינו מפסיק בה מותר",
+              "segment_id": "seg_b55af6644888f2ac8461",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.context.meal.conditions",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.context.week.limit",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "week containing9Av"
+            ],
+            "proposition": "Rav limits the prohibition to days before9Av and permits afterward.",
+            "scope": "Taanit 29b:8 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 39,
+              "quote": "אמר רב לא שנו אלא לפניו אבל לאחריו מותר",
+              "segment_id": "seg_8cd7e0e5b01a0df973b9",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.context.week.limit",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": [
+            "Shmuel disagrees in the same continuation; later Rava gives combined lenient rulings at30a2–3."
+          ]
+        }
+      },
+      {
+        "id": "ta.det060.context.fire.start",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "The fire was set near nightfall on the ninth and continued burning through the following day.",
+            "scope": "Taanit 29a:10 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 63,
+              "quote": "ותשיעי סמוך לחשכה הציתו בו את האור והיה דולק והולך כל היום כולו",
+              "segment_id": "seg_fc1944018af3bd600cef",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.context.fire.start",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.context.festival.families",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [],
+            "proposition": "The later baraita distinguishes beautiful, well-born and unattractive groups and reports different appeals: beauty, family and choice for Heaven with adornment.",
+            "scope": "Taanit 31a:8 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 246,
+              "quote": "מיוחסות שבהן היו אומרות בחור וכו': תנו רבנן יפיפיות שבהן מה היו אומרות תנו עיניכם ליופי שאין האשה אלא ליופי מיוחסות שבהן מה היו אומרות תנו עיניכם למשפחה לפי שאין האשה אלא לבנים מכוערות שבהם מה היו אומרות קחו מקחכם לשום שמים ובלבד שתעטרונו בזהובים",
+              "segment_id": "seg_cf459681431262bc669a",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.context.festival.families",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": [
+            "Different reported groups are preserved, not merged into a single universal speech or silently substituted into the Mishnah."
+          ]
+        }
+      }
+    ],
+    "proposed_action": "Carry scope limits forward; do not use reader surface meal/Thursday clauses as context-complete practical conclusions.",
+    "reader_effective": [
+      {
+        "id": "ta060.ind.c.a8.times",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "maamad readings"
+            ],
+            "proposition": "The text lists Shacharit and Musaf, then describes entering at Mincha and reading orally like Shema.",
+            "scope": "Taanit 26a:8"
+          },
+          "evidence": [
+            {
+              "end_char": 96,
+              "quote": "בשחרית במוסף ובמנחה נכנסין וקורין על פיהן כקורין את שמע",
+              "segment_id": "seg_1d2f382d772ed596f7c1",
+              "start_char": 41
+            }
+          ],
+          "id": "ta060.ind.c.a8.times",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": [
+            "Unpunctuated sequence: attachment of בשחרית במוסף to preceding division versus oral-reading clause unresolved here; do not infer oral reading at every service."
+          ]
+        }
+      },
+      {
+        "id": "ta060.ind.c.b3.two",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "eve of 9 Av; meal/time details not supplied here"
+            ],
+            "proposition": "On the eve of 9 Av a person must not eat two cooked dishes.",
+            "scope": "Taanit 26b:3"
+          },
+          "evidence": [
+            {
+              "end_char": 136,
+              "quote": "ערב תשעה באב לא יאכל אדם שני תבשילין",
+              "segment_id": "seg_7cb49abc2a2b35daf608",
+              "start_char": 100
+            }
+          ],
+          "id": "ta060.ind.c.b3.two",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.c.b3.thursday",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Thursday in that week"
+            ],
+            "proposition": "On Thursday permission is granted because of Shabbat honor.",
+            "scope": "Taanit 26b:3"
+          },
+          "evidence": [
+            {
+              "end_char": 99,
+              "quote": "ובחמישי מותרין מפני כבוד השבת",
+              "segment_id": "seg_7cb49abc2a2b35daf608",
+              "start_char": 70
+            }
+          ],
+          "id": "ta060.ind.c.b3.thursday",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": [
+            "Exact practical calendar scope not expanded beyond Mishnah wording."
+          ]
+        }
+      }
+    ],
+    "reader_initial": [
+      {
+        "id": "ta060.ind.c.a8.times",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "maamad readings"
+            ],
+            "proposition": "The text lists Shacharit and Musaf, then describes entering at Mincha and reading orally like Shema.",
+            "scope": "Taanit 26a:8"
+          },
+          "evidence": [
+            {
+              "end_char": 96,
+              "quote": "בשחרית במוסף ובמנחה נכנסין וקורין על פיהן כקורין את שמע",
+              "segment_id": "seg_1d2f382d772ed596f7c1",
+              "start_char": 41
+            }
+          ],
+          "id": "ta060.ind.c.a8.times",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": [
+            "Unpunctuated sequence: attachment of בשחרית במוסף to preceding division versus oral-reading clause unresolved here; do not infer oral reading at every service."
+          ]
+        }
+      },
+      {
+        "id": "ta060.ind.c.b3.two",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "eve of 9 Av; meal/time details not supplied here"
+            ],
+            "proposition": "On the eve of 9 Av a person must not eat two cooked dishes.",
+            "scope": "Taanit 26b:3"
+          },
+          "evidence": [
+            {
+              "end_char": 136,
+              "quote": "ערב תשעה באב לא יאכל אדם שני תבשילין",
+              "segment_id": "seg_7cb49abc2a2b35daf608",
+              "start_char": 100
+            }
+          ],
+          "id": "ta060.ind.c.b3.two",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.c.b3.thursday",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Thursday in that week"
+            ],
+            "proposition": "On Thursday permission is granted because of Shabbat honor.",
+            "scope": "Taanit 26b:3"
+          },
+          "evidence": [
+            {
+              "end_char": 99,
+              "quote": "ובחמישי מותרין מפני כבוד השבת",
+              "segment_id": "seg_7cb49abc2a2b35daf608",
+              "start_char": 70
+            }
+          ],
+          "id": "ta060.ind.c.b3.thursday",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": [
+            "Exact practical calendar scope not expanded beyond Mishnah wording."
+          ]
+        }
+      }
+    ],
+    "resolution_state": "DECLARED_LIMITATION",
+    "severity": "informational",
+    "side": "both"
+  },
+  {
+    "category": "narrative_position_modeling",
+    "comparison_nonblind": true,
+    "core_refs": [
+      "Taanit 26b:1",
+      "Taanit 26b:2",
+      "Taanit 26b:4",
+      "Taanit 26b:5"
+    ],
+    "evidence": [
+      {
+        "end_char": 13,
+        "quote": "נשתברו הלוחות",
+        "ref": "Taanit 26b:1",
+        "source_text_sha256": "8ea1ea1e153e5cc99ea2d26d57a88d4fd2204a63d28650763716a71d10045718",
+        "start_char": 0
+      },
+      {
+        "end_char": 77,
+        "quote": "ונלכדה ביתר",
+        "ref": "Taanit 26b:2",
+        "source_text_sha256": "d30a6b7876d16118d781a71bb47f674174b97c4d5fa79301f1099b15a263969a",
+        "start_char": 66
+      }
+    ],
+    "id": "G02",
+    "judgment": "Producer retains event claims/utterances but deliberately has zero doctrinal positions for calamities and no position for dancing. Reader attaches anonymous/narrative position rows. Both preserve events; no named scholar position is warranted. A narrative holder label is not an extra scholar or disputed doctrine.",
+    "producer": [
+      {
+        "id": "ta.det060.tammuz.tablets",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "17 Tammuz per heading26a14"
+            ],
+            "proposition": "The tablets were broken.",
+            "scope": "Taanit 26b:1 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 13,
+              "quote": "נשתברו הלוחות",
+              "segment_id": "seg_954c4488843e9f8a9bb1",
+              "start_char": 0
+            },
+            {
+              "end_char": 75,
+              "quote": "חמשה דברים אירעו את אבותינו בשבעה עשר בתמוז וחמשה בתשעה באב בשבעה עשר בתמוז",
+              "segment_id": "seg_8fee3409036e0dfcce35",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.tammuz.tablets",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": [
+            "Event list attribution; not modern historical certification."
+          ]
+        }
+      },
+      {
+        "id": "ta.det060.av.betar",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "9 Av"
+            ],
+            "proposition": "Betar was captured.",
+            "scope": "Taanit 26b:2 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 77,
+              "quote": "ונלכדה ביתר",
+              "segment_id": "seg_4fbe4081661e7a7ab429",
+              "start_char": 66
+            }
+          ],
+          "id": "ta.det060.av.betar",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.festival.dance",
+        "record": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "festival practice"
+            ],
+            "proposition": "The daughters of Jerusalem go out and dance in the vineyards.",
+            "scope": "Taanit 26b:5 local occurrence"
+          },
+          "evidence": [
+            {
+              "end_char": 34,
+              "quote": "ובנות ירושלים יוצאות וחולות בכרמים",
+              "segment_id": "seg_2d080affe40a9c9bf6b0",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.festival.dance",
+          "layer": "claims",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "source_paraphrase",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      }
+    ],
+    "proposed_action": "Retain zero rationale and narrative-only exclusions; do not demand invented named positions.",
+    "reader_effective": [
+      {
+        "id": "ta060.ind.p.b1.tablets",
+        "record": {
+          "content": {
+            "claim_id": "ta060.ind.c.b1.tablets",
+            "conditions": [
+              "17 Tammuz inherited from 26a:14"
+            ],
+            "holder_candidates": [],
+            "local_status": "asserted; local text only, not later practical adjudication",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 13,
+              "quote": "נשתברו הלוחות",
+              "segment_id": "seg_954c4488843e9f8a9bb1",
+              "start_char": 0
+            }
+          ],
+          "id": "ta060.ind.p.b1.tablets",
+          "layer": "positions",
+          "links": [
+            "ta060.ind.c.b1.tablets",
+            "ta060.ind.a.b1.tablets"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.p.b2.betar",
+        "record": {
+          "content": {
+            "claim_id": "ta060.ind.c.b2.betar",
+            "conditions": [
+              "9 Av"
+            ],
+            "holder_candidates": [],
+            "local_status": "asserted; local text only, not later practical adjudication",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 77,
+              "quote": "ונלכדה ביתר",
+              "segment_id": "seg_4fbe4081661e7a7ab429",
+              "start_char": 66
+            }
+          ],
+          "id": "ta060.ind.p.b2.betar",
+          "layer": "positions",
+          "links": [
+            "ta060.ind.c.b2.betar",
+            "ta060.ind.a.b2.betar"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.p.b5.dance",
+        "record": {
+          "content": {
+            "claim_id": "ta060.ind.c.b5.dance",
+            "conditions": [],
+            "holder_candidates": [
+              "Mishnah narrative continuing Rabban Shimon ben Gamliel"
+            ],
+            "local_status": "asserted; local text only, not later practical adjudication",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 34,
+              "quote": "ובנות ירושלים יוצאות וחולות בכרמים",
+              "segment_id": "seg_2d080affe40a9c9bf6b0",
+              "start_char": 0
+            }
+          ],
+          "id": "ta060.ind.p.b5.dance",
+          "layer": "positions",
+          "links": [
+            "ta060.ind.c.b5.dance",
+            "ta060.ind.a.b5.dance"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": [
+            "Continuation of preceding named speech; no new attribution formula."
+          ]
+        }
+      }
+    ],
+    "reader_initial": [
+      {
+        "id": "ta060.ind.p.b1.tablets",
+        "record": {
+          "content": {
+            "claim_id": "ta060.ind.c.b1.tablets",
+            "conditions": [
+              "17 Tammuz inherited from 26a:14"
+            ],
+            "holder_candidates": [],
+            "local_status": "asserted; local text only, not later practical adjudication",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 13,
+              "quote": "נשתברו הלוחות",
+              "segment_id": "seg_954c4488843e9f8a9bb1",
+              "start_char": 0
+            }
+          ],
+          "id": "ta060.ind.p.b1.tablets",
+          "layer": "positions",
+          "links": [
+            "ta060.ind.c.b1.tablets",
+            "ta060.ind.a.b1.tablets"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.p.b2.betar",
+        "record": {
+          "content": {
+            "claim_id": "ta060.ind.c.b2.betar",
+            "conditions": [
+              "9 Av"
+            ],
+            "holder_candidates": [],
+            "local_status": "asserted; local text only, not later practical adjudication",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 77,
+              "quote": "ונלכדה ביתר",
+              "segment_id": "seg_4fbe4081661e7a7ab429",
+              "start_char": 66
+            }
+          ],
+          "id": "ta060.ind.p.b2.betar",
+          "layer": "positions",
+          "links": [
+            "ta060.ind.c.b2.betar",
+            "ta060.ind.a.b2.betar"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta060.ind.p.b5.dance",
+        "record": {
+          "content": {
+            "claim_id": "ta060.ind.c.b5.dance",
+            "conditions": [],
+            "holder_candidates": [
+              "Mishnah narrative continuing Rabban Shimon ben Gamliel"
+            ],
+            "local_status": "asserted; local text only, not later practical adjudication",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 34,
+              "quote": "ובנות ירושלים יוצאות וחולות בכרמים",
+              "segment_id": "seg_2d080affe40a9c9bf6b0",
+              "start_char": 0
+            }
+          ],
+          "id": "ta060.ind.p.b5.dance",
+          "layer": "positions",
+          "links": [
+            "ta060.ind.c.b5.dance",
+            "ta060.ind.a.b5.dance"
+          ],
+          "origin": "source_paraphrase",
+          "supersedes": null,
+          "uncertainty": [
+            "Continuation of preceding named speech; no new attribution formula."
+          ]
+        }
+      }
+    ],
+    "resolution_state": "REASONABLE_GRANULARITY",
+    "severity": "informational",
+    "side": "both"
+  },
+  {
+    "category": "boundary_granularity",
+    "comparison_nonblind": true,
+    "core_refs": [
+      "Taanit 26a:9",
+      "Taanit 26a:10",
+      "Taanit 26a:11",
+      "Taanit 26a:12",
+      "Taanit 26a:13",
+      "Taanit 26a:14",
+      "Taanit 26b:1",
+      "Taanit 26b:2",
+      "Taanit 26b:4",
+      "Taanit 26b:5",
+      "Taanit 26b:6",
+      "Taanit 26b:7",
+      "Taanit 26b:13"
+    ],
+    "evidence": [
+      {
+        "end_char": 111,
+        "quote": "חזר רבי עקיבא להיות שונה כבן עזאי",
+        "ref": "Taanit 26a:10",
+        "source_text_sha256": "cb254d94b6e058a8b8dded8dbc13e0d6ba3d296ec1f8afdaa34d9edc70586d35",
+        "start_char": 78
+      }
+    ],
+    "id": "G03",
+    "judgment": "Producer groups complete adjacent source units; reader uses per-segment structures joined by continuation edges. Reader initial26a10 closed receiving endpoint was corrected before comparison. Both effective primary partitions cover exact core characters. Producer incoming inherited058 structure and outgoing26b14–15 nested context are explicit; physical open labels are not whole-tractate completion.",
+    "producer": [
+      {
+        "id": "ta.det060.structure.maamad.exclusions",
+        "record": {
+          "content": {
+            "boundary": "closed",
+            "legacy_ids": [],
+            "primary": true,
+            "title": "maamad.exclusions source unit"
+          },
+          "evidence": [
+            {
+              "end_char": 88,
+              "quote": "כל יום שיש בו הלל אין מעמד בשחרית קרבן מוסף אין בנעילה קרבן עצים אין במנחה דברי ר' עקיבא",
+              "segment_id": "seg_435e6c2e3a7ba87b1a1e",
+              "start_char": 0
+            },
+            {
+              "end_char": 111,
+              "quote": "אמר לו בן עזאי כך היה רבי יהושע שונה קרבן מוסף אין במנחה קרבן עצים אין בנעילה חזר רבי עקיבא להיות שונה כבן עזאי",
+              "segment_id": "seg_98e25971b50dd1b2a7ce",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.structure.maamad.exclusions",
+          "layer": "structure",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "editorial_inference",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.structure.wood.calendar",
+        "record": {
+          "content": {
+            "boundary": "closed",
+            "legacy_ids": [],
+            "primary": true,
+            "title": "wood.calendar source unit"
+          },
+          "evidence": [
+            {
+              "end_char": 194,
+              "quote": "זמן עצי כהנים והעם תשעה באחד בניסן בני ארח בן יהודה בעשרים בתמוז בני דוד בן יהודה בחמשה באב בני פרעוש בן יהודה בשבעה בו בני יונדב בן רכב בעשרה בו בני סנאה בן בנימן בחמשה עשר בו בני זתוא בן יהודה",
+              "segment_id": "seg_454cc6813c3fc1220caf",
+              "start_char": 0
+            },
+            {
+              "end_char": 68,
+              "quote": "ועמהם כהנים ולוים וכל מי שטעה בשבטו ובני גונבי עלי ובני קוצעי קציעות",
+              "segment_id": "seg_299dd85c91ca007f9fd6",
+              "start_char": 0
+            },
+            {
+              "end_char": 150,
+              "quote": "בעשרים בו בני פחת מואב בן יהודה בעשרים באלול בני עדין בן יהודה באחד בטבת שבו בני פרעוש שניה באחד בטבת לא היה בו מעמד שהיה בו הלל וקרבן מוסף וקרבן עצים",
+              "segment_id": "seg_213a15267511cd1cf8bf",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.structure.wood.calendar",
+          "layer": "structure",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "editorial_inference",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      },
+      {
+        "id": "ta.det060.structure.blessing",
+        "record": {
+          "content": {
+            "boundary": "open_right",
+            "legacy_ids": [],
+            "primary": true,
+            "title": "blessing source unit"
+          },
+          "evidence": [
+            {
+              "end_char": 278,
+              "quote": "<big><strong>גמ׳</strong></big> בשלשה פרקים בשנה כהנים נושאין את כפיהם כו': תעניות ומעמדות מי איכא מוסף חסורי מיחסרא והכי קתני בשלשה פרקים כהנים נושאין את כפיהן כל זמן שמתפללין ויש מהן ארבעה פעמים ביום שחרית ומוסף מנחה ונעילת שערים ואלו הן שלשה פרקים תעניות ומעמדות ויום הכפורים",
+              "segment_id": "seg_01e72c51dec2b536243d",
+              "start_char": 0
+            },
+            {
+              "end_char": 119,
+              "quote": "א\"ר נחמן אמר רבה בר אבוה זו דברי רבי מאיר אבל חכמים אומרים שחרית ומוסף יש בהן נשיאת כפים מנחה ונעילה אין בהן נשיאת כפים",
+              "segment_id": "seg_a4c5ad19d12ff6401cba",
+              "start_char": 0
+            },
+            {
+              "end_char": 214,
+              "quote": "מאן חכמים ר' יהודה היא דתניא שחרית ומוסף מנחה ונעילה כולן יש בהן נשיאת כפים דברי ר\"מ ר\"י אומר שחרית ומוסף יש בהן נשיאת כפים מנחה ונעילה אין בהן נשיאת כפים רבי יוסי אומר נעילה יש בה נשיאת כפים מנחה אין בה נשיאת כפים",
+              "segment_id": "seg_dfe8543f3bc8dfe62ff0",
+              "start_char": 0
+            },
+            {
+              "end_char": 98,
+              "quote": "במאי קמיפלגי רבי מאיר סבר כל יומא טעמא מאי לא פרשי כהני ידייהו במנחתא משום שכרות האידנא ליכא שכרות",
+              "segment_id": "seg_86fc79239c6ed9e9255d",
+              "start_char": 0
+            },
+            {
+              "end_char": 112,
+              "quote": "רבי יהודה סבר שחרית ומוסף דכל יומא לא שכיח שכרות לא גזרו בהו רבנן מנחה ונעילה דכל יומא שכיחא שכרות גזרו בהו רבנן",
+              "segment_id": "seg_08cfa7b0c24c7300073a",
+              "start_char": 0
+            },
+            {
+              "end_char": 82,
+              "quote": "רבי יוסי סבר מנחה דאיתה בכל יומא גזרו בה רבנן נעילה דליתה בכל יומא לא גזרו בה רבנן",
+              "segment_id": "seg_b91e4bc5b09ebc1a6120",
+              "start_char": 0
+            },
+            {
+              "end_char": 92,
+              "quote": "אמר רב יהודה אמר רב הלכה כרבי מאיר ורבי יוחנן אמר נהגו העם כרבי מאיר ורבא אמר מנהג כרבי מאיר",
+              "segment_id": "seg_4b6398d0cf457c9bd8a8",
+              "start_char": 0
+            }
+          ],
+          "id": "ta.det060.structure.blessing",
+          "layer": "structure",
+          "links": [],
+          "ml_eligible": false,
+          "origin": "editorial_inference",
+          "release_state": "valid",
+          "review_state": "unreviewed",
+          "uncertainty": []
+        }
+      }
+    ],
+    "proposed_action": "Preserve corrected initial boundary event and all open tails; no normalization solely for matching segmentation.",
+    "reader_effective": [
+      {
+        "id": "ta060.ind.audit.s.26a.10.v2",
+        "record": {
+          "content": {
+            "boundary": "open_left",
+            "legacy_ids": [],
+            "primary": true,
+            "title": "Ben Azzai transmits Yehoshua: Musaf/Mincha and wood/Neila; narrative Akiva adoption separately retained"
+          },
+          "evidence": [
+            {
+              "end_char": 111,
+              "quote": "אמר לו בן עזאי כך היה רבי יהושע שונה קרבן מוסף אין במנחה קרבן עצים אין בנעילה חזר רבי עקיבא להיות שונה כבן עזאי",
+              "segment_id": "seg_98e25971b50dd1b2a7ce",
+              "start_char": 0
+            }
+          ],
+          "id": "ta060.ind.audit.s.26a.10.v2",
+          "layer": "structure",
+          "links": [],
+          "origin": "editorial_inference",
+          "supersedes": "ta060.ind.s.26a.10",
+          "uncertainty": [
+            "Incoming correction/retraction depends on 26a:9; own clauses terminate here."
+          ]
+        }
+      },
+      {
+        "id": "ta060.ind.s.26b.13",
+        "record": {
+          "content": {
+            "boundary": "open_both",
+            "legacy_ids": [],
+            "primary": true,
+            "title": "Rav via Yehuda הלכה, Yochanan נהגו, Rava מנהג"
+          },
+          "evidence": [
+            {
+              "end_char": 92,
+              "quote": "אמר רב יהודה אמר רב הלכה כרבי מאיר ורבי יוחנן אמר נהגו העם כרבי מאיר ורבא אמר מנהג כרבי מאיר",
+              "segment_id": "seg_4b6398d0cf457c9bd8a8",
+              "start_char": 0
+            }
+          ],
+          "id": "ta060.ind.s.26b.13",
+          "layer": "structure",
+          "links": [],
+          "origin": "editorial_inference",
+          "supersedes": null,
+          "uncertainty": [
+            "Open labels indicate textual continuity; context receives no core credit."
+          ]
+        }
+      }
+    ],
+    "reader_initial": [
+      {
+        "id": "ta060.ind.s.26b.13",
+        "record": {
+          "content": {
+            "boundary": "open_both",
+            "legacy_ids": [],
+            "primary": true,
+            "title": "Rav via Yehuda הלכה, Yochanan נהגו, Rava מנהג"
+          },
+          "evidence": [
+            {
+              "end_char": 92,
+              "quote": "אמר רב יהודה אמר רב הלכה כרבי מאיר ורבי יוחנן אמר נהגו העם כרבי מאיר ורבא אמר מנהג כרבי מאיר",
+              "segment_id": "seg_4b6398d0cf457c9bd8a8",
+              "start_char": 0
+            }
+          ],
+          "id": "ta060.ind.s.26b.13",
+          "layer": "structure",
+          "links": [],
+          "origin": "editorial_inference",
+          "supersedes": null,
+          "uncertainty": [
+            "Open labels indicate textual continuity; context receives no core credit."
+          ]
+        }
+      }
+    ],
+    "resolution_state": "REASONABLE_GRANULARITY",
+    "severity": "informational",
+    "side": "both"
+  }
+]

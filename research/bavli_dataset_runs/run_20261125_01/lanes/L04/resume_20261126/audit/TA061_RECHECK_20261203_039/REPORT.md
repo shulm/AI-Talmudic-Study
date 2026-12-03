@@ -1,0 +1,17 @@
+# Additive exact repair061 recheck
+
+**P01 and P02 are resolved in the frozen061 candidate, with the attached exact native replay checks.** This disposition applies only to four added relations and their six existing edge/reconciliation cells. It preserves the original060 comparison and its REWORK_TARGETED verdict as historical evidence.
+
+The comparator reread original26a:8,26b:9–15 and28a:2–3. `ta.det061.reading.friday.qualifies` correctly directs the Friday-Mincha exception toward the general reading schedule while retaining the Sabbath-honor reason. The three distinction edges bind Yehuda→Meir for Mincha and Neila, Yosi→Meir for Mincha only, and Yosi→Yehuda for Neila only. They do not invent a Yosi disagreement concerning Shacharit or Musaf, do not erase Yosi/Meir agreement at Neila, and do not erase Yosi/Yehuda agreement at Mincha.
+
+The edge schema has no dedicated conditions field; the frozen explicit scope notes in `uncertainty` therefore remain essential restrictions when traversing composite claim endpoints. Do not interpret an unqualified whole-composite disagreement or drop those notes in a derived view. No scholar-choice or other task eligibility is granted.
+
+The independent helper replays all61 accepted native proposals,060, and061 in order, reproducing candidate `a875a14cc869e309ce2e80412affe3ec5fc99c68c068f2eb28cfebe13ab8f811`. It also rechecks the original frozen reader replay through the preserved comparator. It verifies exactly four new edge records; no modified/superseded old record; exactly six pre-existing coverage-cell changes at26a:8,26b:9 and26b:10; exact quotes/offsets; typed claim endpoints; active links; all160 core cells and reverse closure; unchanged open tails and next unprocessed26b:14.495 current dependency records pass supplemental linked-scope checks.
+
+The four inherited out-of-window attribution-scope exceptions remain unchanged and are listed again in RECHECK.json. This is not a full-history supplemental linked-scope PASS. Producer060 prefreeze failure/CR exception and reader transport/decoding failures remain preserved through the original manifest; no frozen-side bytes are changed.
+
+Reader **R01/R02 remain open and separate**. **U01 immersion attribution remains unresolved**, with categorical scholar-choice use excluded. **C01 and G01/G02/G03**, initial-reader history, context restrictions, no recall estimate, and all inherited qualifications remain in force. No new source scope or coverage is admitted: candidate761/canonical741; new core credit0; context credit0. No canonical, ledger, ownership or publication writes; admission and ML eligibility remain false.
+
+Run `python -X utf8 verify061.py` for no-write verification. It checks both manifests once frozen, repeats the complete native replay, and compares its computed result to RECHECK.json. Full original and revised records, exact evidence and six-cell delta are bound in that result. This recheck is additive and nonblind, not a second independent source-only reading or human certification.
+
+The initial report-output attempt failed because shell redirection created an empty RECHECK.json before the strict verifier checked it. The JSON-decoding failure, empty output and helper hash are preserved. The verifier was unchanged; generation was rerun in memory and the result written exclusively afterward. This reporting failure did not alter input bytes or change any semantic judgment.
