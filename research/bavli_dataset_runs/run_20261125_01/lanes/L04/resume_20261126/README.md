@@ -1,24 +1,24 @@
 # L04 exact-version partial production checkpoint
 
-Current resume: [NEXT_ACTIONS_036.json](NEXT_ACTIONS_036.json). Taanit promotion022 accepted proposals058/059 under exact coordinator authorization. Its [versioned package](packages/taanit/4c9cce30eaac35e3d9c1c0e185f7f43823b955b289934edb34efb2ca3984d678/PACKAGE.json) contains the accepted 61-proposal prefix, native replay, and deterministic exports. Both idempotent resubmissions preserved the final pointer. Independent actual verification405 is pending.
-
-Canonical coverage is **3,359 of 13,593 source segments in each of eight layers**. **Zero of seven tractates are delivered or eligible.** Coverage records production passes; it does not establish exhaustive recall, scholarly correctness, or full-tractate independent acceptance. All inherited and reader-side qualifications remain.
+Current selection: [checkpoint016](LANE_CHECKPOINT_016.json). Current resume: [NEXT_ACTIONS_040.json](NEXT_ACTIONS_040.json). Canonical coverage is **3,399 of 13,593 source segments in each of eight layers**. **Zero of seven tractates are delivered or eligible.** Coverage records production passes; it does not establish exhaustive recall, scholarly correctness, or full-tractate independent acceptance.
 
 | Tractate | Covered per layer | Denominator | Next source |
 |---|---:|---:|---|
 | Taanit | 741 | 895 | 26a:8 |
-| Bava Batra | 317 | 3,804 | 13a:2 |
+| Bava Batra | 337 | 3,804 | 14a:3 |
 | Pesachim | 236 | 3,519 | 9b:10 |
-| Avodah Zarah | 195 | 2,131 | 8a:5 |
+| Avodah Zarah | 215 | 2,131 | 8b:7 |
 | Nedarim | 1,105 | 1,509 | 64a:1 |
 | Moed Katan | 512 | 1,026 | 16a:3 |
 | Makkot | 253 | 709 | 10a:10 |
 
-Bava Batra037 frozen producer/reader provenance and Avodah Zarah readiness are published as **DETACHED_UNPROMOTED** evidence only. BB repairs/comparison and the AZ candidate are separate pending work, without canonical, review-acceptance, or admission credit. Coordinator explicitly authorized this evidence publication alongside Taanit022 while withholding BB/AZ canonical promotion.
+Taanit022 passed independent actual-state and draft-publication verifier405. Bava Batra031 accepted exact037→038→039, and Avodah Zarah032 accepted exact023→024. Their full39/full21 native replays, all proposal idempotency checks without pointer regression, and paired deterministic exports passed. Distinct actual/publication checks for BB/AZ remain pending. Their packages preserve exact accepted prefixes, source/schema/protocol pins, per-layer exports, unresolved cases and qualifications.
 
-[Checkpoint014](LANE_CHECKPOINT_014.json) is an immutable historical package selection. Pesachim and Makkot have newer epoch4 correction owners; preserve their current checkpoints and authority. Prior snapshots retain their original qualifications and known pre-correction errors.
+Original BB408 rework, the038 identity-field finding, and039 closure remain separate. ReaderR01–R04/S01/readerS02, granularity and historical prose-scope limitations are retained. AZ414/416/418 preserve readerF02/F03/F05/F10 and F07/F08/F11 limits. AZF09/F12 atomic claims coexist with composite originals: the exclusion map is declarative; downstream deduplication and attribution/position inheritance enforcement were not tested. Original helper failures and additive deterministic recovery remain visible. No semantic agreement or admission is inferred from technical checks.
 
-To reproduce the Taanit package, use the pinned implementation and source file recorded in PACKAGE.json and run `python research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/verify_packages.py --snapshot 4c9cce30eaac35e3d9c1c0e185f7f43823b955b289934edb34efb2ca3984d678`. The source corpus remains external. Frozen proposal authoring helpers guard their original base and are not post-promotion replay commands. Filter `release_state == "valid"` for the active graph; retained superseded rows preserve correction provenance. Reconciliation can have zero typed records while retaining source-reread rationales.
+The next Taanit060 pair is active under detached authority028 and is excluded from canonical counts. All future candidates remain DETACHED_UNPROMOTED until exact authorization and actual verification. [Checkpoint015](LANE_CHECKPOINT_015.json) preserves the earlier actual3359 selection; [checkpoint014](LANE_CHECKPOINT_014.json) preserves older versions. Current Pesachim and Makkot packages reflect their epoch4 correction owners; packaging did not mutate their jobs or increase coverage.
+
+To reproduce, use each PACKAGE.json's pinned implementation and external source file, then run `python research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/verify_packages.py --snapshot HASH` for the selected hash. Frozen authoring helpers may guard their original base; use native accepted-prefix replay for promoted versions. Filter `release_state == "valid"` for active records. Superseded records preserve correction history. Reconciliation may have zero typed records while retaining source-reread rationales. Source corpora remain external; all drafts remain unmerged.
 
 ## Additive correction wave after review release015
 
