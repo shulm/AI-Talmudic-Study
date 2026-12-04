@@ -1,0 +1,33 @@
+{
+  "status": "TA_COMPARISON_ACTIVE_BB_WRITER_READER_DISPATCHED",
+  "utc": "2026-12-03T19:29:32.588058+00:00",
+  "supersedes_status_only": "NEXT_ACTIONS_032.json",
+  "local_unpublished_commit": "8f5be91e05a215cff24cc7a2cf8ab846a65e070f",
+  "taanit": {
+    "stage": "NONBLIND_comparison_actual_execution_ack",
+    "comparator": "/root/ta_capacity_comparator_20261203",
+    "intake": "audit/TA_NEXT20_INTAKE384_20261203_006",
+    "output": "F:/Sefaria_QA/bavli_production_run_20261125_01/L04/review_taanit_next20_20261203/comparisons"
+  },
+  "bava_batra": {
+    "stage": "detached_writer_actual_ack_source_reader_dispatched",
+    "authorization": "bava_batra/detached_20261203_037/AUTHORIZATION_021.json",
+    "writer": "/root/bb_capacity_writer_20261203",
+    "reader": "/root/bb_capacity_reader_20261203",
+    "comparator_held": "/root/bb_capacity_comparator_20261203",
+    "core": "13a:2–14a:2",
+    "count": 20,
+    "base": "ee2e62cbfe215a12296b48c06f4aee841b358f41f2f652cf53fea1343706660f"
+  },
+  "canonical_coverage": 3339,
+  "denominator": 13593,
+  "delivered": 0,
+  "eligible": 0,
+  "canonical_writes": 0,
+  "next": [
+    "Freeze TA comparator and preserve allfindings before targeted detached repairs",
+    "Freeze independent BB producer/reader; source-only intake then distinct comparator",
+    "Exact coordinatorpromotion required beforecanonicalsubmission orpublication",
+    "Continue allseven assignedqueue withcurrentauthority"
+  ]
+}

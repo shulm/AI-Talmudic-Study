@@ -1,0 +1,132 @@
+{
+  "comparator": {
+    "failed_helper": "compare_prefailure001.py.txt",
+    "failed_helper_preservation": "Original first helper text reconstructed from exact original tool payload after initial assertion failure; no semantic or input byte repair.",
+    "premature_output": "INTEGRITY.prereport001.json",
+    "premature_output_correction": "That interim enumeration helper still printed generic linked-scope PASS while separately listing exceptions. Superseded before freeze: final INTEGRITY explicitly distinguishes four full-history exceptions from exact491-record linked-scope PASS. Do not consume prereport as final validation.",
+    "strict_audit_failure": "COMPARATOR_FAILURE.001.json"
+  },
+  "producer": {
+    "PREFREEZE_FAILURE_001.json": {
+      "content": {
+        "canonical_writes": false,
+        "cause": "Author required explicit zero-cell rationale but omitted the edges rationale for three conditional rules; retraction edges occur26a10.",
+        "correction": "Add source-based zero-edge rationale for26a9; no semantic record changed.",
+        "error": "AssertionError: ('26a:9', 'edges')",
+        "failed_author_sha256": "d8f2cea3aa75a9c025a3346b015588d498890c742d6ac5ebaeb644a7fc422d66",
+        "proposal_or_freeze_written": false,
+        "status": "PRESERVED_PREFREEZE_AUTHOR_VALIDATION_FAILURE"
+      },
+      "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\taanit\\detached_20261203_060\\PREFREEZE_FAILURE_001.json",
+      "sha256": "dfd3322e53510bc9fec40d8c1198cf88e99d69f1e373f7d97ef92a3ad10ccbae"
+    },
+    "WHITESPACE_EXCEPTION.json": {
+      "content": {
+        "files": {
+          "author060.py": {
+            "repeated_cr_lines": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              111,
+              184,
+              266
+            ],
+            "sha256": "5ea2c2caee79620344fbb6a8b49ef12ebc59c6d895aab16030255809357f631e"
+          },
+          "author060_prefreeze_001.py.txt": {
+            "repeated_cr_lines": [],
+            "sha256": "d8f2cea3aa75a9c025a3346b015588d498890c742d6ac5ebaeb644a7fc422d66"
+          }
+        },
+        "reason": "Git whitespace check flags repeated CR line endings in frozen author. Native full replay and actual verify-only pass. Do not normalize frozen bytes or invalidate provenance.",
+        "status": "PRESERVE_HASHBOUND_FROZEN_ORIGINALS"
+      },
+      "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\taanit\\detached_20261203_060\\WHITESPACE_EXCEPTION.json",
+      "sha256": "d5a8559db123d6d74f14b9afa51cb6be0c688246e97f6b79b29ea94da6358f27"
+    }
+  },
+  "reader": {
+    "FAILURE.001.json": {
+      "content": {
+        "affected_output": "AUTHOR.initial.py",
+        "event": "authoring transport failure before file creation",
+        "initial_reading_frozen": false,
+        "reason": "CreateProcess Windows command length exceeded (os error 206)",
+        "repair": "Split authoring into bounded append operations; preserve this failure report."
+      },
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L04\\review_taanit_next20b_20261203\\FAILURE.001.json",
+      "sha256": "7cd939f0add05ed3a7c63453bf9b11c3d35076fefc7fc257c8d9225d4b4626f7"
+    },
+    "FAILURE.002.json": {
+      "content": {
+        "event": "audit authoring failed before creating additive outputs",
+        "premature_following_check": "VALIDATION.final.txt contains initial-only validation because audit generation failed; retained as historical mislabeled attempt, NOT final acceptance",
+        "reason": "UnicodeDecodeError: default Windows cp1252 read of UTF-8 initial reading",
+        "resolution": "Rerun same preserved script with python -X utf8; no source or initial file modification",
+        "script": "AUTHOR.audit001.py"
+      },
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L04\\review_taanit_next20b_20261203\\FAILURE.002.json",
+      "sha256": "4f420cd2376bd94c4c1bc17079c0ae2c38c08c89481b36f881b882abea7c5633"
+    }
+  },
+  "reader_validation_note": "VALIDATION.final.txt is premature initial-only output, preserved; final authoritative run is VALIDATION.final003.txt over initial+ERRATA.001+ERRATA.002."
+}

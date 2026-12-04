@@ -1,0 +1,45 @@
+{
+  "status": "TA_RECHECK_PASS_PROMOTION_PENDING_BB_COMPARE_ACTIVE_AZ_READY",
+  "utc": "2026-12-03T19:40:28.608044+00:00",
+  "supersedes_status_only": "NEXT_ACTIONS_033.json",
+  "canonical_coverage": 3339,
+  "denominator": 13593,
+  "delivered": 0,
+  "eligible": 0,
+  "taanit": {
+    "base": "13b774a3766f6b05e5f389181b3c07eebd62a4f48698a95c300b80f64a6d20b9",
+    "candidate": "4c9cce30eaac35e3d9c1c0e185f7f43823b955b289934edb34efb2ca3984d678",
+    "promotion_request": "audit/TA_RECHECK059_20261203_011/PROMOTION_REQUEST.json",
+    "bounded_recheck": "PASS_P01_P02_S01_producer_only",
+    "retained": [
+      "readerS01",
+      "R01",
+      "R02",
+      "R03",
+      "G01",
+      "G02",
+      "inheritedqualifications"
+    ]
+  },
+  "bava_batra": {
+    "candidate": "b7a5bae4df2967db233b7b470e10bf3a958dab556d34b51c62e51c79777bc5b1",
+    "reader_effective": "e62cfd6700a214d95e78c878c83c07f9acbf9bb2da8b10c1498e69654165713a",
+    "source_intake": "audit/BB_NEXT20_INTAKE395_20261203_013",
+    "comparator": "/root/bb_capacity_comparator_20261203",
+    "status": "DISPATCHED"
+  },
+  "avodah_zarah": {
+    "core": "8a:5–8b:6",
+    "readiness": "audit/AZ_NEXT20_READINESS_20261203_012/READINESS.json",
+    "neutral": "audit/AZ_NEXT20_CAPACITY_20261203_014/NEUTRAL_JOB.json",
+    "status": "ACTUAL_CAPACITY_READY_AWAITING_EXACT_AUTHORITY"
+  },
+  "next": [
+    "Promote TA only on exact coordinator disposition; verify actual committed successor/export/package and retainallrestrictions",
+    "Freeze BB comparison then boundedrepairs/recheck asneeded",
+    "Dispatch AZ namedwriter/source-onlyreader onlyafterexactauthority",
+    "Continuequeue preservingMakkot/Pesachimepoch4owners"
+  ],
+  "canonical_writes": 0,
+  "publication": false
+}
