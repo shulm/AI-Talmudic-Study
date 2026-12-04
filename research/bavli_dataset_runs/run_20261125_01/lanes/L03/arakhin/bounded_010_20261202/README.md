@@ -1,0 +1,11 @@
+# Arakhin bounded010 canonical delivery
+
+Exact cycle3 v3 authorized by coordinator012, owner L03/arakhin epoch3. Actual successor213ce4a1df1620784fd77a549cd532d60799eb2346e46e5cd90c5dfdca83645a,190/1183 completed in each of eight passes;993 remain. Twenty new cores6a:13–6b:16,160 new cells plus3 inherited structure and3 reconciliation updates. No extra credit for inherited cells or repeated Hanina doctrine.
+
+Full13-proposal replay, idempotent resubmit and two matching exports pass. AUTHORIZATION.json and PROMOTION_RECEIPT.json bind actual results. Initial duplicate-ID failure/v1, v2 REWORK, v3 repair lineage and exact original observations preserved. Independent comparison directory retains original judgments, reader reconciliation/shared6b:11 omission and bounded same-comparator recheck. A3-U1–U5 in QUALIFICATIONS.json are mandatory verbatim restrictions. Prior297 qualifications,15repairs,13prior updates and allfour Rava judgments remain unchanged.
+
+Review correspondence covers52core reader claims; other layers have160cell coverage references/general assessments, not an individually adjudicated369-record mapping. Context annotations are selective and earn no credit. No-reader-access claim is a producer declaration, not telemetry. No blanket extension to later revisions. Narrative participant labels are not direct-speech gold; donor-name claims require mitzvah-purpose qualifiers; versions and Rava/Rabbah distinctions must remain separate. No admission, ML eligibility or human certification.
+
+Replay canonical: python research/bavli_production_v1/runner.py replay --job-dir F:/Sefaria_QA/bavli_production_run_20261125_01/L03/bavli_arakhin using pinned code and original source paths. Prepromotion detached verifier remains externally archived; its base guard now intentionally fails after promotion. Do not overwrite original source or historical proposals.
+
+NEXT20_READINESS.json is coordinate inventory only,190–209,6b:17–7a:18. No production authorization. DraftPR22 stays unmerged. Independent actual successor/publication confirmation required. PUBLICATION_MANIFEST.json binds this exact portable package; historical embedded manifests refer to their original external inventories. Seven-tractate assignment remains incomplete.

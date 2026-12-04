@@ -1,0 +1,7 @@
+# Cycle2 v3 targeted revision
+
+Addresses A283-P01 and P02 from producer-safe requests only. No source-reader273 or full-comparison artifacts accessed. Three inherited question successors identify non-Jewish fixed valuation, Yehuda’s branch and Avimi’s hypothetical stored-away payment. Ezra argument and position remain initial arguments, qualified by the later discouragement explanation. No wholesale retraction of four Rava evaluations. Eleven immutable successors close all affected record dependencies; originals and v1/v2 remain preserved.
+
+173 proposal coverage rows:160 new core cells,6 inherited structure updates,6 inherited reconciliation updates and1 additional inherited edge-cell dependency update at5b:7. No added core credit. All15 prior repairs preserved. Native detached replay and coordinate prerequisites pass: candidate170 per layer; canonical150. New charity structure remains open-right. No admission, canonical submit or merge.
+
+OBSERVATIONS.json binds160 new cells; INHERITED_OBSERVATIONS.json binds13 inherited cells. DIFF.json gives successor mapping; EXACT_RECORD_DIFF.json retains exact old/new records. exports retains unresolved cases. Replay using python -X utf8 verify_package.py with pinned production code and original source paths; it verifies unchanged base1fd0d7 and owner3. Return this exact candidate for independent recheck, then obtain exact coordinator promotion authorization. Next core after authorized promotion is Arakhin6a:13.

@@ -1,0 +1,157 @@
+{
+  "findings": [
+    {
+      "id": "P1",
+      "classification": "producer_defect",
+      "ordinals": [
+        193,
+        198
+      ],
+      "layers": [
+        "attributions",
+        "reconciliation"
+      ],
+      "record_ids": [
+        "ar.e3.b010.context.alt_yosef_attribution",
+        "ar.e3.b011.yosef_delay"
+      ],
+      "source_quote": "א\"ר יוסף",
+      "assessment": "Attribution surface expands the source to אמר רבי יוסף while candidates identify Rav Yosef. The original has the abbreviated א\"ר יוסף; the expanded רבי is not the literal surface and creates an avoidable title mismatch.",
+      "repair": "Preserve exact abbreviated source surface, with resolved Rav Yosef identity kept separately. Use a new immutable superseding record only where authorized; ordinal193 record is inherited, so do not silently change the canonical base or old proposal.",
+      "severity": "repair_required"
+    },
+    {
+      "id": "P2",
+      "classification": "producer_defect",
+      "ordinals": [
+        199,
+        200
+      ],
+      "layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "record_ids": [
+        "ar.e3.b011.baraita_edit_q",
+        "ar.e3.b011.already_slaughtered"
+      ],
+      "source_quote": "אדתני חטא באותה שעה אין נזקקין לו ליפלוג וליתני בדידה",
+      "assessment": "The graph records the wording question and its later answers, but lacks the supported objection link from that question to the already-slaughtered explanation prompting it. This is a challenge to explanatory/formulational adequacy, not rejection of the condition as false.",
+      "repair": "Add an evidence-bound objection relation from the wording challenge to the prior explanation, retaining the subsequent resolution and both provisional/accepted stages; refresh affected edge and reconciliation observations.",
+      "severity": "repair_required"
+    },
+    {
+      "id": "R1",
+      "classification": "reader_defect",
+      "ordinals": [
+        191,
+        193,
+        194
+      ],
+      "layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "assessment": "Reader retains the exemption rationale and debt explanations in claims but omits supported court-standing-reason→exemption and the two branch-specific debt-basis→liability links. Continuation edges are not substitutes for argument links.",
+      "severity": "graph_omission"
+    },
+    {
+      "id": "R2",
+      "classification": "reader_defect",
+      "ordinals": [
+        198,
+        199
+      ],
+      "layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "assessment": "Reader conditions preserve prior slaughter in the two blood-permission claims, but graph lacks the explicit answer-to-permission qualification relations and no-delay-to-new-service-denial support relation.",
+      "severity": "graph_omission"
+    },
+    {
+      "id": "R3",
+      "classification": "reader_defect",
+      "ordinals": [
+        206
+      ],
+      "layers": [
+        "claims",
+        "positions",
+        "edges",
+        "reconciliation"
+      ],
+      "assessment": "Reader evidence contains the repeated birthstool lemma but its semantic records omit an independently represented quoted occurrence and its quotation relation to the Mishnah clause. Textual evidence alone is not an occurrence-level semantic mapping.",
+      "severity": "occurrence_omission"
+    },
+    {
+      "id": "R4",
+      "classification": "reader_defect",
+      "ordinals": [
+        194
+      ],
+      "layers": [
+        "edges"
+      ],
+      "record_ids": [
+        "ir4.194.edges.1"
+      ],
+      "assessment": "Rabbah alternative is encoded source_explicit objection to Rav Yosef. Distinction/alternative is explicit; labeling it an objection is editorial reconstruction, not an explicit objection formula or reported retraction.",
+      "severity": "explicitness_overstatement"
+    },
+    {
+      "id": "U1",
+      "classification": "alternative_encoding",
+      "ordinals": [
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209
+      ],
+      "layers": [
+        "structure",
+        "utterances",
+        "attributions",
+        "questions",
+        "positions"
+      ],
+      "assessment": "Producer uses three larger structures; reader has20 local primary structures and16 open tails. Granularity is not a boundary contradiction. Anonymous attribution records versus anonymous voice in utterances, split versus combined questions/claims, and graph-linked versus question_id-linked answers are not by themselves errors. No one-to-one equivalence asserted."
+    },
+    {
+      "id": "U2",
+      "classification": "uncertainty",
+      "ordinals": [
+        195,
+        205,
+        202,
+        207,
+        209
+      ],
+      "layers": [
+        "claims",
+        "positions"
+      ],
+      "assessment": "Terse patur subject is inferred from legal context; equality nature remains unspecified; hair interpretations remain alternatives; source physiology remains source description. Neither package establishes modern factual or halachic authority."
+    }
+  ],
+  "producer_defect_count": 2,
+  "reader_defect_groups": 4,
+  "alternative_or_uncertainty_groups": 2,
+  "do_not_forward_reader_findings_to_producer": true
+}

@@ -1,0 +1,78 @@
+{
+  "artifact_kind": "root_completed_comparison_and_adjudication_intake",
+  "comparator": "/root/compare_tamid152",
+  "role": "NONBLIND",
+  "snapshot_sha256": "338f6684498137f192af50a15992e98860a3c3f3bdc854055e73cf9d9a9663f8",
+  "proposal_sha256": "598ff0c0a1434070c474adb425dae8fc2e5a0bf93d1346971427051e5c00a869",
+  "comparison_sha256": "545367f6c703a45a8cc58760070964ebe1429ffa7a5c72d319b930aa3e19bb83",
+  "initial_verdict_sha256": "3903d8eb3f6520a61dd589d46ea0cd2b46b1152707d3bbf408c80a70bc531cfe",
+  "addendum_sha256": "59d27fd4ab3d2a9229e3991963dbec67600d2dc7e5b4fec03954eb1c336be45d",
+  "root_checks": {
+    "file_hashes": 9,
+    "exact_finding_source_spans": 21
+  },
+  "external_validation": {
+    "status": "PASS",
+    "manifest_files": 157,
+    "contract_files": 9,
+    "chain_proposals": 16,
+    "snapshot_sha256": "338f6684498137f192af50a15992e98860a3c3f3bdc854055e73cf9d9a9663f8",
+    "proposal_sha256": "598ff0c0a1434070c474adb425dae8fc2e5a0bf93d1346971427051e5c00a869",
+    "reader_sha256": "bf97b75dfe1192239f32a93c1bf62c0c25d5a713dbb82b5568447be6ae2c07d4",
+    "reader_records": 343,
+    "reader_spans": 344,
+    "sequence": "Initial metadata and first few records inspected before validation; full in-memory read-only chain replay completed before detailed semantic comparison.",
+    "method": "Pinned load, empty, validate_apply, encoded only. Did not invoke replay (it writes lock), submit, export or producer helpers. Python bytecode disabled.",
+    "full_admission": false
+  },
+  "effective_verdict": {
+    "status": "BOUNDED_REQUIRES_TARGETED_CORRECTIONS",
+    "mandatory_producer_findings": [
+      "152-P1"
+    ],
+    "optional_recommendations": [
+      "152-P2",
+      "152-P3"
+    ],
+    "shared_scope_followup": [
+      "152-S1"
+    ],
+    "note": "P1 concerns dedicated attribution/edges coverage, not loss of the preserved narrative claims. All original findings and verdict remain byte-preserved. No new full review or admission."
+  },
+  "adjudications": [
+    {
+      "finding": "152-P2",
+      "effective_status": "OPTIONAL_REPRESENTATIONAL_ENHANCEMENT_NOT_MANDATORY_DEFECT",
+      "reason": "question_id is a required key whose value expressly permits null. The protocol does not require a non-null position link for every answer. Existing explicit answer edges already connect eye, dust and circuit_start claims to their respective questions. Comparability is established by that graph; no missing-answer or mandatory-link defect is supported.",
+      "recommendation": "A non-null position link may improve direct position-table queries, but is not required for bounded acceptance."
+    },
+    {
+      "finding": "152-P3",
+      "effective_status": "STRUCTURED_CONDITION_RECOMMENDATION_NOT_ESTABLISHED_LOSS",
+      "reason": "The protocol requires preservation of conditions but specifies no mandatory duplication into a nonempty conditions array when proposition wording already restricts the event. Schema requires an array, permits it empty, and supplies no extraction-completeness constraint. The proposition explicitly says Incense spilled into the spoon, preserving the relevant case. Initial mandatory status exceeded demonstrated evidence.",
+      "recommendation": "Populate conditions for consistent downstream querying if desired; until then consumers must read proposition plus evidence, not treat an empty array as unconditional applicability."
+    }
+  ],
+  "reader_restrictions": [
+    "152-R1 prayer omission at33b10; source text preserved but semantic prayer absent",
+    "152-R2 reason/qualification/exception relation omissions; no inference that producer correct edges are errors"
+  ],
+  "shared_scope_restriction": "152-S1 later coal-use occurrence requires explicit cross-occurrence Sabbath context or retained scope uncertainty; do not impose unsupported exclusive weekday prohibition. Affected producer tam011.cover_coals/.p and reader t145.claims.0200/positions.0201.",
+  "uncertainties_preserved": [
+    "152-U1 attribution function/abbreviation expansion",
+    "152-U2 textual variants and actor/object scope",
+    "152-U3 interpretation relation granularity"
+  ],
+  "evidence_correction": "Initial composite source_quote fields are not continuous exact quotations; addendum per-ref spans govern. Originals preserved.",
+  "new_compared_unique_cores": 37,
+  "probability_compared": 37,
+  "closing_compared": 7,
+  "overlap": 7,
+  "context_credit": 0,
+  "comparison_union_after": 1177,
+  "source_reading_union_unchanged": 2325,
+  "full_admission": false,
+  "eligibility_change": false,
+  "human_certification": false,
+  "current015_unchanged": true
+}
