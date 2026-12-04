@@ -1,0 +1,271 @@
+{
+  "status": "NATIVE_AND_ARTIFACT_BINDINGS_PASS_INDEPENDENT_INTAKE_PENDING",
+  "created_at": "2026-12-03T19:55:56.510976+00:00",
+  "handoff": {
+    "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\REVIEWED_HANDOFF_023.json",
+    "sha256": "b18bd23dce61d6fd08abb86f874aad8085196dd50b9af8ad45ced8667f397f6c"
+  },
+  "owner": {
+    "epoch": 4,
+    "owner": "/root/sanhedrin"
+  },
+  "base_snapshot": {
+    "snapshot_sha256": "2d3f66f86db4c2414ef8e97aabb8e64a5795161c1193698e9d0c8cc4a1804134"
+  },
+  "source_sha256": "728c220f989308eec03a41c7be4dd026c4bb4bfe1d8f93fca48f5dc1b90204a1",
+  "base_history": 13,
+  "candidate_history": 14,
+  "proposal": {
+    "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\candidate_epoch4.json",
+    "sha256": "3692c56e23dc69037cbc1cd80487bf4ef529f2faeb90694e8a75af70b952892e"
+  },
+  "candidate_sha256": "643b00c3f2c0e405457e10b91c0fd46f642705788c2b2ac3e3d0cab48fe37d1b",
+  "native_full_replay_and_apply": "PASS",
+  "new_cores": 20,
+  "new_cells": 160,
+  "completed_each_pass": 201,
+  "next_ref": {
+    "structure": "Sotah 7a:4",
+    "utterances": "Sotah 7a:4",
+    "claims": "Sotah 7a:4",
+    "attributions": "Sotah 7a:4",
+    "questions": "Sotah 7a:4",
+    "positions": "Sotah 7a:4",
+    "edges": "Sotah 7a:4",
+    "reconciliation": "Sotah 7a:4"
+  },
+  "source_schema_protocol": "native load and validate_apply PASS",
+  "comparison_verdict": {
+    "admission_authorized": false,
+    "blocking_repairs": 0,
+    "canonical_semantic_state_mutated": false,
+    "cells_reviewed": 160,
+    "comparator": "/root/sotah_cycle5_comparator_ready",
+    "continuation_read": "Original source Sotah 6a–7b, with necessary dependence 6a:10–7a:15 and boundary7a:16 checked",
+    "initial_canonical_lock_file_append": true,
+    "limits": "Review of exact source occurrence and its necessary continuation, not corpus completeness, alternate-edition verification, or final halachic determination. Documentation typo D01 does not change semantic verdict.",
+    "ml_eligible": false,
+    "mode": "NONBLIND_AFTER_SEPARATE_PRODUCER_AND_SOURCE_ONLY_FREEZES",
+    "no_extra_core_credit": true,
+    "nonblocking_documentation_findings": 1,
+    "promotion_authorized": false,
+    "reader_is_not_gold_standard": true,
+    "scope": "Sotah 6b:2–7a:3 exact20 x8 layers",
+    "status": "PASS_WITH_NONBLOCKING_DOCUMENTATION_NOTE",
+    "substantive_producer_gaps": 0
+  },
+  "findings": [
+    {
+      "detail": "Zero-edge rationale incorrectly says individual verse exclusion. Core is the consecrated handful/death/burning rule. Disposition remains defensible: contrast is captured at 6b:11 by e17, and common quoted sequence by s1 and mari_quote. Does not alter a source proposition, speaker or dependency.",
+      "id": "D01",
+      "layer": "edges",
+      "ref": "Sotah 6b:10",
+      "suggested_text": "No new directed inference is asserted in this individual quoted death-before-offering rule; common quotation is captured in s1/mari_quote, and next-core contrast is e17.",
+      "type": "producer_nonblocking_documentation"
+    },
+    {
+      "detail": "Original reader positions all leave question_id null, despite separately creating q02/q04/q06/q07/q13/q18/q73. Producer binds relevant answers explicitly. Reader q04 renders the conditional objection as an explicit question; producer preserves its actual force in c05/e05 and inherited c4.e42, so no source omission established.",
+      "id": "R01",
+      "type": "reader_representation_limitation"
+    },
+    {
+      "detail": "Initial native failure continuation endpoints must be structure preserved. Seven declared technical events adapt six continuation edges and open_tails. Adapted e2 becomes s1→s1 self-loop; original c03c→c03b continuation is not the causal support relation. Producer c03→c04 support correctly represents valid consecration explaining burning. Do not import the adapted self-loop.",
+      "id": "R02",
+      "type": "reader_technical_adaptation_not_semantic_certification"
+    },
+    {
+      "detail": "Reader uses 20 per-segment structures and adds 7a:4–15 context claims. Producer uses three grouped structures and open-right continuation notes. Both retain necessary source context; context-only reader records do not mandate extra production or core credit.",
+      "id": "R03",
+      "type": "reader_representation_difference"
+    },
+    {
+      "detail": "Reader places anonymous quoted-text labels into holder candidate arrays; producer leaves candidates empty while retaining descriptive voices. Producer roles distinguish Rav Mari objector and Rav Sheshet referenced authority from anonymous quoted teaching authorship.",
+      "id": "R04",
+      "type": "reader_representation_difference"
+    },
+    {
+      "detail": "Reader e8 labels return to original case correction of courtyard solution; producer uses distinction, appropriately avoiding a claim that alternatives are formally retracted. Reader continuation edges at 6b:10/16/17 need not be required producer inferences. Producer grouped structure preserves sequence.",
+      "id": "R05",
+      "type": "reader_direction_and_granularity_difference"
+    },
+    {
+      "detail": "Keep printed Rav in 6a:19 and qualified continuation attribution; Pappa original-framework chronology not over-specified; muzrot balevanah not expanded; Yehudah continuation retained without final-consensus claim. No historical alternative witness or commentary edition adjudication performed.",
+      "id": "B01",
+      "type": "bounded_supported_uncertainty"
+    }
+  ],
+  "checked_pins": [
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\ACTUAL_START_ACKNOWLEDGMENTS_023.json",
+      "sha256": "388d91c1a5138148c9c9db7b860ba12d6ce06f4a48bca8b8e54279c94fde3bdc"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\COMPARATOR_ACTUAL_START.json",
+      "sha256": "fc470fe1e47e2bdc9eb77d67e4967b97b88477798b3446b2dc947ecbfd10d62e"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\PARENT_FREEZE_RECEIPT.json",
+      "sha256": "37f5f6fc0b7f4f175ad295af18bedbb171067f67dcc03f76ca647c4ac12a545f"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\DRAFT_RECEIPT.json",
+      "sha256": "e42bc1f835afa05bb42229f974efd64804e9185b0a30e56f5dfa1e5a05cd77bb"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\FINAL_MANIFEST.json",
+      "sha256": "80f1796c39dd98ab75a5cb47bf83684ad5022fc90f10c559c8705469bcaa4678"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\VERDICT.json",
+      "sha256": "6abd0d7f2b1a21f47b428d50eb2cf197210b81c97a06b54672a092bd45af6a53"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\FINAL_SOURCE_ONLY_FREEZE.json",
+      "sha256": "a476f7a3514fde6fc391411f080cf32f9be7ba3e4573fb706d38a10759e75b32"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\CELL_COMPARISON_160.json",
+      "sha256": "eba9d820751385c9b4441c7b49169acbae280b1bc53d4b59672bf089f6013bdb"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\COMPARATOR_TECHNICAL_HISTORY.json",
+      "sha256": "27121cc49af63e49b6ecded3f4fb9c65b398b27d8894b62af08c8922a14f9a0a"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\DIRECTED_EDGE_AUDIT.json",
+      "sha256": "19788861a5b6534fa70493c69215296447b3adaaaf0c640e96583fc9ff424ba0"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\FINDINGS.json",
+      "sha256": "6d58d24a07b2aa57bc96c4cfbc05ee8dac1c62cb2d29daee9a96dfba65758f98"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\INPUT_HASHES.json",
+      "sha256": "e9024a6f33f925f0d7d61c75a8e7d11f3bb3550a46c940e623f12e38c9d4bd2e"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\MANIFEST.json",
+      "sha256": "61a584e2f6a23f101922180db4ecbf73f721c640fefc1b170f671e3245c79bcf"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\MECHANICAL_SOURCE_CHECKS.json",
+      "sha256": "873999d45f62dd9eff3adec21007bf2180db106c216be3a6f75f43388a417964"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\READER_TECHNICAL_HISTORY.json",
+      "sha256": "50254bfa2b6ec13250d697c904ffdeb6717bda6c83b679e6e36e3835b298f799"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\SEMANTIC_STATE_HASH_INVENTORY.json",
+      "sha256": "fca40656a7cdc438192c37e113e6faea3f8ae87b940ff4110f1a5efe2a1a653e"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_comparison\\VERDICT.json",
+      "sha256": "6abd0d7f2b1a21f47b428d50eb2cf197210b81c97a06b54672a092bd45af6a53"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\build_candidate.py",
+      "sha256": "aca87b8d2376b1229550060800a686de4914f53dc7446c2c0bf0bc819b6ea52f"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\candidate_epoch4.json",
+      "sha256": "3692c56e23dc69037cbc1cd80487bf4ef529f2faeb90694e8a75af70b952892e"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\dependency_inventory.json",
+      "sha256": "3e3cb0df43bc8a471fb58604aad634490f51054454962aae0d774ce69036c8f1"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\exact_cell_observations.json",
+      "sha256": "6c1877d0a376b09f1b54bf2e161a0f330a0fdf031d4f9133756e3003fd9f7669"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\predicted_snapshot.json",
+      "sha256": "643b00c3f2c0e405457e10b91c0fd46f642705788c2b2ac3e3d0cab48fe37d1b"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\review_exposure.json",
+      "sha256": "bbb9d8bb7373a12d6d020f2288f65367ebda2b76221b764386e18f9a89e0453a"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\DRAFT_RECEIPT.json",
+      "sha256": "e42bc1f835afa05bb42229f974efd64804e9185b0a30e56f5dfa1e5a05cd77bb"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\build_candidate.py",
+      "sha256": "aca87b8d2376b1229550060800a686de4914f53dc7446c2c0bf0bc819b6ea52f"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\candidate_epoch4.json",
+      "sha256": "3692c56e23dc69037cbc1cd80487bf4ef529f2faeb90694e8a75af70b952892e"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\dependency_inventory.json",
+      "sha256": "3e3cb0df43bc8a471fb58604aad634490f51054454962aae0d774ce69036c8f1"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\exact_cell_observations.json",
+      "sha256": "6c1877d0a376b09f1b54bf2e161a0f330a0fdf031d4f9133756e3003fd9f7669"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\predicted_snapshot.json",
+      "sha256": "643b00c3f2c0e405457e10b91c0fd46f642705788c2b2ac3e3d0cab48fe37d1b"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\detached\\review_exposure.json",
+      "sha256": "bbb9d8bb7373a12d6d020f2288f65367ebda2b76221b764386e18f9a89e0453a"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\EXPOSURE_AND_PLAN_ORIGINAL.json",
+      "sha256": "87202a42a46ed73451621c3ffc197ce8860e7ab3ecce8f9719a26ec8f1ebf5e6"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\FINAL_SOURCE_ONLY_FREEZE.json",
+      "sha256": "a476f7a3514fde6fc391411f080cf32f9be7ba3e4573fb706d38a10759e75b32"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\FREEZE_ORIGINAL.json",
+      "sha256": "124d3bce1761a725b63b4d0a8df658a6bd18a09b3c89f0dfbf75f66c2f1ef899"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\LOCAL_VALIDATION_ORIGINAL.json",
+      "sha256": "b4559deb3ec24b6c12722f04012ae40a83452055a052e60bd4d62fe0bef5e0ec"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\NATIVE_INITIAL_FAILURE.json",
+      "sha256": "6fbe30851e664fa52ee5567cfec81a08a2c075fe432dc7ca9986daa128494f09"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\NATIVE_VALIDATION.json",
+      "sha256": "701093cd3e7342e4b2829b5fe9547ad79249d6e206c87e4dbf4c3b7940f2473a"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\PRECOMPARATOR_TECHNICAL_EVENTS.json",
+      "sha256": "b2226a4a0156efdd97c78e86fc4ffc61052aff89e44b3f1bf2749f5c3c45686f"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\SOURCE_OBSERVATIONS_ORIGINAL.json",
+      "sha256": "12cdf19be846cc267290bb4f7a6fb06c7666a07c816ad41c6cd2ea30deec54f3"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\SOURCE_ONLY_NATIVE_ADAPTED.json",
+      "sha256": "8e0c4c0c27d449ce1a8d0b062723606db02658d25775a0978da0f570d62fccef"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\SOURCE_ONLY_ORIGINAL.json",
+      "sha256": "f8c042c55bd43323a439deeb5775ce0faa5a7ed38eceb7acbca8cafea55eba62"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\build_original.py",
+      "sha256": "71ccfd6595a05817b337cfcfa335a31a3d1ccd48d0304a86dd94e4a67e076e56"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\independent_reader\\native_validate.py",
+      "sha256": "b3bf5c1222e9937a28d3980db8ffba0d0f785de791647a7eef72a8af31bc04cb"
+    }
+  ],
+  "canonical_writes": false,
+  "git_writes": false,
+  "reviewlead_intake": "Required before root disposition; not supplied in reviewed handoff",
+  "scholarly_limit": "Technical replay/hash verification does not constitute fresh scholarly review. Existing comparator bounded assessment preserved."
+}
