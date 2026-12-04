@@ -1,0 +1,51 @@
+{
+  "status": "ROOT_AUTHORIZED_EXACT_ORDERED_THREE_PROPOSAL_PROMOTION",
+  "verification_path": "F:\\Sefaria_QA\\resume_20261203\\megillah_promotion026\\VERIFICATION_001.json",
+  "verification_sha256": "455e4d44f94d92cd9217bec5c073dfbadf812417964460dced13bfb183fc3d67",
+  "owner": {
+    "epoch": 2,
+    "owner": "/root/bava_kamma_owner"
+  },
+  "base_snapshot_sha256": "1f9256cc6f62dfc2ec2dbe14eaf44e0ed34b69de33a496e692b6d713e631f2a5",
+  "expected_final_snapshot_sha256": "83f92afc6acf52acc237686577b34e02ea77fd5d4c00007ab313a29e3eb78484",
+  "ordered_proposals": [
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\megillah_cycle3_detached_20261203\\proposal.json",
+      "sha256": "2127335c5e30cc8ec43902bcb6ce916275e64d7b7baec26bb90689c3f1633082"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\megillah_cycle3_detached_20261203\\repair_v1\\final\\correction_proposal.json",
+      "sha256": "a25ef5f5b247c6a106f717bfbadcc1a9b27ed4929a2cc8da4de31b5f02dabd16"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\megillah_cycle3_detached_20261203\\repair_v2\\correction_proposal.json",
+      "sha256": "f7924edd46b2f44bb31846bae2bcf96af2b8f95ee0f91e8283827e8047ce0e48"
+    }
+  ],
+  "expected_completed_each_pass": 380,
+  "required_conditions": [
+    "Satisfied: frozen independent401 qualified technical PASS, root verified all manifest members.",
+    "Submit exact3proposal sequence only under owner2/base1f9256; preserve intermediate failures and all corrections.",
+    "Retain C2_R1,R1-R3,D1-D7,C3_P1 originalREWORK, typed correction and coverage/observation residual correction; no blind agreement claim.",
+    "After root authorization verify actual34replay/idempotency/two identical exports/publication and distinct actual review.",
+    "No admission, ML eligibility, or credit beyond20newcore."
+  ],
+  "canonical_promotion_authorized": true,
+  "authority": "GLOBAL_COORDINATOR /root",
+  "decision": "AUTHORIZE_EXACT_QUALIFIED_CANONICAL_PROMOTION_AND_VERSIONED_PUBLICATION",
+  "job_id": "bavli_megillah",
+  "authorized_executor": "L06 lead under preserved /root/bava_kamma_owner epoch2; no ownership transfer",
+  "authorized_at_utc": "2026-12-03T19:45:12.675647+00:00",
+  "draft_sha256": "13317f2c68a841567882abfb899613770123e302333307ccc3a154eda7837034",
+  "review401": {
+    "path": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated401_intake\\MANIFEST.json",
+    "sha256": "1193c35975ab9edaecec11f8b6e9dabdc7cc35e176a766925b0e14d3debb8d2e",
+    "audit_sha256": "6d763a68fe01b708f20d87697ec569657cb314d51d56eacfc54513088cdf36f2",
+    "status": "PASS_BOUNDED_CORRECTED_CHAIN_TECHNICAL_INTAKE",
+    "preserve": "All401/393 inherited limits, missing original source freeze timestamp and parent/declaration-attributed chronology; no stronger exposure claim."
+  },
+  "interruption_recovery": "Preserve every actual intermediate; resume remaining exact authorized proposals under unchanged owner. Do not credit accepted coverage or ledger until final83f92afc is actual and verified. Idempotent resubmission must not regress final pointer.",
+  "source_sha256": "1867903e8e200a22b7931d936bfdd6cc2fb9fc032c425427cba695944650fd87",
+  "admission": false,
+  "ml_eligible": false
+}

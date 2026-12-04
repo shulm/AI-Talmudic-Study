@@ -1,0 +1,532 @@
+{
+  "status": "PASS_ACTUAL_SUCCESSOR_AND_DRAFT_PUBLICATION_BOUNDED",
+  "authority": {
+    "authority": "GLOBAL_COORDINATOR /root",
+    "decision": "AUTHORIZE_EXACT_ORDERED_TWO_PROPOSAL_CANONICAL_CHAIN_AND_VERSIONED_PUBLICATION",
+    "job_id": "bavli_megillah",
+    "owner": "/root/bava_kamma_owner",
+    "epoch": 2,
+    "core_scope": "Megillah9b15–10b4 exact20",
+    "base_snapshot_sha256": "48e96c4e3cad6c86dfe097a72762d23baa90fe739557b5af876bddd51f268d46",
+    "ordered_proposals": [
+      {
+        "proposal_path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\megillah_next20_detached_20261202\\proposal.json",
+        "proposal_sha256": "37bcb8340625c6f39a070b4e482b81ba5e336c793f1f7c21f23670ac8306510a",
+        "base_snapshot_sha256": "48e96c4e3cad6c86dfe097a72762d23baa90fe739557b5af876bddd51f268d46",
+        "expected_snapshot_sha256": "83f962c993c24bf35d857eb52b9dc7947d63eb0f24ea9086611e912524d70836"
+      },
+      {
+        "proposal_path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\megillah_next20_detached_20261202\\repair_v2\\correction_proposal.json",
+        "proposal_sha256": "ccbc67b29d8d2a91de0665c1b183c7fc839c3f0e7fc5385f938019a08ed9b47d",
+        "base_snapshot_sha256": "83f962c993c24bf35d857eb52b9dc7947d63eb0f24ea9086611e912524d70836",
+        "expected_snapshot_sha256": "585e918f13040f128cbe91505c42475516fe5d3cb4755ef70b359a5d206bd540"
+      }
+    ],
+    "final_snapshot_sha256": "585e918f13040f128cbe91505c42475516fe5d3cb4755ef70b359a5d206bd540",
+    "expected_completed_each_pass": 340,
+    "independent_typed_comparison_verdict_sha256": "e6032d7d46dda7f795f5ca2f5a2e5a1de8534ae9534657a25a3d05c5018933b5",
+    "independent_typed_repair_intake_manifest_sha256": "c1cc7f6247ea5ea2715bdce948af34b532a484b216c65f2aae1af0e1bf16e290",
+    "mandatory_reader_findings": [
+      {
+        "id": "R1",
+        "severity": "reader_semantic_status_correction",
+        "reader_ids": [
+          "readerL06.10a.2.claims.2",
+          "readerL06.10a.2.claims.3"
+        ],
+        "producer_ids": [
+          "mg29d_c_notidolatry",
+          "mg29d_c_temporary"
+        ],
+        "evidence": [
+          {
+            "ref": "Megillah 10a:2",
+            "canonical_segment_id": "seg_47a398864326b872e05a",
+            "start_char": 76,
+            "end_char": 160,
+            "quote": "קסבר בית חוניו לאו בית ע\"ז היא וקא סבר קדושה ראשונה קידשה לשעתה ולא קידשה לעתיד לבוא"
+          },
+          {
+            "ref": "Megillah 10a:5",
+            "canonical_segment_id": "seg_8693c0bde32f43604449",
+            "start_char": 0,
+            "end_char": 33,
+            "quote": "ומ\"ט קא הדר ביה משום קשיא דרב מרי"
+          }
+        ],
+        "finding": "Reader marks both inferred premises retracted. Source explicitly characterizes withdrawal of the practical teaching; it does not separately establish retraction of the non-idolatry premise or of each inferred premise. Preserve historical premises of the withdrawn argument and qualify their independent later status as unestablished. Do not import the reader retracted statuses into producer records."
+      },
+      {
+        "id": "R2",
+        "severity": "reader_relation_target_correction",
+        "reader_ids": [
+          "readerL06.10a.6.edges.1"
+        ],
+        "producer_ids": [
+          "mg29r_e_tannaitic_mari",
+          "mg29r_e_tannaitic_other"
+        ],
+        "evidence": [
+          {
+            "ref": "Megillah 10a:6",
+            "canonical_segment_id": "seg_ec4f033733266ad55a88",
+            "start_char": 0,
+            "end_char": 8,
+            "quote": "תנאי היא"
+          }
+        ],
+        "finding": "Reader answer targets the assertion explaining why Yitzhak retracted. The proposed tannaitic distinction responds to the legal objections rather than answering the already supplied historical retraction reason. Corrected producer targets the two objections explicitly and keeps provisional uncertainty."
+      },
+      {
+        "id": "R3",
+        "severity": "reader_omission",
+        "reader_ids": [
+          "readerL06.10a.10.edges.1",
+          "readerL06.10a.10.edges.2"
+        ],
+        "producer_ids": [
+          "mg29r_e_initial_contradiction",
+          "mg29d_e_sameauthority"
+        ],
+        "evidence": [
+          {
+            "ref": "Megillah 10a:10",
+            "canonical_segment_id": "seg_bca00ab94c2438c93ee3",
+            "start_char": 0,
+            "end_char": 7,
+            "quote": "ורמינהו"
+          },
+          {
+            "ref": "Megillah 10b:2",
+            "canonical_segment_id": "seg_16a13ff1fd5af113021b",
+            "start_char": 151,
+            "end_char": 178,
+            "quote": "קשיא דר' ישמעאל אדר' ישמעאל"
+          }
+        ],
+        "finding": "Reader prose acknowledges initial challenge, but typed edges at10a:10 represent only internal report questions/answers. Initial ורמינהו occurrence is not separately represented; later contradiction is. Repaired producer preserves both. Do not erase producer initial edge because no reader equivalent exists."
+      }
+    ],
+    "mandatory_differences": [
+      {
+        "id": "D1",
+        "kind": "nonblocking_granularity",
+        "details": "Reader splits voluntary/nonvoluntary rule, Eliezer reconstruction clauses, historical retraction reason/quoted clauses, and city-rule/rationale more finely. Producer retains their content in broader claims or questions. Counts are not agreement scores; no new source-content omission inferred solely from these partitions."
+      },
+      {
+        "id": "D2",
+        "kind": "nonblocking_relation_density",
+        "details": "Reader adds distinction, continuation, quotation and support edges that producer expresses in paired claims, shared evidence, coverage or parallel_candidates. These descriptive relationships do not reverse the argument and are not automatically additional required core omissions."
+      },
+      {
+        "id": "D3",
+        "kind": "status_convention",
+        "details": "Reader uses challenged/retracted/unresolved on original stage claims while producer often retains asserted/hypothetical with explicit later edges/native uncertainty. Historical first readings remain on both; only independent premise retractions are disputed under R1."
+      },
+      {
+        "id": "D4",
+        "kind": "context_representation",
+        "details": "Reader9 context-dependency nodes and4 core-owned edges explicitly represent10b:8–11; producer uses outside-core source spans, open tail and native qualification on10b:4. Both preserve narrowing; no expanded core or missing core records claimed."
+      },
+      {
+        "id": "D5",
+        "kind": "transmission_direction_convention",
+        "details": "Reader lists R. Yitzhak→Rava in origin-to-reporter order; producer lists Rava→R. Yitzhak in reporting-to-source order. Both prose scopes explicitly say Rava learned from Yitzhak; schema does not specify array direction. Do not call a factual reversal or normalize silently."
+      },
+      {
+        "id": "D6",
+        "kind": "zero_cell_convention",
+        "details": "Reader reconciliation cells have no record IDs and source-specific omission-pass rationales; producer references the checked inventory. Reconciliation has no dedicated semantic record layer, so empty reader record lists are not by themselves an omitted source pass."
+      },
+      {
+        "id": "D7",
+        "kind": "limitation",
+        "details": "Broader atomic-granularity consistency is not certified. No full tractate review, independent dispatch authentication or scholarly final ruling inferred from this bounded comparison."
+      }
+    ],
+    "mandatory_qualifications": [
+      "Reader R1–R3 remain uncorrected in the supplied freeze; do not certify exact agreement or overwrite source-only artifacts.",
+      "All20/all8 bounded cells compared; no extra core credit from9context dependency nodes,80previous context-only references,or16comparator prior overlaps.",
+      "Comparator fresh source-only credit remains0; global review lead assigns/deduplicates any review credit.",
+      "Reader self-report of no producer exposure is preserved; coordinator owns dispatch evidence.",
+      "No canonical promotion/admission, full-tractate completion, human certification or ML eligibility."
+    ],
+    "conditions": [
+      "Preserve originalproducer,threeproducerfindings,correctionproposal andallhistoricalsnapshots",
+      "Preserve narrative-only reading limits,originaltypedgraph/tailfailures,readerrepair,comparator missed-checkadmission and330/332/336receipts",
+      "ReaderR1/R2/R3 remainexplicit; boundedproduceracceptance is not readeragreement ortractateadmission",
+      "Submit exactorderedchain andverifyfinalstate; do notpublishintermediate83f962asfinalacceptedrelease",
+      "Fullnative30proposal replay,idempotentresubmit,two matchingversionedexports,allpackageGitblobhashes;independentactualsuccessor/publicationcheck",
+      "PublishdraftPR24unmerged;no fullsourcecopiesinGit"
+    ],
+    "verification_note": "Initial root manifest parser incorrectly treated metadatahash asfilename and halted beforeauthorization; corrected parser verifiedexplicitinputs/preservedartifacts/outputs beforethisdecision. No source/package mutation.",
+    "ml_eligible": false,
+    "admission": false,
+    "human_certification": false
+  },
+  "actual_owner": {
+    "epoch": 2,
+    "owner": "/root/bava_kamma_owner"
+  },
+  "actual_snapshot_sha256": "585e918f13040f128cbe91505c42475516fe5d3cb4755ef70b359a5d206bd540",
+  "native_readonly_replay": [
+    {
+      "proposal_sha256": "213d6f1c401e0630cf6c583bc6c86831e8c3142bc1877df00895bbf02b0d9338",
+      "snapshot_sha256": "9e865c62c161f0056215f14520ee1c2f8ef55a639028f2802a5f73a4957ef869"
+    },
+    {
+      "proposal_sha256": "1795d3f655e5063aba73ed50d04bf3c9f455b5fc80ea9da7a6cc2d24777d3159",
+      "snapshot_sha256": "3ef217433be9e89957f553127135fe714333f368b127f48e8b3a9ee4527fe232"
+    },
+    {
+      "proposal_sha256": "5c9ea7d0b15a12489f72f7193051f86e76fc6b99c8e653b2d4bd1a6d6b66b853",
+      "snapshot_sha256": "6a78026912bdab265279b7049ae78e9cf71a4f46f1c29ed0d1b6699dcf88ad3f"
+    },
+    {
+      "proposal_sha256": "6806de81d0ca10e28a565d0524b7c2a3e7c7803e3750231c5371a6ff41f1c894",
+      "snapshot_sha256": "624582e6a266d49d3695773244a02d1505948652475cdb381a974bcfea1eedc3"
+    },
+    {
+      "proposal_sha256": "be7e96c73b990e362e87adc75e3610838f86a82600124759770510deef898c46",
+      "snapshot_sha256": "f856d0f888ccef18965e10abff3c011572be54fe4efbe3087f9b235850e89b88"
+    },
+    {
+      "proposal_sha256": "1898a6c0691cd31ef3b099fc941b74419853d687542e413aa7508e990eb171a5",
+      "snapshot_sha256": "70cfff508b80fe9a53653c6a44cb89466fc804d7d7abe4239417090f30c52b05"
+    },
+    {
+      "proposal_sha256": "607a07e252d896e6e3da2927ee7c8b507dd31260233ffb97577fe36a55ccb293",
+      "snapshot_sha256": "a328ab4911b6683bdc1b51d1255e88b140602e64c80aa65777856b83bc4d860b"
+    },
+    {
+      "proposal_sha256": "b968a39fcf1ea72d2a194c378187ae04ad151d9e955347876a4661d057078532",
+      "snapshot_sha256": "c6b8fbb23872e9ea879742ce054029dc1262781402660d394edd8339235d54a7"
+    },
+    {
+      "proposal_sha256": "83daf6b086631efc474032280ab4f97b0cc5a6d771ed2bafa5f863523c3bc4f5",
+      "snapshot_sha256": "9bb00ebb2d1a3e9c1effb7a968715e93f9728b12942844f2a6b1d4b13d2b3480"
+    },
+    {
+      "proposal_sha256": "ed05fb292c59b405117edbf0ea0a84b1c0bac41298cc5fe7653c45d100358e8b",
+      "snapshot_sha256": "3152c093a8b5451453481c1c9aa13d534792320b77df11124e645452c2b4beef"
+    },
+    {
+      "proposal_sha256": "79ec2c537cd6e5e851ec2f5aafd5990fa4d92a013c02e4ac7d726183272d8935",
+      "snapshot_sha256": "4f2d9e03398d87310222b2c9469e1e860fc3510d2947f9413aeb80e11dba0451"
+    },
+    {
+      "proposal_sha256": "806c57a9e852d2244c35b6ba25636ba6a82d27ab0463c2354a8ae35ec4e977ff",
+      "snapshot_sha256": "1b39095d066a2e26bb2bd7f87d53f5246689271abc138e8f4a0cb9c1596ae323"
+    },
+    {
+      "proposal_sha256": "625deda525ccb95fb1a4231e23ca47eb87f9f3085c2d872e436070507eefeeb3",
+      "snapshot_sha256": "d6b600b89c1c05f73b15b238e4bba8b250c226786d57c538f71910ffebb4a418"
+    },
+    {
+      "proposal_sha256": "c6f5be6a131e26e3807a4b79d1edcfa18c807834210dea1f4297eb9831381175",
+      "snapshot_sha256": "ea77affaeefad2b7db55eabf965a0453addfdf5c4052ea6d25defa05d767f6a6"
+    },
+    {
+      "proposal_sha256": "bf4ceadacdc803a025bb53c7964b2e2c01ba6bf50a2f97cd155274bc9dba1afa",
+      "snapshot_sha256": "c591cd98e7fd207d644e8eeba51e7d7a2cdfc205a66bebc9950d307d74d80d01"
+    },
+    {
+      "proposal_sha256": "9c7915547dd08005488b21555a8c862e45eba588bb84864e6d6182c5904da22b",
+      "snapshot_sha256": "b9e8005e76bc6610b3d2b703317451f901ec6cd80c896f7dac823f1fdf4f7e25"
+    },
+    {
+      "proposal_sha256": "07193694119de85c2a4519177283a82fdb03cf8fae3db0268560a5e6f2180595",
+      "snapshot_sha256": "a3272d5c185d9f33a3f574daa08b7a83362f64a375494f23ecc5e98c2f57f38d"
+    },
+    {
+      "proposal_sha256": "35951ad9c495a93af75d4bd12fcedfa20e0f89929300b195c79bb06ff34acc40",
+      "snapshot_sha256": "b2d2cf3052fbd3b1d9c41dd6e572061b40e40be2dcea134c0303855ca7c9287e"
+    },
+    {
+      "proposal_sha256": "ba1851f9c60714f1dfbfcca29f77f4ec3f2f4ab7d6a4457a116fa96398f96b45",
+      "snapshot_sha256": "e264c50ab75c800d49e1f522f4a437295311758328037d8d3bcc6034d41e4224"
+    },
+    {
+      "proposal_sha256": "68393ffe65d1da5f3a6b13af24317b3427faa94ebb7cbcd55b6dd989eda58ddb",
+      "snapshot_sha256": "eeb073d132ad63875dd00e48218b85b2e62ceb6f173a416b8e25d0266c2be838"
+    },
+    {
+      "proposal_sha256": "873fbfe8b138e8b8517230aece8166fcdffa65f87873a39c4f1e21cba4a4a4fc",
+      "snapshot_sha256": "cdff919973a2df2c70e2137ac7b8e32af859f7da37d3714f84ccc0bf95612e60"
+    },
+    {
+      "proposal_sha256": "9ed2b01de3dc1c03054290bee670ca84320fb33ac8cf7bce764c1860e11e4a8c",
+      "snapshot_sha256": "660dc764716a3c171e76de5c1cecccb6f7788841a540aa258886736c7818ae6e"
+    },
+    {
+      "proposal_sha256": "852cd619288a9212e249eca54e2b5e31091b6387d19b634bfb1384d54eacedae",
+      "snapshot_sha256": "f41bb1909f496f8343aa82a43dc234e641809f927b0d7e8477c7b6561b96877f"
+    },
+    {
+      "proposal_sha256": "e7a75f87432a6070efcbf80d33261ad8f2db70faa45833f8a2681a6186594831",
+      "snapshot_sha256": "9df8cd85c873374d492a09faad689516f6964c3fae889d8dfb9f05a9fd71ab6e"
+    },
+    {
+      "proposal_sha256": "24e22f97b772692ed76ebdaddeddb9b89a3c6c1a6c35b6edaebed6870be2150e",
+      "snapshot_sha256": "069e3b428a60af3af5e0112d9f705e466d26055e52aadd0bcdfbca4983ab4aa4"
+    },
+    {
+      "proposal_sha256": "907b406cb918275429079488702ce711ec452841065060abf9b6508180aafd23",
+      "snapshot_sha256": "8b1b4fd7e3edf06021256fea8b465b6182b1671a556038705406190268cc15f1"
+    },
+    {
+      "proposal_sha256": "904e83634e11a4bbc43f6066ed6a5698636b9c3853874cf7583e6a3c13087ea6",
+      "snapshot_sha256": "61fb8b806b522a15adc498fdc838cb742f1053afb6328dd96dcb16d5ff7113e2"
+    },
+    {
+      "proposal_sha256": "6b87c6f38e8a648d5124cc50e243933105caf438e370b69c7cc8333049ce3f2f",
+      "snapshot_sha256": "48e96c4e3cad6c86dfe097a72762d23baa90fe739557b5af876bddd51f268d46"
+    },
+    {
+      "proposal_sha256": "37bcb8340625c6f39a070b4e482b81ba5e336c793f1f7c21f23670ac8306510a",
+      "snapshot_sha256": "83f962c993c24bf35d857eb52b9dc7947d63eb0f24ea9086611e912524d70836"
+    },
+    {
+      "proposal_sha256": "ccbc67b29d8d2a91de0665c1b183c7fc839c3f0e7fc5385f938019a08ed9b47d",
+      "snapshot_sha256": "585e918f13040f128cbe91505c42475516fe5d3cb4755ef70b359a5d206bd540"
+    }
+  ],
+  "coverage": {
+    "source_segments": 1213,
+    "semantic_records": 2519,
+    "completed_by_layer": {
+      "structure": 340,
+      "utterances": 340,
+      "claims": 340,
+      "attributions": 340,
+      "questions": 340,
+      "positions": 340,
+      "edges": 340,
+      "reconciliation": 340
+    },
+    "outcomes_by_layer": {
+      "structure": {
+        "records_found": 340,
+        "none_found_after_pass": 0,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "utterances": {
+        "records_found": 340,
+        "none_found_after_pass": 0,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "claims": {
+        "records_found": 329,
+        "none_found_after_pass": 11,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "attributions": {
+        "records_found": 340,
+        "none_found_after_pass": 0,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "questions": {
+        "records_found": 137,
+        "none_found_after_pass": 203,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "positions": {
+        "records_found": 329,
+        "none_found_after_pass": 11,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "edges": {
+        "records_found": 244,
+        "none_found_after_pass": 96,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      },
+      "reconciliation": {
+        "records_found": 340,
+        "none_found_after_pass": 0,
+        "abstained_ambiguous": 0,
+        "not_applicable": 0
+      }
+    },
+    "independent_review_completed": false,
+    "tractate_delivered": false,
+    "next_unprocessed_by_layer": {
+      "structure": "Megillah 10b:5",
+      "utterances": "Megillah 10b:5",
+      "claims": "Megillah 10b:5",
+      "attributions": "Megillah 10b:5",
+      "questions": "Megillah 10b:5",
+      "positions": "Megillah 10b:5",
+      "edges": "Megillah 10b:5",
+      "reconciliation": "Megillah 10b:5"
+    }
+  },
+  "native_export_reconstructed_files": 57,
+  "package_listed_files": 145,
+  "git_blobs_verified": 146,
+  "remote_branch": "284eca37ca5c86f411b6051744b60503b7a3c104\trefs/heads/codex/bavli-l06-production-20261126",
+  "pull_request": {
+    "headRefName": "codex/bavli-l06-production-20261126",
+    "headRefOid": "284eca37ca5c86f411b6051744b60503b7a3c104",
+    "isDraft": true,
+    "mergedAt": null,
+    "state": "OPEN",
+    "url": "https://github.com/shulm/AI-Talmudic-Study/pull/24"
+  },
+  "preserved_reader_findings": [
+    {
+      "evidence": [
+        {
+          "canonical_segment_id": "seg_47a398864326b872e05a",
+          "end_char": 160,
+          "quote": "קסבר בית חוניו לאו בית ע\"ז היא וקא סבר קדושה ראשונה קידשה לשעתה ולא קידשה לעתיד לבוא",
+          "ref": "Megillah 10a:2",
+          "start_char": 76
+        },
+        {
+          "canonical_segment_id": "seg_8693c0bde32f43604449",
+          "end_char": 33,
+          "quote": "ומ\"ט קא הדר ביה משום קשיא דרב מרי",
+          "ref": "Megillah 10a:5",
+          "start_char": 0
+        }
+      ],
+      "finding": "Reader marks both inferred premises retracted. Source explicitly characterizes withdrawal of the practical teaching; it does not separately establish retraction of the non-idolatry premise or of each inferred premise. Preserve historical premises of the withdrawn argument and qualify their independent later status as unestablished. Do not import the reader retracted statuses into producer records.",
+      "id": "R1",
+      "producer_ids": [
+        "mg29d_c_notidolatry",
+        "mg29d_c_temporary"
+      ],
+      "reader_ids": [
+        "readerL06.10a.2.claims.2",
+        "readerL06.10a.2.claims.3"
+      ],
+      "severity": "reader_semantic_status_correction"
+    },
+    {
+      "evidence": [
+        {
+          "canonical_segment_id": "seg_ec4f033733266ad55a88",
+          "end_char": 8,
+          "quote": "תנאי היא",
+          "ref": "Megillah 10a:6",
+          "start_char": 0
+        }
+      ],
+      "finding": "Reader answer targets the assertion explaining why Yitzhak retracted. The proposed tannaitic distinction responds to the legal objections rather than answering the already supplied historical retraction reason. Corrected producer targets the two objections explicitly and keeps provisional uncertainty.",
+      "id": "R2",
+      "producer_ids": [
+        "mg29r_e_tannaitic_mari",
+        "mg29r_e_tannaitic_other"
+      ],
+      "reader_ids": [
+        "readerL06.10a.6.edges.1"
+      ],
+      "severity": "reader_relation_target_correction"
+    },
+    {
+      "evidence": [
+        {
+          "canonical_segment_id": "seg_bca00ab94c2438c93ee3",
+          "end_char": 7,
+          "quote": "ורמינהו",
+          "ref": "Megillah 10a:10",
+          "start_char": 0
+        },
+        {
+          "canonical_segment_id": "seg_16a13ff1fd5af113021b",
+          "end_char": 178,
+          "quote": "קשיא דר' ישמעאל אדר' ישמעאל",
+          "ref": "Megillah 10b:2",
+          "start_char": 151
+        }
+      ],
+      "finding": "Reader prose acknowledges initial challenge, but typed edges at10a:10 represent only internal report questions/answers. Initial ורמינהו occurrence is not separately represented; later contradiction is. Repaired producer preserves both. Do not erase producer initial edge because no reader equivalent exists.",
+      "id": "R3",
+      "producer_ids": [
+        "mg29r_e_initial_contradiction",
+        "mg29d_e_sameauthority"
+      ],
+      "reader_ids": [
+        "readerL06.10a.10.edges.1",
+        "readerL06.10a.10.edges.2"
+      ],
+      "severity": "reader_omission"
+    }
+  ],
+  "preserved_differences": [
+    {
+      "details": "Reader splits voluntary/nonvoluntary rule, Eliezer reconstruction clauses, historical retraction reason/quoted clauses, and city-rule/rationale more finely. Producer retains their content in broader claims or questions. Counts are not agreement scores; no new source-content omission inferred solely from these partitions.",
+      "id": "D1",
+      "kind": "nonblocking_granularity"
+    },
+    {
+      "details": "Reader adds distinction, continuation, quotation and support edges that producer expresses in paired claims, shared evidence, coverage or parallel_candidates. These descriptive relationships do not reverse the argument and are not automatically additional required core omissions.",
+      "id": "D2",
+      "kind": "nonblocking_relation_density"
+    },
+    {
+      "details": "Reader uses challenged/retracted/unresolved on original stage claims while producer often retains asserted/hypothetical with explicit later edges/native uncertainty. Historical first readings remain on both; only independent premise retractions are disputed under R1.",
+      "id": "D3",
+      "kind": "status_convention"
+    },
+    {
+      "details": "Reader9 context-dependency nodes and4 core-owned edges explicitly represent10b:8–11; producer uses outside-core source spans, open tail and native qualification on10b:4. Both preserve narrowing; no expanded core or missing core records claimed.",
+      "id": "D4",
+      "kind": "context_representation"
+    },
+    {
+      "details": "Reader lists R. Yitzhak→Rava in origin-to-reporter order; producer lists Rava→R. Yitzhak in reporting-to-source order. Both prose scopes explicitly say Rava learned from Yitzhak; schema does not specify array direction. Do not call a factual reversal or normalize silently.",
+      "id": "D5",
+      "kind": "transmission_direction_convention"
+    },
+    {
+      "details": "Reader reconciliation cells have no record IDs and source-specific omission-pass rationales; producer references the checked inventory. Reconciliation has no dedicated semantic record layer, so empty reader record lists are not by themselves an omitted source pass.",
+      "id": "D6",
+      "kind": "zero_cell_convention"
+    },
+    {
+      "details": "Broader atomic-granularity consistency is not certified. No full tractate review, independent dispatch authentication or scholarly final ruling inferred from this bounded comparison.",
+      "id": "D7",
+      "kind": "limitation"
+    }
+  ],
+  "preserved_qualifications": [
+    "Reader R1–R3 remain uncorrected in the supplied freeze; do not certify exact agreement or overwrite source-only artifacts.",
+    "All20/all8 bounded cells compared; no extra core credit from9context dependency nodes,80previous context-only references,or16comparator prior overlaps.",
+    "Comparator fresh source-only credit remains0; global review lead assigns/deduplicates any review credit.",
+    "Reader self-report of no producer exposure is preserved; coordinator owns dispatch evidence.",
+    "No canonical promotion/admission, full-tractate completion, human certification or ML eligibility."
+  ],
+  "root342": {
+    "kind": "root_hash_binding_of_repair_dispositions",
+    "megillah336_manifest": "c1cc7f6247ea5ea2715bdce948af34b532a484b216c65f2aae1af0e1bf16e290",
+    "megillah": "Bounded mechanical repair passed;220active221historical47edges160cells5tails287quote occurrences. Original330/332 failures and R1-R3 unresolved source disagreements preserved. Native execution attributed to comparator, intake independently reconstructed delta.",
+    "horayot338_manifest": "0f44ce121fb7df8ac7b0d962b470c51739e8ecd1f1734d4000bd24b595bdd47c",
+    "horayot": "Accept with qualifications candidate only. Four exact definite-clause anchors[47,94), draftlineage,312unchangedrecords,5cells1observationchanged,full16base+v2replay checked by independentcomparator. All6inheritedplus331qualifications preserved.",
+    "root_checks": "Both manifest identities and all listed member hashes independently verified",
+    "new_source_credit": 0,
+    "new_comparison_credit": 0,
+    "source_total": 2786,
+    "comparison_reported": 1627,
+    "full_tractate_admissions": 0,
+    "canonical_authority": "Coordinator exact-version authority required; no local promotion",
+    "eligibility_expansion": false
+  },
+  "limits": [
+    "Replay used native load/validate_apply in memory without invoking canonical lock, submit or export. No canonical writes.",
+    "Prior idempotent resubmission receipts hash-verified, not resubmitted here.",
+    "330 original graph/tail failures, narrative typed-matrix gap, comparator missed checks,332 and336 distinctions remain frozen.",
+    "No semantic certification, admission, eligibility change or new credit. Next10b5–24 readiness only; no review start."
+  ],
+  "source_credit": 0,
+  "comparison_credit": 0,
+  "admission": false,
+  "canonical_writes": false
+}

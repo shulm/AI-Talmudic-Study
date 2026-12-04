@@ -1,0 +1,378 @@
+{
+  "status": "BOUNDED_COMPARISON_COMPLETE_PRODUCER_ATTRIBUTION_QUALIFICATION_REQUIRED",
+  "producer_candidate_sha256": "d6d2038fea03bec176d6c26cacc0b836e7f81d22b83e1cd235f9170d9e44dd74",
+  "producer_proposal_sha256": "2127335c5e30cc8ec43902bcb6ce916275e64d7b7baec26bb90689c3f1633082",
+  "reader_records_sha256": "fc11aa91ad1e5a05af1413fb782a4ca5c3520428060a5b13f6cfcd675f758e0a",
+  "checks": {
+    "core_count": 20,
+    "producer_records": 216,
+    "reader_records": 225,
+    "producer_cells": 160,
+    "reader_cells": 160,
+    "producer_zero_cells": 26,
+    "reader_zero_cells": 25,
+    "producer_observation_files": 46,
+    "original_inventory_verified_segments": 88,
+    "native_both_pass": true,
+    "candidate_records_coverage_tails_reproduced": true,
+    "all_evidence_exact": true,
+    "all_endpoint_layers_FKs_and_exact_tail_sets_valid": true,
+    "primary_partitions_valid": true,
+    "producer_dependency_and_observation_bindings_valid": true,
+    "canonical_writes": 0
+  },
+  "producer_required_findings": [
+    {
+      "id": "C3_P1",
+      "kind": "required_attribution_qualification",
+      "producer_ids": [
+        "mg32d_p_house",
+        "mg32d_p_lionproof",
+        "mg32d_p_bearproof",
+        "mg32d_p_makhproof",
+        "mg32d_p_roofproof",
+        "mg32d_p_joycity",
+        "mg32d_p_confusion",
+        "mg32d_p_causative",
+        "mg32d_a_anon_10b_27",
+        "mg32d_u_10b_27"
+      ],
+      "finding": "Embedded דכתיב/שנאמר prooftexts are assigned exclusively to anonymous Gemara without a source-marked speaker switch. Their named prologue scope is established, but the exact historical speaking voice is not. The10b27 ודיקא inference likewise has no new named speaker. Do not present exclusive anonymous authorship as established fact.",
+      "requested_repair": "Qualify holder/voice and uncertainty as unattributed prooftext within the named prologue, or explicitly retain named-prologue/anonymous editorial alternatives; propagate to dependent positions/utterances/observations. For10b27 preserve Elazar distinction and qualify the ensuing inference voice. Do not blindly replace every holder with the reader named holder. Preserve source spans and argument content.",
+      "source_evidence": {
+        "mg32d_p_house": [
+          {
+            "end_char": 216,
+            "quote": "דכתיב ותשם אסתר את מרדכי על בית המן",
+            "segment_id": "seg_aadd1aa85a4dcd887928",
+            "start_char": 181,
+            "ref": "Megillah 10b:28"
+          }
+        ],
+        "mg32d_p_lionproof": [
+          {
+            "end_char": 152,
+            "quote": "דכתיב ביה (ירמיהו ד, ז) עלה אריה מסובכו",
+            "segment_id": "seg_dbaa72a31b93d88a4126",
+            "start_char": 113,
+            "ref": "Megillah 11a:4"
+          }
+        ],
+        "mg32d_p_bearproof": [
+          {
+            "end_char": 227,
+            "quote": "דכתיב ביה (דניאל ז, ה) וארו חיוה אחרי תניינה דמיה לדוב",
+            "segment_id": "seg_dbaa72a31b93d88a4126",
+            "start_char": 173,
+            "ref": "Megillah 11a:4"
+          }
+        ],
+        "mg32d_p_makhproof": [
+          {
+            "end_char": 209,
+            "quote": "שנאמר (ויקרא כז, ח) ואם מך הוא מערכך",
+            "segment_id": "seg_aa142b67b72f3df7982c",
+            "start_char": 173,
+            "ref": "Megillah 11a:6"
+          }
+        ],
+        "mg32d_p_roofproof": [
+          {
+            "end_char": 268,
+            "quote": "שנאמר (תהלים קד, ג) המקרה במים עליותיו",
+            "segment_id": "seg_aa142b67b72f3df7982c",
+            "start_char": 230,
+            "ref": "Megillah 11a:6"
+          }
+        ],
+        "mg32d_p_joycity": [
+          {
+            "end_char": 149,
+            "quote": "דכתיב והעיר שושן צהלה ושמחה",
+            "segment_id": "seg_68b6f7cc70f6564e4f16",
+            "start_char": 122,
+            "ref": "Megillah 11a:8"
+          }
+        ],
+        "mg32d_p_confusion": [
+          {
+            "end_char": 198,
+            "quote": "דכתיב והעיר שושן נבוכה",
+            "segment_id": "seg_68b6f7cc70f6564e4f16",
+            "start_char": 176,
+            "ref": "Megillah 11a:8"
+          }
+        ],
+        "mg32d_p_causative": [
+          {
+            "end_char": 82,
+            "quote": "ודיקא נמי דכתיב כן ישיש ולא כתיב ישוש ש\"מ",
+            "segment_id": "seg_9109798abb2f050a7c2b",
+            "start_char": 41,
+            "ref": "Megillah 10b:27"
+          }
+        ]
+      },
+      "reader_difference": "Reader scopes seven prooftexts to named prologues; this is not proof of their historical authorship. Reader explicitly qualifies10b27 alternatives. Its content should not be copied as certainty."
+    }
+  ],
+  "reader_required_findings": [],
+  "reader_qualifications": [
+    "Named-prologue holders for embedded prooftexts are scope readings, not authenticated historical speaker identifications; do not copy them as exclusive replacements for producer anonymous assignments.",
+    "Reader answer edge at10b26 points to angel request, producer to rebuke; each is a partial narrative anchor. Neither isolated edge exhausts the explanation.",
+    "Reader no-position choice for unmarked10b27 inference retains explicit voice uncertainty; not a missing claim."
+  ],
+  "unpaired_producer_records": 25,
+  "unpaired_dispositions_complete": true,
+  "occurrence_audit": [
+    {
+      "refs": [
+        "Megillah 10b:25",
+        "Megillah 10b:26",
+        "Megillah 11a:3"
+      ],
+      "point": "Three Yohanan report/prologue occurrences separately preserved; no borrowed attribution based only on nearby name."
+    },
+    {
+      "refs": [
+        "Megillah 10b:28"
+      ],
+      "point": "Mordecai as first good recipient and Mordecai+Esther as transfer recipients distinct clauses; house proof not silently merged with recipient mapping."
+    },
+    {
+      "refs": [
+        "Megillah 10b:30",
+        "Megillah 11a:1"
+      ],
+      "point": "One Dimi introduction and its cross-daf content; zero standalone substantive claim at30 does not mean a missing prologue."
+    },
+    {
+      "refs": [
+        "Megillah 11a:4",
+        "Megillah 11a:5"
+      ],
+      "point": "Resh Lakish frame contains Yosef transmitted Persian teaching; four features and two animal proofs remain distinct. Return to ruler/people clauses is contextual attribution, not a freshly named speech."
+    },
+    {
+      "refs": [
+        "Megillah 11a:8"
+      ],
+      "point": "Two Shushan proof occurrences with opposite outcomes kept separate; Rava not Rav."
+    },
+    {
+      "refs": [
+        "Megillah 11a:9"
+      ],
+      "point": "Matna and Ashi each receive separate attributed utterance/claim despite producer single composite utterance."
+    },
+    {
+      "refs": [
+        "Megillah 11a:10",
+        "Megillah 11a:11",
+        "Megillah 11a:12"
+      ],
+      "point": "Rav, Shmuel and baraita occurrences distinct. Greek/Nebuchadnezzar versus Chaldean/Greek mappings and Gog/Magog versus future retained; no correction/retraction or mutual refutation invented."
+    },
+    {
+      "refs": [
+        "Megillah 11a:13",
+        "Megillah 11a:14"
+      ],
+      "point": "Levi and Hiyya neighboring verses remain separate opening occurrences, no unprinted completion or inferred dispute."
+    }
+  ],
+  "source_reading": {
+    "core_refs": [
+      "Megillah 10b:25",
+      "Megillah 10b:26",
+      "Megillah 10b:27",
+      "Megillah 10b:28",
+      "Megillah 10b:29",
+      "Megillah 10b:30",
+      "Megillah 11a:1",
+      "Megillah 11a:2",
+      "Megillah 11a:3",
+      "Megillah 11a:4",
+      "Megillah 11a:5",
+      "Megillah 11a:6",
+      "Megillah 11a:7",
+      "Megillah 11a:8",
+      "Megillah 11a:9",
+      "Megillah 11a:10",
+      "Megillah 11a:11",
+      "Megillah 11a:12",
+      "Megillah 11a:13",
+      "Megillah 11a:14"
+    ],
+    "context_refs": [
+      "Megillah 10b:24",
+      "Megillah 11a:15",
+      "Megillah 11a:16"
+    ],
+    "direct_prior_overlap_count": 4,
+    "conservative_prior_artifact_exposure_count": 20,
+    "fresh_source_only_credit": 0,
+    "inventory_integrity_check_of88_is_not_88_new_semantic_readings": true
+  },
+  "boundary": {
+    "core_end": "Megillah 11a:14",
+    "safe_local_end": "Megillah 11a:14",
+    "following_new_lemma": "Megillah 11a:15",
+    "no_core_enlargement": true,
+    "producer_open_left_inherited_flags": "Native open-tail IDs retained; dependency24 joined. Reader closes single24–27 spanning structure. These representations need not have identical tail counts."
+  },
+  "inherited_reader_findings": [
+    {
+      "id": "R1",
+      "severity": "reader_semantic_status_correction",
+      "reader_ids": [
+        "readerL06.10a.2.claims.2",
+        "readerL06.10a.2.claims.3"
+      ],
+      "producer_ids": [
+        "mg29d_c_notidolatry",
+        "mg29d_c_temporary"
+      ],
+      "evidence": [
+        {
+          "ref": "Megillah 10a:2",
+          "canonical_segment_id": "seg_47a398864326b872e05a",
+          "start_char": 76,
+          "end_char": 160,
+          "quote": "קסבר בית חוניו לאו בית ע\"ז היא וקא סבר קדושה ראשונה קידשה לשעתה ולא קידשה לעתיד לבוא"
+        },
+        {
+          "ref": "Megillah 10a:5",
+          "canonical_segment_id": "seg_8693c0bde32f43604449",
+          "start_char": 0,
+          "end_char": 33,
+          "quote": "ומ\"ט קא הדר ביה משום קשיא דרב מרי"
+        }
+      ],
+      "finding": "Reader marks both inferred premises retracted. Source explicitly characterizes withdrawal of the practical teaching; it does not separately establish retraction of the non-idolatry premise or of each inferred premise. Preserve historical premises of the withdrawn argument and qualify their independent later status as unestablished. Do not import the reader retracted statuses into producer records."
+    },
+    {
+      "id": "R2",
+      "severity": "reader_relation_target_correction",
+      "reader_ids": [
+        "readerL06.10a.6.edges.1"
+      ],
+      "producer_ids": [
+        "mg29r_e_tannaitic_mari",
+        "mg29r_e_tannaitic_other"
+      ],
+      "evidence": [
+        {
+          "ref": "Megillah 10a:6",
+          "canonical_segment_id": "seg_ec4f033733266ad55a88",
+          "start_char": 0,
+          "end_char": 8,
+          "quote": "תנאי היא"
+        }
+      ],
+      "finding": "Reader answer targets the assertion explaining why Yitzhak retracted. The proposed tannaitic distinction responds to the legal objections rather than answering the already supplied historical retraction reason. Corrected producer targets the two objections explicitly and keeps provisional uncertainty."
+    },
+    {
+      "id": "R3",
+      "severity": "reader_omission",
+      "reader_ids": [
+        "readerL06.10a.10.edges.1",
+        "readerL06.10a.10.edges.2"
+      ],
+      "producer_ids": [
+        "mg29r_e_initial_contradiction",
+        "mg29d_e_sameauthority"
+      ],
+      "evidence": [
+        {
+          "ref": "Megillah 10a:10",
+          "canonical_segment_id": "seg_bca00ab94c2438c93ee3",
+          "start_char": 0,
+          "end_char": 7,
+          "quote": "ורמינהו"
+        },
+        {
+          "ref": "Megillah 10b:2",
+          "canonical_segment_id": "seg_16a13ff1fd5af113021b",
+          "start_char": 151,
+          "end_char": 178,
+          "quote": "קשיא דר' ישמעאל אדר' ישמעאל"
+        }
+      ],
+      "finding": "Reader prose acknowledges initial challenge, but typed edges at10a:10 represent only internal report questions/answers. Initial ורמינהו occurrence is not separately represented; later contradiction is. Repaired producer preserves both. Do not erase producer initial edge because no reader equivalent exists."
+    },
+    {
+      "id": "C2_R1",
+      "status": "reader_correction_requested",
+      "reader_ids": [
+        "reader2.c13",
+        "reader2.q13",
+        "reader2.c15repeat",
+        "reader2.c15isaiah"
+      ],
+      "source_evidence": [
+        {
+          "ref": "Megillah 10b:13",
+          "segment_id": "seg_a4172b45f69c12fd6b0c",
+          "start_char": 39,
+          "end_char": 59,
+          "quote": "אמוץ ואמציה אחים הוו"
+        },
+        {
+          "ref": "Megillah 10b:15",
+          "segment_id": "seg_fc501b057243f9f46ae9",
+          "start_char": 165,
+          "end_char": 184,
+          "quote": "חזון ישעיהו בן אמוץ"
+        }
+      ],
+      "finding": "English Amos should be Amoz/Amotz for אמוץ. Preserve the distinction from עמוס; do not imply Isaiah father was the prophet Amos. Hebrew evidence is exact and producer uses Amotz correctly.",
+      "effect": "Naming correction to reader prose/claim content, not a producer defect or changed Hebrew source reading."
+    }
+  ],
+  "inherited_differences": [
+    {
+      "id": "D1",
+      "kind": "nonblocking_granularity",
+      "details": "Reader splits voluntary/nonvoluntary rule, Eliezer reconstruction clauses, historical retraction reason/quoted clauses, and city-rule/rationale more finely. Producer retains their content in broader claims or questions. Counts are not agreement scores; no new source-content omission inferred solely from these partitions."
+    },
+    {
+      "id": "D2",
+      "kind": "nonblocking_relation_density",
+      "details": "Reader adds distinction, continuation, quotation and support edges that producer expresses in paired claims, shared evidence, coverage or parallel_candidates. These descriptive relationships do not reverse the argument and are not automatically additional required core omissions."
+    },
+    {
+      "id": "D3",
+      "kind": "status_convention",
+      "details": "Reader uses challenged/retracted/unresolved on original stage claims while producer often retains asserted/hypothetical with explicit later edges/native uncertainty. Historical first readings remain on both; only independent premise retractions are disputed under R1."
+    },
+    {
+      "id": "D4",
+      "kind": "context_representation",
+      "details": "Reader9 context-dependency nodes and4 core-owned edges explicitly represent10b:8–11; producer uses outside-core source spans, open tail and native qualification on10b:4. Both preserve narrowing; no expanded core or missing core records claimed."
+    },
+    {
+      "id": "D5",
+      "kind": "transmission_direction_convention",
+      "details": "Reader lists R. Yitzhak→Rava in origin-to-reporter order; producer lists Rava→R. Yitzhak in reporting-to-source order. Both prose scopes explicitly say Rava learned from Yitzhak; schema does not specify array direction. Do not call a factual reversal or normalize silently."
+    },
+    {
+      "id": "D6",
+      "kind": "zero_cell_convention",
+      "details": "Reader reconciliation cells have no record IDs and source-specific omission-pass rationales; producer references the checked inventory. Reconciliation has no dedicated semantic record layer, so empty reader record lists are not by themselves an omitted source pass."
+    },
+    {
+      "id": "D7",
+      "kind": "limitation",
+      "details": "Broader atomic-granularity consistency is not certified. No full tractate review, independent dispatch authentication or scholarly final ruling inferred from this bounded comparison."
+    }
+  ],
+  "additional_qualifications": [
+    "C2 continuation-direction convention remains historical; current producer uses later→earlier continuation-of, reader uses one spanning structure.",
+    "Composite versus atomic records and generic support versus local-resolution relations are not exact agreement.",
+    "Seven prooftext positions and10b27 inference voice require qualification; no source-content omission otherwise established in this bounded review.",
+    "Production observations are source-specific with valid bindings; observations about anonymous inference must be updated consistently with C3_P1.",
+    "Question zeroes are source-supported; edge zero differences at10b29,10b30,11a5,11a7,11a12 are explicit representation differences, not skipped passes.",
+    "No canonical promotion, publication, admission, full-tractate review, human certification or ML eligibility. Global lead assigns/deduplicates credit."
+  ]
+}
