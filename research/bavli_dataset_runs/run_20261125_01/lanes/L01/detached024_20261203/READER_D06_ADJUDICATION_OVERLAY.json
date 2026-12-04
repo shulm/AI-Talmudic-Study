@@ -1,0 +1,136 @@
+{
+  "utc": "2026-12-03T20:01:59.201829+00:00",
+  "kind": "POST_COMPARISON_READER_ADJUDICATION_OVERLAY",
+  "author": "/root",
+  "original_reader_sha256": "f1149072fc578d78a6a920167d8104084b3e9fbcbdd92509c007dd318dd71cff",
+  "comparison_sha256": "4a4f3d646430100d00b5e40be19c379ad4d59dabebd0135718f140993155754d",
+  "finding": "D06",
+  "changes": [
+    {
+      "original_id": "sr024.cB8c",
+      "original_record": {
+        "id": "sr024.cB8c",
+        "layer": "claims",
+        "evidence": [
+          {
+            "segment_id": "seg_d580780a86463bb469e2",
+            "start_char": 133,
+            "end_char": 169,
+            "quote": "ואי לא משכח לה לבהמה תפיס ולדות דידה"
+          }
+        ],
+        "content": {
+          "proposition": "If he cannot find the animal, the gentile can seize her offspring.",
+          "conditions": [
+            "Animal unavailable"
+          ],
+          "scope": "Local discussion in Bekhorot 16b:8",
+          "assertion_mode": "asserted"
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [],
+        "links": [],
+        "supersedes": null
+      },
+      "adjudicated_record": {
+        "id": "sr024.cB8c",
+        "layer": "claims",
+        "evidence": [
+          {
+            "segment_id": "seg_d580780a86463bb469e2",
+            "start_char": 133,
+            "end_char": 169,
+            "quote": "ואי לא משכח לה לבהמה תפיס ולדות דידה"
+          }
+        ],
+        "content": {
+          "proposition": "If he cannot find the animal, the gentile can seize her offspring.",
+          "conditions": [
+            "Gentile demands payment and recipient does not pay",
+            "Animal unavailable"
+          ],
+          "scope": "Local discussion in Bekhorot 16b:8",
+          "assertion_mode": "asserted"
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [],
+        "links": [],
+        "supersedes": null
+      },
+      "changed_field": "content.conditions",
+      "reason": "D06: fallback offspring seizure inherits demand and nonpayment from preceding clause in same16b8 source."
+    },
+    {
+      "original_id": "sr024.pB8c",
+      "original_record": {
+        "id": "sr024.pB8c",
+        "layer": "positions",
+        "evidence": [
+          {
+            "segment_id": "seg_d580780a86463bb469e2",
+            "start_char": 0,
+            "end_char": 237,
+            "quote": "אלא אמר רבא אידי ואידי דלא קביל עליה אונסא וזולא והכא גבי בכורה היינו טעמא דאילו אתי עובד כוכבים בעי זוזי ולא יהיב ליה תפיס לה לבהמה ואי לא משכח לה לבהמה תפיס ולדות דידה והרי יד עובד כוכבים באמצע וכל יד עובד כוכבים באמצע פטורה מן הבכורה:"
+          }
+        ],
+        "content": {
+          "holder_candidates": [
+            "Rava"
+          ],
+          "claim_id": "sr024.cB8c",
+          "question_id": "sr024.qB4",
+          "conditions": [
+            "Animal unavailable"
+          ],
+          "local_status": "Local replacement resolution"
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [],
+        "links": [
+          "sr024.cB8c",
+          "sr024.qB4"
+        ],
+        "supersedes": null
+      },
+      "adjudicated_record": {
+        "id": "sr024.pB8c",
+        "layer": "positions",
+        "evidence": [
+          {
+            "segment_id": "seg_d580780a86463bb469e2",
+            "start_char": 0,
+            "end_char": 237,
+            "quote": "אלא אמר רבא אידי ואידי דלא קביל עליה אונסא וזולא והכא גבי בכורה היינו טעמא דאילו אתי עובד כוכבים בעי זוזי ולא יהיב ליה תפיס לה לבהמה ואי לא משכח לה לבהמה תפיס ולדות דידה והרי יד עובד כוכבים באמצע וכל יד עובד כוכבים באמצע פטורה מן הבכורה:"
+          }
+        ],
+        "content": {
+          "holder_candidates": [
+            "Rava"
+          ],
+          "claim_id": "sr024.cB8c",
+          "question_id": "sr024.qB4",
+          "conditions": [
+            "Gentile demands payment and recipient does not pay",
+            "Animal unavailable"
+          ],
+          "local_status": "Local replacement resolution"
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [],
+        "links": [
+          "sr024.cB8c",
+          "sr024.qB4"
+        ],
+        "supersedes": null
+      },
+      "changed_field": "content.conditions",
+      "reason": "D06: fallback offspring seizure inherits demand and nonpayment from preceding clause in same16b8 source."
+    }
+  ],
+  "original_preserved": true,
+  "source_only_new_reading": false,
+  "duplicate_source_credit": false,
+  "reader_agent_exposed_to_producer": false,
+  "qualification": "Lead-authored post-comparison correction, not part of original blind freeze; pending comparator delta acceptance.",
+  "canonical_submit": false
+}
