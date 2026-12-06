@@ -1,11 +1,11 @@
 # L04 exact-version partial production checkpoint
 
-Current selection: [checkpoint024](LANE_CHECKPOINT_024.json). Current resume: [NEXT_ACTIONS_057.md](NEXT_ACTIONS_057.md). Canonical coverage is **3,559 of 13,593 source segments in each of eight layers**. **Zero of seven tractates are delivered or eligible.** Coverage records production passes; it does not establish exhaustive recall, scholarly correctness, or full-tractate independent acceptance.
+Current selection: [checkpoint025](LANE_CHECKPOINT_025.json). Current resume: [NEXT_ACTIONS_057.md](NEXT_ACTIONS_057.md). Canonical coverage is **3,579 of 13,593 source segments in each of eight layers**. **Zero of seven tractates are delivered or eligible.** Coverage records production passes; it does not establish exhaustive recall, scholarly correctness, or full-tractate independent acceptance.
 
 | Tractate | Covered per layer | Denominator | Next source |
 |---|---:|---:|---|
 | Taanit | 801 | 895 | 28a:10 |
-| Bava Batra | 377 | 3,804 | 15a:16 |
+| Bava Batra | 397 | 3,804 | 16a:2 |
 | Pesachim | 236 | 3,519 | 9b:10 |
 | Avodah Zarah | 215 | 2,131 | 8b:7 |
 | Nedarim | 1,165 | 1,509 | 67b:6 |
@@ -116,3 +116,5 @@ The repository stores bounded annotations and review evidence. Full source-packa
 Latest reproducibility check: [audit008](audit/PACKAGE_VERIFICATION_008.json) verifies all42 retained packages by exact source/schema binding, deterministic replay and byte-identical exports. The selected cohort remains checkpoint008; later authoritative handoffs are recorded in DISPATCH_RECEIPT_003.json.
 
 Nedarim075 advances to1165/pass at48c4ca81 with full77 native replay, idempotency without regression, paired172 exports and portable package PASS. Independent491actual/publication pending. ReaderR01release-holder omission, ND121 enum and nested-quote uncertainty, all failures and84currentbindings versus historical mutable-reference limitations remain. Authority42e8cceb was locally committed and explicitly authorized with remote publication pending. Taanit488 exact7917cf42 actual/publication passed, with nine inherited466auditfiles local-only; no full inherited-audit publication claim. TA065/BB044/AZ025 candidates remain outside this Nedarim publication.
+
+Bava Batra044 advances to397/pass at ee681188 with full44 replay, idempotency without regression, paired126 exports and portable package PASS; independent actual/publication pending. Historical PREFREEZE_MANIFEST001 references two overwritten originals that are unavailable; no reconstruction, complete original-byte preservation or all-nested historical PASS is claimed. Final13directmembers/nativechecks remain boundedly valid;490correctionf2f00f95 and additiveb3190c45 preserve this restriction. Readerquestion gaps15b5/6/9 and priorF01-F08/SA8/attribution limitations remain. ND491actualpublication passed exact9b325c17. TA065/AZ025 prospective outputs excluded from this BB publication.

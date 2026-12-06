@@ -1,0 +1,53 @@
+exec((__import__('pathlib').Path(__file__).parent/'source_inspection.py').read_text(encoding='utf-8-sig').split('for i,pg')[0])
+cand=read(P/'DETACHED_SNAPSHOT_044.json');active=[z for z in cand['records'] if z['release_state']=='valid'];sha=lambda b:hashlib.sha256(b).hexdigest()
+def write(n,x):(O/n).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+# Hand-adjudicated semantic correspondences, not automatic string alignment.
+pairs='''returnee:return academy:school lifespan:years duration:duration seven:seven elihu_ram:elihu elihu_nations:audience job_nations:audience main_israel:primary main_nations:primary gentile_pious:gentile job_rewardpurpose:rewardpurpose job_suffering:suffering job_blaspheme:suffering job_double:double tannaitic_disagreement:tannaim judges_date:judges judges_verse:judgeverse vanity_generation:vanity ahasuerus_date:ahasuerus daughters_beauty:beautifulverse beauty_generation:beauty david_search:david geography:land sheba_date:sheba sheba_raid:shebaverse chaldean_date:chaldeans chaldean_raid:chaldeanverse jacob_date:jacob dinah_marriage:dinah nevalot_comparison:dinahverse all_israel_except:israelite moses_request:moses distinguished_verse:separateverse immoral_generation:immoral vision_comparison:gaze isaiah_vision:vision judging_generation:judged rebuke_splinter:splinter rebuke_beam:splinter rebuke_silver:wine rebuke_wine:wine sheba_notwoman:queenwrong sheba_kingdom:kingdom heavenly_assembly:assembly satan_roam:abraham abraham_faithful:abraham abraham_land:promise abraham_burial:burial job_unique:commend job_greaterwords:greater abraham_praise:praises job_praise:praises job_generous:generous halfcoin:half job_waive:half job_protected:hedge coin_blessing:coin stock_break:order wolves_normal:wolves goats_reverse:wolves satan_test:touch trial_permission:permission children_feast:feast messenger:messenger world_to_come:foretaste'''
+links=[('bb.d044.'+a+'.c','bb044r_'+b) for a,b in (s.split(':') for s in pairs.split())]+[('bb.d042.lamb_parable.c','bb044r_parable'),('bb.d043.job_namesq.q.r1','bb044r_name'),('bb.d044.postmoses_q.q','bb044r_aftermoses'),('bb.d044.vanity_phrase_q.q','bb044r_vanityreply')]
+pi={z['id']:z for z in active};ri={z['id']:z for z in r['records']}
+for a,b in links:assert a in pi and b in ri
+maps={}
+for side,data,index,other in [('producer',active,pi,ri),('reader',r['records'],ri,pi)]:
+ rows=[]
+ for z in data:
+  if z['layer']!='claims' or not any(e['segment_id'] in refs for e in z['evidence']):continue
+  targets=[b if side=='producer' else a for a,b in links if (a if side=='producer' else b)==z['id']]
+  assert targets,z['id']
+  rows.append(dict(id=z['id'],refs=sorted({refs[e['segment_id']] for e in z['evidence'] if e['segment_id'] in refs}),proposition=z['content']['proposition'],counterparts=[dict(id=k,layer=other[k]['layer'],content=other[k]['content']) for k in targets],disposition='represented_semantically_not_forced_bijection',qualification='Question may represent rhetorical claim; split/composite claims and prooftext-versus-inference granularity accepted. Attribution/edge qualifications remain separate.'))
+ maps[side+'_to_other']=rows
+write('BIDIRECTIONAL_CLAIM_MAPS.json',maps)
+notes=[
+'Prior active lamb-parable and questions reused. Reader turns closing rhetorical question into separate claim; no producer omission. Inherited speaker inference remains qualified; name challenge unanswered.',
+'Joint Yohanan/Eleazar return and school; cited lifespan objection. Amora distinguished from later tannaitic Eleazar. Asserted versus challenged modes coexist with explicit objection context.',
+'Comparative duration correction, not new chronological dates or supplied year number.',
+'Seven prophetic recipients distinguished from ethnicity; Elihu/lineage rhetorical counter represented; no forced identity for Balaam father.',
+'Producer four audience claims versus reader two composites; distinction and answer edges represent same reasoning.',
+'Pious gentile tradition, reward purpose, suffering/blasphemy, doubled worldly reward/afterlife exclusion retained; cited objection not settled truth.',
+'Tannaitic reconciliation, judges dating, vanity proof. Reader lacks discrete explicit rhetorical question but retains its answer/proof.',
+'Ahasuerus, daughters, beautiful-women search, David alternative and geographic reply. Reader lacks discrete generation question but retains content in beauty claim.',
+'Three dating alternatives, Dinah analogy and Israelite exception retained. Exception does not positively assert gentile Job. Prooftext and explanation scope vary.',
+'Conditional post-Moses reductio represented as producer question and reader claim plus question; Moses is petitioner, not transmitting sage.',
+'Immorality, Song-of-Songs support, Isaiah alternative and vanity rebuttal retained; reader renders last rhetorical question as declarative rebuttal.',
+'Judging judges and two nested reciprocal rebukes retained; producer splits four turns, reader two pairs. Nested anonymous voices not personal accusations by Yohanan.',
+'Yonatan via Shmuel bar Nahmani transmission retained. Kingdom explanation speaker not independently repeated; reader attribution broader than producer.',
+'Heavenly narrative, divine question, Satan roaming/praise, nested divine promise and burial trial retained. Producer separates roaming; reader composite. Producer redundant divine-question attribution is not duplicate ID or new proposition.',
+'Job commendation and scriptural wording comparison retained; comparison not unrestricted superiority. Anonymous proof continuation versus wider Yohanan scope remains interpretive.',
+'Generosity and half-perutah example retained without invented commercial mechanics; speaker scope of example uncertain.',
+'Satan benefit question/protection and Shmuel bar Rav Yitzhak coin blessing retained. Producer explicit recipient condition; reader conditional in proposition. No Rav/Shmuel dispute.',
+'Livestock reversal retained as normal wolves/goats contrast; reader combines. Scope of explanatory continuation not explicitly renamed.',
+'Satan conditional challenge, possessions-only permission, children, messenger and plowing question retained; euphemism explicit. World-to-come clause completes at next segment.',
+'Cross-page completion exact. No new independently named speaker; larger Job narrative remains open. Producer duplicate identical evidence span is harmless serialization redundancy, not duplicated occurrence credit.'
+]
+cells=[]
+for ref,note in zip(j['core_refs'],notes):
+ sid=next(k for k,v in refs.items() if v==ref)
+ for layer in j['required_layers']:
+  pc=next(x for x in p['coverage'] if x['segment_id']==sid and x['layer']==layer);rc=next(x for x in r['coverage'] if x['segment_id']==sid and x['layer']==layer)
+  cells.append(dict(ref=ref,segment_id=sid,layer=layer,producer_ids=pc['record_ids'],reader_ids=rc['record_ids'],producer_rationale=pc['rationale'],reader_rationale=rc['rationale'],disposition='reviewed_with_qualifications' if layer in ['attributions','questions','edges'] else 'represented_with_granularity_allowed',source_adjudication=note,zero_policy='Zero is layer-specific, not absence of source content; reconciliation coverage inventories cross-layer records.'))
+assert len(cells)==160
+write('CELL_DISPOSITIONS_160.json',cells)
+findings=[dict(id='C01',side='both',kind='granularity_not_omission',refs=['15a:16','15b:8','15b:9'],detail='Rhetorical questions represented as claims by reader and questions/edges by producer; no forced claim bijection.'),dict(id='C02',side='reader',kind='typed_question_inventory_gap',refs=['15b:5','15b:6','15b:9'],detail='איזה דור שכולו הבל; איזהו דור שנתבקשו בו נשים יפות; א״כ למה זה הבל תהבלו למה לי have no discrete reader question records. Their semantic answers/rebuttal are retained; limited layer omission, not missing main propositions. No producer repair required.'),dict(id='C03',side='reader',kind='attribution_scope_uncertainty',refs=['15b:5-7','15b:9','15b:11','15b:13-14','15b:16'],detail='Reader carries preceding sage through explanatory/prooftext continuation. Plausible broader discourse attribution, not independently repeated direct speech; producer anonymous scopes are cautious. Preserve uncertainty; no definitive historical speaker adjudication or automatic error count.'),dict(id='C04',side='producer',kind='nonblocking_redundancy',refs=['15b:12','16a:1'],detail='Two divine-question attributions at15b:12 and repeated 16a:1 evidence on completed claim are semantically redundant. Native IDs/coverage/occurrence counts remain valid; not a missing source claim.'),dict(id='C05',side='both',kind='open_answer_status_qualification',refs=['15a:16','15b:13','15b:15'],detail='Partial vs none reflects modeled answer inventory; surrounding narrative proceeds without a standalone complete answer set. No unsupported requirement to equate these statuses.'),dict(id='C06',side='both',kind='edge_granularity',refs=j['core_refs'],detail='Producer finer proof/support, objection and narrative relations; reader mostly composites and many segment continuation edges. Relations inspected against source; semantic graph equality/all-pairs completeness not required. Narrative qualification edges editorial, not halakhic conditions.' )]
+write('FINDINGS.json',dict(status='ACCEPT_PARTIAL_WITH_EXCEPTIONS',confirmed_producer_defects_requiring_correction=[],findings=findings,limits=['Nonblind bounded comparator after independent freezes; not human certification or admission.','F01-F08/SA8 and P01/P02/P03 historical qualifications preserved, not re-certified.','Core 20 occurrences /160 cells, not unique topics or whole-tractate completeness.','Source-only intake remains separate.']))
+write('SOURCE_REREAD.json',dict(actual_start_utc='2026-12-06 19:34:47 UTC',source_sha256=sha(pathlib.Path(j['source']['path']).read_bytes()),core_refs=j['core_refs'],fully_reviewed_context=['Bava Batra 15a:11–15','Bava Batra 16a:2–13'],context_core_credit=0,notes=notes))
+write('PRIOR_FAILURES_AND_QUALIFICATIONS.json',dict(producer_prefreeze_failure=read(P/'PREFREEZE_FAILURE001.json'),inherited=read(P/'INHERITED_QUALIFICATIONS.json'),comparator_failures=[dict(kind='local_helper_name_collision',detail='Initial own native replay invocation failed because local inspect.py shadowed Python stdlib inspect. Renamed source helper; no input/canonical writes; corrected replay required before freeze.')],qualification='Original producer missing-zero-rationale failure preserved; successful later serialization does not erase it.'))
+print('Maps',len(maps['producer_to_other']),len(maps['reader_to_other']),'cells',len(cells))
