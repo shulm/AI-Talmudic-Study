@@ -1,0 +1,204 @@
+[
+  {
+    "id": "F01",
+    "category": "substantive_attribution_scope_disagreement_unresolved",
+    "refs": [
+      "Bava Batra 15a:9",
+      "Bava Batra 15a:10",
+      "Bava Batra 15a:11",
+      "Bava Batra 15a:14"
+    ],
+    "producer_ids": [
+      "bb.d042.ethan_verse.a",
+      "bb.d042.heman_proof.a",
+      "bb.d042.job_efo_proof.a",
+      "bb.d042.uz_tree.a"
+    ],
+    "reader_ids": [
+      "ethan.proof.a.sa1",
+      "heman.proof.a.sa1",
+      "levi.proof.a.sa1",
+      "rava.lexical.a.sa1"
+    ],
+    "finding": "Producer assigns the ensuing כתיב הכא / כתיב התם proof to Rav, Rav, Rabbi Levi bar Lahma and Rava respectively. Reader assigns the proof exposition to an anonymous voice while retaining the named headline teachings.",
+    "adjudication": "The original source has a named introductory teaching followed by proof exposition, without a fresh speaker name at the proof boundary. Either span interpretation is plausible; the source alone does not justify treating the proof attribution as independently explicit. Preserve an attribution-scope uncertainty rather than counting four proven speaker errors or four new disputes.",
+    "required_before_scholar_choice": "Resolve or exclude proof-speaker targets; do not silently export named proof claims as explicit direct speech."
+  },
+  {
+    "id": "F02",
+    "category": "lexical_and_name_resolution_policy_difference",
+    "refs": [
+      "Bava Batra 15a:4",
+      "Bava Batra 15a:5",
+      "Bava Batra 15a:6"
+    ],
+    "producer_ids": [
+      "bb.d042.joshua_last.a",
+      "bb.d042.moses_tears.c",
+      "bb.d042.reading_exclusive.c"
+    ],
+    "reader_ids": [
+      "eight.after.a.sa1",
+      "shimon.after.c.sa1",
+      "reading.only.c.sa1"
+    ],
+    "finding": "Producer expands ר\"י as Rabbi Yehuda and ר\"ש as Rabbi Shimon and translates בדמע as in tears; reader preserves printed abbreviations and בדמע. Producer receipt says בדמע is retained without lexical adjudication, but its English claim selects tears.",
+    "adjudication": "No witness adjudication was performed. This is an explicit normalization/interpretation difference, not proof that the usual tears translation is false. The producer qualification must accurately describe its selected gloss; retain Hebrew wording and an interpretation qualifier for strict source-only export. Alternative ר\"י / רבי נחמיה transmission is preserved by both, never assigned by name order."
+  },
+  {
+    "id": "F03",
+    "category": "source_occurrence_omission_not_unique_proposition_omission",
+    "refs": [
+      "Bava Batra 15a:7",
+      "Bava Batra 15a:8",
+      "Bava Batra 15a:9",
+      "Bava Batra 15a:11"
+    ],
+    "producer_ids": [
+      "bb.d042.joshua_books.c",
+      "bb.d042.samuel_books.c",
+      "bb.d042.david_psalms.c",
+      "bb.d042.moses_books.c"
+    ],
+    "reader_ids": [
+      "joshua.reprise.c.sa1",
+      "samuel.reprise.c.sa1",
+      "david.reprise.c.sa1",
+      "moses.job.reprise.c.sa1"
+    ],
+    "finding": "Reader creates four separate local reprise claims/utterances and quotation links. Producer links later objections/support to earlier catalogue claims, without separate records for the repeated opening statements.",
+    "adjudication": "The propositions survive, so this is not four missing beliefs. Repeated source occurrences are underrepresented in producer utterance/claim/position inventory. This matters for occurrence-sensitive training or retrieval and should be repaired additively if that task is admitted."
+  },
+  {
+    "id": "F04",
+    "category": "embedded_role_and_inference_encoding_difference",
+    "refs": [
+      "Bava Batra 15a:5",
+      "Bava Batra 15a:14",
+      "Bava Batra 15a:15",
+      "Bava Batra 15a:16"
+    ],
+    "producer_ids": [
+      "bb.d042.baruch_dictation.a",
+      "bb.d042.moses_tree.a",
+      "bb.d042.job_parable.a",
+      "bb.d042.job_named.a",
+      "bb.d042.job_namesq.a"
+    ],
+    "reader_ids": [
+      "sa.a.baruch",
+      "sa.a.moses",
+      "job.parable.a.sa1",
+      "job.reply.a.sa1"
+    ],
+    "finding": "Reader supplies distinct embedded Baruch and Moses quoted-authority rows. Producer preserves their roles in prose but lacks these typed embedded-role rows. Producer names an unnamed scholar descriptor as a candidate with speaker role and marks inferred Job responder attribution source_paraphrase; reader makes the scholar anonymous and responder editorial_inference. Producer more clearly marks the Moses tree reconstruction editorial_inference.",
+    "adjudication": "Neither package invents the identity of a known named scholar, and both narrative prose notices distinguish the people from amora Shmuel. Typed origin/role differences remain material. Preserve provenance in export; do not rely on origin alone to certify literal direct speech. Moses in the interpreted biblical question is an embedded reconstructed speaker, not a new Talmud narrator.",
+    "additional_surface_audit": "SURFACE_LABEL_AUDIT.json records schema-permitted nonliteral reader surface labels, including the inferred named responder without naming clause in its own evidence. These are not quote-offset failures or new fabricated identities."
+  },
+  {
+    "id": "F05",
+    "category": "graph_inventory_difference",
+    "refs": [
+      "Bava Batra 14b:8",
+      "Bava Batra 14b:9",
+      "Bava Batra 14b:10",
+      "Bava Batra 14b:11",
+      "Bava Batra 15a:9",
+      "Bava Batra 15a:10"
+    ],
+    "producer_ids": [
+      "bb.d042.hosea_order_objection",
+      "bb.d042.separate_challenge",
+      "bb.d042.isa_objection",
+      "bb.d042.job_order_objection",
+      "bb.d042.ethan_objection",
+      "bb.d042.heman_duplicate_objection"
+    ],
+    "reader_ids": [],
+    "finding": "Producer has explicit objection-to-target edges for these ordering/counting questions. Reader retains the questions and answer/support edges but lacks these corresponding target links.",
+    "adjudication": "Reader source content is present; graph completeness differs. These six relation instances cannot be counted as six missing propositions or contradictory readings. A graph task should add or justify omitted links. Conversely the reader final supports richer reprise quotation links and a reading-rule qualification link; neither graph is certified all-pairs complete."
+  },
+  {
+    "id": "F06",
+    "category": "structure_boundary_and_tail_policy_difference",
+    "refs": [
+      "Bava Batra 14b:12–15a:10",
+      "Bava Batra 15a:11–15a:16"
+    ],
+    "producer_ids": [
+      "bb.d042.authorship",
+      "bb.d042.lastverses",
+      "bb.d042.completion",
+      "bb.d042.psalmnames",
+      "bb.d042.jobdate",
+      "bb.d042.jobparable"
+    ],
+    "reader_ids": [
+      "s.authorship.sa1",
+      "s.job_date.sa1",
+      "s.job_existence.sa1"
+    ],
+    "finding": "Producer uses eight primary local units and leaves Job date/parable structures open_right, with no context coverage credit. Reader uses five units, includes full15a:16 context coverage and closes local Job units. Both native partitions and tail equality pass.",
+    "adjudication": "Different editorial extent policies, not an established source contradiction. The parable exchange reaches an unanswered name/city counterquestion at15a:16, then15a:17 resumes chronology; chronology continues into15b. Reader closed local unit does not certify settled historicity or exhaustive Job dates, and producer open tail does not mean its15a:16 content was unread. No comparison denominator expansion."
+  },
+  {
+    "id": "F07",
+    "category": "coverage_bookkeeping_difference",
+    "refs": [
+      "Bava Batra 14b:8",
+      "Bava Batra 14b:9",
+      "Bava Batra 14b:10",
+      "Bava Batra 14b:11",
+      "Bava Batra 14b:12",
+      "Bava Batra 15a:1",
+      "Bava Batra 15a:2",
+      "Bava Batra 15a:3",
+      "Bava Batra 15a:4",
+      "Bava Batra 15a:5",
+      "Bava Batra 15a:6",
+      "Bava Batra 15a:7",
+      "Bava Batra 15a:8",
+      "Bava Batra 15a:9",
+      "Bava Batra 15a:10",
+      "Bava Batra 15a:11",
+      "Bava Batra 15a:12",
+      "Bava Batra 15a:13",
+      "Bava Batra 15a:14",
+      "Bava Batra 15a:15"
+    ],
+    "producer_ids": [],
+    "reader_ids": [],
+    "finding": "Producer reconciliation cells inventory all source-evidenced records; reader reconciliation cells contain no independent semantic record IDs and explicitly document an audit pass. Both have zero records whose layer is reconciliation.",
+    "adjudication": "All160 core cells exist and have rationales in both. Twenty reader reconciliation zero cells are not twenty missing source facts. The five question-layer zero cells agree and are supported by source rereading."
+  },
+  {
+    "id": "F08",
+    "category": "granularity_and_local_status_difference",
+    "refs": [
+      "Bava Batra 14b:8",
+      "Bava Batra 14b:9",
+      "Bava Batra 14b:10",
+      "Bava Batra 14b:11",
+      "Bava Batra 14b:12",
+      "Bava Batra 15a:1",
+      "Bava Batra 15a:2",
+      "Bava Batra 15a:3",
+      "Bava Batra 15a:4",
+      "Bava Batra 15a:5",
+      "Bava Batra 15a:6",
+      "Bava Batra 15a:7",
+      "Bava Batra 15a:8",
+      "Bava Batra 15a:9",
+      "Bava Batra 15a:10",
+      "Bava Batra 15a:11",
+      "Bava Batra 15a:12",
+      "Bava Batra 15a:13",
+      "Bava Batra 15a:14",
+      "Bava Batra 15a:15"
+    ],
+    "producer_ids": [],
+    "reader_ids": [],
+    "finding": "Producer67 versus reader89 claims reflects grouped authorship works, split Ezekiel predicates, explicit biblical lemmas versus embedded premises, separate reprises, and split tree predicates. Producer hypothetical/asserted/reconciled versus reader rejected/challenged/asserted statuses differ for proposals already explicitly challenged or corrected.",
+    "adjudication": "The bidirectional crosswalk accounts for every final claim, including context claims. Read scope, conditions, evidence and edges together. Counts are source-record counts, neither unique-topic counts nor an accuracy estimate. No contradictory headline ruling was established in this window."
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "roles": {
+    "writer": {
+      "agent": "/root/bb042_writer",
+      "utc": "2026-12-03 21:18:08 UTC"
+    },
+    "reader": {
+      "agent": "/root/bb042_source_reader",
+      "utc": "2026-12-03 21:17:52 UTC"
+    },
+    "comparator": {
+      "agent": "/root/bb042_comparator",
+      "utc": "2026-12-03 21:18:26 UTC"
+    }
+  },
+  "probes": "Clock-only fresh fork_none, no file/source exposure",
+  "actual_capacity": "Root and both ND073 roles active; one free slot only. Pair unavailable.",
+  "dispatch_authorized": false,
+  "semantic_work_started": false,
+  "requirement": "Reconfirm actual free pair after existing work completes; separate published exact authority required; preserve current workers and comparator scheduling."
+}

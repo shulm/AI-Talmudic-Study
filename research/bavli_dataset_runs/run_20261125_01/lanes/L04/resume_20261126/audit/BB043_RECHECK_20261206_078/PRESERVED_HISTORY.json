@@ -1,0 +1,26 @@
+{
+  "original_comparison_freeze_sha256": "e2372bd03082e09efa1a2034d825dcb923f67b04fdfe860fee8e67414a64e1de",
+  "original_findings_sha256": "86a745a95cae24bd18029d671d4219e1a216c00a2bd5927fc4035e2d0068d37a",
+  "producer042_freeze_sha256": "443f370069374d9ef642af9e01e299c8303610a37c7b37ed2d3f51f915b6997f",
+  "producer043_failure": {
+    "file": "PREFREEZE043_FAILURE001.json",
+    "sha256": "26940a1544eec32beba54105e5282057b1b91408e93a0747bc7aaceb1de04f9b",
+    "content": {
+      "error": "Custom strict FK checker treated claims.scope prose as a record ID",
+      "native_candidate_validation": "passed before custom audit",
+      "disposition": "Limit typed scope FK check to attribution records",
+      "canonical_writes": 0
+    }
+  },
+  "reader_SA8": {
+    "category": "selfaudit_introduced_relation_error",
+    "corrected_id": "sa.e.reading.rule.fix2",
+    "description": "The first self-audit introduced a misleading answer edge from Rav’s reading rule to the alignment question. Corrected to a qualification edge from the compatibility answer to Rav’s rule. This semantic defect is preserved even though native mechanical validation had passed.",
+    "id": "SA8",
+    "initial_selfaudit_id": "sa.e.reading.rule",
+    "ref": "Bava Batra 15a:6",
+    "resolution": "corrected_additively"
+  },
+  "SA8_explicit": "The first self-audit introduced sa.e.reading.rule, an incorrect answer edge from Rav reading rule to alignment question. Native mechanical validation passed that semantic error. The second additive superseded it with sa.e.reading.rule.fix2: qualification from compatibility answer to Rav rule, before final.standalone. This is corrected historical failure, not a currently unresolved final edge. Confirmed directly from both frozen additive record sets; Technical473 corroboration reported by parent, not substituted for local replay.",
+  "retain": "All original042 findings, three prefreeze failures, eight reader selfaudits and two additives; F05–F08 remain qualifications.419 historical prose scopes plus1 schema-permitted claim scope; no universal utterance-only scope requirement."
+}
