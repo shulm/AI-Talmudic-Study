@@ -1,0 +1,33 @@
+{
+  "status": "RECOVERED_ROLLING60_ALL_ROLES_READY_AWAIT_EXACT_AUTHORITY",
+  "utc": "2026-12-06T18:22:46.347385+00:00",
+  "artifact_sha256": {
+    "COMPARATOR_ACK.json": "8471f1f22a8032ef3ebb08adda3529eb278fb0dea801fec2357c098f1b70c133",
+    "READER_ACK.json": "2b3f38093769695261043278d16bf1dce562615a44d7a318aadb2fca70ea785f",
+    "ROLLING_3X20_NEUTRAL_JOB.json": "c282bc2db23a0115568257811b61c22eaa7d540ee396b8f08f861391ccfbda64",
+    "SOURCE_RECOVERY.json": "423507ac75e758fe912776d67f1c8aeb60a362c5343eb2383f5c4be50c8d8666",
+    "WRITER_READINESS.json": "729d2450f306e44b0a948d76e47336fa04f27e252bae981ebc11371beb589c41"
+  },
+  "source_and_lane_zip_verified": true,
+  "exact_next60_coordinates_verified": true,
+  "actual_canonical_snapshot": "83f92afc6acf52acc237686577b34e02ea77fd5d4c00007ab313a29e3eb78484",
+  "owner": {
+    "epoch": 2,
+    "owner": "/root/bava_kamma_owner"
+  },
+  "canonical_completed_each_pass": 380,
+  "roles": {
+    "producer": "/root/bava_kamma_owner",
+    "fresh_source_only_reader": "/root/megillah_cycle4_fresh_reader",
+    "distinct_nonblind_comparator": "/root/megillah_next_source_review"
+  },
+  "actual_capacity_acknowledgements": true,
+  "session_ids": null,
+  "remaining_available_agent_time": null,
+  "unknown_telemetry": "No exposed platform session IDs, token/cost limits or remaining agent time; recorded script elapsed excludes reasoning/dispatch. Agent identifiers are role identities, not authenticated session IDs.",
+  "new_semantic_start": false,
+  "canonical_writes": 0,
+  "failures": [
+    "Initial assignment lookup in original checkout missing; recovered exact file from coordinator worktree. No source or output mutation."
+  ]
+}
