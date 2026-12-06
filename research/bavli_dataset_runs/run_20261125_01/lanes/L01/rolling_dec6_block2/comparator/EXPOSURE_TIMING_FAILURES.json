@@ -1,0 +1,50 @@
+{
+  "agent_id": "/root/bek_block2_comparator",
+  "session_id": null,
+  "model_id": null,
+  "reservation": "No source/files read before activation; both reservation acknowledgements preserved in parent chat.",
+  "activation_start_utc": null,
+  "first_exact_clock_capture_utc": "2026-12-06T19:17:39.8749730Z",
+  "completed_utc": "2026-12-06T19:20:35.370612+00:00",
+  "exposures": [
+    "Required AGENT_HANDOFF.md historical summaries, no linked research followed",
+    "producer and reader frozen artifacts after activation",
+    "neutral source and common protocol/runner",
+    "canonical JOB/source and base snapshot for read-only native validation"
+  ],
+  "failures": [
+    "Initial relative common-tool path absent; exact coordinator path supplied, no mutation",
+    "Initial Python read without encoding failed cp1252; reran UTF-8",
+    "Long initial displays truncated; all core source and relevant context plus semantic record layers reread in compact batches",
+    "Initial checker asserted every member mtime<=declared freeze; failed for producer TIMING and LINEAGE_EXPOSURE subsecond serialization; preserved discrepancy and checked hashes instead",
+    "Procedural deviation: semantic displays preceded completed manifest verification, although activation and both actual freezes preceded displays; no claim strict check-before-reading chronology was met"
+  ],
+  "upstream_failures_preserved": {
+    "producer": {
+      "recorded_utc": "2026-12-06T19:14:58.586847+00:00",
+      "failures": [
+        {
+          "stage": "Native inputs verified and ACK saved; source display",
+          "error": "UnicodeEncodeError cp1252 cannot encode Hebrew",
+          "mutation": "ACK only; no canonical writes",
+          "recovery": "PYTHONIOENCODING=utf-8; source reread"
+        },
+        {
+          "stage": "Authoring before native validation",
+          "error": "TypeError: scope construction concatenated str and list in cl() helper",
+          "author_sha256": "36fb57c65e1a7de3d02394518526b2b9ac6f1f5443886966dd769e9fa59989ec",
+          "recovery": "Join multiple refs for scope description; source/evidence unchanged"
+        }
+      ]
+    },
+    "reader": [
+      {
+        "type": "display_truncation",
+        "detail": "First combined handoff/neutral packet read exceeded display budget. Core, relevant continuation, schema/protocol and missing handoff portion were reread separately."
+      }
+    ]
+  },
+  "telemetry": "Session/model token/cost/CPU telemetry unavailable, unknown not zero.",
+  "canonical_writes": false,
+  "source_writes": false
+}

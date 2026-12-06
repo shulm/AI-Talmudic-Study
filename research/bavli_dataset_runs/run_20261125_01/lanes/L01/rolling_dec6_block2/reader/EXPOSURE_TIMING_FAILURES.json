@@ -1,0 +1,48 @@
+{
+  "agent_id": "/root/bek_block2_reader",
+  "opaque_session_id": null,
+  "model_id": null,
+  "role": "independent_source_only_reader",
+  "initial_hash_ack_utc": "2026-12-06T19:10:45.7769165Z",
+  "freeze_utc": "2026-12-06T19:15:20.849897+00:00",
+  "exposure": {
+    "preactivation": "System/developer instructions, user AGENTS.md/workspace context, reservation and clarification exchanges only; no inherited producer/review semantic content.",
+    "authorized_reads": [
+      "Neutral source packet",
+      "Native Wikisource Bekhorot source",
+      "Common schema.json, PROTOCOL.md, runner.py",
+      "Required original AGENT_HANDOFF.md; no links followed"
+    ],
+    "handoff_disclosure": "Required handoff contains unrelated historical modeling/source-index summaries. No linked research or block-specific producer/review artifacts were opened.",
+    "comparison_exposure": false,
+    "producer_outputs_read": false,
+    "review_outputs_read": false,
+    "authority_or_tickets_read": false,
+    "prior_block_outputs_read": false,
+    "external_sources_used": false
+  },
+  "method": "Manual source reading and authored propositions, conditions, speaker/transmitter distinctions and argument relations; Python only assembles literal codepoint evidence, schema records and validates.",
+  "scope": {
+    "core": "Bekhorot 17a:21–18a:10",
+    "core_segments": 20,
+    "completed_cells": 160,
+    "context_credit": 0,
+    "continuation_read_through": "Bekhorot 18b:12; later neutral packet context also appeared during initial packet display but receives no credit",
+    "open_tails": []
+  },
+  "failures": [
+    {
+      "type": "display_truncation",
+      "detail": "First combined handoff/neutral packet read exceeded display budget. Core, relevant continuation, schema/protocol and missing handoff portion were reread separately."
+    }
+  ],
+  "validation": {
+    "native_runner": "PASS",
+    "runs": 2,
+    "semantic_edits_before_freeze": "Second run added explicit question records, separated components, propagated alternative transmitter uncertainty; no comparison input.",
+    "scholarly_review": "unreviewed",
+    "ml_eligible": false
+  },
+  "writes": "Only assigned reader directory; no canonical writes, no source mutation",
+  "caution": "Mechanical validation checks native graph integrity and literal evidence, not scholarly correctness or exhaustive recall. Independent graph remains AI provisional."
+}

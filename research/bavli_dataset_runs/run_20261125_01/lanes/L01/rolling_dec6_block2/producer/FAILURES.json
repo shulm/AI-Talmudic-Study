@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-12-06T19:14:58.586847+00:00",
+  "failures": [
+    {
+      "stage": "Native inputs verified and ACK saved; source display",
+      "error": "UnicodeEncodeError cp1252 cannot encode Hebrew",
+      "mutation": "ACK only; no canonical writes",
+      "recovery": "PYTHONIOENCODING=utf-8; source reread"
+    },
+    {
+      "stage": "Authoring before native validation",
+      "error": "TypeError: scope construction concatenated str and list in cl() helper",
+      "author_sha256": "36fb57c65e1a7de3d02394518526b2b9ac6f1f5443886966dd769e9fa59989ec",
+      "recovery": "Join multiple refs for scope description; source/evidence unchanged"
+    }
+  ]
+}

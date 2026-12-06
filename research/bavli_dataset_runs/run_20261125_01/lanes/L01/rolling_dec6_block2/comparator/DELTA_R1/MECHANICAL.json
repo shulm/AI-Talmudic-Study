@@ -1,0 +1,2902 @@
+{
+  "utc": "2026-12-06T19:24:05.739296+00:00",
+  "freeze_checks": [
+    {
+      "side": "producer",
+      "manifest_sha256": "2f59a8be56ac4bb6359312d0ba5d7ccb73d80ac1e14d9210a1e123d5acc10f69",
+      "members": 10,
+      "status": "PASS"
+    },
+    {
+      "side": "reader",
+      "manifest_sha256": "097655a37ff50e8a8f3a00338523578ef3ea843903c3f6d7d33e26219154f8ea",
+      "members": 4,
+      "status": "PASS"
+    },
+    {
+      "side": "producer_r1",
+      "manifest_sha256": "957748e4d745c2b2f95b1151a22fd65ede0987afb800c44f4d1a2172ee366bf3",
+      "members": 8,
+      "status": "PASS"
+    },
+    {
+      "side": "reader_r1",
+      "manifest_sha256": "6e5b2801072c1f97f1c9b867a34312180d422a627a24070ed09816483a436bcc",
+      "members": 5,
+      "status": "PASS"
+    },
+    {
+      "side": "comparator",
+      "manifest_sha256": "ec779439d4ee0665635e225657bd0d7d9823bd5ca84324d5ace78796f9f828d3",
+      "members": 8,
+      "status": "PASS"
+    }
+  ],
+  "native": {
+    "producer": {
+      "status": "PASS",
+      "result_hash": "7fbe0a9314c9893e61481f1166720a2f9a94b7086e071751647f7a333c1bb92f",
+      "cells": 160,
+      "records": 269
+    },
+    "reader": {
+      "status": "PASS",
+      "result_hash": "4dd6620f97cc4145c58d19332eac390d821e88fc61bb1cf2d71eb99dcaf18614",
+      "cells": 160,
+      "records": 335
+    }
+  },
+  "deltas": {
+    "producer": [
+      {
+        "old_id": "beh.roll2.20261206.c9_1.p",
+        "new": {
+          "content": {
+            "claim_id": "beh.roll2.20261206r1.c9_1",
+            "conditions": [
+              "Same equidistant corpse; proposed interpretation only"
+            ],
+            "holder_candidates": [
+              "Anonymous suggested account of Rabbi Eliezer"
+            ],
+            "local_status": "Proposed explanation retains Eliezer human precision and inclusive nearest doctrine; continuation rejects its use to settle the sages question, not these Eliezer doctrines.",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 55,
+              "quote": "לאו משום דקסבר בידי אדם אפשר לצמצם וקרובה ואפילו קרובות",
+              "segment_id": "seg_eb3cbf0f70ecd3dd077f",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.c9_1.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206r1.c9_1"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": {
+          "content": {
+            "claim_id": "beh.roll2.20261206.c9_1",
+            "conditions": [
+              "Same equidistant corpse; proposed interpretation only"
+            ],
+            "holder_candidates": [
+              "Anonymous suggested account of Rabbi Eliezer"
+            ],
+            "local_status": "Proposed explanation subsequently rejected; not final attributed doctrine.",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 55,
+              "quote": "לאו משום דקסבר בידי אדם אפשר לצמצם וקרובה ואפילו קרובות",
+              "segment_id": "seg_eb3cbf0f70ecd3dd077f",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206.c9_1.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206.c9_1"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        }
+      },
+      {
+        "old_id": "beh.roll2.20261206.u10",
+        "new": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "Accepted denial of inference from Eliezer to sages; explanation continues in18a1.",
+            "textual_voice": "Anonymous denial, sentence continues18a1"
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "לא ר' אליעזר",
+              "segment_id": "seg_faae3290595aebb32080",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.u10",
+          "layer": "utterances",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": {
+          "content": {
+            "composition": "atomic",
+            "discourse_role": "The proposed proof is denied: Rabbi Eliezer is instead associated with the position continued in18a1.",
+            "textual_voice": "Anonymous denial, sentence continues18a1"
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "לא ר' אליעזר",
+              "segment_id": "seg_faae3290595aebb32080",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206.u10",
+          "layer": "utterances",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        }
+      },
+      {
+        "old_id": "beh.roll2.20261206.c10_1",
+        "new": {
+          "content": {
+            "assertion_mode": "reconciled",
+            "conditions": [
+              "Proof about sages human precision from Rabbi Eliezer rejected"
+            ],
+            "proposition": "The inference from Rabbi Eliezer to the sages human-precision position is denied; Eliezer instead follows Rabbi Yose the Galilean as continued in18a1.",
+            "scope": "Bekhorot 17b:8, 18a:1 local argument; not final practical ruling"
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "לא ר' אליעזר",
+              "segment_id": "seg_faae3290595aebb32080",
+              "start_char": 0
+            },
+            {
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם",
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.c10_1",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": {
+          "content": {
+            "assertion_mode": "rejected",
+            "conditions": [
+              "Proof about sages human precision from Rabbi Eliezer rejected"
+            ],
+            "proposition": "The proposed proof is denied: Rabbi Eliezer is instead associated with the position continued in18a1.",
+            "scope": "Bekhorot 17b:8, 18a:1 local argument; not final practical ruling"
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "לא ר' אליעזר",
+              "segment_id": "seg_faae3290595aebb32080",
+              "start_char": 0
+            },
+            {
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם",
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206.c10_1",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        }
+      },
+      {
+        "old_id": "beh.roll2.20261206.c10_1.p",
+        "new": {
+          "content": {
+            "claim_id": "beh.roll2.20261206r1.c10_1",
+            "conditions": [
+              "Proof about sages human precision from Rabbi Eliezer rejected"
+            ],
+            "holder_candidates": [
+              "Anonymous Gemara"
+            ],
+            "local_status": "Accepted restriction of proof scope; Eliezer human exactness and inclusive-nearest doctrine are not negated.",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "לא ר' אליעזר",
+              "segment_id": "seg_faae3290595aebb32080",
+              "start_char": 0
+            },
+            {
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם",
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.c10_1.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206r1.c10_1"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": {
+          "content": {
+            "claim_id": "beh.roll2.20261206.c10_1",
+            "conditions": [
+              "Proof about sages human precision from Rabbi Eliezer rejected"
+            ],
+            "holder_candidates": [
+              "Anonymous Gemara"
+            ],
+            "local_status": "rejected locally; continuations and alternatives retained",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "לא ר' אליעזר",
+              "segment_id": "seg_faae3290595aebb32080",
+              "start_char": 0
+            },
+            {
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם",
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206.c10_1.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206.c10_1"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        }
+      },
+      {
+        "old_id": "beh.roll2.20261206.c19_2.p",
+        "new": {
+          "content": {
+            "claim_id": "beh.roll2.20261206r1.c19_2",
+            "conditions": [
+              "Compare allocation while both live with surviving animal after one dies"
+            ],
+            "holder_candidates": [
+              "Rabbi Yohanan explanatory continuation"
+            ],
+            "local_status": "Valid counterfactual implication; antecedent equal-division interpretation is rejected by the cited burden-of-proof result.",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:",
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.c19_2.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206r1.c19_2"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": {
+          "content": {
+            "claim_id": "beh.roll2.20261206.c19_2",
+            "conditions": [
+              "Compare allocation while both live with surviving animal after one dies"
+            ],
+            "holder_candidates": [
+              "Rabbi Yohanan explanatory continuation"
+            ],
+            "local_status": "conditional locally; continuations and alternatives retained",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:",
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206.c19_2.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206.c19_2"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        }
+      },
+      {
+        "old_id": "beh.roll2.20261206.e17",
+        "new": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "objection",
+            "source_id": "beh.roll2.20261206r1.c10_1",
+            "target_id": "beh.roll2.20261206r1.r1_sages_inference"
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "לא ר' אליעזר",
+              "segment_id": "seg_faae3290595aebb32080",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.e17",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206r1.c10_1",
+            "beh.roll2.20261206r1.r1_sages_inference"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "objection",
+            "source_id": "beh.roll2.20261206.c10_1",
+            "target_id": "beh.roll2.20261206.c9_1"
+          },
+          "evidence": [
+            {
+              "end_char": 12,
+              "quote": "לא ר' אליעזר",
+              "segment_id": "seg_faae3290595aebb32080",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206.e17",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206.c10_1",
+            "beh.roll2.20261206.c9_1"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        }
+      },
+      {
+        "old_id": "beh.roll2.20261206.e19",
+        "new": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "correction",
+            "source_id": "beh.roll2.20261206r1.c11_1",
+            "target_id": "beh.roll2.20261206r1.r1_sages_inference"
+          },
+          "evidence": [
+            {
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם",
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.e19",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206r1.c11_1",
+            "beh.roll2.20261206r1.r1_sages_inference"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "correction",
+            "source_id": "beh.roll2.20261206.c11_1",
+            "target_id": "beh.roll2.20261206.c9_1"
+          },
+          "evidence": [
+            {
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם",
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206.e19",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206.c11_1",
+            "beh.roll2.20261206.c9_1"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        }
+      },
+      {
+        "old_id": "beh.roll2.20261206.e37",
+        "new": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "objection",
+            "source_id": "beh.roll2.20261206r1.c19_1",
+            "target_id": "beh.roll2.20261206r1.r1_equal_division"
+          },
+          "evidence": [
+            {
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:",
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.e37",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206r1.c19_1",
+            "beh.roll2.20261206r1.r1_equal_division"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "support",
+            "source_id": "beh.roll2.20261206.c19_1",
+            "target_id": "beh.roll2.20261206.c19_2"
+          },
+          "evidence": [
+            {
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:",
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206.e37",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206.c19_1",
+            "beh.roll2.20261206.c19_2"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        }
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "assertion_mode": "rejected",
+            "conditions": [
+              "Attempt to resolve the sages human precision question from Eliezer teaching"
+            ],
+            "proposition": "Eliezer requiring two heifers establishes that the sages permit exact human measurement.",
+            "scope": "Local source continuation; context earns no coverage"
+          },
+          "evidence": [
+            {
+              "end_char": 55,
+              "quote": "לאו משום דקסבר בידי אדם אפשר לצמצם וקרובה ואפילו קרובות",
+              "segment_id": "seg_eb3cbf0f70ecd3dd077f",
+              "start_char": 0
+            },
+            {
+              "end_char": 12,
+              "quote": "לא ר' אליעזר",
+              "segment_id": "seg_faae3290595aebb32080",
+              "start_char": 0
+            },
+            {
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם",
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_sages_inference",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "claim_id": "beh.roll2.20261206r1.r1_sages_inference",
+            "conditions": [
+              "Attempt to resolve the sages human precision question from Eliezer teaching"
+            ],
+            "holder_candidates": [
+              "Anonymous proof proposal"
+            ],
+            "local_status": "Inference rejected because Eliezer follows Yose the Galilean; his own human precision doctrine retained",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 55,
+              "quote": "לאו משום דקסבר בידי אדם אפשר לצמצם וקרובה ואפילו קרובות",
+              "segment_id": "seg_eb3cbf0f70ecd3dd077f",
+              "start_char": 0
+            },
+            {
+              "end_char": 12,
+              "quote": "לא ר' אליעזר",
+              "segment_id": "seg_faae3290595aebb32080",
+              "start_char": 0
+            },
+            {
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם",
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_sages_inference.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206r1.r1_sages_inference"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "assertion_mode": "rejected",
+            "conditions": [
+              "Interpretation of Akiva while both animals live"
+            ],
+            "proposition": "משמנין ביניהן means that the priest and owner divide the value equally.",
+            "scope": "Local source continuation; context earns no coverage"
+          },
+          "evidence": [
+            {
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:",
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_equal_division",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "claim_id": "beh.roll2.20261206r1.r1_equal_division",
+            "conditions": [
+              "Interpretation of Akiva while both animals live"
+            ],
+            "holder_candidates": [
+              "Hypothetical interpretation tested by Rabbi Yohanan"
+            ],
+            "local_status": "Rejected by Akiva burden-of-proof rule after one dies; conditional implication itself retained",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:",
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_equal_division.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206r1.r1_equal_division"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "objection",
+            "source_id": "beh.roll2.20261206r1.c19_2",
+            "target_id": "beh.roll2.20261206r1.r1_equal_division"
+          },
+          "evidence": [
+            {
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:",
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_conditional_test",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206r1.c19_2",
+            "beh.roll2.20261206r1.r1_equal_division"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "answer_set_status": "partial",
+            "conditions": [
+              "Equal-division interpretation has failed"
+            ],
+            "formulation": "Rather, what does משמנין mean?",
+            "question_origin": "explicit"
+          },
+          "evidence": [
+            {
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:",
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_qmeaning",
+          "layer": "questions",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "answer",
+            "source_id": "beh.roll2.20261206r1.c19_3",
+            "target_id": "beh.roll2.20261206r1.r1_qmeaning"
+          },
+          "evidence": [
+            {
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:",
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_meaning_answer",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206r1.c19_3",
+            "beh.roll2.20261206r1.r1_qmeaning"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Doubtful animal tithe, unlike doubtful firstborn"
+            ],
+            "proposition": "Rav Pappa says all agree, including Rabbi Meir, that a doubtful animal tithe is exempt from priestly gifts.",
+            "scope": "Local source continuation; context earns no coverage"
+          },
+          "evidence": [
+            {
+              "end_char": 164,
+              "quote": "ואמר רב פפא הכל מודים בספק מעשר שפטור מן המתנות הכל מודים מאן ר' מאיר פשיטא עד כאן לא קמחייב ר' מאיר התם אלא בספק בכור הואיל ובא עליו כהן משני צדדין אבל ספק מעשר לא",
+              "segment_id": "seg_d36c1a56425b9f7dcd9f",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_maaser",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "claim_id": "beh.roll2.20261206r1.r1_maaser",
+            "conditions": [
+              "Doubtful animal tithe, unlike doubtful firstborn"
+            ],
+            "holder_candidates": [
+              "Rav Pappa reporting Rabbi Meir agreement"
+            ],
+            "local_status": "Accepted continuation limit; priest two-sided claim applies to doubtful firstborn",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 164,
+              "quote": "ואמר רב פפא הכל מודים בספק מעשר שפטור מן המתנות הכל מודים מאן ר' מאיר פשיטא עד כאן לא קמחייב ר' מאיר התם אלא בספק בכור הואיל ובא עליו כהן משני צדדין אבל ספק מעשר לא",
+              "segment_id": "seg_d36c1a56425b9f7dcd9f",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_maaser.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206r1.r1_maaser"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "assertion_mode": "asserted",
+            "conditions": [
+              "Comparison of doubtful firstborn and doubtful animal tithe"
+            ],
+            "proposition": "Meir liability for gifts in a doubtful firstborn rests on the priest two-sided claim, which does not apply to doubtful tithe.",
+            "scope": "Local source continuation; context earns no coverage"
+          },
+          "evidence": [
+            {
+              "end_char": 164,
+              "quote": "ואמר רב פפא הכל מודים בספק מעשר שפטור מן המתנות הכל מודים מאן ר' מאיר פשיטא עד כאן לא קמחייב ר' מאיר התם אלא בספק בכור הואיל ובא עליו כהן משני צדדין אבל ספק מעשר לא",
+              "segment_id": "seg_d36c1a56425b9f7dcd9f",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_maaser_reason",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "claim_id": "beh.roll2.20261206r1.r1_maaser_reason",
+            "conditions": [
+              "Comparison of doubtful firstborn and doubtful animal tithe"
+            ],
+            "holder_candidates": [
+              "Anonymous explanation of Rav Pappa statement"
+            ],
+            "local_status": "Accepted distinction explaining the exemption",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 164,
+              "quote": "ואמר רב פפא הכל מודים בספק מעשר שפטור מן המתנות הכל מודים מאן ר' מאיר פשיטא עד כאן לא קמחייב ר' מאיר התם אלא בספק בכור הואיל ובא עליו כהן משני צדדין אבל ספק מעשר לא",
+              "segment_id": "seg_d36c1a56425b9f7dcd9f",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_maaser_reason.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206r1.r1_maaser_reason"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "assertion_mode": "rejected",
+            "conditions": [
+              "Proposed expansion of Meir liability to doubtful tithe"
+            ],
+            "proposition": "Meir requires gifts to prevent the law of priestly gifts being forgotten and would therefore also require gifts for doubtful tithe.",
+            "scope": "Local source continuation; context earns no coverage"
+          },
+          "evidence": [
+            {
+              "end_char": 74,
+              "quote": "מהו דתימא טעמא דר' מאיר דלא תשתכח תורת מתנות אפילו ספק מעשר נמי קא משמע לן",
+              "segment_id": "seg_5acf46f35b8e3755fe5e",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_forgetting",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "claim_id": "beh.roll2.20261206r1.r1_forgetting",
+            "conditions": [
+              "Proposed expansion of Meir liability to doubtful tithe"
+            ],
+            "holder_candidates": [
+              "Hypothetical alternative rationale"
+            ],
+            "local_status": "מהו דתימא alternative excluded by Rav Pappa קא משמע לן; no rejection of the accepted denial report",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 74,
+              "quote": "מהו דתימא טעמא דר' מאיר דלא תשתכח תורת מתנות אפילו ספק מעשר נמי קא משמע לן",
+              "segment_id": "seg_5acf46f35b8e3755fe5e",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_forgetting.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206r1.r1_forgetting"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "assertion_mode": "rejected",
+            "conditions": [
+              "Attempt to preserve broader Meir liability despite Mishnah formulation"
+            ],
+            "proposition": "Meir could require gifts even for doubtful tithe, while the Mishnah emphasizes counterparts in priest hands only to exhibit Yose stronger exemption.",
+            "scope": "Local source continuation; context earns no coverage"
+          },
+          "evidence": [
+            {
+              "end_char": 97,
+              "quote": "ומי מצית אמרת הכי והקתני סיפא שהיה ר' יוסי אומר כל שחליפיו ביד כהן פטור מן המתנות ורבי מאיר מחייב",
+              "segment_id": "seg_5909eb466e2801e88cee",
+              "start_char": 0
+            },
+            {
+              "end_char": 130,
+              "quote": "מהו דתימא ר' מאיר אפי' ספק מעשר מחייב והא דמיפלגי בחליפין להודיעך כחו דרבי יוסי דפטר אפי' היכא דכהן בא עליו משני צדדין קא משמע לן:",
+              "segment_id": "seg_8656fc12f4589f49c962",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_alternate_reading",
+          "layer": "claims",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "claim_id": "beh.roll2.20261206r1.r1_alternate_reading",
+            "conditions": [
+              "Attempt to preserve broader Meir liability despite Mishnah formulation"
+            ],
+            "holder_candidates": [
+              "Hypothetical reinterpretation of Mishnah scope"
+            ],
+            "local_status": "Rejected by Rav Pappa teaching; this proposal is not final scope",
+            "question_id": null
+          },
+          "evidence": [
+            {
+              "end_char": 97,
+              "quote": "ומי מצית אמרת הכי והקתני סיפא שהיה ר' יוסי אומר כל שחליפיו ביד כהן פטור מן המתנות ורבי מאיר מחייב",
+              "segment_id": "seg_5909eb466e2801e88cee",
+              "start_char": 0
+            },
+            {
+              "end_char": 130,
+              "quote": "מהו דתימא ר' מאיר אפי' ספק מעשר מחייב והא דמיפלגי בחליפין להודיעך כחו דרבי יוסי דפטר אפי' היכא דכהן בא עליו משני צדדין קא משמע לן:",
+              "segment_id": "seg_8656fc12f4589f49c962",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_alternate_reading.p",
+          "layer": "positions",
+          "links": [
+            "beh.roll2.20261206r1.r1_alternate_reading"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "candidates": [
+              "Rav Pappa"
+            ],
+            "role": "speaker",
+            "scope": "Reports agreement including Meir concerning doubtful animal tithe; not Meir own direct speech",
+            "surface": "רב פפא",
+            "transmission_chain": []
+          },
+          "evidence": [
+            {
+              "end_char": 164,
+              "quote": "ואמר רב פפא הכל מודים בספק מעשר שפטור מן המתנות הכל מודים מאן ר' מאיר פשיטא עד כאן לא קמחייב ר' מאיר התם אלא בספק בכור הואיל ובא עליו כהן משני צדדין אבל ספק מעשר לא",
+              "segment_id": "seg_d36c1a56425b9f7dcd9f",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_pappa",
+          "layer": "attributions",
+          "links": [],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "qualification",
+            "source_id": "beh.roll2.20261206r1.r1_maaser",
+            "target_id": "beh.roll2.20261206r1.c20_3"
+          },
+          "evidence": [
+            {
+              "end_char": 164,
+              "quote": "ואמר רב פפא הכל מודים בספק מעשר שפטור מן המתנות הכל מודים מאן ר' מאיר פשיטא עד כאן לא קמחייב ר' מאיר התם אלא בספק בכור הואיל ובא עליו כהן משני צדדין אבל ספק מעשר לא",
+              "segment_id": "seg_d36c1a56425b9f7dcd9f",
+              "start_char": 0
+            },
+            {
+              "end_char": 180,
+              "quote": "והשני ירעה עד שיסתאב וחייב במתנות ורבי יוסי פוטר: מאי טעמא דרבי מאיר אמר ר' יוחנן הואיל וכהן בא עליו משני צדדין דאמר ליה אי בכור הוא כוליה דידי הוא אי לא בכור הוא הב לי מתנות מיניה",
+              "segment_id": "seg_a22524ceb6bc2cf68123",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_maaser_limit",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206r1.r1_maaser",
+            "beh.roll2.20261206r1.c20_3"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "qualification",
+            "source_id": "beh.roll2.20261206r1.r1_maaser",
+            "target_id": "beh.roll2.20261206r1.c3_1"
+          },
+          "evidence": [
+            {
+              "end_char": 164,
+              "quote": "ואמר רב פפא הכל מודים בספק מעשר שפטור מן המתנות הכל מודים מאן ר' מאיר פשיטא עד כאן לא קמחייב ר' מאיר התם אלא בספק בכור הואיל ובא עליו כהן משני צדדין אבל ספק מעשר לא",
+              "segment_id": "seg_d36c1a56425b9f7dcd9f",
+              "start_char": 0
+            },
+            {
+              "end_char": 117,
+              "quote": "וחייב במתנות ורבי יוסי פוטר מת אחד מהן ר\"ט אומר יחלוקו ר\"ע אומר המוציא מחבירו עליו הראיה זכר ונקבה אין כאן לכהן כלום:",
+              "segment_id": "seg_a3e6c4bf1fe2d70d395a",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_maaser_limit2",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206r1.r1_maaser",
+            "beh.roll2.20261206r1.c3_1"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "support",
+            "source_id": "beh.roll2.20261206r1.r1_maaser_reason",
+            "target_id": "beh.roll2.20261206r1.r1_maaser"
+          },
+          "evidence": [
+            {
+              "end_char": 164,
+              "quote": "ואמר רב פפא הכל מודים בספק מעשר שפטור מן המתנות הכל מודים מאן ר' מאיר פשיטא עד כאן לא קמחייב ר' מאיר התם אלא בספק בכור הואיל ובא עליו כהן משני צדדין אבל ספק מעשר לא",
+              "segment_id": "seg_d36c1a56425b9f7dcd9f",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_maaser_support",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206r1.r1_maaser_reason",
+            "beh.roll2.20261206r1.r1_maaser"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "correction",
+            "source_id": "beh.roll2.20261206r1.r1_maaser",
+            "target_id": "beh.roll2.20261206r1.r1_forgetting"
+          },
+          "evidence": [
+            {
+              "end_char": 164,
+              "quote": "ואמר רב פפא הכל מודים בספק מעשר שפטור מן המתנות הכל מודים מאן ר' מאיר פשיטא עד כאן לא קמחייב ר' מאיר התם אלא בספק בכור הואיל ובא עליו כהן משני צדדין אבל ספק מעשר לא",
+              "segment_id": "seg_d36c1a56425b9f7dcd9f",
+              "start_char": 0
+            },
+            {
+              "end_char": 74,
+              "quote": "מהו דתימא טעמא דר' מאיר דלא תשתכח תורת מתנות אפילו ספק מעשר נמי קא משמע לן",
+              "segment_id": "seg_5acf46f35b8e3755fe5e",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_forgetting_reject",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206r1.r1_maaser",
+            "beh.roll2.20261206r1.r1_forgetting"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "correction",
+            "source_id": "beh.roll2.20261206r1.r1_maaser",
+            "target_id": "beh.roll2.20261206r1.r1_alternate_reading"
+          },
+          "evidence": [
+            {
+              "end_char": 164,
+              "quote": "ואמר רב פפא הכל מודים בספק מעשר שפטור מן המתנות הכל מודים מאן ר' מאיר פשיטא עד כאן לא קמחייב ר' מאיר התם אלא בספק בכור הואיל ובא עליו כהן משני צדדין אבל ספק מעשר לא",
+              "segment_id": "seg_d36c1a56425b9f7dcd9f",
+              "start_char": 0
+            },
+            {
+              "end_char": 130,
+              "quote": "מהו דתימא ר' מאיר אפי' ספק מעשר מחייב והא דמיפלגי בחליפין להודיעך כחו דרבי יוסי דפטר אפי' היכא דכהן בא עליו משני צדדין קא משמע לן:",
+              "segment_id": "seg_8656fc12f4589f49c962",
+              "start_char": 0
+            }
+          ],
+          "id": "beh.roll2.20261206r1.r1_alternate_reject",
+          "layer": "edges",
+          "links": [
+            "beh.roll2.20261206r1.r1_maaser",
+            "beh.roll2.20261206r1.r1_alternate_reading"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        },
+        "before": null
+      }
+    ],
+    "reader": [
+      {
+        "old_id": "br2.utterances.013",
+        "new": {
+          "id": "br2r1.utterances.013",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_ba27f8488efe75fd4c79",
+              "start_char": 50,
+              "end_char": 117,
+              "quote": "לרבי יוסי הגלילי שמעינן ליה דאמר אפשר לצמצם בידי שמים וכ\"ש בידי אדם"
+            }
+          ],
+          "content": {
+            "textual_voice": "דבי רבי ינאי — מפרשים את עמדת בעל הדעה",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.013"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.013",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_ba27f8488efe75fd4c79",
+              "start_char": 50,
+              "end_char": 117,
+              "quote": "לרבי יוסי הגלילי שמעינן ליה דאמר אפשר לצמצם בידי שמים וכ\"ש בידי אדם"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי יוסי הגלילי",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.013"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.014",
+        "new": {
+          "id": "br2r1.utterances.014",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_ba27f8488efe75fd4c79",
+              "start_char": 118,
+              "end_char": 147,
+              "quote": "ורבנן בידי שמים אי אפשר לצמצם"
+            }
+          ],
+          "content": {
+            "textual_voice": "דבי רבי ינאי — מפרשים את עמדת בעל הדעה",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.014"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.014",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_ba27f8488efe75fd4c79",
+              "start_char": 118,
+              "end_char": 147,
+              "quote": "ורבנן בידי שמים אי אפשר לצמצם"
+            }
+          ],
+          "content": {
+            "textual_voice": "חכמים",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.014"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.023",
+        "new": {
+          "id": "br2r1.utterances.023",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_eb3cbf0f70ecd3dd077f",
+              "start_char": 0,
+              "end_char": 55,
+              "quote": "לאו משום דקסבר בידי אדם אפשר לצמצם וקרובה ואפילו קרובות"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא — פירוש או היסק בדעת בעל הדעה",
+            "discourse_role": "hypothetical",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.023"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.023",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_eb3cbf0f70ecd3dd077f",
+              "start_char": 0,
+              "end_char": 55,
+              "quote": "לאו משום דקסבר בידי אדם אפשר לצמצם וקרובה ואפילו קרובות"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי אליעזר",
+            "discourse_role": "hypothetical",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.023"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.claims.025",
+        "new": {
+          "id": "br2r1.claims.025",
+          "layer": "claims",
+          "evidence": [
+            {
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0,
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם"
+            }
+          ],
+          "content": {
+            "proposition": "רבי אליעזר סובר כרבי יוסי הגלילי: אפשר לצמצם בידי שמים, וכל שכן בידי אדם",
+            "conditions": [],
+            "scope": "18a:1",
+            "assertion_mode": "reconciled"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": []
+        },
+        "before": {
+          "id": "br2.claims.025",
+          "layer": "claims",
+          "evidence": [
+            {
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0,
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם"
+            }
+          ],
+          "content": {
+            "proposition": "רבי אליעזר סובר כרבי יוסי הגלילי המאפשר צמצום אף בידי שמים",
+            "conditions": [],
+            "scope": "18a:1",
+            "assertion_mode": "reconciled"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": []
+        }
+      },
+      {
+        "old_id": "br2.utterances.025",
+        "new": {
+          "id": "br2r1.utterances.025",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0,
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא — פירוש או היסק בדעת בעל הדעה",
+            "discourse_role": "reconciled",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.025"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.025",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0,
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי אליעזר",
+            "discourse_role": "reconciled",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.025"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.positions.025",
+        "new": {
+          "id": "br2r1.positions.025",
+          "layer": "positions",
+          "evidence": [
+            {
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0,
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם"
+            }
+          ],
+          "content": {
+            "holder_candidates": [
+              "רבי אליעזר"
+            ],
+            "claim_id": "br2r1.claims.025",
+            "question_id": null,
+            "conditions": [],
+            "local_status": "reconciled: אפשר לצמצם בידי שמים וכל שכן בידי אדם; אינו מכריע את דעת החכמים"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.025",
+            "br2r1.attributions.027"
+          ]
+        },
+        "before": {
+          "id": "br2.positions.025",
+          "layer": "positions",
+          "evidence": [
+            {
+              "segment_id": "seg_1b3b9bc554b0a88f68cb",
+              "start_char": 0,
+              "end_char": 66,
+              "quote": "סבר לה כרבי יוסי הגלילי דאמר אפשר לצמצם בידי שמים וכל שכן בידי אדם"
+            }
+          ],
+          "content": {
+            "holder_candidates": [
+              "רבי אליעזר"
+            ],
+            "claim_id": "br2.claims.025",
+            "question_id": null,
+            "conditions": [],
+            "local_status": "reconciled"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.025",
+            "br2.attributions.027"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.028",
+        "new": {
+          "id": "br2r1.utterances.028",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_e8bcec774ad6ce636f79",
+              "start_char": 109,
+              "end_char": 135,
+              "quote": "דתנא קמא סבר אי אפשר לצמצם"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא — פירוש או היסק בדעת בעל הדעה",
+            "discourse_role": "rejected",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.028"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.028",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_e8bcec774ad6ce636f79",
+              "start_char": 109,
+              "end_char": 135,
+              "quote": "דתנא קמא סבר אי אפשר לצמצם"
+            }
+          ],
+          "content": {
+            "textual_voice": "תנא קמא",
+            "discourse_role": "rejected",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.028"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.029",
+        "new": {
+          "id": "br2r1.utterances.029",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_e8bcec774ad6ce636f79",
+              "start_char": 136,
+              "end_char": 162,
+              "quote": "ורבי אליעזר סבר אפשר לצמצם"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא — פירוש או היסק בדעת בעל הדעה",
+            "discourse_role": "hypothetical",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.029"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.029",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_e8bcec774ad6ce636f79",
+              "start_char": 136,
+              "end_char": 162,
+              "quote": "ורבי אליעזר סבר אפשר לצמצם"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי אליעזר",
+            "discourse_role": "hypothetical",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.029"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.031",
+        "new": {
+          "id": "br2r1.utterances.031",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_6f54a960f5b8afc5e490",
+              "start_char": 14,
+              "end_char": 35,
+              "quote": "דכולי עלמא אפשר לצמצם"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא — פירוש או היסק בדעת בעל הדעה",
+            "discourse_role": "reconciled",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.031"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.031",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_6f54a960f5b8afc5e490",
+              "start_char": 14,
+              "end_char": 35,
+              "quote": "דכולי עלמא אפשר לצמצם"
+            }
+          ],
+          "content": {
+            "textual_voice": "תנא קמא ורבי אליעזר",
+            "discourse_role": "reconciled",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.031"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.032",
+        "new": {
+          "id": "br2r1.utterances.032",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_6f54a960f5b8afc5e490",
+              "start_char": 67,
+              "end_char": 96,
+              "quote": "דתנא קמא סבר קרובה ולא קרובות"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא — פירוש או היסק בדעת בעל הדעה",
+            "discourse_role": "reconciled",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.032"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.032",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_6f54a960f5b8afc5e490",
+              "start_char": 67,
+              "end_char": 96,
+              "quote": "דתנא קמא סבר קרובה ולא קרובות"
+            }
+          ],
+          "content": {
+            "textual_voice": "תנא קמא",
+            "discourse_role": "reconciled",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.032"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.033",
+        "new": {
+          "id": "br2r1.utterances.033",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_6f54a960f5b8afc5e490",
+              "start_char": 97,
+              "end_char": 131,
+              "quote": "ורבי אליעזר סבר קרובה ואפי' קרובות"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא — פירוש או היסק בדעת בעל הדעה",
+            "discourse_role": "reconciled",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.033"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.033",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_6f54a960f5b8afc5e490",
+              "start_char": 97,
+              "end_char": 131,
+              "quote": "ורבי אליעזר סבר קרובה ואפי' קרובות"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי אליעזר",
+            "discourse_role": "reconciled",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.033"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.038",
+        "new": {
+          "id": "br2r1.utterances.038",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_598e89a8b1bb910e7d0b",
+              "start_char": 128,
+              "end_char": 177,
+              "quote": "קסברי רבנן אי אפשר לצמצם ואפילו בידי אדם שמע מינה"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא — פירוש או היסק בדעת בעל הדעה",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.038"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.038",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_598e89a8b1bb910e7d0b",
+              "start_char": 128,
+              "end_char": 177,
+              "quote": "קסברי רבנן אי אפשר לצמצם ואפילו בידי אדם שמע מינה"
+            }
+          ],
+          "content": {
+            "textual_voice": "חכמים",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.038"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.040",
+        "new": {
+          "id": "br2r1.utterances.040",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_8336b2ba7d1bfe9ee35b",
+              "start_char": 58,
+              "end_char": 85,
+              "quote": "קא סבר ההוא דבריא נפק ברישא"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא — פירוש או היסק בדעת בעל הדעה",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.040"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.040",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_8336b2ba7d1bfe9ee35b",
+              "start_char": 58,
+              "end_char": 85,
+              "quote": "קא סבר ההוא דבריא נפק ברישא"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי טרפון",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.040"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.043",
+        "new": {
+          "id": "br2r1.utterances.043",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 11,
+              "end_char": 43,
+              "quote": "מת אחד מהן רבי טרפון אומר יחלוקו"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי יוחנן — מצטט את הסיפא בשם בעל הדעה",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.043"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.043",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 11,
+              "end_char": 43,
+              "quote": "מת אחד מהן רבי טרפון אומר יחלוקו"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי טרפון",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.043"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.044",
+        "new": {
+          "id": "br2r1.utterances.044",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 44,
+              "end_char": 82,
+              "quote": "ר' עקיבא אומר המוציא מחבירו עליו הראיה"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי יוחנן — מצטט את הסיפא בשם בעל הדעה",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.044"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.044",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 44,
+              "end_char": 82,
+              "quote": "ר' עקיבא אומר המוציא מחבירו עליו הראיה"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי עקיבא",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.044"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.claims.045",
+        "new": {
+          "id": "br2r1.claims.045",
+          "layer": "claims",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 83,
+              "end_char": 149,
+              "quote": "ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי"
+            }
+          ],
+          "content": {
+            "proposition": "אילו משמנין פירושו חלוקה שווה היה צריך לחלק בשווה גם כשמת אחד",
+            "conditions": [
+              "אילו משמנין היה פירושו חלוקה שווה"
+            ],
+            "scope": "18a:9",
+            "assertion_mode": "conditional"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": []
+        },
+        "before": {
+          "id": "br2.claims.045",
+          "layer": "claims",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 83,
+              "end_char": 149,
+              "quote": "ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי"
+            }
+          ],
+          "content": {
+            "proposition": "אילו משמנין פירושו חלוקה שווה היה צריך לחלק בשווה גם כשמת אחד",
+            "conditions": [
+              "פירוש משמנין כחלוקה שווה; נדחה"
+            ],
+            "scope": "18a:9",
+            "assertion_mode": "conditional"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": []
+        }
+      },
+      {
+        "old_id": "br2.positions.045",
+        "new": {
+          "id": "br2r1.positions.045",
+          "layer": "positions",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 83,
+              "end_char": 149,
+              "quote": "ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי"
+            }
+          ],
+          "content": {
+            "holder_candidates": [
+              "רבי יוחנן"
+            ],
+            "claim_id": "br2r1.claims.045",
+            "question_id": null,
+            "conditions": [
+              "אילו משמנין היה פירושו חלוקה שווה"
+            ],
+            "local_status": "valid conditional; antecedent rejected by contrary ruling"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.045",
+            "br2r1.attributions.051"
+          ]
+        },
+        "before": {
+          "id": "br2.positions.045",
+          "layer": "positions",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 83,
+              "end_char": 149,
+              "quote": "ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי"
+            }
+          ],
+          "content": {
+            "holder_candidates": [
+              "רבי יוחנן"
+            ],
+            "claim_id": "br2.claims.045",
+            "question_id": null,
+            "conditions": [
+              "פירוש משמנין כחלוקה שווה; נדחה"
+            ],
+            "local_status": "conditional"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.045",
+            "br2.attributions.051"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.047",
+        "new": {
+          "id": "br2r1.utterances.047",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 181,
+              "end_char": 221,
+              "quote": "דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי יוחנן — משחזר טענת בעל הדין",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.047"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.047",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 181,
+              "end_char": 221,
+              "quote": "דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל"
+            }
+          ],
+          "content": {
+            "textual_voice": "בעל הבהמה (טענה משוחזרת בדברי רבי יוחנן)",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.047"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.edges.023",
+        "new": {
+          "id": "br2r1.edges.023",
+          "layer": "edges",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0,
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:"
+            }
+          ],
+          "content": {
+            "source_id": "br2r1.claims.044",
+            "target_id": "br2r1.claims.067",
+            "relation": "objection",
+            "explicitness": "source_explicit"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.044",
+            "br2r1.claims.067"
+          ]
+        },
+        "before": {
+          "id": "br2.edges.023",
+          "layer": "edges",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0,
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:"
+            }
+          ],
+          "content": {
+            "source_id": "br2.claims.044",
+            "target_id": "br2.claims.045",
+            "relation": "objection",
+            "explicitness": "source_explicit"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.044",
+            "br2.claims.045"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.048",
+        "new": {
+          "id": "br2r1.utterances.048",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_a22524ceb6bc2cf68123",
+              "start_char": 0,
+              "end_char": 33,
+              "quote": "והשני ירעה עד שיסתאב וחייב במתנות"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם המשנה המצוטט בגמרא; הגמרא מזהה את החיוב כרבי מאיר",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.048"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.048",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_a22524ceb6bc2cf68123",
+              "start_char": 0,
+              "end_char": 33,
+              "quote": "והשני ירעה עד שיסתאב וחייב במתנות"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי מאיר (זיהוי הגמרא לסתם המשנה)",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.048"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.051",
+        "new": {
+          "id": "br2r1.utterances.051",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_a22524ceb6bc2cf68123",
+              "start_char": 121,
+              "end_char": 147,
+              "quote": "אי בכור הוא כוליה דידי הוא"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי יוחנן — משחזר טענת בעל הדין",
+            "discourse_role": "conditional",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.051"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.051",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_a22524ceb6bc2cf68123",
+              "start_char": 121,
+              "end_char": 147,
+              "quote": "אי בכור הוא כוליה דידי הוא"
+            }
+          ],
+          "content": {
+            "textual_voice": "כהן (טענה משוחזרת בדברי רבי יוחנן)",
+            "discourse_role": "conditional",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.051"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.052",
+        "new": {
+          "id": "br2r1.utterances.052",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_a22524ceb6bc2cf68123",
+              "start_char": 148,
+              "end_char": 180,
+              "quote": "אי לא בכור הוא הב לי מתנות מיניה"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי יוחנן — משחזר טענת בעל הדין",
+            "discourse_role": "conditional",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.052"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.052",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_a22524ceb6bc2cf68123",
+              "start_char": 148,
+              "end_char": 180,
+              "quote": "אי לא בכור הוא הב לי מתנות מיניה"
+            }
+          ],
+          "content": {
+            "textual_voice": "כהן (טענה משוחזרת בדברי רבי יוחנן)",
+            "discourse_role": "conditional",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.052"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.claims.055",
+        "new": {
+          "id": "br2r1.claims.055",
+          "layer": "claims",
+          "evidence": [
+            {
+              "segment_id": "seg_39a358efcce369795b61",
+              "start_char": 0,
+              "end_char": 113,
+              "quote": "מהו דתימא טעמא דרבי יוסי דקסבר דאי מחייבת ליה במתנות אתי ליה לידי גיזה ועבודה אע\"ג דאין חליפין ביד כהן קא משמע לן"
+            }
+          ],
+          "content": {
+            "proposition": "רבי יוסי פוטר גם כשאין חליפין ביד כהן, מפני שחיוב מתנות עלול להביא לגיזה ועבודה",
+            "conditions": [
+              "השערת טעם רבי יוסי",
+              "אין חליפין ביד כהן"
+            ],
+            "scope": "18a:14",
+            "assertion_mode": "rejected"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": []
+        },
+        "before": {
+          "id": "br2.claims.055",
+          "layer": "claims",
+          "evidence": [
+            {
+              "segment_id": "seg_39a358efcce369795b61",
+              "start_char": 0,
+              "end_char": 113,
+              "quote": "מהו דתימא טעמא דרבי יוסי דקסבר דאי מחייבת ליה במתנות אתי ליה לידי גיזה ועבודה אע\"ג דאין חליפין ביד כהן קא משמע לן"
+            }
+          ],
+          "content": {
+            "proposition": "נדחית אפשרות שפטור רבי יוסי חל אף בלא חליפין מפני חשש גיזה ועבודה",
+            "conditions": [],
+            "scope": "18a:14",
+            "assertion_mode": "rejected"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": []
+        }
+      },
+      {
+        "old_id": "br2.utterances.055",
+        "new": {
+          "id": "br2r1.utterances.055",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_39a358efcce369795b61",
+              "start_char": 0,
+              "end_char": 113,
+              "quote": "מהו דתימא טעמא דרבי יוסי דקסבר דאי מחייבת ליה במתנות אתי ליה לידי גיזה ועבודה אע\"ג דאין חליפין ביד כהן קא משמע לן"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא",
+            "discourse_role": "הצעת טעם והרחבת פטור הנדחים בקא משמע לן",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.055"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.055",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_39a358efcce369795b61",
+              "start_char": 0,
+              "end_char": 113,
+              "quote": "מהו דתימא טעמא דרבי יוסי דקסבר דאי מחייבת ליה במתנות אתי ליה לידי גיזה ועבודה אע\"ג דאין חליפין ביד כהן קא משמע לן"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא",
+            "discourse_role": "rejected",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.055"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.attributions.061",
+        "new": {
+          "id": "br2r1.attributions.061",
+          "layer": "attributions",
+          "evidence": [
+            {
+              "segment_id": "seg_39a358efcce369795b61",
+              "start_char": 0,
+              "end_char": 113,
+              "quote": "מהו דתימא טעמא דרבי יוסי דקסבר דאי מחייבת ליה במתנות אתי ליה לידי גיזה ועבודה אע\"ג דאין חליפין ביד כהן קא משמע לן"
+            }
+          ],
+          "content": {
+            "surface": "סתם הגמרא",
+            "role": "anonymous",
+            "candidates": [
+              "סתם הגמרא"
+            ],
+            "scope": "br2r1.claims.055",
+            "transmission_chain": []
+          },
+          "origin": "editorial_inference",
+          "uncertainty": [
+            "הייחוס לבעל הדעה הוא השערת סתם הגמרא שנדחתה, לא עמדה סופית שלו."
+          ],
+          "links": [
+            "br2r1.claims.055"
+          ]
+        },
+        "before": {
+          "id": "br2.attributions.061",
+          "layer": "attributions",
+          "evidence": [
+            {
+              "segment_id": "seg_39a358efcce369795b61",
+              "start_char": 0,
+              "end_char": 113,
+              "quote": "מהו דתימא טעמא דרבי יוסי דקסבר דאי מחייבת ליה במתנות אתי ליה לידי גיזה ועבודה אע\"ג דאין חליפין ביד כהן קא משמע לן"
+            }
+          ],
+          "content": {
+            "surface": "סתם הגמרא",
+            "role": "anonymous",
+            "candidates": [
+              "סתם הגמרא"
+            ],
+            "scope": "br2.claims.055",
+            "transmission_chain": []
+          },
+          "origin": "editorial_inference",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.055"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.positions.055",
+        "new": {
+          "id": "br2r1.positions.055",
+          "layer": "positions",
+          "evidence": [
+            {
+              "segment_id": "seg_39a358efcce369795b61",
+              "start_char": 0,
+              "end_char": 113,
+              "quote": "מהו דתימא טעמא דרבי יוסי דקסבר דאי מחייבת ליה במתנות אתי ליה לידי גיזה ועבודה אע\"ג דאין חליפין ביד כהן קא משמע לן"
+            }
+          ],
+          "content": {
+            "holder_candidates": [
+              "סתם הגמרא"
+            ],
+            "claim_id": "br2r1.claims.055",
+            "question_id": null,
+            "conditions": [
+              "השערת טעם רבי יוסי",
+              "אין חליפין ביד כהן"
+            ],
+            "local_status": "rejected anonymous reconstruction of broader Yose exemption"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.055",
+            "br2r1.attributions.061"
+          ]
+        },
+        "before": {
+          "id": "br2.positions.055",
+          "layer": "positions",
+          "evidence": [
+            {
+              "segment_id": "seg_39a358efcce369795b61",
+              "start_char": 0,
+              "end_char": 113,
+              "quote": "מהו דתימא טעמא דרבי יוסי דקסבר דאי מחייבת ליה במתנות אתי ליה לידי גיזה ועבודה אע\"ג דאין חליפין ביד כהן קא משמע לן"
+            }
+          ],
+          "content": {
+            "holder_candidates": [
+              "סתם הגמרא"
+            ],
+            "claim_id": "br2.claims.055",
+            "question_id": null,
+            "conditions": [],
+            "local_status": "rejected"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.055",
+            "br2.attributions.061"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.claims.058",
+        "new": {
+          "id": "br2r1.claims.058",
+          "layer": "claims",
+          "evidence": [
+            {
+              "segment_id": "seg_5acf46f35b8e3755fe5e",
+              "start_char": 0,
+              "end_char": 74,
+              "quote": "מהו דתימא טעמא דר' מאיר דלא תשתכח תורת מתנות אפילו ספק מעשר נמי קא משמע לן"
+            }
+          ],
+          "content": {
+            "proposition": "רבי מאיר מחייב מתנות גם בספק מעשר כדי שלא תשתכח תורת מתנות",
+            "conditions": [
+              "השערת טעם רבי מאיר",
+              "ספק מעשר"
+            ],
+            "scope": "18b:4",
+            "assertion_mode": "rejected"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": []
+        },
+        "before": {
+          "id": "br2.claims.058",
+          "layer": "claims",
+          "evidence": [
+            {
+              "segment_id": "seg_5acf46f35b8e3755fe5e",
+              "start_char": 0,
+              "end_char": 74,
+              "quote": "מהו דתימא טעמא דר' מאיר דלא תשתכח תורת מתנות אפילו ספק מעשר נמי קא משמע לן"
+            }
+          ],
+          "content": {
+            "proposition": "נדחית האפשרות לחייב ספק מעשר כדי שלא תשתכח תורת מתנות",
+            "conditions": [],
+            "scope": "18b:4",
+            "assertion_mode": "rejected"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": []
+        }
+      },
+      {
+        "old_id": "br2.utterances.058",
+        "new": {
+          "id": "br2r1.utterances.058",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_5acf46f35b8e3755fe5e",
+              "start_char": 0,
+              "end_char": 74,
+              "quote": "מהו דתימא טעמא דר' מאיר דלא תשתכח תורת מתנות אפילו ספק מעשר נמי קא משמע לן"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא",
+            "discourse_role": "הצעת טעם והרחבת חיוב הנדחים בקא משמע לן",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.058"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.058",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_5acf46f35b8e3755fe5e",
+              "start_char": 0,
+              "end_char": 74,
+              "quote": "מהו דתימא טעמא דר' מאיר דלא תשתכח תורת מתנות אפילו ספק מעשר נמי קא משמע לן"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא",
+            "discourse_role": "rejected",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.058"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.attributions.064",
+        "new": {
+          "id": "br2r1.attributions.064",
+          "layer": "attributions",
+          "evidence": [
+            {
+              "segment_id": "seg_5acf46f35b8e3755fe5e",
+              "start_char": 0,
+              "end_char": 74,
+              "quote": "מהו דתימא טעמא דר' מאיר דלא תשתכח תורת מתנות אפילו ספק מעשר נמי קא משמע לן"
+            }
+          ],
+          "content": {
+            "surface": "סתם הגמרא",
+            "role": "anonymous",
+            "candidates": [
+              "סתם הגמרא"
+            ],
+            "scope": "br2r1.claims.058",
+            "transmission_chain": []
+          },
+          "origin": "editorial_inference",
+          "uncertainty": [
+            "הייחוס לבעל הדעה הוא השערת סתם הגמרא שנדחתה, לא עמדה סופית שלו."
+          ],
+          "links": [
+            "br2r1.claims.058"
+          ]
+        },
+        "before": {
+          "id": "br2.attributions.064",
+          "layer": "attributions",
+          "evidence": [
+            {
+              "segment_id": "seg_5acf46f35b8e3755fe5e",
+              "start_char": 0,
+              "end_char": 74,
+              "quote": "מהו דתימא טעמא דר' מאיר דלא תשתכח תורת מתנות אפילו ספק מעשר נמי קא משמע לן"
+            }
+          ],
+          "content": {
+            "surface": "סתם הגמרא",
+            "role": "anonymous",
+            "candidates": [
+              "סתם הגמרא"
+            ],
+            "scope": "br2.claims.058",
+            "transmission_chain": []
+          },
+          "origin": "editorial_inference",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.058"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.positions.058",
+        "new": {
+          "id": "br2r1.positions.058",
+          "layer": "positions",
+          "evidence": [
+            {
+              "segment_id": "seg_5acf46f35b8e3755fe5e",
+              "start_char": 0,
+              "end_char": 74,
+              "quote": "מהו דתימא טעמא דר' מאיר דלא תשתכח תורת מתנות אפילו ספק מעשר נמי קא משמע לן"
+            }
+          ],
+          "content": {
+            "holder_candidates": [
+              "סתם הגמרא"
+            ],
+            "claim_id": "br2r1.claims.058",
+            "question_id": null,
+            "conditions": [
+              "השערת טעם רבי מאיר",
+              "ספק מעשר"
+            ],
+            "local_status": "rejected anonymous reconstruction of broader Meir liability"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.058",
+            "br2r1.attributions.064"
+          ]
+        },
+        "before": {
+          "id": "br2.positions.058",
+          "layer": "positions",
+          "evidence": [
+            {
+              "segment_id": "seg_5acf46f35b8e3755fe5e",
+              "start_char": 0,
+              "end_char": 74,
+              "quote": "מהו דתימא טעמא דר' מאיר דלא תשתכח תורת מתנות אפילו ספק מעשר נמי קא משמע לן"
+            }
+          ],
+          "content": {
+            "holder_candidates": [
+              "סתם הגמרא"
+            ],
+            "claim_id": "br2.claims.058",
+            "question_id": null,
+            "conditions": [],
+            "local_status": "rejected"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.058",
+            "br2.attributions.064"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.063",
+        "new": {
+          "id": "br2r1.utterances.063",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_eb3cbf0f70ecd3dd077f",
+              "start_char": 15,
+              "end_char": 34,
+              "quote": "בידי אדם אפשר לצמצם"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא — פירוש או היסק בדעת בעל הדעה",
+            "discourse_role": "hypothetical",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.063"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.063",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_eb3cbf0f70ecd3dd077f",
+              "start_char": 15,
+              "end_char": 34,
+              "quote": "בידי אדם אפשר לצמצם"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי אליעזר",
+            "discourse_role": "hypothetical",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.063"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.064",
+        "new": {
+          "id": "br2r1.utterances.064",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_eb3cbf0f70ecd3dd077f",
+              "start_char": 35,
+              "end_char": 55,
+              "quote": "וקרובה ואפילו קרובות"
+            }
+          ],
+          "content": {
+            "textual_voice": "סתם הגמרא — פירוש או היסק בדעת בעל הדעה",
+            "discourse_role": "hypothetical",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.064"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.064",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_eb3cbf0f70ecd3dd077f",
+              "start_char": 35,
+              "end_char": 55,
+              "quote": "וקרובה ואפילו קרובות"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי אליעזר",
+            "discourse_role": "hypothetical",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.064"
+          ]
+        }
+      },
+      {
+        "old_id": "br2.utterances.065",
+        "new": {
+          "id": "br2r1.utterances.065",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_ba27f8488efe75fd4c79",
+              "start_char": 104,
+              "end_char": 117,
+              "quote": "וכ\"ש בידי אדם"
+            }
+          ],
+          "content": {
+            "textual_voice": "דבי רבי ינאי — מפרשים את עמדת בעל הדעה",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.065"
+          ]
+        },
+        "before": {
+          "id": "br2.utterances.065",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_ba27f8488efe75fd4c79",
+              "start_char": 104,
+              "end_char": 117,
+              "quote": "וכ\"ש בידי אדם"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי יוסי הגלילי",
+            "discourse_role": "asserted",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2.claims.065"
+          ]
+        }
+      },
+      {
+        "old_id": null,
+        "new": {
+          "id": "br2r1.claims.067",
+          "layer": "claims",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 97,
+              "end_char": 125,
+              "quote": "משמנין ביניהן דכי הדדי פליגי"
+            }
+          ],
+          "content": {
+            "proposition": "משמנין ביניהן פירושו חלוקה שווה בין הכהן ובעל הבית",
+            "conditions": [],
+            "scope": "18a:9",
+            "assertion_mode": "rejected"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": []
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "id": "br2r1.positions.067",
+          "layer": "positions",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 97,
+              "end_char": 125,
+              "quote": "משמנין ביניהן דכי הדדי פליגי"
+            }
+          ],
+          "content": {
+            "holder_candidates": [
+              "פירוש מוצע לדברי רבי עקיבא, שנדחה בידי רבי יוחנן"
+            ],
+            "claim_id": "br2r1.claims.067",
+            "question_id": null,
+            "conditions": [],
+            "local_status": "rejected interpretation; conditional consequence remains valid"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.067"
+          ]
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "id": "br2r1.utterances.067",
+          "layer": "utterances",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 97,
+              "end_char": 125,
+              "quote": "משמנין ביניהן דכי הדדי פליגי"
+            }
+          ],
+          "content": {
+            "textual_voice": "רבי יוחנן — מציג פירוש היפותטי לדחייה",
+            "discourse_role": "rejected interpretation",
+            "composition": "atomic"
+          },
+          "origin": "source_paraphrase",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.067"
+          ]
+        },
+        "before": null
+      },
+      {
+        "old_id": null,
+        "new": {
+          "id": "br2r1.edges.042",
+          "layer": "edges",
+          "evidence": [
+            {
+              "segment_id": "seg_7f57b763f0cdf7afc53a",
+              "start_char": 0,
+              "end_char": 222,
+              "quote": "דקתני סיפא מת אחד מהן רבי טרפון אומר יחלוקו ר' עקיבא אומר המוציא מחבירו עליו הראיה ואי סלקא דעתך משמנין ביניהן דכי הדדי פליגי הכי נמי ליפלגי גבי הדדי אלא מאי משמנין שומן יהא ביניהן דאמר ליה לכהן אייתי ראיה דבכור הוא ושקיל:"
+            }
+          ],
+          "content": {
+            "source_id": "br2r1.claims.045",
+            "target_id": "br2r1.claims.067",
+            "relation": "objection",
+            "explicitness": "editorial_reconstruction"
+          },
+          "origin": "editorial_inference",
+          "uncertainty": [],
+          "links": [
+            "br2r1.claims.045",
+            "br2r1.claims.067"
+          ]
+        },
+        "before": null
+      }
+    ]
+  }
+}
