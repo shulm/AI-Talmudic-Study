@@ -1,0 +1,61 @@
+{
+  "status": "FAILED_OBSERVABILITY_PREFLIGHT_REPLACEMENT_READERS_NOT_AUTHORIZED_TO_START",
+  "checked_at": "2026-12-03T19:02:31.978730+00:00",
+  "observer": "/root/tamid_evidence_20261203",
+  "adoption_authority_required": "GLOBAL_COORDINATOR /root",
+  "session_id": "01a23d47-97b8-7bf0-9cb8-c49ecded42b2",
+  "agent_path": "/root/tamid_observation_probe_20261203",
+  "raw_locator": "F:\\Sefaria_QA\\tamid_continuation_20261203\\probe_capture_001\\RAW_SESSION_PRIVATE.jsonl",
+  "raw_sha256": "3d39cba92dab29b672c4a68ab749b9d5a0868eb99703c128e3ecfcd97f688f22",
+  "capture_inventory_sha256": "a44dab0c9b6d2d7c3cf85c6d0c9b31d00b6863cb623e715b8b2a97162b88b42d",
+  "authentic_checks": {
+    "events": 18,
+    "forked_from_id": null,
+    "subagent_history_start_ordinal": null,
+    "inherited_compaction_events": 0,
+    "session_meta_count": 1,
+    "developer_message_count": 4,
+    "user_message_count": 1,
+    "system_role_message_count": 0,
+    "tool_calls": 0,
+    "tool_outputs": 0,
+    "final_token": "TAMID_PREFLIGHT_20261203_7F924E61",
+    "task_started_at": "2026-12-03T19:00:33Z",
+    "task_completed_at": "2026-12-03T19:00:40Z",
+    "world_state_present": true,
+    "base_instructions_present": true
+  },
+  "unresolved_observation_gaps": [
+    {
+      "id": "PREFLIGHT_INPUT_01",
+      "event_ordinal": 12,
+      "problem": "Actual dispatched agent_message body stored only as encrypted_content. Incoming envelope identifies root/child but plaintext cannot be independently reconciled from this child artifact.",
+      "needed": "Authentic plaintext input export or independently authenticated exact dispatch-to-session mapping accepted by root; mere echo or retrospective selfdeclaration is insufficient."
+    },
+    {
+      "id": "PREFLIGHT_INPUT_02",
+      "problem": "No standalone system-role input is present. Base instructions are Codex developer instructions; world_state includes instruction identifiers/hashes and is not a complete model request envelope.",
+      "needed": "Authentic input envelope or runtime-supported complete role/context observation sufficient to account for hidden/system inputs. Do not claim developer base text proves all system input."
+    }
+  ],
+  "encrypted_content_inventory": [
+    {
+      "event_ordinal": 12,
+      "type": "encrypted_content",
+      "ciphertext_sha256": "e8a990b21cbff82f2850311fc14e4a2db8a9fc7e2eb3d9eab5fdf8bb62ded3d6"
+    }
+  ],
+  "read_thread_check": {
+    "exact_thread": true,
+    "exact_turn": "01a23d47-9f1f-7760-89cc-0b9ac23b551a",
+    "result": "Only completed final token, no user/agent dispatch input available; not substitute for complete inputs."
+  },
+  "decision": "Do not launch207-coordinate replacement readings yet. Complete recording prerequisite first, then follow already prepared exact-scope assignment prospectively. No exhausted historical retrieval.",
+  "gate_kind_syntax": "observed_exposure and session_input_observation schemas can be constructed, but evidence cannot honestly substantiate required input_class/producer_exposure now; no synthetic PASS attempted.",
+  "historical_gate_requirements_remaining": 13,
+  "new_gate_attempt": false,
+  "source_reading_credit": 0,
+  "comparison_credit": 0,
+  "canonical_delta": 0,
+  "raw_publication": "Forbidden; retain raw locally, publish only this redacted verdict and inventories after root review."
+}

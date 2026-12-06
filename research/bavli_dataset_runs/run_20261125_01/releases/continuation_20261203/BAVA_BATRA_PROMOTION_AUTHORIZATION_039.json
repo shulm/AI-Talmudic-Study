@@ -1,0 +1,123 @@
+{
+  "base_sha256": "e1262fdd4b215400f81d6c4771118d1ebfe72851c1e58d07b5eb6c6a0579327e",
+  "completed_by_layer": {
+    "attributions": 357,
+    "claims": 357,
+    "edges": 357,
+    "positions": 357,
+    "questions": 357,
+    "reconciliation": 357,
+    "structure": 357,
+    "utterances": 357
+  },
+  "final_proposal_count": 41,
+  "freeze_bindings": {
+    "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\audit\\BB041_RECHECK_20261203_055\\MANIFEST.json": "1f1e4e0fd58b6743a8176f6097db393f2fabc376fe81e950559fea88cb6d3ab5",
+    "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\bava_batra\\detached_20261203_040\\FREEZE_040.json": "2f4a40e330fe9871d352959404c515b35a725740fd6dc7820840d8a46a8bc9a3",
+    "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\bava_batra\\detached_20261203_041\\FREEZE_041.json": "6d2a3f35c88517e36ed05d0b6a7965130fee4d237ebe920ab3677f152f195425"
+  },
+  "ordered_steps": [
+    {
+      "candidate_sha256": "908e8a770270890c38ee4bc65ea2f8f211e02d6298fb1feebc462c38e7f082cd",
+      "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\bava_batra\\detached_20261203_040\\PROPOSAL_040.json",
+      "proposal_sha256": "4d151ed88d2674863644cc598fbbbb781636ed39cd54f6fb6445cb692d585b9e"
+    },
+    {
+      "candidate_sha256": "21a16722597dace6bd37fc6a9b58d4a827278526c9bcf644f8f8ec131befec59",
+      "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\bava_batra\\detached_20261203_041\\REPAIR_PROPOSAL_041.json",
+      "proposal_sha256": "d44595f983cf4af5792d8c6ecf88b8f5474fbc631be6661541358c768adeb192"
+    }
+  ],
+  "owner": {
+    "epoch": 3,
+    "owner": "L04/bava_batra_resume_20261126"
+  },
+  "preserved_checker_failures": [
+    {
+      "canonical_writes": 0,
+      "cause": "Native snapshot coverage adds proposal_execution provenance absent from submitted cell; initial recheck incorrectly required raw dictionary equality.",
+      "failure": "AssertionError at assert c==after",
+      "original_code": "PREFREEZE_VERIFY001.py",
+      "repair": "Compare submitted cell to snapshot cell excluding only proposal_execution; independently require proposal_execution equals exact proposal execution. All other content remains exact.",
+      "semantic_judgment_changed": false,
+      "stage": "independent cell equality check before native rerun and artifact freeze"
+    },
+    {
+      "canonical_writes": 0,
+      "cause": "Checker incorrectly treated inherited historical prose attribution scopes as typed record IDs, despite declared historical exception.",
+      "failure": "AssertionError ('active_dependency', 'bb.alternative003.acquisition.a')",
+      "original_code": "PREFREEZE_VERIFY002.py",
+      "repair": "All-history explicit links still require active closure. Supplemental typed scope/position/edge closure is asserted only for040/041, consistent with the declared exact repair scope. Whole-history native replay still runs. No historical exception is erased or certified.",
+      "semantic_judgment_changed": false,
+      "stage": "independent active dependency check before native rerun and freeze"
+    }
+  ],
+  "protocol_sha256": "ee727cd4cb9f19f893a2d4f2232c7df0e9e323647d7336c6eae3edbc86b1ceb2",
+  "publication_scope": "Exact BB040→041 successor and frozen evidence only; no other future production outputs",
+  "qualifications": [
+    "Original REWORK and failures preserved",
+    "Bounded P01–P03 closure only",
+    "G01–G03/U01 and historical prose scopes retained",
+    "No new review credit/admission/whole-tractate delivery"
+  ],
+  "repair_intake_binding_receipt_sha256": "23f33c5e0099f135eb74027c3dd90b637f0a997903a4746f6e9ac9e4b5204737",
+  "request_path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\audit\\BB041_RECHECK_20261203_055\\PROMOTION_REQUEST.json",
+  "request_sha256": "a4f4b33be09e0d8a5706eb4bde4b44023f6c23526825955c814279ed86e5d573",
+  "required_actual_checks": [
+    "Exact ordered040 then041; preserve intermediate recovery",
+    "Own full41 actual replay",
+    "Both idempotent resubmits without regression",
+    "Two deterministic exports",
+    "Distinct actual publication audit"
+  ],
+  "schema_sha256": "43638e2127e40eeb33124f5e884c980bcf8bd7a6a84ba37896b1c8f65cd7f7aa",
+  "scope": "Bava Batra14a3–14b7 exact20/160cells",
+  "source_sha256": "efa311405538b4993cd84dc91aad0bb3ff792aac3a3b62df117948d8a3ee9dd3",
+  "technical_repair_intake": {
+    "addendum_manifest_sha256": "c25453fcd95a6a1756513680c8241b78da577907ab7f57dd63e721ed04e900d2",
+    "at": "2026-12-03T21:10:53.471813+00:00",
+    "audit_sha256": "18b816cb54ad7af9b65665e786aea605cf3bbd58da9eea823a8daec627081f00",
+    "base_owner_unchanged": true,
+    "canonical_writes": false,
+    "credit_awarded": 0,
+    "current_repair_limits": [
+      "No whole-history typed-scope PASS: claim scopes remain prose.",
+      "Same nonblind comparator targeted recheck; no new independent source-only reading or human certification.",
+      "All160 cells rechecked for exact content/coverage preservation and targeted source repairs; unchanged claim judgments retain original bounded comparison limitations.",
+      "No new all-pairs graph completeness or tractate-wide semantic certification."
+    ],
+    "input_pins": 96,
+    "limits": [
+      "P01/P02/P03 semantic resolution is the same nonblind comparator local judgment; this intake does not newly adjudicate it.",
+      "G01/G02/G03/U01 and historical prose claim-scope exception remain; no whole-history typed-scope PASS.",
+      "Original source451 and comparison453 remain unchanged. Technical replay is not scholarly certification or all-pairs graph completeness.",
+      "Self-reported agent role/access extent is not independent runtime telemetry."
+    ],
+    "manifest_path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\audit\\BB041_REPAIR_INTAKE458_20261203_058\\MANIFEST.json",
+    "manifest_sha256": "33d18da2ff89336b4492c9c7e89b66cd5b25e4008fa31b0bdd868a876efe35a2",
+    "original453_limits": [
+      "AI nonblind bounded comparison, not human certification or a probability accuracy estimate.",
+      "Native validation does not certify semantics.",
+      "Producer prose claim scopes remain inherited exceptions; no whole-history typed closure PASS.",
+      "No all-history semantic or all-pairs graph completeness certification.",
+      "Question answer sets are partial; no manufactured binary alternatives.",
+      "No source witness adjudication.",
+      "No direct-speech export from anonymous reconstructed positions."
+    ],
+    "request_addendum_sha256": "09ff072554359f42f0363b9cd38c7c48a58f24ce0dd3fbcce571f03b50b064ae",
+    "status": "PASS458_ALL_MEMBERS_INPUTS_AND_REQUEST"
+  },
+  "next_ref": "Bava Batra 14b:8",
+  "status": "AUTHORIZED_EXACT_ORDERED_PROMOTION_039",
+  "authority": "GLOBAL_COORDINATOR /root",
+  "promotion_authorized": true,
+  "publication_authorized": true,
+  "adopted_at_utc": "2026-12-03T21:11:39.136024+00:00",
+  "authorized_executor": "L04 root lead sole canonical submitter",
+  "admission": false,
+  "ml_eligible": false,
+  "draft_path": "F:\\Sefaria_QA\\resume_20261203\\bavabatra039_draft\\BAVA_BATRA_ROOT_ADOPTION_READY_039.json",
+  "draft_sha256": "1e412b4d0e71937cf0d056541d976e53c103b1b8cb13025168b550159bfb458a",
+  "preservation": "All original history and judgments in hash-bound draft and referenced freezes remain preserved; no retrospective replacement or new semantic certification.",
+  "recovery_rule": "Require e126 base337 owner3 before first submit. Exact040 then041 only. If interrupted resume041; no ledgercredit until final21a16722/357 verified with full41 replay, both idempotency checks and paired exports."
+}
