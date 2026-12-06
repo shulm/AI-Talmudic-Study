@@ -1,0 +1,158 @@
+{
+  "kind": "ADDITIVE_HISTORICAL_MANIFEST_PRESERVATION_LIMITATION",
+  "created_utc": "2026-12-06T19:55:10.923638+00:00",
+  "investigation_scope": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L04\\comparisons\\bava_batra_next20d_20261206",
+  "historical_manifest": {
+    "path": "PREFREEZE_MANIFEST001.json",
+    "sha256": "f5c0233472c82d14374639acefa0216c3571dd30f98f2b68ca9ef3d4993445f9",
+    "freeze_utc": "2026-12-06T19:39:02.550130+00:00"
+  },
+  "final_manifest": {
+    "path": "FINAL_MANIFEST.json",
+    "sha256": "43634321e36c95e75656da45b962fc5c12884d2b64007d79f4f1d3400730255c",
+    "freeze_utc": "2026-12-06T19:39:49.035722+00:00",
+    "all_13_direct_members_currently_match": true
+  },
+  "affected": [
+    {
+      "path": "own_verify.py",
+      "historical_manifest_claimed_sha256": "dd9ebb8a3ce29b68745886a018bc37f101447227983d55e13eccca3a49cd2ea1",
+      "current_sha256": "64070663e24c93a272de2d756fcee6ce670a9466244005a2fe0738282b0b9432",
+      "final_manifest_bound_sha256": "64070663e24c93a272de2d756fcee6ce670a9466244005a2fe0738282b0b9432",
+      "authentic_old_bytes_found": [],
+      "original_byte_availability": "Not found in recursive inventory of authorized comparison output; no reconstruction attempted."
+    },
+    {
+      "path": "PRIOR_FAILURES_AND_QUALIFICATIONS.json",
+      "historical_manifest_claimed_sha256": "cc0899efe17b9270489efc6c69901f7af71b6b341a16f2d40d3d4db9197bb16c",
+      "current_sha256": "723be4dfc1804ba37fe9e12d0a3f4b260ff0236519bb4043d4a98ddd78210c1a",
+      "final_manifest_bound_sha256": "723be4dfc1804ba37fe9e12d0a3f4b260ff0236519bb4043d4a98ddd78210c1a",
+      "authentic_old_bytes_found": [],
+      "original_byte_availability": "Not found in recursive inventory of authorized comparison output; no reconstruction attempted."
+    }
+  ],
+  "chronology": [
+    {
+      "event": "Historical manifest created",
+      "evidence": "PREFREEZE_MANIFEST001.json freeze_utc and prior tool output f5c0233472c82d14374639acefa0216c3571dd30f98f2b68ca9ef3d4993445f9; it bound earlier verifier and failure record."
+    },
+    {
+      "event": "Historical verification failed",
+      "evidence": "Prior tool execution returned AssertionError at own_verify.py receipt raw-byte equality after native validation. Windows newline discrepancy was recorded; first manifest retained by renaming."
+    },
+    {
+      "event": "Verifier overwritten in place before final freeze",
+      "evidence": "Prior tool command replaced receipt raw-byte equality with JSON-object equality; no preserved copy of old own_verify.py was made."
+    },
+    {
+      "event": "Failure record overwritten before final freeze",
+      "evidence": "finish_freeze.py and prior tool command appended receipt_newline_comparison to failure record; no preserved copy of earlier JSON was made."
+    },
+    {
+      "event": "Corrected final freeze and verification passed",
+      "evidence": "Prior tool output FROZEN_COMPARISON_VERIFY_PASS 43634321e36c95e75656da45b962fc5c12884d2b64007d79f4f1d3400730255c; current final manifest and all13 bound members still match."
+    }
+  ],
+  "limitations": [
+    "Historical manifest is preserved but is not a fully replayable historical byte bundle: two bound originals were overwritten and are unavailable in this output.",
+    "A claim that all original comparator failure-era bytes were preserved is withdrawn for these two files. Failure descriptions and historical claimed hashes survive, not original bytes.",
+    "Do not treat current files as the originals referred to by PREFREEZE_MANIFEST001.json. Do not claim recursive historical-manifest member closure.",
+    "No original bytes were recreated or inferred. Inventory includes caches only as evidence of searched local files; bytecode is not an authentic source-file copy."
+  ],
+  "unaffected_claims": {
+    "final_direct_manifest_integrity": "Rechecked now, all13 direct members match; nested historical manifest limitation remains.",
+    "final_native_and_reader_checks": "Prior successful final verify tool output plus unchanged own_verify.py and OWN_CHECKS.json support retained final43+candidate and reader replay results. Not rerun in this follow-up because investigation restricted to own comparison output.",
+    "semantic_maps": "Final bidirectional maps,160cells,findings and source-reread artifacts remain byte-identical to final freeze; no semantic adjudication changed.",
+    "external_inputs": "No external files opened during this follow-up; no new external-input integrity assertion."
+  },
+  "inventory": [
+    {
+      "path": "__pycache__\\inspect.cpython-312.pyc",
+      "sha256": "6787a34bdc8d347519ed64f293b5d8fad646e5a500adc537dace1b46dce5aafa",
+      "bytes": 2799
+    },
+    {
+      "path": "BIDIRECTIONAL_CLAIM_MAPS.json",
+      "sha256": "8850727933822709c0f001fb71a678a7717d8fb6dc76c8e383a1af7548d41907",
+      "bytes": 114514
+    },
+    {
+      "path": "build_comparison.py",
+      "sha256": "2773c67b44473e941517321e24e337478d2e8f331ee27b7f6276f2e26bd64ce0",
+      "bytes": 10703
+    },
+    {
+      "path": "CELL_DISPOSITIONS_160.json",
+      "sha256": "97623fe732b9e719984e151e488cbab9db2df91eb14e1ef51c43d24311cc5e09",
+      "bytes": 244566
+    },
+    {
+      "path": "detail.py",
+      "sha256": "2a164d5252bd1c9e2f24ba33bf7a8b844b0725c10d77c013a9afbb59b9a78429",
+      "bytes": 563
+    },
+    {
+      "path": "FINAL_MANIFEST.json",
+      "sha256": "43634321e36c95e75656da45b962fc5c12884d2b64007d79f4f1d3400730255c",
+      "bytes": 2534
+    },
+    {
+      "path": "FINDINGS.json",
+      "sha256": "4ce969016c5508fa2aace16a161dfddfe4b17aff987d0bf48c1fe2f2a512b605",
+      "bytes": 3642
+    },
+    {
+      "path": "finish_freeze.py",
+      "sha256": "b2f382ee5dac22d7580ab7f2cc5b59219da5760aa7cf9daf81cfd985bd3cfa7b",
+      "bytes": 1170
+    },
+    {
+      "path": "freeze.py",
+      "sha256": "32f1d95bb8e3c3af4df51f214866a19f780b9c404ef4d7bba7bd354b4d8cb2f6",
+      "bytes": 2257
+    },
+    {
+      "path": "narrow.py",
+      "sha256": "87eafe52831d72c222ed82596826cddad16647082dc005dae01fa8f30b3aa265",
+      "bytes": 881
+    },
+    {
+      "path": "OWN_CHECKS.json",
+      "sha256": "6345cea2a238fc8a37a53464121a8eacd3f250fcb2bdc4b045474426a926d374",
+      "bytes": 4073
+    },
+    {
+      "path": "own_verify.py",
+      "sha256": "64070663e24c93a272de2d756fcee6ce670a9466244005a2fe0738282b0b9432",
+      "bytes": 3824
+    },
+    {
+      "path": "PREFREEZE_MANIFEST001.json",
+      "sha256": "f5c0233472c82d14374639acefa0216c3571dd30f98f2b68ca9ef3d4993445f9",
+      "bytes": 2431
+    },
+    {
+      "path": "PRIOR_FAILURES_AND_QUALIFICATIONS.json",
+      "sha256": "723be4dfc1804ba37fe9e12d0a3f4b260ff0236519bb4043d4a98ddd78210c1a",
+      "bytes": 6724
+    },
+    {
+      "path": "source_inspection.py",
+      "sha256": "07c5b55acc3f4827465b727c55f43a057a2d2bb6a37b50ce896685499561dafb",
+      "bytes": 1197
+    },
+    {
+      "path": "SOURCE_REREAD.json",
+      "sha256": "bf5ae72d5a6468530fe1092277cad8af9d2755132f46c7638e07692837e0ec63",
+      "bytes": 4193
+    },
+    {
+      "path": "verify_frozen.py",
+      "sha256": "b42904d30e04f598d581549824d70f035f1725caf7b0e2c2bef2c7291c7bd901",
+      "bytes": 422
+    }
+  ],
+  "mutations": "Only this separate additive receipt written; frozen manifests/members unchanged.",
+  "admission": false,
+  "ml_eligible": false
+}

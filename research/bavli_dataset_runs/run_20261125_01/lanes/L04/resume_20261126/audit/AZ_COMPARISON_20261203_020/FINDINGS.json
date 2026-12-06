@@ -1,0 +1,290 @@
+{
+  "verdict": "REWORK_TARGETED",
+  "findings": [
+    {
+      "id": "F01",
+      "ref": "Avodah Zarah 8a:11",
+      "side": "producer",
+      "category": "omitted_relation",
+      "severity": "medium",
+      "evidence": {
+        "segment_id": "seg_b210f35d1f5d0ed320e0",
+        "start_char": 70,
+        "end_char": 105,
+        "quote": "שנאמר ותיטב לה' משור פר מקרין מפריס"
+      },
+      "producer_record_ids": [
+        "az025.c11_one",
+        "az025.u11_s"
+      ],
+      "reader_additive_record_ids": [
+        "az.8a.11.claims.2.audit2",
+        "az.8a.11.edges.1.audit2"
+      ],
+      "assessment": "Verse remains inside composite utterance evidence, but producer claims/edges omit this distinct proof occurrence; 8a:10 proof is not the same occurrence.",
+      "proposed_action": "Add separate source-anchored citation/proof claim and support edge to one-horn teaching.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    },
+    {
+      "id": "F02",
+      "ref": "Avodah Zarah 8a:18",
+      "side": "reader",
+      "category": "omitted_derivation",
+      "severity": "medium",
+      "evidence": {
+        "segment_id": "seg_7e27314b04e9a2c76aa8",
+        "start_char": 23,
+        "end_char": 49,
+        "quote": "אם כן נימא קרא ואכלת מזבחו"
+      },
+      "producer_record_ids": [
+        "az025.c18_extra",
+        "az025.e18_text"
+      ],
+      "reader_additive_record_ids": [
+        "az.8a.18.claims.1.audit2"
+      ],
+      "assessment": "Reader preserves conclusion and quoted derivation in evidence but no distinct counterfactual claim or support edge. Not absence of entire Rava answer.",
+      "proposed_action": "Add conditional shorter-verse premise and relation to invitation inference.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    },
+    {
+      "id": "F03",
+      "ref": "Avodah Zarah 8a:9",
+      "side": "reader",
+      "category": "omitted_relation",
+      "severity": "medium",
+      "evidence": {
+        "segment_id": "seg_938d72c9b8ed5b19f361",
+        "start_char": 65,
+        "end_char": 123,
+        "quote": "אלא למ\"ד בניסן נברא העולם הא חזא ליה יומי זוטי ויומי אריכי"
+      },
+      "producer_record_ids": [
+        "az025.e9_ob"
+      ],
+      "reader_additive_record_ids": [
+        "az.8a.9.questions.1.audit2"
+      ],
+      "assessment": "Reader has objection question and answer but lacks relation connecting objection to seasonal narrative/fear.",
+      "proposed_action": "Add scoped objection relation; preserve creation-date anonymity.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    },
+    {
+      "id": "F04",
+      "ref": "Avodah Zarah 8a:7",
+      "side": "producer",
+      "category": "granularity",
+      "severity": "low",
+      "evidence": {
+        "segment_id": "seg_06e3ea7c8af5088847f2",
+        "start_char": 4,
+        "end_char": 40,
+        "quote": "לפי שראה אדם הראשון יום שמתמעט והולך"
+      },
+      "producer_record_ids": [
+        "az025.u7_n",
+        "az025.c7_fear"
+      ],
+      "reader_additive_record_ids": [
+        "az.8a.7.claims.1.audit2"
+      ],
+      "assessment": "Observation is preserved as producer utterance and in fear paraphrase, not standalone narrative claim.",
+      "proposed_action": "If atomic narrative extraction required, add observation claim; do not score as wholly absent content.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    },
+    {
+      "id": "F05",
+      "ref": "Avodah Zarah 8a:15",
+      "side": "reader",
+      "category": "attribution_scope",
+      "severity": "medium",
+      "evidence": {
+        "segment_id": "seg_fbea679679c0d6f91dfc",
+        "start_char": 0,
+        "end_char": 33,
+        "quote": "אמר רב אשי אף אנן נמי תנינא דקתני"
+      },
+      "producer_record_ids": [
+        "az025.a15_s",
+        "az025.a15_q"
+      ],
+      "reader_additive_record_ids": [
+        "az.8a.15.attributions.1.audit2",
+        "az.8a.15.positions.1.audit2"
+      ],
+      "assessment": "Reader correctly calls Rav Ashi the adducing speaker and links quotation to Mishnah, but does not encode a separate quoted-authority attribution; its position holder is Rav Ashi for the adducing claim, not necessarily a false attribution of original Mishnah.",
+      "proposed_action": "Separate quoted Mishnah authority from adducing speaker without treating existing quotation proposition as fabricated.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    },
+    {
+      "id": "F06",
+      "ref": "Avodah Zarah 8b:5",
+      "side": "producer",
+      "category": "transmission_scope",
+      "severity": "medium",
+      "evidence": {
+        "segment_id": "seg_031b77c99dcd02d280b4",
+        "start_char": 0,
+        "end_char": 19,
+        "quote": "דכי אתא רב דימי אמר"
+      },
+      "producer_record_ids": [
+        "az025.ab5_d",
+        "az025.ab5_coll"
+      ],
+      "reader_additive_record_ids": [
+        "az.8b.5.attributions.5.audit2",
+        "az.8b.5.attributions.6.audit2",
+        "az.8b.5.attributions.7.audit2"
+      ],
+      "assessment": "Producer Dimi attribution scopes battle utterance, while treaty utterance has parties only. Textual voice describes Dimi report but explicit transmission graph to treaty is missing.",
+      "proposed_action": "Add Dimi report scope/link over treaty clauses; retain immediate treaty parties.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    },
+    {
+      "id": "F07",
+      "ref": "Avodah Zarah 8b:5",
+      "side": "uncertain",
+      "category": "deictic_attribution",
+      "severity": "low",
+      "evidence": {
+        "segment_id": "seg_031b77c99dcd02d280b4",
+        "start_char": 99,
+        "end_char": 168,
+        "quote": "והכי אתנו בהדייהו אי מינן מלכי מנייכו הפרכי אי מנייכו מלכי מינן הפרכי"
+      },
+      "producer_record_ids": [
+        "az025.ab5_coll"
+      ],
+      "reader_additive_record_ids": [
+        "az.8b.5.attributions.3.audit2",
+        "az.8b.5.attributions.4.audit2"
+      ],
+      "assessment": "Reader assigns Roman immediate speaker; producer supplies mutual parties. Roman orientation is plausible from preceding subject, but the text reports mutual agreement rather than a uniquely named individual speech. Both preserve contextual uncertainty in claims.",
+      "proposed_action": "Preserve both treaty-holder and reported-voice roles; do not adjudicate solely by name order.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    },
+    {
+      "id": "F08",
+      "ref": "Avodah Zarah 8a:10",
+      "side": "granularity",
+      "category": "status_representation",
+      "severity": "low",
+      "evidence": {
+        "segment_id": "seg_bc02e3f3c484fba7a2df",
+        "start_char": 48,
+        "end_char": 87,
+        "quote": "אמר אוי לי שבשביל שסרחתי עולם חשוך בעדי"
+      },
+      "producer_record_ids": [
+        "az025.c10_fear",
+        "az025.p10_f",
+        "az025.e10_cor"
+      ],
+      "reader_additive_record_ids": [
+        "az.8a.10.claims.2.audit2",
+        "az.8a.10.edges.1.audit2"
+      ],
+      "assessment": "Producer asserted mode describes initial speech with corrected scope/position/edge; reader rejected mode describes later status. Both distinguish dawn correction.",
+      "proposed_action": "Normalize event-time assertion versus final local status before downstream comparison; not a confirmed cosmology error.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    },
+    {
+      "id": "F09",
+      "ref": "Avodah Zarah 8a:14",
+      "side": "granularity",
+      "category": "combined_claims",
+      "severity": "low",
+      "evidence": {
+        "segment_id": "seg_c5645b1c349ead8882bf",
+        "start_char": 57,
+        "end_char": 78,
+        "quote": "לפניו אסור אחריו מותר"
+      },
+      "producer_record_ids": [
+        "az025.c14_public"
+      ],
+      "reader_additive_record_ids": [
+        "az.8a.14.claims.1.audit2",
+        "az.8a.14.claims.3.audit2",
+        "az.8a.14.claims.4.audit2"
+      ],
+      "assessment": "Producer combines before/after; additive reader retains combined claim plus finer splits. Content is preserved on both sides.",
+      "proposed_action": "Use proposition-aware deduplication; neither record count nor split count estimates missed topics.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    },
+    {
+      "id": "F10",
+      "ref": "Avodah Zarah 8b:4",
+      "side": "reader",
+      "category": "granularity",
+      "severity": "low",
+      "evidence": {
+        "segment_id": "seg_c2c1dc011733f1474794",
+        "start_char": 72,
+        "end_char": 110,
+        "quote": "והתניא קרטסים ויום שתפסה בו רומי מלכות"
+      },
+      "producer_record_ids": [
+        "az025.cb4_bar"
+      ],
+      "reader_additive_record_ids": [
+        "az.8b.4.questions.2.audit2"
+      ],
+      "assessment": "Reader retains baraita enumeration as question, lacks separate asserted quotation proposition; producer has both.",
+      "proposed_action": "Add quotation claim if claims-layer completeness requires it; no loss of objection content overall.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    },
+    {
+      "id": "F11",
+      "ref": "Avodah Zarah 8a:6",
+      "side": "uncertain",
+      "category": "relation_explicitness",
+      "severity": "low",
+      "evidence": {
+        "segment_id": "seg_914ac32e10205529555a",
+        "start_char": 101,
+        "end_char": 107,
+        "quote": "וסימנך"
+      },
+      "producer_record_ids": [
+        "az025.e6a",
+        "az025.e6b"
+      ],
+      "reader_additive_record_ids": [
+        "az.8a.6.edges.1.audit2",
+        "az.8a.6.edges.2.audit2"
+      ],
+      "assessment": "Both encode mnemonic as support; producer labels editorial reconstruction, reader source explicit. Mnemonic connection is explicit, evidentiary support interpretation is editorial.",
+      "proposed_action": "Retain mnemonic semantics; avoid export as a halakhic proof.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    },
+    {
+      "id": "F12",
+      "ref": "Avodah Zarah 8a:8",
+      "side": "shared",
+      "category": "atomicity_limit",
+      "severity": "low",
+      "evidence": {
+        "segment_id": "seg_d4fd075dea535ce190c1",
+        "start_char": 128,
+        "end_char": 172,
+        "quote": "הוא קבעם לשם שמים והם קבעום לשם עבודת כוכבים"
+      },
+      "producer_record_ids": [
+        "az025.c8_intent"
+      ],
+      "reader_additive_record_ids": [
+        "az.8a.8.claims.4.audit2",
+        "az.8a.8.claims.5.audit2",
+        "az.8a.8.claims.6.audit2"
+      ],
+      "assessment": "Both retain combined opposing-intention proposition; reader also adds atomic splits without superseding combined record. Shared composite retention is not a wrong reading but needs export/dedup policy.",
+      "proposed_action": "Do not count all combined and split records as independent propositions; keep both occurrences/intentions.",
+      "resolution": "OPEN_PROVISIONAL_NO_EDITS"
+    }
+  ],
+  "no_global_error_rate": true,
+  "resolution_authority": "Comparator proposals only; coordinator adjudication required; no frozen-side changes"
+}

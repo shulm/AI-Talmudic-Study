@@ -1,0 +1,332 @@
+{
+  "status": "QUALIFICATION_COPY_ERROR_CORRECTED_ADDITIVELY_WITH_BOUNDED_DEPENDENCY_CHECK",
+  "original_files_conserved": {
+    "ACTUAL_PRELIMINARY_CHECKS.json": "44fff6464d221960530a999b52558a0537b046933db5d49f250a4c160cb818b2",
+    "audit_actual.py": "3fa22704286e3901713db7d013f9bd8a81f8d7f248ba370f3f2a52f68cd90808",
+    "audit_publication.py": "b0a49bc48450b19545cdedaf421d7abc8f9161a27b2da476b5b512921a2f883d",
+    "MANIFEST_FINAL.json": "fda5f2584a3067ddc299d9dbb41bed231d7ae37fe931cdfc4437e4fba4a59389",
+    "MANIFEST_PRELIMINARY.json": "48584e1c9706e0263173370db799336b238abb1e5a844231d9660abab35499c3",
+    "PUBLICATION_CHECKS_FINAL.json": "42939af92ae00840c59de86aaaaa280bc59536cd711d0b4323276f7cfac95593",
+    "VERDICT_FINAL.json": "27f5d156f2f924cb8d9cb0ab48ea038d6d5a160406621c9ff7c59595ffc9f1ee",
+    "VERDICT_PRELIMINARY.json": "d73fcefb76141f2e61b66f1ee06ea48d0d2ab12d088e1e030887007134226898"
+  },
+  "invalidated_fields": [
+    "VERDICT_PRELIMINARY.json#/qualification_scope",
+    "VERDICT_FINAL.json#/qualifications"
+  ],
+  "copied_occurrences": [
+    {
+      "file": "audit_actual.py",
+      "location": "line35",
+      "text": "save('VERDICT_PRELIMINARY.json',dict(status='ACTUAL_SUCCESSOR_VERIFIED_PUBLICATION_PENDING',snapshot_sha256=sh,completed_each_pass=761,owner=a['owner'],qualification_scope='415 and original408 findings preserved, including original038 N03801 and correction039, all reader R01â€“R04/shared S01/granularity G01G02/prose-scope limitations. No exhaustive all-layer pairwise or full-snapshot semantic certification.',publication_verified=False,admission=False,ml_eligible=False,new_source_credit=0,new_comparison_credit=0,canonical_writes=0))"
+    },
+    {
+      "file": "audit_publication.py",
+      "location": "line22",
+      "text": "# Verify BB evidence beside the portable package; no other tractate package claim."
+    },
+    {
+      "file": "audit_publication.py",
+      "location": "line49",
+      "text": "save('VERDICT_FINAL.json',dict(status='TA_ACTUAL_SUCCESSOR_AND_EXACT_QUALIFIED_PUBLICATION_VERIFIED',snapshot_sha256=sh,completed_each_pass=761,publication_commit=commit,pr=pr,preliminary_manifest_sha256=h(O/'MANIFEST_PRELIMINARY.json'),qualifications='Original408,415,038 N03801 and039 correction preserved; reader R01â€“R04,shared S01,granularity G01/G02,prose-scope and incomplete pairwise/full-snapshot semantic limits remain. BB package only; no verification of other lane packages inferred.',canonical_writes=0,new_source_credit=0,new_comparison_credit=0,admission=False,ml_eligible=False))"
+    },
+    {
+      "file": "VERDICT_FINAL.json",
+      "location": "/qualifications",
+      "text": "Original408,415,038 N03801 and039 correction preserved; reader R01â€“R04,shared S01,granularity G01/G02,prose-scope and incomplete pairwise/full-snapshot semantic limits remain. BB package only; no verification of other lane packages inferred."
+    },
+    {
+      "file": "VERDICT_PRELIMINARY.json",
+      "location": "/qualification_scope",
+      "text": "415 and original408 findings preserved, including original038 N03801 and correction039, all reader R01â€“R04/shared S01/granularity G01G02/prose-scope limitations. No exhaustive all-layer pairwise or full-snapshot semantic certification."
+    }
+  ],
+  "cause": "Literal replacement failed to match mojibake en-dash in copied template prose. Both verdict qualification fields retained BB text; source scripts retain those two literals plus one BB comment. Technical path/hash assertions target TA.",
+  "affected_scope": "Both preliminary and final qualification prose, both script literals, one script comment. No BB artifact used for actual replay/package checks. Initial blanket qualification-binding report was too broad: TA105 inherited dependencies were referenced but not dereferenced in449.",
+  "original_binding_evidence": [
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated433_source_intake\\ADDITIVE_HISTORY.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_SOURCE_INTAKE433_20261203_034/ADDITIVE_HISTORY.json",
+      "sha256": "b91fbef927f4b308cc98cfa101c7bd57a514a0de1214b79cd53c656fcff05f61",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated433_source_intake\\audit.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_SOURCE_INTAKE433_20261203_034/audit.json",
+      "sha256": "272146d9b823021d9826695e077c0a4b9b3a3307d57db381fa4e404d4c1892e1",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated433_source_intake\\audit.py",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_SOURCE_INTAKE433_20261203_034/audit.py",
+      "sha256": "09224bf1f70a53143b4ce2e5e98df220c2adbc488047c8b5d05f0350e5c66c6e",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated433_source_intake\\INPUT_HASHES.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_SOURCE_INTAKE433_20261203_034/INPUT_HASHES.json",
+      "sha256": "c1488cc5c75e060ba224797c46f17e124e726102380652574f91a48877ebe12c",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated433_source_intake\\MANIFEST.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_SOURCE_INTAKE433_20261203_034/MANIFEST.json",
+      "sha256": "f2f532f3707a33e0022fdae678e6d3bd16e2b37aef1d29bb2a0a537da54c322e",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated433_source_intake\\ZERO_INVENTORY.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_SOURCE_INTAKE433_20261203_034/ZERO_INVENTORY.json",
+      "sha256": "9fe92e883bc9f547d174f9cd00f7697493df4d78687dbc5e783e0b9641ead18e",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated439_intake\\audit.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_COMPARISON_INTAKE439_20261203_040/audit.json",
+      "sha256": "5b8be2a5b20b1143b8098e0f84aafca1583e3cacff0a549b1bf5c09dc20d2a5b",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated439_intake\\audit.py",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_COMPARISON_INTAKE439_20261203_040/audit.py",
+      "sha256": "f058932a327ea9df4c8ab81c948d46bed79a26a91c84d74459f6bdabcf3c10f7",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated439_intake\\audit.py.prefreeze_assertion.txt",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_COMPARISON_INTAKE439_20261203_040/audit.py.prefreeze_assertion.txt",
+      "sha256": "e67a16ce681b57f2b83376094b3305c4d9bc7a30706bd317c17618abe175834c",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated439_intake\\COUNT_CLARIFICATION.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_COMPARISON_INTAKE439_20261203_040/COUNT_CLARIFICATION.json",
+      "sha256": "648be2ab5366f1c96411868c1cff8fa44e37d9c86eac9cf52c8a77fae5f54639",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated439_intake\\INPUT_HASHES.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_COMPARISON_INTAKE439_20261203_040/INPUT_HASHES.json",
+      "sha256": "17a083e0f6452e79def97d6ec904b650b9146e64071c55f6f4426349b30b34bd",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated439_intake\\MANIFEST.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_COMPARISON_INTAKE439_20261203_040/MANIFEST.json",
+      "sha256": "893f8d3e4a4f4e65d600f4c68034537027cf0a512a01761c0b0faf821e056617",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated439_intake\\MANIFEST_ADDENDUM.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_COMPARISON_INTAKE439_20261203_040/MANIFEST_ADDENDUM.json",
+      "sha256": "a66b40a1ba4197a17168743f28398e30acb21227d3410553afc0af00a72d01ae",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated439_intake\\PRESERVED_FINDINGS.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_COMPARISON_INTAKE439_20261203_040/PRESERVED_FINDINGS.json",
+      "sha256": "5a4f8bcc33d1a14ccfa0cacb0c022a56574f2e210e5b3b1f69c8f4ac89dd911b",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated439_intake\\ZERO_INVENTORY.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA060_COMPARISON_INTAKE439_20261203_040/ZERO_INVENTORY.json",
+      "sha256": "a704547a0562ef07b08c047251acd9ba5ede648508078ed4cc634c9728fac29d",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated444_intake\\audit.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA061_REPAIR_INTAKE444_20261203_041/audit.json",
+      "sha256": "e15185c58eae77b8eae7547e29ec59a99e66f5a09173bc2500f406c27df9b294",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated444_intake\\audit.py",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA061_REPAIR_INTAKE444_20261203_041/audit.py",
+      "sha256": "a69f28dd71a821040e967837732fb706bf05c75cdfaadab80faef9d024edb8cc",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated444_intake\\INPUT_HASHES.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA061_REPAIR_INTAKE444_20261203_041/INPUT_HASHES.json",
+      "sha256": "c266f570680d0c58b1e033a6684568e9f390d9450dc25f8681b8c35e06aeba0c",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated444_intake\\MANIFEST.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA061_REPAIR_INTAKE444_20261203_041/MANIFEST.json",
+      "sha256": "34635b1a9f82928f312e34c6870cdb09edf0c0eeb223a5051f9dce47505948d6",
+      "original449_git_hash_bound": true
+    },
+    {
+      "original": "C:\\Users\\David\\Documents\\ChatGPT\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\review_lead_20261126\\delegated444_intake\\OWN_READONLY_REPLAY.json",
+      "capture": "research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/audit/TA061_REPAIR_INTAKE444_20261203_041/OWN_READONLY_REPLAY.json",
+      "sha256": "33b0c679c9672bdc3b51dfee343df58e04670b79ebb34ab6cd1e29be55ba1af8",
+      "original449_git_hash_bound": true
+    }
+  ],
+  "original_checks_correct_TA_authority_limits": [
+    "R01 reader anonymous explanatory voices",
+    "R02 reader meta-objection status conflation",
+    "U01 immersion attribution unresolved",
+    "C01/G01/G02/G03 context and granularity",
+    "Four inherited out-of-window prose attribution scopes; no full-history typed scope PASS",
+    "Original comparator and producer failures; shell-redirection empty RECHECK failure and reporting-only recovery",
+    "All inherited405 and source reader qualifications",
+    "No admission, human certification, whole-tractate delivery or eligibility expansion"
+  ],
+  "new_bounded_checks": "Exact source433 capture-to-original equality and original Git pin correspondence explicitly rechecked; all439/countaddendum/444 likewise. TA060 inherited restriction pins now dereferenced; worktree artifacts checked at exact publication commit. Local405 manifest bound only. Local Rashi quote and edition hash verified; no new semantic rereview.",
+  "inherited_dependencies": [
+    {
+      "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\audit\\TA105_LOCAL_REVIEW_RESTRICTIONS.json",
+      "sha256": "4ddc89e735fee89ebbea9f0bc4e90e07223390afe4ca433b6a6b2275ca6c69ee",
+      "committed_exact": true
+    },
+    {
+      "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\audit\\TA105_INTAKE_030\\TA101_SHARED_ERROR_RESTRICTIONS_111.json",
+      "sha256": "f168fce57e11138a9169393ae35fe3205e0e03ad05ce71018a5961244fcf04ed",
+      "committed_exact": true
+    },
+    {
+      "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\audit\\TA105_INTAKE_030\\TA105_COMPARISON_INTAKE_110.json",
+      "sha256": "00e52c9f27cc407c4075c9e6feca4cd2e18098c9f24f3d25e92ca9fc2a8410fe",
+      "committed_exact": true
+    },
+    {
+      "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\audit\\TA105_INTAKE_030\\TA105_CORRECTION_INTAKE_116.json",
+      "sha256": "13eb2e92940bcf777a44dc60d4a2536ea0ec5abb233ee3232481404216df49e9",
+      "committed_exact": true
+    },
+    {
+      "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\audit\\TA105_INTAKE_030\\TA105_PORTABLE_CHAIN_117.json",
+      "sha256": "efdf7f8150eda22cf75f6c3d68570cda5f53dac694cd75275f4ad20ef1bcd982",
+      "committed_exact": true
+    },
+    {
+      "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\taanit\\detached_20261203_058\\INHERITED_QUALIFICATIONS.json",
+      "sha256": "ff11ba7e340f136308149a1a80815534c4ad04d8696a371c88072c681afb9170",
+      "committed_exact": true
+    },
+    {
+      "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\taanit\\CHECKPOINT_014.json",
+      "sha256": "10e20389d68576afa9add429ea4be27ad86e66397c52342d10e5d76a4cc68af7",
+      "committed_exact": true
+    },
+    {
+      "path": "C:/Users/David/Documents/ChatGPT/AI Talmudic Study/research/bavli_dataset_runs/run_20261125_01/review_lead_20261126/delegated405_actual/FINAL_MANIFEST.json",
+      "sha256": "21f1d9d42c14e672f29715cce756389a4709e74592b24bc8a002e61e4f204b27",
+      "local_frozen_binding_only": true
+    }
+  ],
+  "ta105_findings": [
+    {
+      "category": "shared_semantic_error",
+      "finding": "Both first readings translate the rereading as they feared. The immediate argument is removal of protective clouds and the congregation becoming visible/exposed. Added local Rashi explicitly explains נתראו and ואתחזיאו. Agreement is a shared error, not independent confirmation. The unpointed original spelling remains preserved.",
+      "id": "TA101-01",
+      "proposed_action": "Revise translation to became visible/exposed with source/commentary distinction; retain original records and recheck dependent support to cloud departure.",
+      "resolution_state": "comparison_adjudication_only_no_annotation_changed"
+    },
+    {
+      "category": "reader_attribution_error",
+      "finding": "ואמר רבי אמי מאי דכתיב explicitly assigns the question to Rabbi Ami; reader question utterance/attribution is anonymous. Producer correctly preserves Ami.",
+      "id": "TA101-06",
+      "proposed_action": "Correct only a future reader revision; preserve frozen first reading.",
+      "resolution_state": "comparison_adjudication_only_no_annotation_changed"
+    },
+    {
+      "category": "reader_context_attribution_and_answer_error",
+      "finding": "דאמר ריש לקיש מנין names Resh Lakish as questioner. Reader calls question anonymous and links conclusion rain-for-individual as answer to whence derived; the cited verse is the direct evidentiary answer, correctly linked by producer.",
+      "id": "TA101-07",
+      "proposed_action": "Future reader revision should preserve named question and proof-answer relation; no core credit from context.",
+      "resolution_state": "comparison_adjudication_only_no_annotation_changed"
+    },
+    {
+      "category": "reader_context_polarity_error",
+      "finding": "Reader propositions say a possibility is excluded, but mark those exclusion propositions rejected. The rejected object is the universal possibility, not the asserted narrowing. Producer question/answer separation avoids that polarity inversion.",
+      "id": "TA101-08",
+      "proposed_action": "Separate rejected alternatives from accepted limitations in future reader revision.",
+      "resolution_state": "comparison_adjudication_only_no_annotation_changed"
+    },
+    {
+      "category": "unresolved_attribution_scope",
+      "finding": "Reader resumes Rabbi Yosi ben Yehuda baraita attribution after the Abahu/Resh Lakish gloss; producer uses anonymous. Resumption is plausible but the unpunctuated text does not independently delimit every quotation boundary. Neither a forced named attribution nor a certified anonymous author is warranted.",
+      "id": "TA101-09",
+      "proposed_action": "Preserve inherited-baraita possibility/uncertainty; do not treat as resolved named scholar-choice data.",
+      "resolution_state": "comparison_adjudication_only_no_annotation_changed"
+    },
+    {
+      "category": "reasonable_granularity",
+      "finding": "Reader explicitly labels an editorial objection edge between temporal alternatives; producer preserves alternative status without a graph objection. These are not direct contradictory temporal propositions, and no explicit objection formula appears.",
+      "id": "TA101-10",
+      "proposed_action": "Do not charge an omission for the optional editorial edge or force a binary dispute.",
+      "resolution_state": "comparison_adjudication_only_no_annotation_changed"
+    },
+    {
+      "category": "reasonable_granularity",
+      "finding": "Four exclusions/three dates/narrative steps are split in reader and combined in producer, whose composite content preserves the components and conditions. Concept mapping is many-to-one; row counts are not omission counts.",
+      "id": "TA101-11",
+      "proposed_action": "Retain separate atomic denominators; no wholesale claim-omission charge.",
+      "resolution_state": "comparison_adjudication_only_no_annotation_changed"
+    },
+    {
+      "category": "unresolved_dialogue_specificity",
+      "finding": "Reader keeps Yohanan/child candidates for terse dialogue; producer uses anonymous respondent and correctly preserves Hoshaya as reported authority. Do not treat ambiguity as a confirmed wrong named attribution. First recitation request itself clearly belongs to Yohanan, so reader overuncertainty should not spread there. Added Rashi identifies some turns, but it was not part of the original frozen reading and is not silently substituted.",
+      "id": "TA101-12",
+      "proposed_action": "Maintain speaker uncertainty for unresolved turns and distinguish actual reported Hoshaya from dialogue transmitter. Any commentary-based refinement requires explicit provenance.",
+      "resolution_state": "comparison_adjudication_only_no_annotation_changed"
+    },
+    {
+      "category": "reader_export_compatibility",
+      "finding": "Frozen reader declares open_tails=[] while 24 structure rows have open boundaries. Standalone source reading uses segment-sized structures with continuation edges. Source schema/graph/partitions pass; a production proposal adapter with only ref conversion fails actual runner open-tail contract. This is a descriptor/export-compatibility defect, not evidence invalidating all source reading. Exact missing IDs are in validation.json.",
+      "id": "TA101-13",
+      "proposed_action": "Document source-only convention and require explicit tail mapping before any production-compatible export; never mutate the frozen reading or claim unadapted production validation passed.",
+      "resolution_state": "comparison_adjudication_only_no_annotation_changed"
+    },
+    {
+      "category": "reasonable_granularity",
+      "finding": "Reader generic local status for original sustenance statement is supplemented by challenge/resolution graph. Producer original position explicitly notes challenge and Moses qualification; inference has qualification relation. Neither supports an unqualified maintained individual-sustenance rule; no later halakha inferred.",
+      "id": "TA101-14",
+      "proposed_action": "Preserve full dependency context in derived views; no new task eligibility.",
+      "resolution_state": "comparison_adjudication_only_no_annotation_changed"
+    },
+    {
+      "category": "unresolved_inherited_voice",
+      "finding": "Reader assigns expository continuation anonymously while producer inherits Ketina/Ami. Same source content and argument preserved; quotation boundary is not explicitly marked. This is a scope disagreement rather than a demonstrated wrong name.",
+      "id": "TA101-15",
+      "proposed_action": "Record inherited-speech uncertainty; do not force a held personal opinion.",
+      "resolution_state": "comparison_adjudication_only_no_annotation_changed"
+    }
+  ],
+  "rashi_evidence": [
+    {
+      "end_char": 272,
+      "path": "F:\\Sefaria-Export-master\\json\\Talmud\\Bavli\\Rishonim on Talmud\\Rashi\\Seder Moed\\Rashi on Taanit\\Hebrew\\Vilna Edition.json",
+      "quote": "דמה טעם נתראו דהא מית שהרי מת אהרן",
+      "ref": "Rashi on Taanit 9a:11:1",
+      "role": "additional nonblind comparator commentary evidence; not original-source-only input or replacement edition",
+      "sha256": "ad17f9782b9a7640aee553eea79e7c54a3cb1808b0b1138c74bb1d53e8c7b1d7",
+      "source_index": [
+        16,
+        10,
+        0
+      ],
+      "start_char": 238,
+      "title": "Rashi on Taanit",
+      "versionTitle": "Vilna Edition"
+    }
+  ],
+  "correct_qualification_scope": [
+    "TA-only actual successor a875a14c/761 owner3 and publication42044007; original433 source history,439 REWORK/count clarification and444 bounded repair preserved.",
+    "P01/P02 closure is comparator attribution only. Reader R01 ten anonymous voice labels, R02 status conflation, U01 immersion unresolved; C01,G01,G02,G03 context/granularity retained.",
+    "495 current dependency scope PASS does not cover four inherited out-of-window prose attribution scopes. No full-history typed-scope PASS.",
+    "TA105/TA101 shared errors, reader errors, unresolved voice and granularity retained. Rashi is additional nonblind commentary evidence, not original blind input or replacement source edition. Shared initial feared interpretation is not independent confirmation; visibility/exposure correction and original unpointed text remain distinct.",
+    "Reader initial496/effective553,94coreclaim occurrences not unique propositions, two transport failures and continuation through27a2 only retained. No context credit.",
+    "Original strict-scope failure, producer failure, shell-created empty RECHECK guard failure and reporting-only recovery preserved.",
+    "TA-only publication. ND071 frozen provenance explicitly UNPROMOTED; BB metadata outside scope; futureND072/BB040 not verified or promoted.",
+    "No new source/comparison credit, admission, eligibility expansion, human certification or full-tractate semantic certification."
+  ],
+  "new_source_credit": 0,
+  "new_comparison_credit": 0,
+  "canonical_writes": 0,
+  "admission": false
+}

@@ -1,0 +1,66 @@
+{
+  "original_bidirectional_map_sha256": "2fc401c02d67591decd7135963d12b452bb653cd0615ac22c8c805799e4a4afd",
+  "producer_to_reader": [
+    {
+      "producer_id": "ta.det064.hallel.no.morning.maamad",
+      "reader_ids": [
+        "add.c.hallellemma"
+      ],
+      "disposition": "same morning-limited cited Mishnah proposition",
+      "record": {
+        "content": {
+          "assertion_mode": "asserted",
+          "conditions": [
+            "day with Hallel",
+            "Shacharit maamad"
+          ],
+          "proposition": "On a day with Hallel there is no morning maamad; the abbreviated quoted lemma at28a4 is limited by its full Mishnah wording at26a9.",
+          "scope": "Cited Mishnah rule atTaanit28a4, with explicit morning scope supplied byTaanit26a9; not a whole-day cancellation"
+        },
+        "evidence": [
+          {
+            "end_char": 33,
+            "quote": "כל יום שיש בו הלל אין בו מעמד כו'",
+            "segment_id": "seg_40c73a1b10ab03505520",
+            "start_char": 0
+          },
+          {
+            "end_char": 33,
+            "quote": "כל יום שיש בו הלל אין מעמד בשחרית",
+            "segment_id": "seg_435e6c2e3a7ba87b1a1e",
+            "start_char": 0
+          }
+        ],
+        "id": "ta.det064.hallel.no.morning.maamad",
+        "layer": "claims",
+        "links": [
+          "ta.det063.hallel.lemma"
+        ],
+        "ml_eligible": false,
+        "origin": "source_paraphrase",
+        "release_state": "valid",
+        "review_state": "unreviewed",
+        "uncertainty": [
+          "The abbreviated28a4 citation is bounded by the explicit Shacharit wording at26a9. It does not suppress every maamad all day.",
+          "The הללו/הללו demonstratives in the following answer remain unresolved; this repair does not assign their referents.",
+          "26a10 changes Musaf/wood Mincha-Neila allocation; it does not explicitly retract the Hallel/Shacharit clause."
+        ]
+      }
+    }
+  ],
+  "reader_to_producer": [
+    {
+      "reader_id": "add.c.hallellemma",
+      "producer_ids": [
+        "ta.det064.hallel.no.morning.maamad"
+      ],
+      "previous_disposition": "P01_UNREPRESENTED_CITED_LEMMA",
+      "new_disposition": "P01_REPAIRED_BOUNDED"
+    }
+  ],
+  "all_other_original_mappings_preserved": true,
+  "new_totals": {
+    "producer_core_evidenced_claims": 64,
+    "reader_claims": 52
+  }
+}

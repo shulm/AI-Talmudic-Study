@@ -1,0 +1,92 @@
+{
+  "producer_prefreeze_failure": {
+    "stage": "coverage zero rationale",
+    "error": "KeyError: ('15b:7', 'questions')",
+    "candidate_written": false
+  },
+  "inherited": {
+    "bindings": [
+      {
+        "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\bava_batra\\detached_20261206_042\\QUALIFICATIONS_043.json",
+        "sha256": "ecc71417533eaa2fd363dfa2fe7ad11abff54b197550ddf9640f1165798b3a2e"
+      },
+      {
+        "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\bava_batra\\detached_20261206_042\\INHERITED_QUALIFICATIONS.json",
+        "sha256": "9d3d5343910bb01e8d5d06d5aad7d3de9383001aa9cb74184ec5b5a27be24a3e"
+      },
+      {
+        "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\bava_batra\\detached_20261206_042\\SCOPE_AUDIT_CLARIFICATION.json",
+        "sha256": "b01acb120d3451d9d627ad6b8401f939875d4d74c9f1f59ef86f87105ab411fe"
+      }
+    ],
+    "canonical_base_sha256": "19003ee49a57e51ccacc9629c9b4f6bb770522ea99b8eb8014fe8a7cb2f6f878",
+    "limits": "Preserve F01-F08/SA8, P01/P02/P03, original failures and bounded repair histories; 419 historical prose scopes and valid claim scope are not new strict utterance scope. No all-history semantic or all-pairs graph completeness certification.",
+    "qualifications": {
+      "comparative_limits": {
+        "F01": {
+          "action": "Revised utterance, attribution, claim and position scope/origin; candidate named/anonymous alternatives not forced. Exclude explicit scholar-choice export.",
+          "proofs": [
+            "ethan_verse",
+            "heman_proof",
+            "job_efo_proof",
+            "uz_tree"
+          ],
+          "status": "RETAINED_UNRESOLVED_WITH_REVISED_PROVENANCE"
+        },
+        "F02": {
+          "abbreviations": "Usual expansions Rabbi Yehuda and Rabbi Shimon remain explicit normalization choices; alternative Rabbi Nehemiah retained; no witness adjudication.",
+          "action": "F02: Pinned wording is בדמע. The English rendering in tears selects the tears interpretation; no lexical neutrality or textual-witness adjudication is claimed. Strict source-only export retains בדמע and this qualification.",
+          "status": "GLOSS_QUALIFIED"
+        },
+        "F03": {
+          "action": "Four separate reprise utterance/anonymous-attribution/claim/position rows and quotation edges; local argument endpoints updated. Four occurrences, not four new unique propositions.",
+          "status": "FOUR_OCCURRENCES_ADDED"
+        },
+        "F04": {
+          "action": "Embedded Baruch source-paraphrase quoted authority and reconstructed Moses editorial-inference quoted authority added; inferred responder records explicitly editorial; unknown scholar remains descriptor.",
+          "status": "TYPED_ROLES_AND_INFERENCE_REVISED"
+        },
+        "F05": {
+          "action": "Reader omitted six producer target links; no all-pairs graph completeness certification or claim-count conflation. Preserve SA8 history: first selfaudit sa.e.reading.rule introduced misleading answer edge from Rav reading rule to alignment question; second additive sa.e.reading.rule.fix2 corrected it to qualification from compatibility answer to Rav rule before final standalone. It is a corrected historical semantic error, not currently unresolved. Native validation passed the earlier semantically wrong edge. No automatic copying of reader repair into producer.",
+          "status": "QUALIFICATION_RETAINED"
+        },
+        "F06": {
+          "action": "Eight producer primary units, Job open tails and no context coverage retained; closed reader extent not outcome certification.",
+          "status": "QUALIFICATION_RETAINED"
+        },
+        "F07": {
+          "action": "All160 cells retained, five question zero cells; reconciliation record-ID policy difference not missing facts.",
+          "status": "QUALIFICATION_RETAINED"
+        },
+        "F08": {
+          "action": "Granularity/local status differences remain; compare scope conditions edges together; counts not accuracy or unique-topic counts.",
+          "status": "QUALIFICATION_RETAINED"
+        }
+      },
+      "inherit042_delivery_sha256": "74761c660f970c0322705019fffbfd2bf531d9a4db87d15d514611c70cb0fceb",
+      "inherit_scope_clarification_sha256": "b01acb120d3451d9d627ad6b8401f939875d4d74c9f1f59ef86f87105ab411fe",
+      "preserve": [
+        "Original451 source and453 comparison; 458 repair limitations and462 exact publication checks.",
+        "G01/G02/G03/U01, historical prose claim-scope exceptions, original P01/P02/P03 and bounded same-comparator repair history.",
+        "No all-history semantic or all-pairs graph completeness certification; question alternatives partial; no source-witness adjudication or direct-speech export from anonymous reconstructed positions.",
+        "All inherited qualifications and Makkot/Pesachim epoch4 authority."
+      ],
+      "scope_rule": "Native schema permits claim scopes; 419 inherited prose scopes retained separately from1 valid claim scope. New043 attribution scopes are typed utterances by local convention."
+    }
+  },
+  "comparator_failures": [
+    {
+      "kind": "local_helper_name_collision",
+      "detail": "Initial own native replay invocation failed because local inspect.py shadowed Python stdlib inspect. Renamed source helper; no input/canonical writes; corrected replay required before freeze."
+    },
+    {
+      "kind": "overstrict_reconciliation_check_corrected",
+      "detail": "First own replay completed native checks then comparator closure assertion wrongly required reader reconciliation to inventory all cross-layer records. Native permits reader empty reconciliation layer inventory. Corrected to each package declared convention; second own run passed. No input repair required."
+    },
+    {
+      "kind": "receipt_newline_comparison",
+      "detail": "First frozen verification reproduced native results but compared LF bytes to Windows CRLF receipt. Frozen first manifest retained PREFREEZE_MANIFEST001.json; changed own receipt comparison to JSON equality while input/package/native snapshot hashes remain byte-exact. Corrected own replay passed."
+    }
+  ],
+  "qualification": "Original producer missing-zero-rationale failure preserved; successful later serialization does not erase it."
+}

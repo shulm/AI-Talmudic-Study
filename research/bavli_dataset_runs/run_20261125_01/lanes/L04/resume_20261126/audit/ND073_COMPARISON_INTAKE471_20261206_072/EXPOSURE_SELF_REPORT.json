@@ -1,0 +1,21 @@
+{
+  "mode": "NONBLIND",
+  "model_visible_comparison_files": [
+    "FINAL_MANIFEST.json",
+    "verify_comparison.py",
+    "INPUT_RECEIPTS.json",
+    "CHRONOLOGY.json",
+    "SUMMARY.json",
+    "NATIVE_VALIDATION_RECEIPT.json",
+    "FINDINGS.json (all non-record fields)"
+  ],
+  "model_visible_implementation": [
+    "verify_073.py",
+    "author_073.py (top-level AST projection)",
+    "delegated463_intake/dedup463.py"
+  ],
+  "coordinate_projections": "267 source_pin/source_refs/comparison_refs; listed prior audits new_comparison_coordinates; 463 dedup coordinate/count fields. 463 audit.json key names only; no semantic field values.",
+  "programmatic": "Own verify_comparison --native reads exact pinned original producer74+candidate and reader initial+additive and comparison files; no repair074. Full input receipts retained in original packet.",
+  "source_only_freeze_unchanged": true,
+  "historical_exposure_proof": false
+}

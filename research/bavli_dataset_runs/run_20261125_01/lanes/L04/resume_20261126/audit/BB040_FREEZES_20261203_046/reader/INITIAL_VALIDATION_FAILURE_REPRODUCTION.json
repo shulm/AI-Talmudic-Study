@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\David\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L04\\review_bava_batra_next20b_20261203\\verify_only.py",
+    "--initial-only"
+  ],
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L04\\review_bava_batra_next20b_20261203\\verify_only.py\", line 43, in <module>\n    assert scope in r['links'],('scope_link',rid)\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError: ('scope_link', 'bb040.read.a10.double.c')\n",
+  "purpose": "Reproduction of preserved initial extended-check failure; native initial validate_apply passes before the scope-link assertion. Original failed invocation preceded additive audit.",
+  "captured_utc": "2026-12-03T20:49:15.728891+00:00"
+}

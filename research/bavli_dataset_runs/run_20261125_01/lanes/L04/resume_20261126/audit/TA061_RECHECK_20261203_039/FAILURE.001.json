@@ -1,0 +1,10 @@
+{
+  "actual_utc": "2026-12-03T20:35:00.143597+00:00",
+  "cause": "Shell redirection created empty RECHECK.json before helper ran; strict frozen-result comparison correctly rejected the empty target.",
+  "correction": "Keep strict no-write helper unchanged. Generate in memory, then exclusively write result after run returns successfully; rerun all native checks.",
+  "error": "JSONDecodeError: Expecting value: line1 column1",
+  "failed_output": "RECHECK.failed001.empty",
+  "helper_sha256": "eb5358ab3ae206cd2b104b07ab69bdc15b67abae684e03d18c1200c05d1c0fdf",
+  "phase": "report_output_orchestration_after_all_native_delta_checks",
+  "semantic_or_frozen_side_changes": false
+}

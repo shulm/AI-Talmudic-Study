@@ -1,0 +1,13 @@
+TA062 is detached producer output only. No submit, ledger, ownership, commit or push occurred.
+
+Frozen proposal:22cc78669397f8be53b00d477e5d845af1d1fa95a99fe80c9800d98c64d787e5
+Frozen candidate:3101fe2df53f5a684e02e8d043fb1967ed3d465cb6fbc2591fdf8be8c9cc5797
+Base:a875a14cc869e309ce2e80412affe3ec5fc99c68c068f2eb28cfebe13ab8f811
+
+Reproduce with Python UTF8:
+python -X utf8 author062.py --verify-only
+Run from any directory; author062.py resolves the assigned worktree and immutable base explicitly. This mode writes no files and takes no canonical lock. It reads the pinned source, actual pinned native runner/schema/protocol, exact authority and neutral metadata, then replays all63 raw accepted proposal bytes, reauthors the deterministic frozen proposal and applies it to the full base. It checks byte equality of proposal, candidate and validation receipt against frozen files. Native validation covers full graph, source quotes and completed primary partitions. The stronger attribution-scope/link check covers the366-record transitive closure seeded by new records and all core-evidenced coverage records. Four inherited malformed scopes outside that closure remain enumerated; no whole-history scope PASS is claimed.
+
+20 core segments (26b14–27b4), eight passes each,160 cells; no context coverage. Projected781/895 complete each, next27b5.328 new records.27b5 dialogue continuation was read and annotated as context only. Context exposure and UTC are recorded in FREEZE.json. Exact inherited qualifications are hash-bound separately; no AI comparison, human certification, ML admission or semantic release qualification is conferred.
+
+Await independent frozen-reader comparison against these exact hashes. Preserve original artifacts and any later discrepancies or additive repairs. Root alone may submit after separately authorized exact promotion disposition.

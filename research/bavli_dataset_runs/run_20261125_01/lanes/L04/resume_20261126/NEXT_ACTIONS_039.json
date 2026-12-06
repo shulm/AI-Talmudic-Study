@@ -1,0 +1,59 @@
+{
+  "status": "PARTIAL_REQUIRED_WORK_REMAINS",
+  "utc": "2026-12-03T20:04:29.376564+00:00",
+  "supersedes_status_only": "NEXT_ACTIONS_038.json",
+  "canonical_coverage_each_layer": 3359,
+  "denominator": 13593,
+  "delivered": 0,
+  "eligible": 0,
+  "taanit": {
+    "status": "NEXT20B_WRITER_AND_SOURCE_READER_ACTIVE_UNDER028",
+    "snapshot": "4c9cce30eaac35e3d9c1c0e185f7f43823b955b289934edb34efb2ca3984d678",
+    "coverage_each_layer": 741,
+    "next": "26a:8",
+    "package": "packages/taanit/4c9cce30eaac35e3d9c1c0e185f7f43823b955b289934edb34efb2ca3984d678/PACKAGE.json",
+    "package_sha256": "4143b7b150e661bae4ce106a40e3bc06c49ef38bfae08a9e727c00bccafd4c3a",
+    "native_replay": "PASS_61_PROPOSALS",
+    "idempotency": "PASS_BOTH_NO_REGRESSION",
+    "deterministic_exports": "PASS_TWO_IDENTICAL",
+    "retained": "All inherited and reader-side qualifications; no whole-tractate acceptance",
+    "actual405_manifest": "audit/TA_ACTUAL405_20261203_023/FINAL_MANIFEST.json",
+    "next20_readiness": "audit/TA_NEXT20_READINESS_20261203_018",
+    "actual_starts": "audit/TA_NEXT20_READINESS_20261203_018/ACTUAL_STARTS.json"
+  },
+  "bava_batra": {
+    "status": "DETACHED_UNPROMOTED",
+    "canonical_coverage": 317,
+    "candidate_coverage": 337,
+    "repair038_recheck": "P01-P05/S02_CLOSED_THEN039_N03801_CLOSED",
+    "publication_scope": "Already frozen037 producer/reader provenance only",
+    "promotion_request": "audit/BB_RECHECK039_20261203_022/PROMOTION_REQUEST.json",
+    "technical_repair_intake": "audit/BB_REPAIR_INTAKE415_20261203_026/MANIFEST.json"
+  },
+  "avodah_zarah": {
+    "status": "DETACHED_UNPROMOTED",
+    "canonical_coverage": 195,
+    "candidate_coverage": 215,
+    "comparison": "024_BOUNDED_RECHECK_PASS_WITH_EXCEPTIONS",
+    "publication_scope": "Readiness only in this publication",
+    "reproducibility": "ADDITIVE_DETERMINISTIC_NATIVE_VERIFY_PASS_ORIGINAL_FAILURE_PRESERVED",
+    "promotion_request": "audit/AZ_RECHECK024_20261203_024/PROMOTION_REQUEST.json",
+    "restrictions": "Reader findings,F07/F08/F11,declarative dedup downstream enforcement untested; noadmission",
+    "source_intake": "audit/AZ_SOURCE_INTAKE414_20261203_025/MANIFEST.json"
+  },
+  "other_canonical_coverage": {
+    "pesachim": 236,
+    "nedarim": 1105,
+    "moed_katan": 512,
+    "makkot": 253
+  },
+  "authority": "Preserve Pesachim and Makkot epoch4 owners; no other canonical promotion authorized",
+  "next": [
+    "Freeze TA060 writer and independent source reader, then dispatch reserved comparator",
+    "Await BB exact promotion authorization;415technicalPASS captured",
+    "Await AZ originalcomparison/repairintakes and exact promotion authorization",
+    "Prepare Nedarim metadata-only next20 readiness without new semantic work",
+    "Preserve all draft/unmerged state and continue seven-tractate queue"
+  ],
+  "canonical_package_selection": "LANE_CHECKPOINT_015.json"
+}

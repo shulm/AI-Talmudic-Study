@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-06T19:29:45.797774+00:00",
+  "mode": "NONBLIND technical intake487; transition saved before comparison exposure",
+  "own_executions": [
+    {
+      "command": "python -B -X utf8 F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L04\\comparisons\\nedarim_next20c_20261206\\verify_only.py",
+      "exit_code": 0,
+      "full76_replay": true,
+      "candidate_sha256": "48c4ca81e3f8e96b71f0c32946ccbe5e61fa6e39b1fe25332fb3433d5d9e09a4",
+      "checked_result": {
+        "producer": {
+          "active_records": 11633,
+          "core_cells": 160,
+          "tails": [
+            "nd.r075.derivation.s"
+          ],
+          "new_or_reader_records_by_layer": {
+            "structure": 7,
+            "utterances": 88,
+            "attributions": 91,
+            "claims": 60,
+            "positions": 60,
+            "edges": 51,
+            "questions": 23
+          }
+        },
+        "reader": {
+          "active_records": 363,
+          "core_cells": 160,
+          "tails": [],
+          "new_or_reader_records_by_layer": {
+            "attributions": 89,
+            "claims": 69,
+            "positions": 37,
+            "questions": 31,
+            "utterances": 87,
+            "edges": 41,
+            "structure": 9
+          }
+        }
+      }
+    },
+    {
+      "command": "python -B -X utf8 F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L04\\comparisons\\nedarim_next20c_20261206\\verify_artifacts.py",
+      "exit_code": 0,
+      "result": {
+        "status": "PASS",
+        "core_cells": 160,
+        "producer_claims": 60,
+        "reader_active_claims": 69,
+        "reader_context_only_claims": 6,
+        "native_result_sha256": "ead36a7b16445505d7d8dddce46f3377c4d84788427c57237ea4fbeda74a6d89",
+        "canonical_unchanged": true,
+        "credit": 0,
+        "admission": false,
+        "ml_eligible": false
+      }
+    }
+  ],
+  "own_supplemental_checks": 75,
+  "answer_inventory_checks": "10 exact questions/evidence/incoming-edge sets pass",
+  "comparator_files_unchanged_after_execution": true,
+  "failures_this_intake": [],
+  "inherited_failure_receipts_preserved": true,
+  "qualification": "Own executions reproduce technical results; comparator semantic findings remain attributed. No new semantic reading, admission, eligibility or canonical writes. Self-reported chronology is not authenticated full runtime telemetry.",
+  "new_semantic_credit": 0
+}

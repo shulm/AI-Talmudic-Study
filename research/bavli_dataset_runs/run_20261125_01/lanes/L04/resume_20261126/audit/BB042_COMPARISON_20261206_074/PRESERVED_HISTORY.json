@@ -1,0 +1,253 @@
+{
+  "producer_prefreeze_failures": [
+    {
+      "file": "PREFREEZE_FAILURE001.json",
+      "sha256": "744fe8d69cca6d8358793315cb1dab65a88ac054066eacca970610e353446b04",
+      "content": {
+        "stage": "coverage serialization",
+        "error": "KeyError (15a:11, questions): missing explicit zero rationale",
+        "canonical_writes": 0
+      }
+    },
+    {
+      "file": "PREFREEZE_FAILURE002.json",
+      "sha256": "015c8fce0577450c5fb104259888166b53ec410495bb989427c3d7c43d41dbd1",
+      "content": {
+        "stage": "coverage serialization",
+        "error": "KeyError (15a:15, questions): missing explicit zero rationale",
+        "canonical_writes": 0
+      }
+    },
+    {
+      "file": "PREFREEZE_FAILURE003.json",
+      "sha256": "22b1cbf61f27aa37543195d60d085f32b0ea69529ce56926dd5ba74b886581d8",
+      "content": {
+        "stage": "whole-active attribution audit",
+        "error": "Inherited bb.r036.reopen_lemma.quoted_authority scope points to a claim, not utterance",
+        "disposition": "Explicit inherited typed scope exception; no mutation of old records",
+        "canonical_writes": 0
+      }
+    }
+  ],
+  "scope_clarification": {
+    "canonical_writes": 0,
+    "explanation": "The helper initially imposed an utterance-only convention on all inherited attribution scopes. The actual native schema permits a string scope and does not universally require an utterance target. A claim-scoped quoted-authority attribution can be valid. The frozen inventory calls the one claim-target row inherited_nonutterance_scope; this denotes a target-type difference from the new-window convention, not a schema violation. The 420 reported inventory entries must not be described as 420 malformed attributions.",
+    "historical_prose_scope_count": 419,
+    "new_window_convention": "All92 new attributions are utterance-scoped with exact evidence and links. This is a chosen stricter convention for this candidate, not a universal protocol requirement.",
+    "original_freeze_sha256": "443f370069374d9ef642af9e01e299c8303610a37c7b37ed2d3f51f915b6997f",
+    "original_validation_sha256": "be9131e381cd17e6ebafb817cd6a6fb5457f0e9a6ea7bb3f51d36f15f38354c4",
+    "prose_scope_limit": "These inherited free-text scopes do not resolve as typed record IDs; retained without repair or silent certification. Their original source semantics were not re-reviewed here.",
+    "schema_valid_claim_scope": [
+      {
+        "id": "bb.r036.reopen_lemma.quoted_authority",
+        "kind": "inherited_nonutterance_scope",
+        "scope": "bb.r036.reopen_lemma.c",
+        "target_layer": "claims"
+      }
+    ],
+    "status": "ADDITIVE_AUDIT_TERMINOLOGY_CORRECTION_NO_SEMANTIC_MUTATION"
+  },
+  "reader_initial_sha256": "5dfa72890a40f5a1f96cce53fef31027f934ed00e975aaecbb1c4358930582ba",
+  "reader_additives": [
+    {
+      "file": "selfaudit.additive.native.json",
+      "sha256": "2da694977caaad127de5e99b533fe958d8747d1b82b09e91fd43fa9c15f3cc0e"
+    },
+    {
+      "file": "selfaudit.second.native.json",
+      "sha256": "acce86e4748dc188c82e655ed4d23801449760997969ba66925722de5ee391d7"
+    }
+  ],
+  "reader_selfaudit_events": [
+    {
+      "category": "alternative_attribution",
+      "description": "Initial text preserved the alternatives, but candidate arrays incorrectly contained a single combined label. Now two alternatives are explicit; no order assignment or abbreviation expansion.",
+      "id": "SA1",
+      "initial_ids": [
+        "eight.deathq.a",
+        "eight.before.a",
+        "eight.after.a"
+      ],
+      "producer_comparison": false,
+      "refs": [
+        "Bava Batra 15a:4"
+      ],
+      "resolution": "corrected_additively"
+    },
+    {
+      "category": "typed_attribution",
+      "description": "Anonymous scholar is now typed anonymous with no invented identity candidate; Rabbi Samuel bar Nahmani attribution to אמר ליה is explicitly editorial reconstruction from the scene.",
+      "id": "SA2",
+      "initial_ids": [
+        "job.parable.a",
+        "job.parable.p",
+        "job.reply.a"
+      ],
+      "producer_comparison": false,
+      "refs": [
+        "Bava Batra 15a:15"
+      ],
+      "resolution": "corrected_additively"
+    },
+    {
+      "category": "span_composition",
+      "description": "Composite catalogue/reason/proof spans were marked atomic by the construction helper. Textual composition corrected while atomic authored-work claims remain separate.",
+      "id": "SA3",
+      "initial_ids": [
+        "order.prophets.u",
+        "hosea.firstq.u",
+        "hosea.johanan.u",
+        "hosea.group.u",
+        "isaiah.q.u",
+        "order.writings.u",
+        "ruth.name.u",
+        "david.ten.u",
+        "eight.reprise.u",
+        "eight.deathq.u",
+        "shimon.q.u",
+        "shimon.before.u",
+        "shimon.after.u",
+        "baruch.analogy.u",
+        "reading.rav.u",
+        "reading.both.u",
+        "david.reprise.u",
+        "ethan.proof.u",
+        "heman.proof.u",
+        "moses.job.reprise.u",
+        "levi.proof.u",
+        "job.lawgiver.u",
+        "rava.lexical.u",
+        "job.scene.u",
+        "job.reply.u",
+        "parable.analogy.u",
+        "author.moses0.u",
+        "author.moses1.u",
+        "author.moses2.u",
+        "author.joshua0.u",
+        "author.joshua1.u",
+        "author.samuel0.u",
+        "author.samuel1.u",
+        "author.samuel2.u",
+        "author.jeremiah0.u",
+        "author.jeremiah1.u",
+        "author.jeremiah2.u",
+        "author.hezekiah0.u",
+        "author.hezekiah1.u",
+        "author.hezekiah2.u",
+        "author.hezekiah3.u",
+        "author.assembly0.u",
+        "author.assembly1.u",
+        "author.assembly2.u",
+        "author.assembly3.u",
+        "author.ezra0.u",
+        "author.ezra1.u"
+      ],
+      "producer_comparison": false,
+      "refs": [
+        "Bava Batra 14b:8–15a:16"
+      ],
+      "resolution": "corrected_additively"
+    },
+    {
+      "category": "attribution_evidence",
+      "description": "Alternative-holder and inherited ר\"ש attribution records now point to the exact naming clauses; printed abbreviations are retained in surface labels. Broad initial claim evidence is preserved.",
+      "id": "SA4",
+      "initial_ids": [
+        "eight.deathq.a",
+        "eight.before.a",
+        "eight.after.a",
+        "shimon.before.a",
+        "shimon.after.a",
+        "baruch.analogy.a"
+      ],
+      "producer_comparison": false,
+      "refs": [
+        "Bava Batra 14b:8",
+        "Bava Batra 15a:4",
+        "Bava Batra 15a:5",
+        "Bava Batra 15a:6"
+      ],
+      "resolution": "corrected_additively"
+    },
+    {
+      "category": "omitted_relations",
+      "description": "Added explicit support-marker evidence, reprise quotation links, individual elder qualifications, and tree-protection answer link. These are source-derived omissions, not producer discrepancies.",
+      "id": "SA5",
+      "initial_ids": [],
+      "producer_comparison": false,
+      "refs": [
+        "Bava Batra 14b:12",
+        "Bava Batra 15a:3",
+        "Bava Batra 15a:4",
+        "Bava Batra 15a:7–15a:11",
+        "Bava Batra 15a:14"
+      ],
+      "resolution": "corrected_additively"
+    },
+    {
+      "category": "embedded_attribution",
+      "description": "Added distinct quoted-authority roles for Baruch and Moses within the cited/interpreted speech, without confusing them with local amoraic holders.",
+      "id": "SA6",
+      "initial_ids": [],
+      "producer_comparison": false,
+      "refs": [
+        "Bava Batra 15a:5",
+        "Bava Batra 15a:14"
+      ],
+      "resolution": "corrected_additively"
+    },
+    {
+      "category": "atomic_premises",
+      "description": "Separated the two factual premises of the grouping rationale: colocation and final-prophet chronology. Initial composite rationale remains as the answer.",
+      "id": "SA7",
+      "initial_ids": [],
+      "producer_comparison": false,
+      "refs": [
+        "Bava Batra 14b:9"
+      ],
+      "resolution": "corrected_additively"
+    },
+    {
+      "category": "selfaudit_introduced_relation_error",
+      "corrected_id": "sa.e.reading.rule.fix2",
+      "description": "The first self-audit introduced a misleading answer edge from Rav’s reading rule to the alignment question. Corrected to a qualification edge from the compatibility answer to Rav’s rule. This semantic defect is preserved even though native mechanical validation had passed.",
+      "id": "SA8",
+      "initial_selfaudit_id": "sa.e.reading.rule",
+      "ref": "Bava Batra 15a:6",
+      "resolution": "corrected_additively"
+    }
+  ],
+  "historical_projection": {
+    "file": "final.active.native.json",
+    "sha256": "2da694977caaad127de5e99b533fe958d8747d1b82b09e91fd43fa9c15f3cc0e",
+    "used_as_final": false
+  },
+  "final_projection": {
+    "file": "final.standalone.native.json",
+    "sha256": "9178acc17f29ffd2659f194fca49caa74c84b7626044992bc3f444980dabba78"
+  },
+  "inherited_qualifications": {
+    "bindings": [
+      {
+        "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\bava_batra\\detached_20261203_041\\QUALIFICATIONS.json",
+        "sha256": "ede5e391be2643cd252676fcfbb2cc69762102f6ac249b72541350d13c3dfeb7"
+      },
+      {
+        "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l04-production\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\lanes\\L04\\resume_20261126\\bava_batra\\detached_20261203_040\\INHERITED_QUALIFICATIONS.json",
+        "sha256": "d5390d4573e4efc4cc2b9f531481d1d4f2a5cd78cc35d2e5f211877fcdab061e"
+      },
+      {
+        "path": "C:\\Users\\David\\.codex\\worktrees\\bavli-global-coordination\\AI Talmudic Study\\research\\bavli_dataset_runs\\run_20261125_01\\releases\\continuation_20261203\\BAVA_BATRA_PROMOTION_AUTHORIZATION_039.json",
+        "sha256": "ad6f5813ed6ccb683a729790fe93acd7dc5ae47dfa8b4b4ff400234ca5963103"
+      }
+    ],
+    "canonical_base_sha256": "21a16722597dace6bd37fc6a9b58d4a827278526c9bcf644f8f8ec131befec59",
+    "preserve": [
+      "Original451 source and453 comparison; 458 repair limitations and462 exact publication checks.",
+      "G01/G02/G03/U01, historical prose claim-scope exceptions, original P01/P02/P03 and bounded same-comparator repair history.",
+      "No all-history semantic or all-pairs graph completeness certification; question alternatives partial; no source-witness adjudication or direct-speech export from anonymous reconstructed positions.",
+      "All inherited qualifications and Makkot/Pesachim epoch4 authority."
+    ],
+    "qualification": "Original451 source/453 comparison and P01/P02/P03 failures;458 bounded repair limitations;462 exact publication; G01/G02/G03/U01 and historical prose-scope exceptions retained. No all-history semantic or all-pairs graph completeness claim. No source-witness adjudication, origin-only direct speech export or ML eligibility."
+  }
+}

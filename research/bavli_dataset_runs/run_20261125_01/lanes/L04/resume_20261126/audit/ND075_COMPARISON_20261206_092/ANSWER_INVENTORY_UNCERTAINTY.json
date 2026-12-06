@@ -1,0 +1,151 @@
+{
+  "status": "FIELD_UNCERTAINTY_NOT_SCHEMA_FAILURE",
+  "reader_partial_without_explicit_answer_edge": [
+    {
+      "id": "ind77.confirmation.reason.q",
+      "evidence": [
+        {
+          "end_char": 99,
+          "quote": "השתא יש לומר הפר זה בלא זה ולא כלום קיים אחד מהן למה לי",
+          "segment_id": "seg_c0801daa1246d23564a2",
+          "start_char": 44
+        }
+      ],
+      "other_incoming_edges": []
+    },
+    {
+      "id": "ind77.derive.both.q",
+      "evidence": [
+        {
+          "end_char": 82,
+          "quote": "אימא תרוייהו בנשואה",
+          "segment_id": "seg_3c93efafa73885d9c454",
+          "start_char": 63
+        }
+      ],
+      "other_incoming_edges": []
+    },
+    {
+      "id": "ind77.derive.implicit.q",
+      "evidence": [
+        {
+          "end_char": 20,
+          "quote": "ולאו ממילא שמעת מינה",
+          "segment_id": "seg_3e0a9f1e84cfca9db720",
+          "start_char": 0
+        }
+      ],
+      "other_incoming_edges": []
+    },
+    {
+      "id": "ind77.alone.father.q",
+      "evidence": [
+        {
+          "end_char": 19,
+          "quote": "אימא אב לחודיה מיפר",
+          "segment_id": "seg_b6cf083e9f384b6f98b2",
+          "start_char": 0
+        }
+      ],
+      "other_incoming_edges": []
+    },
+    {
+      "id": "ind77.alone.fatherverse.q",
+      "evidence": [
+        {
+          "end_char": 74,
+          "quote": "א\"כ (במדבר ל, ד) ואסרה איסר בית אביה יניא אותה למה לי",
+          "segment_id": "seg_b6cf083e9f384b6f98b2",
+          "start_char": 21
+        }
+      ],
+      "other_incoming_edges": [
+        {
+          "content": {
+            "explicitness": "source_explicit",
+            "relation": "support",
+            "source_id": "ind77.alone.fatherlogic.c",
+            "target_id": "ind77.alone.fatherverse.q"
+          },
+          "evidence": [
+            {
+              "end_char": 132,
+              "quote": "השתא י\"ל במקום ארוס מיפר אב לחודיה שלא במקום ארוס מיבעיא",
+              "segment_id": "seg_b6cf083e9f384b6f98b2",
+              "start_char": 76
+            }
+          ],
+          "id": "ind77.audit.fatheranswer",
+          "layer": "edges",
+          "links": [
+            "ind77.alone.fatherlogic.c",
+            "ind77.alone.fatherverse.q"
+          ],
+          "origin": "source_paraphrase",
+          "uncertainty": []
+        }
+      ]
+    },
+    {
+      "id": "ind77.alone.arus.q",
+      "evidence": [
+        {
+          "end_char": 37,
+          "quote": "אימא  אב ליבעי ארוס וארוס לחודיה מיפר",
+          "segment_id": "seg_a24aea28e478ee2dae54",
+          "start_char": 0
+        }
+      ],
+      "other_incoming_edges": []
+    },
+    {
+      "id": "ind77.context.prior.q",
+      "evidence": [
+        {
+          "end_char": 63,
+          "quote": "אימא (במדבר ל, יא) אם בית אישה נדרה לומר שאין הבעל מיפר בקודמין",
+          "segment_id": "seg_4b62894be4c79f49db64",
+          "start_char": 0
+        }
+      ],
+      "other_incoming_edges": []
+    },
+    {
+      "id": "ind77.audit.father_rhetoric",
+      "evidence": [
+        {
+          "end_char": 132,
+          "quote": "שלא במקום ארוס מיבעיא",
+          "segment_id": "seg_b6cf083e9f384b6f98b2",
+          "start_char": 111
+        }
+      ],
+      "other_incoming_edges": []
+    },
+    {
+      "id": "ind77.audit.arus_rhetoric",
+      "evidence": [
+        {
+          "end_char": 82,
+          "quote": "שלא במקום אב מיבעיא",
+          "segment_id": "seg_6571d30f419fa3e2bbe6",
+          "start_char": 63
+        }
+      ],
+      "other_incoming_edges": []
+    },
+    {
+      "id": "ind77.audit.partnership_rhetoric",
+      "evidence": [
+        {
+          "end_char": 25,
+          "quote": "אלא לאו משום שותפותיה דאב",
+          "segment_id": "seg_014a3baddf333ae0eb86",
+          "start_char": 0
+        }
+      ],
+      "other_incoming_edges": []
+    }
+  ],
+  "restriction": "No automatic bulk relabeling, no source-answer absence inference, no choice-QA certification. Producer none at67b5 retains context answer in scope notes without manufacturing core endpoint."
+}

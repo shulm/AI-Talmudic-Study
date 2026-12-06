@@ -1,0 +1,23 @@
+{
+  "status": "ACTUAL_CAPACITY_PROBES_ACKNOWLEDGED_PENDING_AUTHORITY",
+  "writer": {
+    "agent": "/root/ta060_writer",
+    "utc": "2026-12-03 19:57:51 UTC",
+    "exposure": "instructions+clock only"
+  },
+  "source_only_reader": {
+    "agent": "/root/ta060_fresh_reader",
+    "utc": "2026-12-03 19:57:47 UTC",
+    "exposure": "instructions+clock only; no handoff/producer/reviews/source"
+  },
+  "distinct_comparator": {
+    "agent": "/root/ta060_comparator",
+    "utc": "2026-12-03 19:58:03 UTC",
+    "exposure": "instructions+clock only"
+  },
+  "configured_concurrent_slots": 4,
+  "execution_plan": "Writer and source-only reader concurrent; comparator only after both freeze. Existing AZ repair may finish alongside pair. Root remains sole canonical submitter after exact promotion authority.",
+  "readiness_sha256": "448e4f30e3b31b5e6d32139ec10139b114c9c12dfa979286ab374e53146ff7a4",
+  "neutral_sha256": "9a6ef09be2896df3c5e8d41f2cd2e527c92869be47327faccc73e253408f7001",
+  "no_new_semantic_work": true
+}
