@@ -1,0 +1,113 @@
+{
+  "findings": [
+    {
+      "assessment": "The native text has an explicit elaborative כיצד. Coverage says none_found_after_pass and No explicit question; the two answering examples have claims but no example/answer links. This is a source-feature omission, not a disagreement about the legal outcomes.",
+      "evidence": "כיצד נתן סלע והעשיר אינו נותן כלום פחות מסלע והעשיר נותן חמשים סלע",
+      "id": "C01",
+      "layers": [
+        "utterances",
+        "questions",
+        "edges",
+        "reconciliation"
+      ],
+      "ordinals": [
+        227
+      ],
+      "record_ids": [
+        "ar.e3.b012.utterance227",
+        "ar.e3.b012.paid_sela_enriched",
+        "ar.e3.b012.under_sela_enriched"
+      ],
+      "repair": "Add a source-explicit elaborative question asking how the range rule is illustrated; connect both payment/enrichment examples as answers or explanations. Update utterance, questions, edges and reconciliation cells and source-pass observations. Keep both existing claims and their temporal/valuation conditions.",
+      "severity": "required_repair",
+      "title": "Explicit כיצד omitted from question pass"
+    },
+    {
+      "assessment": "The composite utterance textual_voice is Rav himself. Rav explicitly owns the wig clarification; the following טעמא... inference has no named speaker. The separate anonymous frame is too unspecific to repair the composite named ownership. The legal branch already has appropriate contextual qualification.",
+      "evidence": "אמר רב בפאה נכרית טעמא דאמרה תנו הא לא אמרה תנו גופה הוא ומיתסר",
+      "id": "C02",
+      "layers": [
+        "utterances",
+        "attributions",
+        "reconciliation"
+      ],
+      "ordinals": [
+        217
+      ],
+      "record_ids": [
+        "ar.e3.b012.utterance217",
+        "ar.e3.b012.frame217",
+        "ar.e3.b012.rav_hair"
+      ],
+      "repair": "Restrict Rav ownership to אמר רב בפאה נכרית; identify the subsequent instruction/no-instruction inference as anonymous. Tighten frame/attribution scope and matching observations; preserve the attachment qualification from220 and do not invent a different legal result.",
+      "severity": "required_repair",
+      "title": "Composite utterance overstates Rav ownership"
+    },
+    {
+      "assessment": "The source names Rava in the opening comment, but does not renew his attribution at כי קמיבעיא. Candidate claim says Rava places the inquiry on a peg and the position holder is unqualified Rava. The (לא) warning protects textual polarity but does not protect attribution scope.",
+      "evidence": "ואמר רבא בפאה נכרית (לא) קמיבעיא ליה כי קמיבעיא ליה לר' יוסי בר' חנינא דתלי בסיכתא",
+      "id": "C03",
+      "layers": [
+        "utterances",
+        "claims",
+        "attributions",
+        "positions",
+        "reconciliation"
+      ],
+      "ordinals": [
+        219
+      ],
+      "record_ids": [
+        "ar.e3.b011.context.hanging_wig",
+        "ar.e3.b011.context.hanging_wig.p",
+        "ar.e3.b011.context.rava_wig",
+        "ar.e3.b012.utterance219",
+        "ar.e3.b012.frame219"
+      ],
+      "repair": "Supersede hanging_wig and its position to describe the peg clause as anonymous explanatory clarification, or explicitly uncertain speaker attribution. Restrict Rava attribution to the named opening, preserving literal (לא) and no polarity-dependent ruling. Revise dependent edges/coverage and utterance/frame with explicit supersession; do not silently rewrite frozen records.",
+      "severity": "required_repair",
+      "title": "Peg clarification attributed conclusively to Rava"
+    },
+    {
+      "assessment": "The support notice is preserved in attribution and prose, but the graph lacks the explicit supporting-baraita-to-alternative-account support relation. Existing hair_alternative qualifies the Mishnah; alternative_permission_reason runs from timing explanation to hair permission and is an editorial inference. Neither represents תניא כוותיה. Rav parallel support has its own typed edge.",
+      "evidence": "תני לוי כוותיה דר\"נ בר יצחק; תניא כוותיה דרב נחמן בר יצחק",
+      "id": "C04",
+      "layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "ordinals": [
+        223,
+        225
+      ],
+      "record_ids": [
+        "ar.e3.b011.context.woman_hair_alternative",
+        "ar.e3.b011.context.woman_death",
+        "ar.e3.b012.nahman_yitzhak_support",
+        "ar.e3.b012.alternative_permission_reason"
+      ],
+      "repair": "Add a source-explicit support relation from the alternative supporting baraita to the alternative explanation/position, with evidence for the223 notice and225 delivery as applicable. Preserve literal Nahman at222 and full Nahman bar Yitzhak support labels, and preserve both rival baraitot. Update affected edges/reconciliation observations.",
+      "severity": "required_repair",
+      "title": "Alternative baraita support relation absent from typed graph"
+    }
+  ],
+  "qualifications": [
+    "AI provisional scholarly comparison, not expert certification or halachic ruling.",
+    "Broad evidence spans were verified against native source; typed semantic completeness is assessed separately from replay.",
+    "Question answer_set_status partial is not treated as claim that local answer is absent when explicit answer edges exist.",
+    "No canonical promotion, admission, ML eligibility, or block2/3 activation.",
+    "Two broad inferential hair records use source_paraphrase but explicitly label their explanatory inference in uncertainty; no unquoted hair-does-not-die statement is presented as literal. This is not a blocking semantic discrepancy."
+  ],
+  "scope": "20 cores210–229,160 cells,16 inherited structure/reconciliation changes; native continuation202–241 read only to assess this scope",
+  "status": "REPAIRS_REQUIRED",
+  "unresolved": [
+    {
+      "issue": "Literal parenthesized (לא) first-clause polarity remains unresolved; keep both textual caution and limited attribution. No variant-edition adjudication performed.",
+      "ref": "Arakhin7b7"
+    },
+    {
+      "issue": "Literal Nahman versus contextual/full Nahman bar Yitzhak labels remain unresolved identity tension; candidate already preserves it.",
+      "ref": "Arakhin7b10"
+    }
+  ]
+}

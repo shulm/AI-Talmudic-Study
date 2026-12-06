@@ -1,0 +1,48 @@
+{
+  "admission": false,
+  "agent_hours": null,
+  "base_snapshot_sha256": "46314fde3ca51e361d6eaef4b376662e9417d8d16f68ebc070d534a981f27e9f",
+  "candidate_each_layer": 230,
+  "candidate_sha256": "0ad54ac316e3b6118658b9a97f6f7f3a767000a11a6af710ca3f3d0dec00106b",
+  "canonical_each_layer": 210,
+  "canonical_submit": false,
+  "core_ordinals": [
+    210,
+    229
+  ],
+  "core_refs": [
+    "Arakhin 7a:19",
+    "Arakhin 7b:17"
+  ],
+  "created_utc": "2026-12-06T18:44:05.149599+00:00",
+  "effort_limit": "Elapsed timestamps in frozen worker receipts; total agent-hours unavailable, failures retained",
+  "epoch": 3,
+  "files": {
+    "independent_comparison\\MANIFEST.json": "bf5998cdfcdc686aaa92424561c5031dccc07c20d18b99328115114590b57e13",
+    "independent_source_reader\\freeze_manifest.json": "10bacddee1b858ab257873d90400083c3c558be85d77ceff33375a95f04bb5e7",
+    "producer_v4\\FREEZE_MANIFEST.json": "1ebf50e613932de517ee496b8ee888dc528f7f533b958a9aedc1eaabecbac0a3",
+    "producer_v4\\MANIFEST.json": "e180107ae03e2da75b41eb7846b3d069f1be00a40e4c94f3761bebe7662f5da3",
+    "v3_recheck\\MANIFEST.json": "a74af6d59e56a113d4b703e7397f5e926e1eb93c10e267ac8a9128f165047ff4",
+    "v4_recheck\\MANIFEST.json": "002188569d9ccffb17e4d185cac800b104b8703b61673f96e02ff43b380dcfcb"
+  },
+  "inherited_updates": 16,
+  "ml_eligible": false,
+  "new_cells": 160,
+  "owner": "L03/arakhin",
+  "proposal_sha256": "21fa38b30f2a5d435369274c46d2df5d3a5abb891be5ef7c496e54613161581f",
+  "resume": [
+    "Recover exact producer_v4 and review chain; do not rerun source reader/producer",
+    "Coordinator must authorize exact proposal/candidate before canonical submit",
+    "Then recheck unchanged base/owner/source; submit only final v4; verify idempotency, full replay, identical exports and separate actual review",
+    "Blocks2/3 require explicit predecessor binding after verified promotion"
+  ],
+  "retained": [
+    "Original source parenthetical (לא) polarity uncertainty",
+    "Literal Nahman naming variation",
+    "All prior restrictions and15repair records",
+    "v1 four findings, v2 stale observation prose, v3 stale coverage rationale; prior versions retained",
+    "No new independent source reading claimed for repair rechecks"
+  ],
+  "status": "COMPARATOR_PASS_WITH_RETAINED_SOURCE_UNCERTAINTIES_AWAITING_EXACT_PROMOTION_AUTHORITY",
+  "validation": "Native detached replay;51 deterministic exports;160 rebound observations;297 final manifest members verified by lead"
+}

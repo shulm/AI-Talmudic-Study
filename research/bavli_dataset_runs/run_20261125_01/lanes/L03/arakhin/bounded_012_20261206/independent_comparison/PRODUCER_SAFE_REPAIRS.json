@@ -1,0 +1,99 @@
+{
+  "candidate_sha256": "ddb5907ce0bd7b63f4c27953db74f658e3395b00856d288eeae5a4b76b63df18",
+  "proposal_sha256": "8c7046d92e549f3e820d0d1eb7b6c34073a5941b7292a485a0123bc83bb2695e",
+  "repairs": [
+    {
+      "evidence": "כיצד נתן סלע והעשיר אינו נותן כלום פחות מסלע והעשיר נותן חמשים סלע",
+      "id": "C01",
+      "layers": [
+        "utterances",
+        "questions",
+        "edges",
+        "reconciliation"
+      ],
+      "ordinals": [
+        227
+      ],
+      "record_ids": [
+        "ar.e3.b012.utterance227",
+        "ar.e3.b012.paid_sela_enriched",
+        "ar.e3.b012.under_sela_enriched"
+      ],
+      "repair": "Add a source-explicit elaborative question asking how the range rule is illustrated; connect both payment/enrichment examples as answers or explanations. Update utterance, questions, edges and reconciliation cells and source-pass observations. Keep both existing claims and their temporal/valuation conditions.",
+      "severity": "required_repair",
+      "title": "Explicit כיצד omitted from question pass"
+    },
+    {
+      "evidence": "אמר רב בפאה נכרית טעמא דאמרה תנו הא לא אמרה תנו גופה הוא ומיתסר",
+      "id": "C02",
+      "layers": [
+        "utterances",
+        "attributions",
+        "reconciliation"
+      ],
+      "ordinals": [
+        217
+      ],
+      "record_ids": [
+        "ar.e3.b012.utterance217",
+        "ar.e3.b012.frame217",
+        "ar.e3.b012.rav_hair"
+      ],
+      "repair": "Restrict Rav ownership to אמר רב בפאה נכרית; identify the subsequent instruction/no-instruction inference as anonymous. Tighten frame/attribution scope and matching observations; preserve the attachment qualification from220 and do not invent a different legal result.",
+      "severity": "required_repair",
+      "title": "Composite utterance overstates Rav ownership"
+    },
+    {
+      "evidence": "ואמר רבא בפאה נכרית (לא) קמיבעיא ליה כי קמיבעיא ליה לר' יוסי בר' חנינא דתלי בסיכתא",
+      "id": "C03",
+      "layers": [
+        "utterances",
+        "claims",
+        "attributions",
+        "positions",
+        "reconciliation"
+      ],
+      "ordinals": [
+        219
+      ],
+      "record_ids": [
+        "ar.e3.b011.context.hanging_wig",
+        "ar.e3.b011.context.hanging_wig.p",
+        "ar.e3.b011.context.rava_wig",
+        "ar.e3.b012.utterance219",
+        "ar.e3.b012.frame219"
+      ],
+      "repair": "Supersede hanging_wig and its position to describe the peg clause as anonymous explanatory clarification, or explicitly uncertain speaker attribution. Restrict Rava attribution to the named opening, preserving literal (לא) and no polarity-dependent ruling. Revise dependent edges/coverage and utterance/frame with explicit supersession; do not silently rewrite frozen records.",
+      "severity": "required_repair",
+      "title": "Peg clarification attributed conclusively to Rava"
+    },
+    {
+      "evidence": "תני לוי כוותיה דר\"נ בר יצחק; תניא כוותיה דרב נחמן בר יצחק",
+      "id": "C04",
+      "layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "ordinals": [
+        223,
+        225
+      ],
+      "record_ids": [
+        "ar.e3.b011.context.woman_hair_alternative",
+        "ar.e3.b011.context.woman_death",
+        "ar.e3.b012.nahman_yitzhak_support",
+        "ar.e3.b012.alternative_permission_reason"
+      ],
+      "repair": "Add a source-explicit support relation from the alternative supporting baraita to the alternative explanation/position, with evidence for the223 notice and225 delivery as applicable. Preserve literal Nahman at222 and full Nahman bar Yitzhak support labels, and preserve both rival baraitot. Update affected edges/reconciliation observations.",
+      "severity": "required_repair",
+      "title": "Alternative baraita support relation absent from typed graph"
+    }
+  ],
+  "requirements": [
+    "Use new immutable proposal/candidate and explicit supersession.",
+    "Refresh all dependent records, cells and source observations; preserve historical15 repair records.",
+    "Do not change source, frozen v1 package, canonical pointer or owner.",
+    "Resubmit exact new hashes for comparator targeted recheck; repairs do not self-authorize promotion."
+  ],
+  "role": "comparator repair directions only; no full reader disclosure"
+}

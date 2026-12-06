@@ -1,0 +1,48 @@
+{
+  "admission": false,
+  "adopted_at_utc": "2026-12-06T18:58:34.536730+00:00",
+  "authority": "GLOBAL_COORDINATOR /root",
+  "base_snapshot_sha256": "46314fde3ca51e361d6eaef4b376662e9417d8d16f68ebc070d534a981f27e9f",
+  "draft_sha256": "b052d84654baa84c4794547bc22325f587b0c1fc9fa95b20e1b2f00ac4817620",
+  "expected_completed_each_pass": 230,
+  "job_dir": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L03\\bavli_arakhin",
+  "job_id": "bavli_arakhin",
+  "ml_eligible": false,
+  "new_core_count": 20,
+  "new_layer_cells": 160,
+  "ordered_steps": [
+    {
+      "expected_snapshot_sha256": "0ad54ac316e3b6118658b9a97f6f7f3a767000a11a6af710ca3f3d0dec00106b",
+      "proposal_path": "F:\\Sefaria_QA\\resume_20261206\\wave_queues\\Arakhin\\block_01\\returned_artifacts\\producer_v4\\INITIAL_PROPOSAL.json",
+      "proposal_sha256": "21fa38b30f2a5d435369274c46d2df5d3a5abb891be5ef7c496e54613161581f"
+    }
+  ],
+  "owner": {
+    "epoch": 3,
+    "owner": "L03/arakhin"
+  },
+  "promotion_authorized": true,
+  "protocol_sha256": "ee727cd4cb9f19f893a2d4f2232c7df0e9e323647d7336c6eae3edbc86b1ceb2",
+  "publication_authorized": true,
+  "publication_scope": "Only exact first20 finalv4 candidate/review/history and actual package; preserve all intermediate failed candidates and verification failures. No futureblock outputs.",
+  "recovery_rule": "Require exact46314 base owner3. Submit finalv4 directly once; if already exact0ad54 final verify without regression. Reject other current states. No coverageledger increase until verified actual receipts.",
+  "review_handoff": {
+    "path": "F:\\Sefaria_QA\\resume_20261206\\wave_queues\\Arakhin\\block_01\\returned_artifacts\\PROMOTION_READY_HANDOFF.json",
+    "sha256": "1d4539203ba9209a59a37f1bef03c567b04cf2f038587b53643a8205939768c1"
+  },
+  "rules": [
+    "Submit only final direct-base repaired proposal; never submit superseded detached candidates.",
+    "Recheck live source/owner/epoch/base immediately before submit; preserve immutable proposals and judgments.",
+    "Verify full final replay, idempotent resubmit with no pointer regression, paired identical exports, exact publication and distinct actual audit.",
+    "All comparator restrictions, anonymous alternatives, source uncertainties, prior failed candidates and review defects remain attached.",
+    "Blocks2/3 remain inactive until explicit actual predecessor binding; no admission or ML eligibility."
+  ],
+  "schema_sha256": "43638e2127e40eeb33124f5e884c980bcf8bd7a6a84ba37896b1c8f65cd7f7aa",
+  "source_sha256": "1a25d9524ec1d35eee64749794e158a24bfa10177bc9c6db56b4fca6adbc9ed4",
+  "status": "AUTHORIZED_EXACT_SINGLE_FINAL_V4_PROMOTION",
+  "tractate": "Arakhin",
+  "verification": {
+    "path": "F:\\Sefaria_QA\\resume_20261206\\firstwave_promotion_preflight\\Arakhin\\VERIFICATION.json",
+    "sha256": "5e7f88a2b79c2432c16bf35b700232dba3f92ff131902a7f506bed3ca931a6fa"
+  }
+}
