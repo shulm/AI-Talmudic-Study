@@ -1,0 +1,383 @@
+{
+  "actual_utc": "2026-12-06T18:44:56.816981+00:00",
+  "input_pins": {
+    "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\ARTIFACT_MANIFEST.json": "b43d2e9a1630c4c285c280c8b3fc95a34129ea0fdfb66afe405e38ae8be25e4c",
+    "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\proposal.json": "b9bbb0841dfc0cece7717812b3c6a87809a590a6e1874ab8f74cc24706b71693",
+    "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\candidate_snapshot.json": "479ac7eb20df29dc98e13ce545ebb3c36f58e94ca1fe165d52d4f17ee008d2bd",
+    "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_source\\FINAL_MANIFEST.json": "efe9b934d7ab9a9726cec0966b1b2bdeaec9e0c88c34c17cc1f2e9b2a6b6e1df",
+    "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_source\\FINAL_NATIVE_READING.json": "6671c9de7d69a99e650e24a84811c35dae1789aca9ecab9db70bcfaa614b373c"
+  },
+  "manifest_checks": [
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\ARTIFACT_MANIFEST.json",
+      "sha256": "b43d2e9a1630c4c285c280c8b3fc95a34129ea0fdfb66afe405e38ae8be25e4c",
+      "members": 47
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_source\\FIRST_FREEZE_MANIFEST.json",
+      "sha256": "434f441bf8eff1f583562f25ad7084a72a03b2ef0cac1394304fd06eb6884ff8",
+      "members": 5
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_source\\FINAL_MANIFEST.json",
+      "sha256": "efe9b934d7ab9a9726cec0966b1b2bdeaec9e0c88c34c17cc1f2e9b2a6b6e1df",
+      "members": 7
+    }
+  ],
+  "source_sha256": "1867903e8e200a22b7931d936bfdd6cc2fb9fc032c425427cba695944650fd87",
+  "runner_sha256": "b929c6bb529eb27c306d925bc234cfa051ea199fd7dcbce4be0a3be4673f8dc0",
+  "native_producer_delta_on_pinned34_base": "PASS; records/coverage/open_tails equal candidate",
+  "historical34_replay": "Parent reported PASS; comparator validates delta on pinned base, does not claim a fresh full-chain replay",
+  "reader_first_correction_resolved": "PASS",
+  "source_quote_offsets": "PASS every producer and reader record against original text",
+  "native_graph_FK_active_dependencies_partitions_tails": "PASS both states",
+  "producer_record_counts": {
+    "structure": 7,
+    "utterances": 20,
+    "attributions": 29,
+    "claims": 58,
+    "positions": 58,
+    "edges": 51,
+    "questions": 11
+  },
+  "reader_record_counts": {
+    "structure": 7,
+    "utterances": 75,
+    "claims": 61,
+    "attributions": 61,
+    "positions": 61,
+    "edges": 46,
+    "questions": 14
+  },
+  "producer_tails": [
+    "mg01_s_g",
+    "mg02_s",
+    "mg25_s_languages",
+    "mg26_s_ptolemy",
+    "mg29d_s_vayehi",
+    "mg31d_s_vayehi",
+    "mg31d_s_yehoshua",
+    "mg32d_s_rejoicing",
+    "mg35d_s_chronology"
+  ],
+  "reader_tails": [
+    "ind.m01.structure.chronology"
+  ],
+  "core_cells": 160,
+  "producer_zero_cells": 11,
+  "reader_zero_cells": 15,
+  "observation_cells": 31,
+  "dependencies": "PASS exact new record dependency sets and context spans",
+  "observations": [
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_15_questions.json",
+      "sha256": "8aced9638e40cdbdbe745ca6e1af2b602c0db71cdd01d7455d7450fb16741e70",
+      "ref": "Megillah 11a:15",
+      "layer": "questions",
+      "assessments": [
+        "Rav name interpretation: brother/peer of the head refers to Nebuchadnezzar. Nebuchadnezzar killed/destroyed; Ahasuerus intended killing/destruction. Daniel head proof and Ezra accusation proof distinct. Embedded proofs have named scope but unmarked voice; no biological sibling fact inferred. This exact source segment gives a declarative exposition, mapping, cited proof or resolution; it contains no new explicit interrogative or rhetorical challenge."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_15_reconciliation.json",
+      "sha256": "51b4f80fed6b7b66382964a1bf2fd07de3b94835e3f8de77f7d4aed29e77cbd4",
+      "ref": "Megillah 11a:15",
+      "layer": "reconciliation",
+      "assessments": [
+        "Rav name interpretation: brother/peer of the head refers to Nebuchadnezzar. Nebuchadnezzar killed/destroyed; Ahasuerus intended killing/destruction. Daniel head proof and Ezra accusation proof distinct. Embedded proofs have named scope but unmarked voice; no biological sibling fact inferred."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_16_questions.json",
+      "sha256": "87adde676375be35fdffd1920545f887d8626480ed5658239a23d637b58c0df2",
+      "ref": "Megillah 11a:16",
+      "layer": "questions",
+      "assessments": [
+        "Shmuel blackened faces, Yohanan aching head remembrance, Hanina impoverishment are three named name interpretations. Hanina tax verse proof stays within scope with unmarked historical voice. No mutual refutation or exclusive answer-set closure. This exact source segment gives a declarative exposition, mapping, cited proof or resolution; it contains no new explicit interrogative or rhetorical challenge."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_16_reconciliation.json",
+      "sha256": "af22931577360c3094c72e19565d669143ada5ecccc9d147e6cd6c39398dcadf",
+      "ref": "Megillah 11a:16",
+      "layer": "reconciliation",
+      "assessments": [
+        "Shmuel blackened faces, Yohanan aching head remembrance, Hanina impoverishment are three named name interpretations. Hanina tax verse proof stays within scope with unmarked historical voice. No mutual refutation or exclusive answer-set closure."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_17_questions.json",
+      "sha256": "c97298506188c4e19022cb4de62f9671aa604afa6eaf5cb11c4cb369881c51e6",
+      "ref": "Megillah 11a:17",
+      "layer": "questions",
+      "assessments": [
+        "Four separate הוא identity occurrences: Ahasuerus, Esau, Dathan/Abiram, Ahaz consistently wicked. Preserve all source repetitions rather than a single generic identity claim. This exact source segment gives a declarative exposition, mapping, cited proof or resolution; it contains no new explicit interrogative or rhetorical challenge."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_17_edges.json",
+      "sha256": "1b85b5efd3b3433abdcd3de6318256b4f9721f85dd4ef75fca149454b7457be6",
+      "ref": "Megillah 11a:17",
+      "layer": "edges",
+      "assessments": [
+        "Four separate הוא identity occurrences: Ahasuerus, Esau, Dathan/Abiram, Ahaz consistently wicked. Preserve all source repetitions rather than a single generic identity claim. No further explicit argument relation is supplied between this opening verse/mapping and another claim in this segment. Common prologue scope is retained, but adjacency to different speakers is not an objection."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_17_reconciliation.json",
+      "sha256": "85ad55fe6b7040b96b5bb000cb489a6945f38120143630cf297f389c0f892516",
+      "ref": "Megillah 11a:17",
+      "layer": "reconciliation",
+      "assessments": [
+        "Four separate הוא identity occurrences: Ahasuerus, Esau, Dathan/Abiram, Ahaz consistently wicked. Preserve all source repetitions rather than a single generic identity claim."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_18_questions.json",
+      "sha256": "de278ad63aaeb7c3936c1423fe54ed0070bb3694cab4a9dc5de633564647eedc",
+      "ref": "Megillah 11a:18",
+      "layer": "questions",
+      "assessments": [
+        "Three contrasting identity occurrences: Abraham righteousness; Aaron/Moses righteousness; David continued smallness explained as humility before greater Torah/wisdom both youth and kingship. No literal perpetual minor age inferred. This exact source segment gives a declarative exposition, mapping, cited proof or resolution; it contains no new explicit interrogative or rhetorical challenge."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_18_reconciliation.json",
+      "sha256": "59b7788d750805fbbdf7d18bda11b519623ca7e7b6824380473c2e9a13be6822",
+      "ref": "Megillah 11a:18",
+      "layer": "reconciliation",
+      "assessments": [
+        "Three contrasting identity occurrences: Abraham righteousness; Aaron/Moses righteousness; David continued smallness explained as humility before greater Torah/wisdom both youth and kingship. No literal perpetual minor age inferred."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_19_questions.json",
+      "sha256": "421f66cb46e8fb0b03719826ceed02c50de490010deb5dd50b0567c4429a829c",
+      "ref": "Megillah 11a:19",
+      "layer": "questions",
+      "assessments": [
+        "Rav says self-accession; anonymous אמרי לה versions praise unmatched suitability or condemn unfitness overcome by money. Both versions retained; not two attributed Rav retractions. This exact source segment gives a declarative exposition, mapping, cited proof or resolution; it contains no new explicit interrogative or rhetorical challenge."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_19_reconciliation.json",
+      "sha256": "ca6de1911ff5b6d234a7b9d685ecc2c238318bbedac138edbeeef357364e7fc2",
+      "ref": "Megillah 11a:19",
+      "layer": "reconciliation",
+      "assessments": [
+        "Rav says self-accession; anonymous אמרי לה versions praise unmatched suitability or condemn unfitness overcome by money. Both versions retained; not two attributed Rav retractions."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_20_questions.json",
+      "sha256": "afa98bb4c7d9501cbd7a5b0b60ec2682e6ed8b9aeb8846a1e03257c56e62f6e0",
+      "ref": "Megillah 11a:20",
+      "layer": "questions",
+      "assessments": [
+        "Explicit Rav/Shmuel חד אמר/וחד אמר: India/Cush opposite ends versus neighboring exemplars of whole-world rule. Named order does not identify holders; no resolution in read continuation. This exact source segment gives a declarative exposition, mapping, cited proof or resolution; it contains no new explicit interrogative or rhetorical challenge."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_20_reconciliation.json",
+      "sha256": "845b6806db83b54767a8299348ba8dccb5a8862c0caf4ec0dc9782c71a4a1c7f",
+      "ref": "Megillah 11a:20",
+      "layer": "reconciliation",
+      "assessments": [
+        "Explicit Rav/Shmuel חד אמר/וחד אמר: India/Cush opposite ends versus neighboring exemplars of whole-world rule. Named order does not identify holders; no resolution in read continuation."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_21_questions.json",
+      "sha256": "b00b7858b85a61b19f9b335683338dc50964034b2401f2cf3438f1cb4675af52",
+      "ref": "Megillah 11a:21",
+      "layer": "questions",
+      "assessments": [
+        "Separate Rav/Shmuel anonymous-order pair for Tiphsah/Gaza; distant endpoints versus neighboring exemplars. Explicit כיוצא analogy to prior passage; do not transfer anonymous holder identity across occurrences. This exact source segment gives a declarative exposition, mapping, cited proof or resolution; it contains no new explicit interrogative or rhetorical challenge."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_21_reconciliation.json",
+      "sha256": "6907b8ecf5335b20b1e942f3b5f3205db395a88ce5e68f3d8b09ab2cfc701f72",
+      "ref": "Megillah 11a:21",
+      "layer": "reconciliation",
+      "assessments": [
+        "Separate Rav/Shmuel anonymous-order pair for Tiphsah/Gaza; distant endpoints versus neighboring exemplars. Explicit כיוצא analogy to prior passage; do not transfer anonymous holder identity across occurrences."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_22_reconciliation.json",
+      "sha256": "949c342b0c07b4743deece1b0f81f0d6d025801b3942ff946c84993297c38b48",
+      "ref": "Megillah 11a:22",
+      "layer": "reconciliation",
+      "assessments": [
+        "Hisda stages7/20/100; Amram137-year objection asks analogous derivation. Answer provincial count redundant after India/Cush; למה לי rhetorical question supports extra wording as derivational license."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_23_reconciliation.json",
+      "sha256": "f892255944d2af401f239e28c44048b3508a351a9bee6212ba6694d3a5572b22",
+      "ref": "Megillah 11a:23",
+      "layer": "reconciliation",
+      "assessments": [
+        "Baraita three universal rulers Ahab/Ahasuerus/Nebuchadnezzar; Ahab search/oath verse and rhetorical how could he impose oath support power. Not a fresh named assertion by biblical Elijah outside citation."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_24_questions.json",
+      "sha256": "5e3d6e6d166237b9c91a7885a1fccb8ef549cc7512b172d16b88bc28d70d4fbe",
+      "ref": "Megillah 11a:24",
+      "layer": "questions",
+      "assessments": [
+        "Nebuchadnezzar yoke verse supports universal list; Ahasuerus refers back to established extent. Both proofs distinct; list challenged next rather than immediately final exhaustive history. This exact source segment gives a declarative exposition, mapping, cited proof or resolution; it contains no new explicit interrogative or rhetorical challenge."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11a_24_reconciliation.json",
+      "sha256": "da161926ae26101f8d0b5355e80851267b375265b51366775d0212ebfc668c23",
+      "ref": "Megillah 11a:24",
+      "layer": "reconciliation",
+      "assessments": [
+        "Nebuchadnezzar yoke verse supports universal list; Ahasuerus refers back to established extent. Both proofs distinct; list challenged next rather than immediately final exhaustive history."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_1_reconciliation.json",
+      "sha256": "d1e47a19538cc2fb08214059a8fc2a88e9088deb0657efbab0d6a9d83d23ef74",
+      "ref": "Megillah 11b:1",
+      "layer": "reconciliation",
+      "assessments": [
+        "Mnemonic שסדך not extra ruler. Explicit no others/Solomon objection; answer reign did not continue fully. Subsequent2 challenges fit under restoration version."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_2_reconciliation.json",
+      "sha256": "17398ee3eede519f549084aa0d786bdb0026c7177e60bcc6eeba2613329308da",
+      "ref": "Megillah 11b:2",
+      "layer": "reconciliation",
+      "assessments": [
+        "Two Solomon versions king/commoner versus king/commoner/king. Challenge targets1 answer under restored-king version. New answer Solomon reigned above and below, supported divine throne verse; retain first answer and its limited applicability."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_3_reconciliation.json",
+      "sha256": "496c402c444bbb879eb31c711d0cac19727f1281f611c0b867261b8b69937884",
+      "ref": "Megillah 11b:3",
+      "layer": "reconciliation",
+      "assessments": [
+        "Sennacherib counterexample with boast of conquered lands; response Jerusalem remained unconquered. Do not treat boast as final validated universal reign."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_4_reconciliation.json",
+      "sha256": "645e92eb9c71604d53a4450676c7a5643e4f384994570c19ddc4eace761f830a",
+      "ref": "Megillah 11b:4",
+      "layer": "reconciliation",
+      "assessments": [
+        "Darius worldwide letter counterexample; response seven excluded, proof120satraps. Preserve seven count as passage assertion without silently equating independent world inventories."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_5_reconciliation.json",
+      "sha256": "aae4af4cd8bdd31c04f7eddba621ab596cc5c6431311935a47f0c1408c187d37",
+      "ref": "Megillah 11b:5",
+      "layer": "reconciliation",
+      "assessments": [
+        "Cyrus all kingdoms claim challenged as counterexample; reply self-praise only. Same Ezra wording later12a4 has different argument use, retain occurrence distinction."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_6_reconciliation.json",
+      "sha256": "1e1127d171c9d7e87616f328e961e8cf3ca9dcecb247da53941f1a2ca49fcc3e",
+      "ref": "Megillah 11b:6",
+      "layer": "reconciliation",
+      "assessments": [
+        "Juxtaposed כשבת and thirdyear prompts Rava מאי כשבת; means settled mind, not coronation. Ahasuerus says Belshazzar erred but he will not; self-confidence later refuted11b13–14. Do not silently endorse chronology."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_7_reconciliation.json",
+      "sha256": "e8a7dd837ccb662b4be43a034a5dbadbcc2962e85d92e474f3f0604393099c0a",
+      "ref": "Megillah 11b:7",
+      "layer": "reconciliation",
+      "assessments": [
+        "מאי היא asks calculation; Jeremiah Babylon70 and Daniel desolations70 both quoted.45Nebuchadnezzar+23Evil-merodach+2Belshazzar=70; vessel misuse narrated. Count/use repeated10 with expanded proof, same event not duplicate independent action."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_8_reconciliation.json",
+      "sha256": "3bccc81ba298103fcf4d2b134b8b42518fab69a6552245a63eeccc82af0b2b56",
+      "ref": "Megillah 11b:8",
+      "layer": "reconciliation",
+      "assessments": [
+        "מנלן asks evidence45Nebuchadnezzar; אמר מר reports exiles7/8/18/19. Fragment awaits9 alignment, do not read four separate exile episodes."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_9_questions.json",
+      "sha256": "94854837b12bfeebb01fbb7accba44a723d02fe5c6750945200e5ddb2c118cfb",
+      "ref": "Megillah 11b:9",
+      "layer": "questions",
+      "assessments": [
+        "7from Jehoiakim conquest=8Nebuchadnezzar/Jehoiachin exile;18from conquest=19Nebuchadnezzar/Zedekiah exile. Master firstyear Nineveh/second Jehoiakim plus37th Jehoiachin exile Evil-merodach accession-release verse support computation. Preserve date25 and bracketed words exactly. This exact source segment gives a declarative exposition, mapping, cited proof or resolution; it contains no new explicit interrogative or rhetorical challenge."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_9_reconciliation.json",
+      "sha256": "cd0e5faeda19cb700e7781cd2a213661315b8ee8cfb5f34cab1d16249f2fb1bc",
+      "ref": "Megillah 11b:9",
+      "layer": "reconciliation",
+      "assessments": [
+        "7from Jehoiakim conquest=8Nebuchadnezzar/Jehoiachin exile;18from conquest=19Nebuchadnezzar/Zedekiah exile. Master firstyear Nineveh/second Jehoiakim plus37th Jehoiachin exile Evil-merodach accession-release verse support computation. Preserve date25 and bracketed words exactly."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_10_questions.json",
+      "sha256": "af10c98e1b274f5068eb32ad2405096fabe9e048912c283a72ba41b477306855",
+      "ref": "Megillah 11b:10",
+      "layer": "questions",
+      "assessments": [
+        "8+37=45;23Evil-merodach stated received tradition גמרא;2Belshazzar gives70. Belshazzar wrongly infers no redemption and repeats vessel-use event. Read11b11–12a4: death, Ahasuerus revised error, partial years and visitation distinction; keep explicit open tail. This exact source segment gives a declarative exposition, mapping, cited proof or resolution; it contains no new explicit interrogative or rhetorical challenge."
+      ],
+      "technical_status": "PASS"
+    },
+    {
+      "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_producer\\observations\\11b_10_reconciliation.json",
+      "sha256": "5563f4a06e21f3b9cffd59585d2368db5ebae2ea3bcf106b8aa44017294980a0",
+      "ref": "Megillah 11b:10",
+      "layer": "reconciliation",
+      "assessments": [
+        "8+37=45;23Evil-merodach stated received tradition גמרא;2Belshazzar gives70. Belshazzar wrongly infers no redemption and repeats vessel-use event. Read11b11–12a4: death, Ahasuerus revised error, partial years and visitation distinction; keep explicit open tail."
+      ],
+      "technical_status": "PASS"
+    }
+  ]
+}
