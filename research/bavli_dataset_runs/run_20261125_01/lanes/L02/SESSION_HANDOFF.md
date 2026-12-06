@@ -1,5 +1,7 @@
 # L02 resumable partial production checkpoint
 
+2026-12-06 block2: see `SOTAH_WAVE02_20261206.md`. Canonical241/pass, snapshot`0276a650ea53ea935402f2ba180698257d2852df18afcdb2bd123ca582d02d54`, owner4. Independent actual audit PASS; local authority outage provenance retained. Next8a:7 not activated.
+
 2026-12-06: see `SOTAH_WAVE01_20261206.md`. Canonical Sotah221/pass, snapshot`044cfe966d09158c89357f6e2551670d550d921153d293dbf88240e2bff7c730`, owner4. First rolling20 promoted and independently audited. Next7b:2 requires actual predecessor activation. Historical counts below preserved.
 
 2026-12-03 cycle5: see `SOTAH_CYCLE5_20261203.md`. Actual Sotah snapshot
