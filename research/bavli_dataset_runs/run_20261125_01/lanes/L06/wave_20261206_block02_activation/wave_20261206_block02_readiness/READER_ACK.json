@@ -1,0 +1,44 @@
+{
+  "role_identifier": "/root/megillah_wave01_block02_reader",
+  "role": "fresh independent source-only reader",
+  "lane": "L06",
+  "block": "Megillah block02",
+  "actual_utc": "2026-12-06T19:06:47.2873987Z",
+  "availability": "reserved; awaiting explicit published activation",
+  "semantic_started": false,
+  "allowed_input_hashes": [
+    {
+      "path": "F:/Sefaria_QA/resume_20261206/wave_queues/Megillah/block_02/NEUTRAL_SOURCE_JOB.json",
+      "sha256": "672aeeeb19d848270a625e10c2ed5008938599df3ca86c6dffba2b169ce26c03"
+    },
+    {
+      "path": "F:/Sefaria-Export-master/json/Talmud/Bavli/Seder Moed/Megillah/Hebrew/Wikisource Talmud Bavli.json",
+      "sha256": "1867903e8e200a22b7931d936bfdd6cc2fb9fc032c425427cba695944650fd87"
+    },
+    {
+      "path": "C:/Users/David/.codex/worktrees/bavli-l06-production/AI Talmudic Study/research/bavli_production_v1/schema.json",
+      "sha256": "43638e2127e40eeb33124f5e884c980bcf8bd7a6a84ba37896b1c8f65cd7f7aa"
+    },
+    {
+      "path": "C:/Users/David/.codex/worktrees/bavli-l06-production/AI Talmudic Study/research/bavli_production_v1/PROTOCOL.md",
+      "sha256": "ee727cd4cb9f19f893a2d4f2232c7df0e9e323647d7336c6eae3edbc86b1ceb2"
+    },
+    {
+      "path": "C:/Users/David/Documents/ChatGPT/AI Talmudic Study/AGENT_HANDOFF.md",
+      "sha256": "c769e77276141491bf3279d4f0d48106c9ba36d94179364e1a33460374e3c4fb"
+    },
+    {
+      "path": "C:/Users/David/Documents/ChatGPT/AI Talmudic Study/AGENTS.md",
+      "sha256": "c0ef7975de09425d085270c87f07f4b348236a8f5c8b1c19b21604873f08b0ff"
+    }
+  ],
+  "exposures": [
+    "Parent task metadata and user instructions only before tools.",
+    "Read local AGENTS.md and AGENT_HANDOFF.md through Get-Content. Tool output was truncated in middle. No links or referenced files followed. Handoff reveals historical modeling outcomes and historical pair-index counts, methods, corrections, selected references and limitations for Rav/Shmuel, Abaye/Rava, Yohanan/Resh Lakish and Rabbah/Rav Yosef. Specifically exposed Megillah 8b:13 as historical Abaye/Rava missed dispute (review ID 230), selected after review. This exposure cannot be treated as source-only absence of historical knowledge.",
+    "Neutral source packet and original Megillah source hashed only; no contents opened. Common schema/protocol hashed only; no contents opened. No producer, review, authority, ticket, historical output or candidate files opened beyond mandatory AGENT_HANDOFF.md."
+  ],
+  "isolation": "fresh fork:none is parent-observed, not authenticated telemetry",
+  "session_id": null,
+  "token_usage": null,
+  "cost": null
+}
