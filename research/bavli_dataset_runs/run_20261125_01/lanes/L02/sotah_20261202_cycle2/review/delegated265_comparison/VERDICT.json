@@ -1,0 +1,138 @@
+{
+  "review": "delegated265_comparison",
+  "exposure": "NONBLIND source + producer; not a fresh blind reading",
+  "verdict": "REWORK_TARGETED",
+  "mechanical_validation": "PASS separately recorded; does not imply semantic PASS",
+  "scope_refs": [
+    "Sotah 4b:12",
+    "Sotah 4b:13",
+    "Sotah 4b:14",
+    "Sotah 4b:15",
+    "Sotah 4b:16",
+    "Sotah 4b:17",
+    "Sotah 4b:18",
+    "Sotah 5a:1",
+    "Sotah 5a:2",
+    "Sotah 5a:3",
+    "Sotah 5a:4",
+    "Sotah 5a:5",
+    "Sotah 5a:6",
+    "Sotah 5a:7",
+    "Sotah 5a:8",
+    "Sotah 5a:9",
+    "Sotah 5a:10",
+    "Sotah 5a:11",
+    "Sotah 5a:12",
+    "Sotah 5a:13"
+  ],
+  "counts": {
+    "refs": 20,
+    "cells": 160,
+    "producer_records": 220,
+    "reader_records_in_core_inventory": 163,
+    "reader_claims": 28
+  },
+  "findings": [
+    {
+      "id": "S265-01",
+      "severity": "medium",
+      "type": "explicit_support_relation_omitted",
+      "records": [
+        "sot.c2.c24",
+        "sot.c2.c22"
+      ],
+      "reader_records": [
+        "s252.m.support",
+        "s252.m.support.e",
+        "s252.m.c"
+      ],
+      "evidence": {
+        "ref": "Sotah 5a:6",
+        "segment_id": "seg_d1589022ec0c8c4f4e92",
+        "source_text_sha256": "f51df4d1593ff54fee4cd9f02018e5f2942b5cb534b9db877652f962da25ba5c",
+        "start_char": 77,
+        "end_char": 132,
+        "quote": "בשלמא למאן דאמר כי סאסא דשיבלתא היינו דכתיב וכראש שבולת"
+      },
+      "finding": "The producer retains the concession as c24 but has no support edge from that explicit evaluation to c22. The distinction between alternatives is not the concession relation.",
+      "request": "Add an evidence-bound source_explicit support edge c24 -> c22; retain both unresolved holder candidates. Update only dependent edge coverage and links as required.",
+      "not_requested": "No named attribution, rejection of the other reading, or botanical identity resolution."
+    },
+    {
+      "id": "S265-02",
+      "severity": "medium",
+      "type": "position_question_condition_binding",
+      "records": [
+        "sot.c2.p22",
+        "sot.c2.p23",
+        "sot.c2.p25",
+        "sot.c2.c25",
+        "sot.c2.q22",
+        "sot.c2.q25",
+        "sot.c2.e25"
+      ],
+      "reader_records": [
+        "s252.m.p",
+        "s252.n.p",
+        "s252.o.p",
+        "s252.o.c"
+      ],
+      "evidence": {
+        "ref": "Sotah 5a:6",
+        "segment_id": "seg_d1589022ec0c8c4f4e92",
+        "source_text_sha256": "f51df4d1593ff54fee4cd9f02018e5f2942b5cb534b9db877652f962da25ba5c",
+        "start_char": 133,
+        "end_char": 257,
+        "quote": "אלא למאן דאמר כי שובלתא עצמה מאי וכראש שבולת אמר רב אסי וכן תנא דבי רבי ישמעאל משל לאדם שנכנס לתוך שדהו גבוהה גבוהה הוא מלקט"
+      },
+      "finding": "p22/p23/p25 have null question_id despite explicit source questions and answer edges. c25 and p25 have empty conditions although this answer explains the ear-itself reading; q25 preserves that restriction. A position-only comparison loses the explicit comparability and conditional scope.",
+      "request": "Bind p22 and p23 to q22, p25 to q25; preserve the ear-itself condition in c25 and p25. Maintain source-bounded question and answer evidence, Rav Asi plus school of Rabbi Ishmael attribution, and unresolved Huna/Hisda pair.",
+      "not_requested": "Do not invent a new question, force holder identities, or label either sheaf reading rejected."
+    }
+  ],
+  "reader_and_interpretive_limitations": [
+    {
+      "id": "R265-01",
+      "ref": "Sotah 5a:9",
+      "reader": "normalizes the abbreviation to Rabbi Yosef",
+      "producer": "normalizes to Rav Yosef",
+      "source": "א\"ר יוסף",
+      "adjudication": "Source abbreviation preserved; this local text alone does not justify resolving the title expansion disagreement. No forced identity correction or new speaker identity credit."
+    },
+    {
+      "id": "R265-02",
+      "ref": "Sotah 5a:6",
+      "reader": "awn botanical translation",
+      "producer": "preserves source phrase סאסא דשיבלתא",
+      "adjudication": "Accept producer lexical restraint; botanical precision not independently established."
+    },
+    {
+      "id": "R265-03",
+      "refs": [
+        "Sotah 4b:16",
+        "Sotah 5a:1"
+      ],
+      "adjudication": "Reader explicitly inherits adulterer antecedent. Producer uses the subject under discussion and retains contextual-antecedent uncertainty plus correction chain. Accepted as contextual inference, never a universal punishment for Torah or charity."
+    }
+  ],
+  "continuation_review": "Source context Sotah 4b:8 through 5a:21 and 5b:1-12 read. No named assignment of either Huna/Hisda pair found. Anonymous preference at 5a:8 does not resolve holders. Subsequent pride and humility teachings remain outside the core comparison.",
+  "preserved_uncertainty": [
+    "Rav Avira alternate Rav Asi/Rav Ami transmission",
+    "Rav Avira or Rabbi Eleazar alternate at 5a:13",
+    "Huna/Hisda unordered holders in both paired passages",
+    "Unpointed במה rereading",
+    "Parenthetical bush clause at 5a:9",
+    "No invented mechanism for Shekhinah lament verse",
+    "Anonymous hypothetical at 5a:4 not converted to accepted assertion"
+  ],
+  "source_driven_omission_result": "Substantive propositions and principal verse warrants represented; explicit support relation gap S265-01 and position comparability gap S265-02 remain. Composite reader claims and split producer warrants counted separately, not treated as new source observations.",
+  "mechanical_evidence": "presemantic_validation.json: pinned 10-proposal base replay and base+candidate exact predicted bytes, source hash, same20refs/160cells, native typed validation, canonical before/after unchanged.",
+  "credit": {
+    "source": 0,
+    "comparison": 0,
+    "correction": 0,
+    "admission": false,
+    "eligibility": false
+  },
+  "qualification": "Bounded candidate-only review. No promotion, actual successor, blanket tractate closure or source intake claim."
+}

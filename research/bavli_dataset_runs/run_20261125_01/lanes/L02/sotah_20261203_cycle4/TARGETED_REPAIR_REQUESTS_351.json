@@ -1,0 +1,74 @@
+{
+  "verdict": "REWORK_TARGETED",
+  "mode": "Independent NONBLIND bounded comparison",
+  "proposal_sha256": "85518934761c5e1db5d37576acb9b18a8111c6f9e64a6f537a1b4fbe88292ea9",
+  "predicted_snapshot_sha256": "6fa4efc26a5f47adf26f93cd77c1e100a6f776bce1b079eac555dfa292cad309",
+  "findings": [
+    {
+      "id": "S351-01",
+      "severity": "medium",
+      "refs": [
+        "Sotah 6a:10",
+        "Sotah 6a:11",
+        "Sotah 6a:12"
+      ],
+      "records": [
+        "sot.c4.a18",
+        "sot.c4.a19",
+        "sot.c4.p18",
+        "sot.c4.p19",
+        "sot.c4.report17",
+        "sot.c4.t17"
+      ],
+      "dependent_record_groups": [
+        "sot.c4.c18/c19 and their attribution/position links",
+        "Mishnah-proof c20-c24 provenance, without forcing all dialectical wording to be direct named speech"
+      ],
+      "reader_records": [
+        "s327.claims.19",
+        "s327.positions.19",
+        "s327.attributions.12",
+        "s327.attributions.13",
+        "s327.claims.56"
+      ],
+      "evidence": [
+        {
+          "ref": "Sotah 6a:10",
+          "segment_id": "seg_b0b7da2ae0723c446d71",
+          "source_text_sha256": "f99a8d087672ab9f303c13f0c58a293cc24b3d899a7082ca245183f6606bfe98",
+          "start_char": 32,
+          "end_char": 91,
+          "quote": "אמר רב עמרם הא מילתא אמר לן רב ששת ואנהר לן עיינין ממתניתין"
+        },
+        {
+          "ref": "Sotah 6a:10",
+          "segment_id": "seg_b0b7da2ae0723c446d71",
+          "source_text_sha256": "f99a8d087672ab9f303c13f0c58a293cc24b3d899a7082ca245183f6606bfe98",
+          "start_char": 141,
+          "end_char": 237,
+          "quote": "מ\"ט דאמר קרא (במדבר ה, יג) ונסתרה והיא נטמאה ועד אין בה דליכא דידע בה לאפוקי הא דהא איכא דידע בה"
+        },
+        {
+          "ref": "Sotah 6a:11",
+          "segment_id": "seg_22464fd900affb206823",
+          "source_text_sha256": "716d1f49d49d2e6d296812ad407fd31d9a409d1edf121811ac4ce75e7aa967dc",
+          "start_char": 0,
+          "end_char": 22,
+          "quote": "ואנהר לן עיינין ממתני'"
+        },
+        {
+          "ref": "Sotah 6b:14",
+          "segment_id": "seg_2b3b45de2c9fd7d9ea06",
+          "source_text_sha256": "b99debb8fd640de5053d2553ef8a82be7860bb46f3c3ff37aa55e49481d42980",
+          "start_char": 0,
+          "end_char": 31,
+          "quote": "תניא כוותיה דרב ששת ולאו מטעמיה"
+        }
+      ],
+      "finding": "The source distinguishes Rav Sheshet teaching/rationale reported by Rav Amram from the later supporting baraita rationale. Producer c18/c19 have only anonymous attribution and empty holder candidates; report17/t17 link only c17. Thus the named provenance of the verse rationale is absent from its structured attribution even though p18 says warrant for Sheshet teaching. The repeated Mishnah-illumination report likewise needs its provenance distinguished from anonymous dialectical formulation.",
+      "request": "Preserve anonymous narrative/question voice where appropriate; add or revise evidence-bound provenance linking the verse rationale c18/c19 to Rav Sheshet as the reported authority and Rav Amram as reporter, qualified as contextual/report attribution rather than new verbatim named speech. Bind the introduced Mishnah proof c20-c24 to the reported illumination with explicit narrative-versus-reported-teaching qualification; do not assign every anonymous inference as a literal Rav Sheshet quotation. Retain later baraita supports result, not reason, as context only. Update dependent links/coverage/observations, without changing substantive claims or creating new core credit.",
+      "not_requested": "No claim of final consensus; no replacement of Sheshet reason with baraita derivation; no forced identity or silent changes to original reader."
+    }
+  ],
+  "scope": "Detached candidate only; preserve all original freezes; no promotion/admission/new credit."
+}

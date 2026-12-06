@@ -1,0 +1,15 @@
+{
+  "cause": "Pinned runner.replay calls lock(job), which appends b0 to .lock in a+b mode. This operational lock side effect was unintended under read-only instruction. No submission, export, promotion, owner or pointer writes invoked.",
+  "failure": "AssertionError on all-file byte equality after native replay",
+  "initial_partial_outputs_preserved": [
+    "CELL_COMPARISON_160.json",
+    "DIRECTED_EDGE_AUDIT.json",
+    "FINDINGS.json",
+    "READER_TECHNICAL_HISTORY.json"
+  ],
+  "initial_script_path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\run_independent_comparison.py",
+  "initial_script_sha256": "b7a57374226ab8cdfd89d4fee5ef991a80e135a55488e2f0a8f4b87d2f1a2d92",
+  "recovery": "Lock-free in-memory same pinned validate_apply historical replay. Preexisting review outputs must match byte-for-byte; no overwrites. Original baseline snapshot hash and 1869 old records checked; complete canonical file hashes equal before/after recovery.",
+  "recovery_script_path": "F:\\Sefaria_QA\\readiness_20261203_cycle5\\L02_sotah\\complete_independent_comparison.py",
+  "recovery_script_sha256": "09c936056520aee020d5dc747911b3ca29c37a36dbdcdaa7943f3395ee1555b6"
+}

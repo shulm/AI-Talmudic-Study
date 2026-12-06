@@ -1,0 +1,82 @@
+{
+  "mode": "Independent NONBLIND bounded source comparison",
+  "verdict": "REWORK_TARGETED",
+  "proposal_sha256": "d24ecefc3c62c2aa192fc6aec319f458cffa6bec4539cb1892850e1a4f4a2535",
+  "predicted_snapshot_sha256": "8b73aba9f99b44a08a808a943133bbd906f7a28bcc7cf5e70c466bbdfd8726ad",
+  "findings": [
+    {
+      "id": "S301-01",
+      "severity": "medium",
+      "ref": "Sotah 5b:10",
+      "records": [
+        "sot.c3.p43",
+        "sot.c3.c43",
+        "sot.c3.e43",
+        "sot.c3.q38"
+      ],
+      "reader_records": [
+        "blind285.destroy.p",
+        "blind285.destroyanswer"
+      ],
+      "evidence": [
+        {
+          "ref": "Sotah 5b:7",
+          "segment_id": "seg_081fc7fd833815d66f5d",
+          "source_text_sha256": "f08eb6fec85965a4b8dff315fa582a6b3dc1a90db3fd26cf8f7365b9cbf2ff13",
+          "start_char": 13,
+          "end_char": 34,
+          "quote": "אמאי תתייבם נמי יבומי"
+        },
+        {
+          "ref": "Sotah 5b:10",
+          "segment_id": "seg_e554f4a95c7d391109e3",
+          "source_text_sha256": "a186263936a20a53041247a5daa7ba5a777bb172c7305ba41cc38beb20ba9acc",
+          "start_char": 0,
+          "end_char": 110,
+          "quote": "ואית דאמרי אמר רב יוסף רחמנא אמר ויצאה מביתו והלכה והיתה לאיש אחר דלא ליסתריה לביתיה ואת אמרת תתייבם נמי יבומי"
+        }
+      ],
+      "finding": "The second reported explanation answers the same yibbum question through e43, but p43.question_id is null. First-report p39 is bound to q38. Position-layer comparison therefore drops the alternate explanation from its explicit shared question.",
+      "request": "Bind p43.question_id to q38, update its links and dependent coverage/observations. Preserve the alternative-report status, source conditions, uncertainty and distinction from c39. No new question or change of substantive interpretation requested."
+    },
+    {
+      "id": "S301-02",
+      "severity": "medium",
+      "ref": "Sotah 5b:9",
+      "records": [
+        "sot.c3.a42",
+        "sot.c3.aq42",
+        "sot.c3.u42",
+        "sot.c3.uq42",
+        "sot.c3.p42",
+        "sot.c3.c42",
+        "sot.c3.q42"
+      ],
+      "reader_records": [
+        "blind285.get.a",
+        "blind285.get.c"
+      ],
+      "evidence": [
+        {
+          "ref": "Sotah 5b:8",
+          "segment_id": "seg_e1e214bb88e4ba12d9e1",
+          "source_text_sha256": "8df1283b6f68f7385b16ee8c28d96ace15d69b3f9cd2dc4f0269b96b4fc8b0c0",
+          "start_char": 0,
+          "end_char": 11,
+          "quote": "אמר רב יוסף"
+        },
+        {
+          "ref": "Sotah 5b:9",
+          "segment_id": "seg_5c44d23ddb3e58b6feb8",
+          "source_text_sha256": "a4599ee2ad426e8cda20022175209d95a9ec53df857cdf2e79e47f7dfa7a04ff",
+          "start_char": 0,
+          "end_char": 91,
+          "quote": "א\"ל אביי אלא מעתה חליצה נמי לא תיבעי א\"ל אילו איתיה לבעל מי לא בעיא גט השתא נמי תיבעי חליצה"
+        }
+      ],
+      "finding": "The reply is reasonably attributed to Rav Yosef by dialogue continuity, but a42/aq42 present surface Rav Yosef and have no uncertainty, while their quoted evidence contains only the reply and no name. The analogous 5b:12 reply correctly marks inferred identity. Literal source surface and inferred speaker are not separated here.",
+      "request": "Retain Rav Yosef as the contextual candidate, explicitly mark dialogue-inferred speaker rather than a newly named source speaker in a42/aq42 and linked reply utterance/position records as appropriate. Bind attribution evidence to the actual reply marker plus preceding named exchange (without fabricating Rav Yosef in 5b:9). Preserve the get/chalitzah analogy and its conditional force; no identity change or forced anonymous speaker requested."
+    }
+  ],
+  "repair_scope": "Detached candidate only, exact delta and independent recheck required; preserve original reader and producer bytes; no promotion or new credits."
+}
