@@ -1,0 +1,168 @@
+[
+  {
+    "id": "R01",
+    "side": "reader",
+    "category": "missing_explicit_contextual_release_holder",
+    "refs": [
+      "66b:5",
+      "66b:6"
+    ],
+    "record_ids": [
+      "ind77.beauty.release.c",
+      "ind77.beauty.release.a"
+    ],
+    "explanation": "Narrated ושרייה has the same sage as the preceding dialogue, Ishmael son of Yosei. Reader claim says only He permitted her and has only anonymous narrator attribution; no holder attribution/position connects this act. Producer release.holder.a and release.p correctly separate narrator and holder. This is a reader graph omission, not a missing producer release claim.",
+    "required_action": "Add a bounded holder attribution with66b5 contextual evidence while preserving narrator and original bytes.",
+    "severity": "bounded",
+    "resolution_state": "OPEN",
+    "evidence": [
+      {
+        "ref": "Nedarim 66b:5",
+        "quote": "ההוא דאמר לה לדביתהו קונם שאי את נהנית לי עד שתראי מום יפה שביך לר' ישמעאל בר' יוסי "
+      },
+      {
+        "ref": "Nedarim 66b:6",
+        "quote": "אמר להם  שמא ראשה נאה  אמרו לו  סגלגל  שמא שערה נאה  דומה לאניצי פשתן  שמא עיניה נאות  טרוטות הן  שמא אזניה נאות  כפולות הן  שמא חוטמה נאה  בלום הוא  שמא שפתותיה נאות  עבות הן  שמא צוארה נאה  שקוט הוא  שמא כריסה נאה  צבה הוא  שמא רגליה נאות  רחבות כשל אווזא  שמא שמה נאה  לכלוכית שמה  אמר להן  יפה קורין אותה לכלוכית שהיא מלוכלכת במומין ושרייה "
+      }
+    ]
+  },
+  {
+    "id": "U01",
+    "side": "reader",
+    "category": "answer_inventory_field_uncertainty",
+    "refs": [
+      "67a:3",
+      "67b:1",
+      "67b:3",
+      "67b:5"
+    ],
+    "record_ids": [
+      "ind77.confirmation.reason.q",
+      "ind77.derive.implicit.q",
+      "ind77.alone.father.q",
+      "ind77.alone.fatherverse.q",
+      "ind77.audit.father_rhetoric",
+      "ind77.audit.arus_rhetoric"
+    ],
+    "explanation": "Reader assigns partial to rhetorical/proposal questions that lack represented answer edges, while some have support or objection relations. Producer uses none for several rhetorical questions and represents ima as claims. Under ND121 this is not a schema violation or evidence that the source has no answer. Prospective represented-answer interpretation needs explicit metadata reconciliation.",
+    "required_action": "Document intended field meaning or add justified answer edges; do not mechanically relabel to full/none or certify alternatives.",
+    "severity": "bounded",
+    "resolution_state": "UNRESOLVED_FIELD_CONTRACT",
+    "evidence": [
+      {
+        "ref": "Nedarim 67a:3",
+        "quote": "ואין צריך לומר שקיים אחד מהן למה לי למיתנא  השתא יש לומר הפר זה בלא זה ולא כלום קיים אחד מהן למה לי  צריכא למיתני "
+      },
+      {
+        "ref": "Nedarim 67b:1",
+        "quote": "ולאו ממילא שמעת מינה "
+      },
+      {
+        "ref": "Nedarim 67b:3",
+        "quote": "אימא אב לחודיה מיפר  א\"כ (במדבר ל, ד) ואסרה איסר בית אביה יניא אותה למה לי  השתא י\"ל במקום ארוס מיפר אב לחודיה שלא במקום ארוס מיבעיא "
+      },
+      {
+        "ref": "Nedarim 67b:5",
+        "quote": "א\"כ בית אישה נדרה למאי כתב  ק\"ו  ומה במקום אב ארוס מיפר לחודיה שלא במקום אב מיבעיא "
+      }
+    ]
+  },
+  {
+    "id": "U02",
+    "side": "both",
+    "category": "quoted_authority_granularity",
+    "refs": [
+      "67a:5",
+      "67a:6",
+      "67b:3"
+    ],
+    "record_ids": [
+      "nd.r075.fatherverse.u",
+      "ind77.derive.rabbah.u",
+      "ind77.derive.other.u",
+      "ind77.alone.fatherverse.u"
+    ],
+    "explanation": "Both preserve exact scripture inside quotations. Producer has separate quoted-authority nodes at67a5/6 but not67b3; reader preserves citation within anonymous or Rabbah utterances without separate Torah attribution. This is a nested-voice representation improvement, not misattribution of the anonymous challenge to Torah.",
+    "required_action": "If downstream quoted-authority inventory requires distinct nodes, add exact nested scopes; do not count Torah as an amora.",
+    "severity": "bounded",
+    "resolution_state": "REPRESENTATIONAL_LIMITATION",
+    "evidence": [
+      {
+        "ref": "Nedarim 67a:5",
+        "quote": "ונערה המאורסה אביה ובעלה מפירין נדריה מנלן  אמר רבה  אמר קרא (במדבר ל, ז) ואם היו תהיה לאיש ונדריה עליה מכאן לנערה המאורסה שאביה ובעלה מפירין נדריה  אימא האי קרא בנשואה כתיב "
+      },
+      {
+        "ref": "Nedarim 67a:6",
+        "quote": "אי משום נשואה קרא אחרינא כתיב (במדבר ל, יא) ואם בית אישה נדרה  אימא תרוייהו בנשואה  וכי תימא  תרי קראי בנשואה למה לי למימר שאין הבעל מיפר בקודמין"
+      },
+      {
+        "ref": "Nedarim 67b:3",
+        "quote": "אימא אב לחודיה מיפר  א\"כ (במדבר ל, ד) ואסרה איסר בית אביה יניא אותה למה לי  השתא י\"ל במקום ארוס מיפר אב לחודיה שלא במקום ארוס מיבעיא "
+      }
+    ]
+  },
+  {
+    "id": "G01",
+    "side": "both",
+    "category": "reasonable_granularity",
+    "refs": [
+      "66b:7",
+      "67b:3",
+      "67b:4",
+      "67b:5"
+    ],
+    "record_ids": [
+      "nd.r075.cooked.c",
+      "nd.r075.asymmetric.c",
+      "ind77.dialect.cooktwo.c",
+      "ind77.dialect.anger.c",
+      "ind77.audit.father_depends",
+      "ind77.audit.arus_independent"
+    ],
+    "explanation": "Producer combines cooking/anger and both asymmetric limbs; reader splits them. Reader fatherlogic/aruslogic combine premise and rhetorical consequence, producer splits claim and question. No substantive proposition is absent.",
+    "required_action": "Retain many-to-many mappings; atomic split may improve retrieval but is not missing content.",
+    "severity": "bounded",
+    "resolution_state": "RESOLVED_GRANULARITY",
+    "evidence": [
+      {
+        "ref": "Nedarim 66b:7",
+        "quote": "ההוא בר בבל דסליק לארעא דישראל נסיב איתתא  אמר לה  בשילי לי תרי טלפי  בשילה ליה תרי טלפי  רתח עלה  למחר אמר לה  בשילי לי גריוא  בשילה ליה גריוא  אמר לה  זילי אייתי לי תרי בוציני  אזלת ואייתי ליה תרי שרגי "
+      },
+      {
+        "ref": "Nedarim 67b:3",
+        "quote": "אימא אב לחודיה מיפר  א\"כ (במדבר ל, ד) ואסרה איסר בית אביה יניא אותה למה לי  השתא י\"ל במקום ארוס מיפר אב לחודיה שלא במקום ארוס מיבעיא "
+      },
+      {
+        "ref": "Nedarim 67b:4",
+        "quote": "אימא  אב ליבעי ארוס וארוס לחודיה מיפר  וכי תימא  אב דכתב רחמנא למה לי מיבעי ליה דאי הקים הקים "
+      },
+      {
+        "ref": "Nedarim 67b:5",
+        "quote": "א\"כ בית אישה נדרה למאי כתב  ק\"ו  ומה במקום אב ארוס מיפר לחודיה שלא במקום אב מיבעיא "
+      }
+    ]
+  },
+  {
+    "id": "G02",
+    "side": "both",
+    "category": "ellipsis_preserved",
+    "refs": [
+      "67b:1"
+    ],
+    "record_ids": [
+      "nd.r075.implicit.q",
+      "ind77.derive.implicit.c",
+      "ind77.derive.implicit.c.r2"
+    ],
+    "explanation": "Producer question carries rebuttal without manufactured claim. Reader original overexpanded object; additive unresolved literal-bound revision preserved original and fixes this. Preceding earlier-vows proposal is the discourse target, not a license to invent omitted derivation.",
+    "required_action": "Preserve original reader failure and additive chronology; no new producer correction required.",
+    "severity": "bounded",
+    "resolution_state": "READER_CORRECTED_BEFORE_COMPARISON",
+    "evidence": [
+      {
+        "ref": "Nedarim 67b:1",
+        "quote": "ולאו ממילא שמעת מינה "
+      }
+    ]
+  }
+]

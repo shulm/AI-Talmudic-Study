@@ -1,6 +1,6 @@
 # L04 exact-version partial production checkpoint
 
-Current selection: [checkpoint023](LANE_CHECKPOINT_023.json). Current resume: [NEXT_ACTIONS_056.md](NEXT_ACTIONS_056.md). Canonical coverage is **3,539 of 13,593 source segments in each of eight layers**. **Zero of seven tractates are delivered or eligible.** Coverage records production passes; it does not establish exhaustive recall, scholarly correctness, or full-tractate independent acceptance.
+Current selection: [checkpoint024](LANE_CHECKPOINT_024.json). Current resume: [NEXT_ACTIONS_057.md](NEXT_ACTIONS_057.md). Canonical coverage is **3,559 of 13,593 source segments in each of eight layers**. **Zero of seven tractates are delivered or eligible.** Coverage records production passes; it does not establish exhaustive recall, scholarly correctness, or full-tractate independent acceptance.
 
 | Tractate | Covered per layer | Denominator | Next source |
 |---|---:|---:|---|
@@ -8,7 +8,7 @@ Current selection: [checkpoint023](LANE_CHECKPOINT_023.json). Current resume: [N
 | Bava Batra | 377 | 3,804 | 15a:16 |
 | Pesachim | 236 | 3,519 | 9b:10 |
 | Avodah Zarah | 215 | 2,131 | 8b:7 |
-| Nedarim | 1,145 | 1,509 | 66b:2 |
+| Nedarim | 1,165 | 1,509 | 67b:6 |
 | Moed Katan | 512 | 1,026 | 16a:3 |
 | Makkot | 253 | 709 | 10a:10 |
 
@@ -114,3 +114,5 @@ The repository stores bounded annotations and review evidence. Full source-packa
 
 
 Latest reproducibility check: [audit008](audit/PACKAGE_VERIFICATION_008.json) verifies all42 retained packages by exact source/schema binding, deterministic replay and byte-identical exports. The selected cohort remains checkpoint008; later authoritative handoffs are recorded in DISPATCH_RECEIPT_003.json.
+
+Nedarim075 advances to1165/pass at48c4ca81 with full77 native replay, idempotency without regression, paired172 exports and portable package PASS. Independent491actual/publication pending. ReaderR01release-holder omission, ND121 enum and nested-quote uncertainty, all failures and84currentbindings versus historical mutable-reference limitations remain. Authority42e8cceb was locally committed and explicitly authorized with remote publication pending. Taanit488 exact7917cf42 actual/publication passed, with nine inherited466auditfiles local-only; no full inherited-audit publication claim. TA065/BB044/AZ025 candidates remain outside this Nedarim publication.
