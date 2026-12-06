@@ -1,0 +1,153 @@
+{
+  "status": "SOURCE_ONLY_READING_COMPLETE_FROZEN",
+  "scope": "Nedarim 65b:4–66b:1, exact 20 original source segments",
+  "next_core_ref": "Nedarim 66b:2",
+  "actual_start_utc": "2026-12-03 21:11:04 UTC",
+  "completed_utc": "2026-12-03T21:21:15.213915+00:00",
+  "validation": {
+    "status": "PASS",
+    "verified_utc": "2026-12-03T21:21:15.213915+00:00",
+    "proposals": [
+      {
+        "file": "INITIAL_READING.json",
+        "sha256": "0be8c6e9ee9a5abd2ca3d21ba904afbfae0b26e2898972b7a9e8c6a6188845e9"
+      },
+      {
+        "file": "ADDITIVE_SELF_AUDIT.json",
+        "sha256": "666f51424b1677d79a5c147b107e7f896e04a6c6e9208ba5b95c49a9d4fd1b97"
+      }
+    ],
+    "native_validate_apply": true,
+    "typed_attribution_scopes": true,
+    "position_and_edge_typed_FKs": true,
+    "link_dependency_and_reverse_coverage_closure": true,
+    "exact_original_evidence_and_structure_partition": true,
+    "core_segments": 20,
+    "completed_core_cells": 160,
+    "active_records": 322,
+    "records_by_layer": {
+      "attributions": 88,
+      "positions": 30,
+      "claims": 64,
+      "edges": 43,
+      "utterances": 74,
+      "questions": 13,
+      "structure": 10
+    },
+    "zero_cells_by_layer": {
+      "reconciliation": 20,
+      "edges": 2,
+      "positions": 3,
+      "questions": 9
+    },
+    "context_credit": 0,
+    "unreviewed": true,
+    "ml_eligible": false,
+    "production_access": false
+  },
+  "initial_records": 295,
+  "additive_records": 33,
+  "superseded_initial_records": 6,
+  "active_final_records": 322,
+  "all_record_versions": 328,
+  "initial_reading_sha256": "0be8c6e9ee9a5abd2ca3d21ba904afbfae0b26e2898972b7a9e8c6a6188845e9",
+  "additive_self_audit_sha256": "666f51424b1677d79a5c147b107e7f896e04a6c6e9208ba5b95c49a9d4fd1b97",
+  "final_graph_sha256": "138b58027c705a754da55652b063464b66b957bbdacaa9fae4ab3fe642760171",
+  "review_layer_matrix": {
+    "structure": {
+      "core_cells": 20,
+      "completed": 20,
+      "active_records": 10,
+      "zero_record_cells": 0,
+      "human_reviewed": 0,
+      "ml_eligible": 0
+    },
+    "utterances": {
+      "core_cells": 20,
+      "completed": 20,
+      "active_records": 74,
+      "zero_record_cells": 0,
+      "human_reviewed": 0,
+      "ml_eligible": 0
+    },
+    "claims": {
+      "core_cells": 20,
+      "completed": 20,
+      "active_records": 64,
+      "zero_record_cells": 0,
+      "human_reviewed": 0,
+      "ml_eligible": 0
+    },
+    "attributions": {
+      "core_cells": 20,
+      "completed": 20,
+      "active_records": 88,
+      "zero_record_cells": 0,
+      "human_reviewed": 0,
+      "ml_eligible": 0
+    },
+    "questions": {
+      "core_cells": 20,
+      "completed": 20,
+      "active_records": 13,
+      "zero_record_cells": 9,
+      "human_reviewed": 0,
+      "ml_eligible": 0
+    },
+    "positions": {
+      "core_cells": 20,
+      "completed": 20,
+      "active_records": 30,
+      "zero_record_cells": 3,
+      "human_reviewed": 0,
+      "ml_eligible": 0
+    },
+    "edges": {
+      "core_cells": 20,
+      "completed": 20,
+      "active_records": 43,
+      "zero_record_cells": 2,
+      "human_reviewed": 0,
+      "ml_eligible": 0
+    },
+    "reconciliation": {
+      "core_cells": 20,
+      "completed": 20,
+      "active_records": 0,
+      "zero_record_cells": 20,
+      "human_reviewed": 0,
+      "ml_eligible": 0
+    }
+  },
+  "source_only_omission_pass": {
+    "all_core_segments_reread": 20,
+    "repair_events": 6,
+    "mechanical_failures": 0,
+    "unresolved_external_disagreements": "not measured; no author comparison"
+  },
+  "cohorts": {
+    "consecutive_core": 20,
+    "probability_sample": 0,
+    "mandatory_endpoint_sample": 0,
+    "fully_reviewed_context": 1,
+    "incidental_context": 2,
+    "context_credited": 0
+  },
+  "boundaries": [
+    "65b:7–66a:1 response held as one utterance/claim with two evidence spans.",
+    "66a:7–8 quoted rule/question/identification are linked.",
+    "66a:13–15 story tension is answered by source-attested חסורי מחסרא reconstruction, not ignored.",
+    "66b:1 closes the tooth/eulogy continuation; 66b:2–3 are incidental display of a different narrative."
+  ],
+  "limitations": [
+    "No producer artifacts inspected and no comparison/adjudication or admission verdict issued.",
+    "All claims remain AI provisional, unreviewed and ML ineligible.",
+    "No external commentaries or alternate editions consulted; manuscript/textual questions remain explicit.",
+    "Mechanical PASS verifies graph integrity, not human scholarly certification.",
+    "Scope completion is 20 segments/160 cells, never a tractate-wide claim."
+  ],
+  "verification_command": "python \"F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L04\\review_nedarim_next20b_20261203\\verify_review.py\"",
+  "production_access": false,
+  "canonical_writes": false,
+  "commit_or_push": false
+}
