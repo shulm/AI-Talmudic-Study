@@ -1,5 +1,7 @@
 # L02 resumable partial production checkpoint
 
+2026-12-06: see `SOTAH_WAVE01_20261206.md`. Canonical Sotah221/pass, snapshot`044cfe966d09158c89357f6e2551670d550d921153d293dbf88240e2bff7c730`, owner4. First rolling20 promoted and independently audited. Next7b:2 requires actual predecessor activation. Historical counts below preserved.
+
 2026-12-03 cycle5: see `SOTAH_CYCLE5_20261203.md`. Actual Sotah snapshot
 `643b00c3f2c0e405457e10b91c0fd46f642705788c2b2ac3e3d0cab48fe37d1b`,
 201 segments per pass, owner `/root/sanhedrin` epoch4. Next7a:4 not authorized.
