@@ -1,0 +1,8 @@
+import json,pathlib
+P=pathlib.Path('C:/Users/David/.codex/worktrees/bavli-l04-production/AI Talmudic Study/research/bavli_dataset_runs/run_20261125_01/lanes/L04/resume_20261126/taanit/detached_20261203_062')
+R=pathlib.Path('F:/Sefaria_QA/bavli_production_run_20261125_01/L04/review_taanit_next20c_20261203')
+load=lambda p:json.loads(p.read_text(encoding='utf-8'))
+a=load(P/'proposal.json');b=load(R/'final/replayed_state.json');print(a.keys(),b.keys())
+for label,x in [('P',a),('R',b)]:
+ print(label,len(x['records']))
+ for z in x['records'][:4]:print(json.dumps(z,ensure_ascii=False))
