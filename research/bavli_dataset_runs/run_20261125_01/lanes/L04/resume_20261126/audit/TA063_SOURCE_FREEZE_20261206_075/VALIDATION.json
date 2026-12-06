@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "results": {
+    "INITIAL_READING.json": {
+      "sha256": "99b72245f463dec5fcf27b3e46e0b3c52ebb94348e4d2e4ceb92591c9c152e18",
+      "records": 292,
+      "cells": 160,
+      "native_validation": "PASS"
+    },
+    "FINAL_READING.json": {
+      "sha256": "7e47d9641d5232e47aaac045f7008e0fecdd5e802ea53d71e4358a56a7eb1f4e",
+      "records": 318,
+      "cells": 160,
+      "native_validation": "PASS"
+    }
+  },
+  "checks": [
+    "source/schema/protocol/runner pins",
+    "initial frozen bytes",
+    "native quote offsets",
+    "native typed FKs and links",
+    "attribution scope closure",
+    "160 exact core cells",
+    "primary ownership partitions",
+    "native exact open tails",
+    "no submit or canonical writes"
+  ]
+}
