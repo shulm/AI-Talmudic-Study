@@ -1,0 +1,379 @@
+{
+  "prior_qualifications": {
+    "historical_receipt": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\compare_megillah_cycle3_20261203\\repair_v2_recheck\\FINAL_BOUNDED_VERDICT.json",
+    "sha256": "d6ebb812b8f7189bf745e51bca2edef401de7055b27c568a038e9fac656ade55",
+    "C3_P1_history": "Original exclusive attribution failure, positive typed repair, negative propagation recheck and eventual four-cell coverage fix all remain historical. Current findings independently derived.",
+    "reader_findings": [
+      {
+        "id": "R1",
+        "severity": "reader_semantic_status_correction",
+        "reader_ids": [
+          "readerL06.10a.2.claims.2",
+          "readerL06.10a.2.claims.3"
+        ],
+        "producer_ids": [
+          "mg29d_c_notidolatry",
+          "mg29d_c_temporary"
+        ],
+        "evidence": [
+          {
+            "ref": "Megillah 10a:2",
+            "canonical_segment_id": "seg_47a398864326b872e05a",
+            "start_char": 76,
+            "end_char": 160,
+            "quote": "קסבר בית חוניו לאו בית ע\"ז היא וקא סבר קדושה ראשונה קידשה לשעתה ולא קידשה לעתיד לבוא"
+          },
+          {
+            "ref": "Megillah 10a:5",
+            "canonical_segment_id": "seg_8693c0bde32f43604449",
+            "start_char": 0,
+            "end_char": 33,
+            "quote": "ומ\"ט קא הדר ביה משום קשיא דרב מרי"
+          }
+        ],
+        "finding": "Reader marks both inferred premises retracted. Source explicitly characterizes withdrawal of the practical teaching; it does not separately establish retraction of the non-idolatry premise or of each inferred premise. Preserve historical premises of the withdrawn argument and qualify their independent later status as unestablished. Do not import the reader retracted statuses into producer records."
+      },
+      {
+        "id": "R2",
+        "severity": "reader_relation_target_correction",
+        "reader_ids": [
+          "readerL06.10a.6.edges.1"
+        ],
+        "producer_ids": [
+          "mg29r_e_tannaitic_mari",
+          "mg29r_e_tannaitic_other"
+        ],
+        "evidence": [
+          {
+            "ref": "Megillah 10a:6",
+            "canonical_segment_id": "seg_ec4f033733266ad55a88",
+            "start_char": 0,
+            "end_char": 8,
+            "quote": "תנאי היא"
+          }
+        ],
+        "finding": "Reader answer targets the assertion explaining why Yitzhak retracted. The proposed tannaitic distinction responds to the legal objections rather than answering the already supplied historical retraction reason. Corrected producer targets the two objections explicitly and keeps provisional uncertainty."
+      },
+      {
+        "id": "R3",
+        "severity": "reader_omission",
+        "reader_ids": [
+          "readerL06.10a.10.edges.1",
+          "readerL06.10a.10.edges.2"
+        ],
+        "producer_ids": [
+          "mg29r_e_initial_contradiction",
+          "mg29d_e_sameauthority"
+        ],
+        "evidence": [
+          {
+            "ref": "Megillah 10a:10",
+            "canonical_segment_id": "seg_bca00ab94c2438c93ee3",
+            "start_char": 0,
+            "end_char": 7,
+            "quote": "ורמינהו"
+          },
+          {
+            "ref": "Megillah 10b:2",
+            "canonical_segment_id": "seg_16a13ff1fd5af113021b",
+            "start_char": 151,
+            "end_char": 178,
+            "quote": "קשיא דר' ישמעאל אדר' ישמעאל"
+          }
+        ],
+        "finding": "Reader prose acknowledges initial challenge, but typed edges at10a:10 represent only internal report questions/answers. Initial ורמינהו occurrence is not separately represented; later contradiction is. Repaired producer preserves both. Do not erase producer initial edge because no reader equivalent exists."
+      },
+      {
+        "id": "C2_R1",
+        "status": "reader_correction_requested",
+        "reader_ids": [
+          "reader2.c13",
+          "reader2.q13",
+          "reader2.c15repeat",
+          "reader2.c15isaiah"
+        ],
+        "source_evidence": [
+          {
+            "ref": "Megillah 10b:13",
+            "segment_id": "seg_a4172b45f69c12fd6b0c",
+            "start_char": 39,
+            "end_char": 59,
+            "quote": "אמוץ ואמציה אחים הוו"
+          },
+          {
+            "ref": "Megillah 10b:15",
+            "segment_id": "seg_fc501b057243f9f46ae9",
+            "start_char": 165,
+            "end_char": 184,
+            "quote": "חזון ישעיהו בן אמוץ"
+          }
+        ],
+        "finding": "English Amos should be Amoz/Amotz for אמוץ. Preserve the distinction from עמוס; do not imply Isaiah father was the prophet Amos. Hebrew evidence is exact and producer uses Amotz correctly.",
+        "effect": "Naming correction to reader prose/claim content, not a producer defect or changed Hebrew source reading."
+      }
+    ],
+    "differences": [
+      {
+        "id": "D1",
+        "kind": "nonblocking_granularity",
+        "details": "Reader splits voluntary/nonvoluntary rule, Eliezer reconstruction clauses, historical retraction reason/quoted clauses, and city-rule/rationale more finely. Producer retains their content in broader claims or questions. Counts are not agreement scores; no new source-content omission inferred solely from these partitions."
+      },
+      {
+        "id": "D2",
+        "kind": "nonblocking_relation_density",
+        "details": "Reader adds distinction, continuation, quotation and support edges that producer expresses in paired claims, shared evidence, coverage or parallel_candidates. These descriptive relationships do not reverse the argument and are not automatically additional required core omissions."
+      },
+      {
+        "id": "D3",
+        "kind": "status_convention",
+        "details": "Reader uses challenged/retracted/unresolved on original stage claims while producer often retains asserted/hypothetical with explicit later edges/native uncertainty. Historical first readings remain on both; only independent premise retractions are disputed under R1."
+      },
+      {
+        "id": "D4",
+        "kind": "context_representation",
+        "details": "Reader9 context-dependency nodes and4 core-owned edges explicitly represent10b:8–11; producer uses outside-core source spans, open tail and native qualification on10b:4. Both preserve narrowing; no expanded core or missing core records claimed."
+      },
+      {
+        "id": "D5",
+        "kind": "transmission_direction_convention",
+        "details": "Reader lists R. Yitzhak→Rava in origin-to-reporter order; producer lists Rava→R. Yitzhak in reporting-to-source order. Both prose scopes explicitly say Rava learned from Yitzhak; schema does not specify array direction. Do not call a factual reversal or normalize silently."
+      },
+      {
+        "id": "D6",
+        "kind": "zero_cell_convention",
+        "details": "Reader reconciliation cells have no record IDs and source-specific omission-pass rationales; producer references the checked inventory. Reconciliation has no dedicated semantic record layer, so empty reader record lists are not by themselves an omitted source pass."
+      },
+      {
+        "id": "D7",
+        "kind": "limitation",
+        "details": "Broader atomic-granularity consistency is not certified. No full tractate review, independent dispatch authentication or scholarly final ruling inferred from this bounded comparison."
+      }
+    ],
+    "chronology_limit": "Prior393/401 missing-original-source-freeze timestamp/parent-declaration chronology limitation retained. Initial parent freeze-order statement was not authenticated telemetry. Current freeze ordering also rests on file declared UTC and parent verification, not authenticated session telemetry.",
+    "current_exposure": {
+      "direct_prior_refs": [
+        "Megillah 11a:15",
+        "Megillah 11a:16"
+      ],
+      "conservative_prior_artifact_refs": [
+        "Megillah 11a:15",
+        "Megillah 11a:16",
+        "Megillah 11a:17",
+        "Megillah 11a:18",
+        "Megillah 11a:19",
+        "Megillah 11a:20",
+        "Megillah 11a:21",
+        "Megillah 11a:22",
+        "Megillah 11a:23",
+        "Megillah 11a:24",
+        "Megillah 11b:1",
+        "Megillah 11b:2",
+        "Megillah 11b:3",
+        "Megillah 11b:4",
+        "Megillah 11b:5",
+        "Megillah 11b:6",
+        "Megillah 11b:7",
+        "Megillah 11b:8",
+        "Megillah 11b:9",
+        "Megillah 11b:10"
+      ],
+      "fresh_source_only_credit": 0
+    }
+  },
+  "prior_qualification_sha256": "7344f048fc185594d53615db6d796522789c95e0db3659309c591889edfb35e8",
+  "block01_local_repair_support": {
+    "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\wave_20261206_block01_compare\\post_reader_repair_recheck_002\\FINAL_BOUNDED_VERDICT.json",
+    "sha256": "ad5a817f0275e2047a2b8b9741000e26e2bc7482a375ece445f43f178d91c3bf",
+    "status": "W1_R1_W1_R2_TYPED_RATIONALE_OMISSION_REPAIRS_SUPPORTED_W1_POST_R1_RESOLVED"
+  },
+  "coordinator_authority_status": "Block01 adopted authority retained W1_R1/R2 OPEN; local support is separate evidence, not coordinator acceptance. No global ledger alteration.",
+  "authority_sha256": "556bc6dcbeb9f3619b176e1556b75e8faa7f0ad61970d660a943cbe95460493a",
+  "block02_reader_native_history": {
+    "actual_utc": "2026-12-06T19:16:02.379179+00:00",
+    "native_validation": "PASS",
+    "validation_method": "runner.validate_apply(runner.empty(), FINAL_NATIVE_V2, segments derived directly from original source, contract from pinned proposal fields)",
+    "runner_path": "C:\\Users\\David\\.codex\\worktrees\\bavli-l06-production\\AI Talmudic Study\\research\\bavli_production_v1\\runner.py",
+    "runner_sha256": "b929c6bb529eb27c306d925bc234cfa051ea199fd7dcbce4be0a3be4673f8dc0",
+    "original_failure": {
+      "FIRST_READING.json": "open tails must exactly match active open structure",
+      "FINAL_NATIVE.json": "open tails must exactly match active open structure"
+    },
+    "correction": "open_tails is an index of active open structure IDs, not prose uncertainty. Set it to r_s_11b_11; preserved prose uncertainties here and in unchanged record uncertainty arrays. No semantic record changed.",
+    "preserved_semantic_uncertainties": [
+      "Named allocation of Rav/Shmuel alternatives at 12a:8 and 12a:11 remains unresolved; no ordinal attribution.",
+      "חריי/דרי/מתחוטטות lexical senses remain literal rather than importing commentary."
+    ],
+    "first_reading_sha256": "3f50aa684a753de13d4c82f1a3006e96b73b538aa8e2746303a4a3ff3dc24ecb",
+    "prior_final_sha256": "cc0f0829f0ecc4667b21f012ca45eae3185a3b16f7b76b36ad43f9f1f88f1f3b",
+    "corrected_final_sha256": "d3c2e1956b01cd349dd3a31421f5e41cbaca4eb42d42437c1fc37a292fa5a74b",
+    "records": 259,
+    "coverage_cells": 160,
+    "producer_exposure": false,
+    "additional_exposure": "Parent reported native validation failure only; common runner.py implementation read explicitly authorized by parent.",
+    "qualification": "AI provisional/unreviewed/ineligible for ML; no canonical write",
+    "session_id": null,
+    "token_usage": null,
+    "cost": null
+  },
+  "selfcorrection": {
+    "actual_utc": "2026-12-06T19:15:13.048051+00:00",
+    "type": "additive_source_only_self_correction",
+    "producer_exposure": false,
+    "first_reading_sha256": "3f50aa684a753de13d4c82f1a3006e96b73b538aa8e2746303a4a3ff3dc24ecb",
+    "added_records": [
+      {
+        "id": "r_u_control_invite",
+        "layer": "utterances",
+        "evidence": [
+          {
+            "segment_id": "seg_7617f6ee6b9c4a92615d",
+            "start_char": 72,
+            "end_char": 88,
+            "quote": "אמר להם אמרו אתם"
+          }
+        ],
+        "content": {
+          "textual_voice": "Rabbi Shimon bar Yohai",
+          "discourse_role": "invitation to students to answer",
+          "composition": "atomic"
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [],
+        "links": []
+      },
+      {
+        "id": "r_a_control_invite",
+        "layer": "attributions",
+        "evidence": [
+          {
+            "segment_id": "seg_7617f6ee6b9c4a92615d",
+            "start_char": 72,
+            "end_char": 88,
+            "quote": "אמר להם אמרו אתם"
+          }
+        ],
+        "content": {
+          "surface": "אמר להם",
+          "role": "speaker",
+          "candidates": [
+            "Rabbi Shimon bar Yohai"
+          ],
+          "scope": "r_u_control_invite",
+          "transmission_chain": []
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [],
+        "links": [
+          "r_u_control_invite"
+        ]
+      },
+      {
+        "id": "r_u_control_request",
+        "layer": "utterances",
+        "evidence": [
+          {
+            "segment_id": "seg_7617f6ee6b9c4a92615d",
+            "start_char": 172,
+            "end_char": 188,
+            "quote": "אמרו לו אמור אתה"
+          }
+        ],
+        "content": {
+          "textual_voice": "students of Rabbi Shimon bar Yohai",
+          "discourse_role": "request for teacher’s alternative answer",
+          "composition": "atomic"
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [],
+        "links": []
+      },
+      {
+        "id": "r_a_control_request",
+        "layer": "attributions",
+        "evidence": [
+          {
+            "segment_id": "seg_7617f6ee6b9c4a92615d",
+            "start_char": 172,
+            "end_char": 188,
+            "quote": "אמרו לו אמור אתה"
+          }
+        ],
+        "content": {
+          "surface": "אמרו לו",
+          "role": "collective",
+          "candidates": [
+            "students of Rabbi Shimon bar Yohai"
+          ],
+          "scope": "r_u_control_request",
+          "transmission_chain": []
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [],
+        "links": [
+          "r_u_control_request"
+        ]
+      }
+    ],
+    "reason": "First omission pass recorded control speech but omitted its native utterance/attribution records. Added four records; original records unchanged.",
+    "superseded_records": [],
+    "omissions_and_qualifications": {
+      "Megillah 11b:11": "Read preceding 11b:6–10: this is Belshazzar, not Ahasuerus. Scriptural rebuke, death, and succession all retained; no fresh explicit question.",
+      "Megillah 11b:12": "Preserved rejected royal calculation, eight-year arithmetic, nonredemption inference, vessels, and Vashti outcome. Pronoun recovered from 11b:6; no anonymous royal calculation assigned to Rava as direct speech.",
+      "Megillah 11b:13": "Question and corrective terminus retained; downstream partial-year correction checked.",
+      "Megillah 11b:14": "Eleven/fourteen-year objection and Ezra citation included in exact question evidence; Rava answer and next-page baraita support retained.",
+      "Megillah 12a:1": "Support is to previous partial-years answer; context earns no extra core count.",
+      "Megillah 12a:2": "Daniel-error claim and word-based inference separated.",
+      "Megillah 12a:3": "Contradiction is an explicit question, not endorsed contradictory chronology; next segment resolves.",
+      "Megillah 12a:4": "Visitation versus building distinction and supporting Cyrus quotation retained.",
+      "Megillah 12a:5": "Homilist, divine voice, Messiah addressee and Cyrus quoted invitation distinguished in claim prose and chain; no Cyrus/Messiah identity asserted.",
+      "Megillah 12a:6": "Both reciprocal conditions retained; groups not individually resolved beyond Persia/Media.",
+      "Megillah 12a:7": "Interpretation and lexical scriptural support retained; no new question fabricated.",
+      "Megillah 12a:8": "Both evaluations and distinct rationales retained. Named Rav/Shmuel assignment remains unresolved; subsequent text supplies no תסתיים or איפוך.",
+      "Megillah 12a:9": "Students’ answer is challenged for geographic scope; Rashbi’s image answer retained. Conversational invitations אמרו אתם / אמור אתה inspected as control speech; see supplement.",
+      "Megillah 12a:10": "Objection, outwardness qualification, symmetrical answer and Lamentations support retained. No unconditional theological rule inferred.",
+      "Megillah 12a:11": "Three venue accounts retained; no invented rank-to-name mapping or final adjudication. No explicit question in segment.",
+      "Megillah 12a:12": "Two named hur interpretations and independent karpas interpretation retained; unusual lexeme left literal.",
+      "Megillah 12a:13": "Both named couch accounts and jealousy objection retained. Nehemiah’s correction is local alternative, not universally adjudicated victory.",
+      "Megillah 12a:14": "Rabbi Asi is not Rav. Uncommon stone expression and supporting verse retained.",
+      "Megillah 12a:15": "Rav, Shmuel, and school of Rabbi Ishmael alternatives all retained; lexeme uncertainty remains. No direct objection edge invented.",
+      "Megillah 12a:16": "Rava reports heavenly voice; Rav holds aged-wine interpretation. Verse word רב is not a second transmitter. Following 12a:17–18 begins other verse interpretations; no correction of these claims."
+    },
+    "unresolved_alternatives": [
+      "Named allocation of Rav/Shmuel alternatives at 12a:8 and 12a:11 remains unresolved; no ordinal attribution.",
+      "חריי/דרי/מתחוטטות lexical senses remain literal rather than importing commentary."
+    ],
+    "not_claimed": [
+      "Independent review completed",
+      "Canonical promotion",
+      "Full tractate coverage",
+      "Historical truth of aggadic narration",
+      "Named attribution of anonymous Rav/Shmuel alternatives"
+    ]
+  },
+  "context_read": [
+    "Prior block11b6–10 retained/read context",
+    "12a17–19",
+    "12b1–20 inspected for relevant continuation; unrelated12b20 argument not claimed closed"
+  ],
+  "safe_core_right_boundary": "12a16 finishes vessel/aged-wine interpretations;12a17 begins new drinking-rule lemma. No core enlargement.",
+  "left_boundary": "11b11 continues prior chronology; producer joins new open-left structure to prior open-right, reader standalone marks open-left. Tails are native boundary indices, not proof that chronology remains unanswered.",
+  "current_differences": [
+    "Producer grouped12 structures versus reader20segment units; local closed segments can participate in cross-segment argument edges.",
+    "Reader quotation/question cross-layer representation at12a3, control utterances at12a9, and conditional objections at12a9/13 preserved; differences are not automatic omissions.",
+    "Reader analogy threat→act versus producer act→threat retained without normalization.",
+    "Named/explanatory-continuation scopes are not authenticated historical speech; producer native uncertainties more explicit.",
+    "Reader quoted God/Cyrus/heavenly voice plus homilist transmitter records versus producer scoped attributions+positions/composite text; no false direction reversal.",
+    "Reader correction of Judah is explicitly local Nehemiah alternative; not final adjudicated victory."
+  ],
+  "prior_direct_refs": [
+    "11b11–14",
+    "12a1–5"
+  ],
+  "prior_transition": [
+    "12a6"
+  ],
+  "prior_artifact": "all20 neutral packet plus source inventory technical processing",
+  "fresh_source_credit": 0,
+  "context_core_credit": 0,
+  "chronology": "Declared UTC and parent hash verification only; no authenticated session/token/cost telemetry."
+}
