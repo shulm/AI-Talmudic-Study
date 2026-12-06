@@ -1,0 +1,49 @@
+{
+  "admission": false,
+  "adopted_at_utc": "2026-12-06T18:57:36.644005+00:00",
+  "authority": "GLOBAL_COORDINATOR /root",
+  "base_snapshot_sha256": "643b00c3f2c0e405457e10b91c0fd46f642705788c2b2ac3e3d0cab48fe37d1b",
+  "canonical_submitter": "Existing lane lead sole canonical submitter under exact recorded owner/epoch",
+  "draft_sha256": "8ed26cb68e6783b66d65b587411e1df30e6414220bb79f378a2a0b3ad6d174a6",
+  "expected_completed_each_pass": 221,
+  "job_dir": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L02\\bavli_sotah",
+  "job_id": "bavli_sotah",
+  "ml_eligible": false,
+  "new_core_count": 20,
+  "new_layer_cells": 160,
+  "ordered_steps": [
+    {
+      "expected_snapshot_sha256": "044cfe966d09158c89357f6e2551670d550d921153d293dbf88240e2bff7c730",
+      "proposal_path": "F:\\Sefaria_QA\\readiness_20261206\\L02_sotah\\window_01\\producer_v2\\candidate_epoch4.json",
+      "proposal_sha256": "8d6b9d5ef095b9cf04eecc59bf034b3b9901a4d8b1ce223780eb37fa5eeeefae"
+    }
+  ],
+  "owner": {
+    "epoch": 4,
+    "owner": "/root/sanhedrin"
+  },
+  "promotion_authorized": true,
+  "protocol_sha256": "ee727cd4cb9f19f893a2d4f2232c7df0e9e323647d7336c6eae3edbc86b1ceb2",
+  "publication_authorized": true,
+  "publication_scope": "Exact adopted first20 final proposal, frozen review/correction/history and verified actual package only; no future-block output.",
+  "recovery_rule": "If current is exact base, submit named single final proposal once. If already exact final, verify idempotency/replay/paired exports without pointer regression. Reject any other current state. No source credit until verified actual final receipt.",
+  "review_handoff": {
+    "path": "F:\\Sefaria_QA\\readiness_20261206\\L02_sotah\\window_01\\PROMOTION_READY_PACKAGE_001.json",
+    "sha256": "a22c941c09422afbd81d6ad2f223d22a61c0e5270421673bfbf5b2246e8f5865"
+  },
+  "rules": [
+    "Submit only final direct-base repaired proposal; never submit superseded detached candidates.",
+    "Recheck live source/owner/epoch/base immediately before submit; preserve immutable proposals and judgments.",
+    "Verify full final replay, idempotent resubmit with no pointer regression, paired identical exports, exact publication and distinct actual audit.",
+    "All comparator restrictions, anonymous alternatives, source uncertainties, prior failed candidates and review defects remain attached.",
+    "Blocks2/3 remain inactive until explicit actual predecessor binding; no admission or ML eligibility."
+  ],
+  "schema_sha256": "43638e2127e40eeb33124f5e884c980bcf8bd7a6a84ba37896b1c8f65cd7f7aa",
+  "source_sha256": "728c220f989308eec03a41c7be4dd026c4bb4bfe1d8f93fca48f5dc1b90204a1",
+  "status": "AUTHORIZED_EXACT_SINGLE_PROPOSAL_PROMOTION",
+  "tractate": "Sotah",
+  "verification": {
+    "path": "F:\\Sefaria_QA\\resume_20261206\\firstwave_promotion_preflight\\Sotah\\VERIFICATION.json",
+    "sha256": "e55db44e489afc26e88c114759bf5e8cc5c09b5dfb6eac6912e583169c69cd39"
+  }
+}
