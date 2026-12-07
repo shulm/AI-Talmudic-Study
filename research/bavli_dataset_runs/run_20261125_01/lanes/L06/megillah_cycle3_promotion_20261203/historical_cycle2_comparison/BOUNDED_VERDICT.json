@@ -1,0 +1,251 @@
+{
+  "status": "BOUNDED_PRODUCER_SUPPORTED_WITH_READER_NAMING_CORRECTION_AND_REPRESENTATION_QUALIFICATIONS",
+  "checks": {
+    "producer_records": 235,
+    "reader_records": 402,
+    "producer_cells": 160,
+    "reader_cells": 160,
+    "core_count": 20,
+    "core_codepoints": 2758,
+    "producer_zero_cells": 21,
+    "reader_zero_cells": 41,
+    "observation_files": 41,
+    "native_validate_apply_both_pass": true,
+    "producer_candidate_reproduced_except_chain_metadata": true,
+    "FK_and_endpoint_types_valid": true,
+    "exact_active_tail_ids_valid": true,
+    "primary_structure_partitions_exact": true,
+    "all_original_source_quotes_exact": true,
+    "producer_observation_hashes_spans_and_record_cell_bindings_valid": true,
+    "reader_dependency_FK_inventory_valid": true,
+    "source_occurrence_reconciliation_performed": true,
+    "pre_freeze_duplicateIDs_preserved": {
+      "mg31d_c_david": 2,
+      "mg31d_p_david": 2
+    },
+    "canonical_writes": 0
+  },
+  "producer_required_findings": [],
+  "reader_findings": [
+    {
+      "id": "C2_R1",
+      "status": "reader_correction_requested",
+      "reader_ids": [
+        "reader2.c13",
+        "reader2.q13",
+        "reader2.c15repeat",
+        "reader2.c15isaiah"
+      ],
+      "source_evidence": [
+        {
+          "ref": "Megillah 10b:13",
+          "segment_id": "seg_a4172b45f69c12fd6b0c",
+          "start_char": 39,
+          "end_char": 59,
+          "quote": "אמוץ ואמציה אחים הוו"
+        },
+        {
+          "ref": "Megillah 10b:15",
+          "segment_id": "seg_fc501b057243f9f46ae9",
+          "start_char": 165,
+          "end_char": 184,
+          "quote": "חזון ישעיהו בן אמוץ"
+        }
+      ],
+      "finding": "English Amos should be Amoz/Amotz for אמוץ. Preserve the distinction from עמוס; do not imply Isaiah father was the prophet Amos. Hebrew evidence is exact and producer uses Amotz correctly.",
+      "effect": "Naming correction to reader prose/claim content, not a producer defect or changed Hebrew source reading."
+    }
+  ],
+  "occurrence_audit": [
+    {
+      "topic": "David",
+      "producer_ids": [
+        "mg31d_c_david",
+        "mg31d_c_david_descendant"
+      ],
+      "reader_ids": [
+        "reader2.c7_2",
+        "reader2.c15david"
+      ],
+      "result": "Distinct success/hostility example at10b7 and royal-descendant proof at10b15; final IDs/evidence/edge endpoints preserve both. Original duplicate-ID attempt remains rejected."
+    },
+    {
+      "topic": "Brothers tradition",
+      "producer_ids": [
+        "mg31d_c_brothers",
+        "mg31d_c_brothers_repeat"
+      ],
+      "reader_ids": [
+        "reader2.c13",
+        "reader2.c15repeat"
+      ],
+      "result": "First transmission/utility question and repeated prophetic-descent proof remain separate occurrences; naming finding C2_R1 does not collapse occurrences."
+    },
+    {
+      "topic": "Two wings",
+      "producer_ids": [
+        "mg31d_c_wings"
+      ],
+      "reader_ids": [
+        "reader2.c17wing1",
+        "reader2.c17wing2"
+      ],
+      "source_evidence": [
+        {
+          "ref": "Megillah 10b:17",
+          "segment_id": "seg_19ad9037561a7c25c39f",
+          "start_char": 104,
+          "end_char": 127,
+          "quote": "כנף הכרוב האחד עשר אמות"
+        },
+        {
+          "ref": "Megillah 10b:17",
+          "segment_id": "seg_19ad9037561a7c25c39f",
+          "start_char": 128,
+          "end_char": 152,
+          "quote": "וכנף הכרוב האחד עשר אמות"
+        }
+      ],
+      "result": "Producer full span includes both repeated measurements; reader first104:127 and second128:152 distinguish occurrences. One comparative producer claim versus two reader claims, not evidence loss."
+    },
+    {
+      "topic": "Repeated ויהי בימי examples",
+      "producer_ids": [
+        "mg31d_c_ahas",
+        "mg31d_c_judges",
+        "mg31d_c_amraphel",
+        "mg31d_c_enumerated_ahas",
+        "mg31d_c_enumerated_judges",
+        "mg31d_c_enumerated_amraphel"
+      ],
+      "reader_ids": [
+        "reader2.c5_1",
+        "reader2.c5_2",
+        "reader2.c6_2",
+        "reader2.c12_1",
+        "reader2.c12_2",
+        "reader2.c12_3"
+      ],
+      "result": "Illustrative first occurrences and later five-item enumeration remain separately grounded, not unique-topic counts."
+    },
+    {
+      "topic": "Joshua pairings",
+      "producer_ids": [
+        "mg31d_c_sword",
+        "mg31d_c_trespass"
+      ],
+      "reader_ids": [
+        "reader2.c6_3",
+        "reader2.c6_4"
+      ],
+      "result": "Drawn sword and Israel trespass examples are distinct exact source intervals."
+    },
+    {
+      "topic": "Tamar first reading and correction",
+      "producer_ids": [
+        "mg31d_c_tamar",
+        "mg31d_q_cover",
+        "mg31d_c_recognize"
+      ],
+      "reader_ids": [
+        "reader2.c14tamar",
+        "reader2.c14verse",
+        "reader2.c14initial",
+        "reader2.q14challenge",
+        "reader2.c15cover",
+        "reader2.c15unknown"
+      ],
+      "result": "Reader separates proof example, cited verse, challenged literal causal reading; producer packs proof/verse into c_tamar with explicit objection and correction. Corrected meaning is prior household modesty causing nonrecognition, not a revised biblical quotation."
+    },
+    {
+      "topic": "Speakers",
+      "result": "Biblical Samuel at10b7 is not amora Shmuel; Rabbi Shmuel bar Nahmani transmits Yonatan at14 and speaks prologue at19; Yonatan prologue18 is separate. No Rav–Shmuel dispute inferred."
+    },
+    {
+      "topic": "Terminal rejoicing unit",
+      "producer_ids": [
+        "mg31d_c_rejoicing"
+      ],
+      "reader_ids": [
+        "reader2.c24",
+        "reader2.q25",
+        "reader2.c25john",
+        "reader2.c26god",
+        "reader2.c27not",
+        "reader2.c27others",
+        "reader2.c27word"
+      ],
+      "result": "Core ends mid-argument24. Context25–27 independently read; Yohanan denial and Elazar causative distinction preserved in producer uncertainty/dependencies and reader typed context nodes. Safe semantic end27; next new prologue28. No enlarged core."
+    }
+  ],
+  "differences": [
+    "D1–D7 inherited: granularity and relation density are not agreement scores; local assertion status with qualifications is not final ruling; context records confer no new core; chain array conventions are read with prose; rationale-only reconciliation can be valid; no exhaustive atomization certification.",
+    "Reader has granular utterances and quoted-authority nodes; producer uses schema-permitted composite utterances and broader attribution scopes. This is not automatic omission.",
+    "Reader claims wings/rewards/genealogy/prooftexts separately; producer comparative clauses include their content. Two wing occurrences explicitly retained despite one claim.",
+    "The continuation edge producer mg31d_e_join_vayehi points later→earlier (continuation-of); reader econt4 points earlier→later (continues-to). Native contract fixes endpoint layers but not direction. Semantic adjacency is correct; downstream traversal must choose/document direction before treating arrows as identical. No silent normalization.",
+    "Reader adds final Megillah-reading/Purim application edges to19 and richer context links; producer retains explicit claims and common prologue scope. These are nonblocking representation differences, not missing textual interpretations.",
+    "Prior reader R1–R3 remain historical semantic qualifications in cycle1; no claim here that they were repaired or overwritten."
+  ],
+  "exposure": {
+    "role": "authorized_nonblind_independent_comparator",
+    "prior_context_overlap_refs": [
+      "Megillah 10b:5",
+      "Megillah 10b:6",
+      "Megillah 10b:7",
+      "Megillah 10b:8",
+      "Megillah 10b:9",
+      "Megillah 10b:10",
+      "Megillah 10b:11",
+      "Megillah 10b:12",
+      "Megillah 10b:13"
+    ],
+    "prior_context_overlap_count": 9,
+    "fresh_source_only_credit": 0,
+    "source_independently_read_this_comparison": [
+      "Megillah 10b:4",
+      "Megillah 10b:5",
+      "Megillah 10b:6",
+      "Megillah 10b:7",
+      "Megillah 10b:8",
+      "Megillah 10b:9",
+      "Megillah 10b:10",
+      "Megillah 10b:11",
+      "Megillah 10b:12",
+      "Megillah 10b:13",
+      "Megillah 10b:14",
+      "Megillah 10b:15",
+      "Megillah 10b:16",
+      "Megillah 10b:17",
+      "Megillah 10b:18",
+      "Megillah 10b:19",
+      "Megillah 10b:20",
+      "Megillah 10b:21",
+      "Megillah 10b:22",
+      "Megillah 10b:23",
+      "Megillah 10b:24",
+      "Megillah 10b:25",
+      "Megillah 10b:26",
+      "Megillah 10b:27",
+      "Megillah 10b:28"
+    ]
+  },
+  "boundary": {
+    "core_end": "Megillah 10b:24",
+    "context_end_for_argument": "Megillah 10b:27",
+    "new_topic_marker": "Megillah 10b:28",
+    "no_core_enlargement": true
+  },
+  "historical_failure": {
+    "original_invalid_proposal_sha256": "e104bd0ea4ebb57961766211992ff5a7e0be925bf9be97ba44749b089c641198",
+    "failure_report_sha256": "53d5130a53d103b127acd861a1fd0181248d345bf5c96d373346b29dca7748cf",
+    "authoritative_v2_sha256": "b8dffa210b45db200b98035fa027b7307a4b71ca9c1ad1f8b7246bd8c61488b4",
+    "description": "Duplicate David claim/position IDs fixed before freeze by renaming descendant occurrence; invalid originals retained."
+  },
+  "limitations": [
+    "All20/all8 bounded comparison is not full-tractate scholarly certification.",
+    "Reader402 versus producer235 records includes different atomization and typed context; counts do not measure agreement or recall.",
+    "Reader naming correction unmade in supplied freeze; no automatic agreement.",
+    "Continuation direction convention explicitly differs and requires interpretation; native endpoint validity is not semantic identity.",
+    "No canonical promotion, public update, human certification or ML eligibility; global review lead deduplicates credit."
+  ]
+}

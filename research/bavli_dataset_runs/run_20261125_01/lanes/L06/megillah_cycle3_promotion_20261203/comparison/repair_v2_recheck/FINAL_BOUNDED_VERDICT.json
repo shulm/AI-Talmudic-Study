@@ -1,0 +1,181 @@
+{
+  "status": "C3_P1_TYPED_AND_ACTIVE_PROPAGATION_REPAIRS_SUPPORTED_BOUNDED",
+  "candidate_sha256": "83f92afc6acf52acc237686577b34e02ea77fd5d4c00007ab313a29e3eb78484",
+  "correction_sha256": "f7924edd46b2f44bb31846bae2bcf96af2b8f95ee0f91e8283827e8047ce0e48",
+  "checks": {
+    "three_step_native_successor_replay": true,
+    "full_historical31_replay": "owner reported; independent local replay starts from pinned31-proposal snapshot",
+    "record_delta": 0,
+    "core_delta": 0,
+    "changed_cell_rationales": 4,
+    "bounded_cells_checked": 160,
+    "bounded_records_preserved": 216,
+    "active_observations_checked": 46,
+    "zero_cells_preserved": 26,
+    "claims_edges_occurrences_source_evidence_links_unchanged": true,
+    "all_observation_latest_origin_snapshot_cell_record_bindings_valid": true,
+    "all_native_graph_endpoint_FK_partition_tail_checks_pass": true,
+    "all_bounded_active_rationales_and_observations_checked": true,
+    "residual_exclusive_anonymous_phrase_count": 0,
+    "C3_P1_resolved": true,
+    "old_freezes_preserved": true,
+    "canonical_writes": 0
+  },
+  "required_remaining_findings": [],
+  "resolution": "Seven prooftext holders and unmarked10b27 inference preserve named-prologue/anonymous-editorial alternatives. All eight10b27 current cell rationales and both applicable observation files now preserve that qualification; the questions zero remains justified by declarative resolution. No forced attribution or source-content change.",
+  "historical_positive_typed_repair_sha256": "c273bf09190f0d6eb0e330d43426063133569b56fb44661a5dd9e7630e017965",
+  "historical_initial_negative_verdict_sha256": "8f5b7e7c615255040107727a5203261d203e9e0b57558aa46184376d001f1687",
+  "inherited_reader_findings": [
+    {
+      "id": "R1",
+      "severity": "reader_semantic_status_correction",
+      "reader_ids": [
+        "readerL06.10a.2.claims.2",
+        "readerL06.10a.2.claims.3"
+      ],
+      "producer_ids": [
+        "mg29d_c_notidolatry",
+        "mg29d_c_temporary"
+      ],
+      "evidence": [
+        {
+          "ref": "Megillah 10a:2",
+          "canonical_segment_id": "seg_47a398864326b872e05a",
+          "start_char": 76,
+          "end_char": 160,
+          "quote": "קסבר בית חוניו לאו בית ע\"ז היא וקא סבר קדושה ראשונה קידשה לשעתה ולא קידשה לעתיד לבוא"
+        },
+        {
+          "ref": "Megillah 10a:5",
+          "canonical_segment_id": "seg_8693c0bde32f43604449",
+          "start_char": 0,
+          "end_char": 33,
+          "quote": "ומ\"ט קא הדר ביה משום קשיא דרב מרי"
+        }
+      ],
+      "finding": "Reader marks both inferred premises retracted. Source explicitly characterizes withdrawal of the practical teaching; it does not separately establish retraction of the non-idolatry premise or of each inferred premise. Preserve historical premises of the withdrawn argument and qualify their independent later status as unestablished. Do not import the reader retracted statuses into producer records."
+    },
+    {
+      "id": "R2",
+      "severity": "reader_relation_target_correction",
+      "reader_ids": [
+        "readerL06.10a.6.edges.1"
+      ],
+      "producer_ids": [
+        "mg29r_e_tannaitic_mari",
+        "mg29r_e_tannaitic_other"
+      ],
+      "evidence": [
+        {
+          "ref": "Megillah 10a:6",
+          "canonical_segment_id": "seg_ec4f033733266ad55a88",
+          "start_char": 0,
+          "end_char": 8,
+          "quote": "תנאי היא"
+        }
+      ],
+      "finding": "Reader answer targets the assertion explaining why Yitzhak retracted. The proposed tannaitic distinction responds to the legal objections rather than answering the already supplied historical retraction reason. Corrected producer targets the two objections explicitly and keeps provisional uncertainty."
+    },
+    {
+      "id": "R3",
+      "severity": "reader_omission",
+      "reader_ids": [
+        "readerL06.10a.10.edges.1",
+        "readerL06.10a.10.edges.2"
+      ],
+      "producer_ids": [
+        "mg29r_e_initial_contradiction",
+        "mg29d_e_sameauthority"
+      ],
+      "evidence": [
+        {
+          "ref": "Megillah 10a:10",
+          "canonical_segment_id": "seg_bca00ab94c2438c93ee3",
+          "start_char": 0,
+          "end_char": 7,
+          "quote": "ורמינהו"
+        },
+        {
+          "ref": "Megillah 10b:2",
+          "canonical_segment_id": "seg_16a13ff1fd5af113021b",
+          "start_char": 151,
+          "end_char": 178,
+          "quote": "קשיא דר' ישמעאל אדר' ישמעאל"
+        }
+      ],
+      "finding": "Reader prose acknowledges initial challenge, but typed edges at10a:10 represent only internal report questions/answers. Initial ורמינהו occurrence is not separately represented; later contradiction is. Repaired producer preserves both. Do not erase producer initial edge because no reader equivalent exists."
+    },
+    {
+      "id": "C2_R1",
+      "status": "reader_correction_requested",
+      "reader_ids": [
+        "reader2.c13",
+        "reader2.q13",
+        "reader2.c15repeat",
+        "reader2.c15isaiah"
+      ],
+      "source_evidence": [
+        {
+          "ref": "Megillah 10b:13",
+          "segment_id": "seg_a4172b45f69c12fd6b0c",
+          "start_char": 39,
+          "end_char": 59,
+          "quote": "אמוץ ואמציה אחים הוו"
+        },
+        {
+          "ref": "Megillah 10b:15",
+          "segment_id": "seg_fc501b057243f9f46ae9",
+          "start_char": 165,
+          "end_char": 184,
+          "quote": "חזון ישעיהו בן אמוץ"
+        }
+      ],
+      "finding": "English Amos should be Amoz/Amotz for אמוץ. Preserve the distinction from עמוס; do not imply Isaiah father was the prophet Amos. Hebrew evidence is exact and producer uses Amotz correctly.",
+      "effect": "Naming correction to reader prose/claim content, not a producer defect or changed Hebrew source reading."
+    }
+  ],
+  "inherited_differences": [
+    {
+      "id": "D1",
+      "kind": "nonblocking_granularity",
+      "details": "Reader splits voluntary/nonvoluntary rule, Eliezer reconstruction clauses, historical retraction reason/quoted clauses, and city-rule/rationale more finely. Producer retains their content in broader claims or questions. Counts are not agreement scores; no new source-content omission inferred solely from these partitions."
+    },
+    {
+      "id": "D2",
+      "kind": "nonblocking_relation_density",
+      "details": "Reader adds distinction, continuation, quotation and support edges that producer expresses in paired claims, shared evidence, coverage or parallel_candidates. These descriptive relationships do not reverse the argument and are not automatically additional required core omissions."
+    },
+    {
+      "id": "D3",
+      "kind": "status_convention",
+      "details": "Reader uses challenged/retracted/unresolved on original stage claims while producer often retains asserted/hypothetical with explicit later edges/native uncertainty. Historical first readings remain on both; only independent premise retractions are disputed under R1."
+    },
+    {
+      "id": "D4",
+      "kind": "context_representation",
+      "details": "Reader9 context-dependency nodes and4 core-owned edges explicitly represent10b:8–11; producer uses outside-core source spans, open tail and native qualification on10b:4. Both preserve narrowing; no expanded core or missing core records claimed."
+    },
+    {
+      "id": "D5",
+      "kind": "transmission_direction_convention",
+      "details": "Reader lists R. Yitzhak→Rava in origin-to-reporter order; producer lists Rava→R. Yitzhak in reporting-to-source order. Both prose scopes explicitly say Rava learned from Yitzhak; schema does not specify array direction. Do not call a factual reversal or normalize silently."
+    },
+    {
+      "id": "D6",
+      "kind": "zero_cell_convention",
+      "details": "Reader reconciliation cells have no record IDs and source-specific omission-pass rationales; producer references the checked inventory. Reconciliation has no dedicated semantic record layer, so empty reader record lists are not by themselves an omitted source pass."
+    },
+    {
+      "id": "D7",
+      "kind": "limitation",
+      "details": "Broader atomic-granularity consistency is not certified. No full tractate review, independent dispatch authentication or scholarly final ruling inferred from this bounded comparison."
+    }
+  ],
+  "limitations": [
+    "Original C3_P1 failure and first repair residual remain historical; no retroactive PASS.",
+    "All prior reader C2_R1/R1–R3 and D1–D7 remain qualifications; no source-only reader correction or new agreement claim.",
+    "Four direct prior overlaps/all20 prior artifact exposure and zero fresh-source-only credit retained.",
+    "Safe core end11a14/new lemma15 unchanged; context earns no additional core credit.",
+    "No canonical promotion, publication, admission, full-tractate completion, human certification or ML eligibility."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "actual_utc": "2026-12-06T18:48:13.034339+00:00",
+  "failed_attempt": "build_repair.py",
+  "failure": "AssertionError before any repair JSON writes: requested [59:95] includes trailing space whereas quoted phrase occupies [59:94].",
+  "failed_script_sha256": "e6ea6b925bd4cc4418a1332095bc9e190b08e16ab2eb17b5c2741ab9df24461f",
+  "resolution": "Append build_repair_v2.py; correct exact quote interval to [59:94]; keep substantive findings accepted.",
+  "phase": "post_comparison_nonblind"
+}

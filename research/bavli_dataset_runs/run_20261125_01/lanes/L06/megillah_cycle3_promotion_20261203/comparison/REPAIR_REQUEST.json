@@ -1,0 +1,105 @@
+{
+  "status": "REQUEST_PRODUCER_QUALIFICATION_REPAIR",
+  "exact_candidate_sha256": "d6d2038fea03bec176d6c26cacc0b836e7f81d22b83e1cd235f9170d9e44dd74",
+  "findings": [
+    {
+      "id": "C3_P1",
+      "kind": "required_attribution_qualification",
+      "producer_ids": [
+        "mg32d_p_house",
+        "mg32d_p_lionproof",
+        "mg32d_p_bearproof",
+        "mg32d_p_makhproof",
+        "mg32d_p_roofproof",
+        "mg32d_p_joycity",
+        "mg32d_p_confusion",
+        "mg32d_p_causative",
+        "mg32d_a_anon_10b_27",
+        "mg32d_u_10b_27"
+      ],
+      "finding": "Embedded דכתיב/שנאמר prooftexts are assigned exclusively to anonymous Gemara without a source-marked speaker switch. Their named prologue scope is established, but the exact historical speaking voice is not. The10b27 ודיקא inference likewise has no new named speaker. Do not present exclusive anonymous authorship as established fact.",
+      "requested_repair": "Qualify holder/voice and uncertainty as unattributed prooftext within the named prologue, or explicitly retain named-prologue/anonymous editorial alternatives; propagate to dependent positions/utterances/observations. For10b27 preserve Elazar distinction and qualify the ensuing inference voice. Do not blindly replace every holder with the reader named holder. Preserve source spans and argument content.",
+      "source_evidence": {
+        "mg32d_p_house": [
+          {
+            "end_char": 216,
+            "quote": "דכתיב ותשם אסתר את מרדכי על בית המן",
+            "segment_id": "seg_aadd1aa85a4dcd887928",
+            "start_char": 181,
+            "ref": "Megillah 10b:28"
+          }
+        ],
+        "mg32d_p_lionproof": [
+          {
+            "end_char": 152,
+            "quote": "דכתיב ביה (ירמיהו ד, ז) עלה אריה מסובכו",
+            "segment_id": "seg_dbaa72a31b93d88a4126",
+            "start_char": 113,
+            "ref": "Megillah 11a:4"
+          }
+        ],
+        "mg32d_p_bearproof": [
+          {
+            "end_char": 227,
+            "quote": "דכתיב ביה (דניאל ז, ה) וארו חיוה אחרי תניינה דמיה לדוב",
+            "segment_id": "seg_dbaa72a31b93d88a4126",
+            "start_char": 173,
+            "ref": "Megillah 11a:4"
+          }
+        ],
+        "mg32d_p_makhproof": [
+          {
+            "end_char": 209,
+            "quote": "שנאמר (ויקרא כז, ח) ואם מך הוא מערכך",
+            "segment_id": "seg_aa142b67b72f3df7982c",
+            "start_char": 173,
+            "ref": "Megillah 11a:6"
+          }
+        ],
+        "mg32d_p_roofproof": [
+          {
+            "end_char": 268,
+            "quote": "שנאמר (תהלים קד, ג) המקרה במים עליותיו",
+            "segment_id": "seg_aa142b67b72f3df7982c",
+            "start_char": 230,
+            "ref": "Megillah 11a:6"
+          }
+        ],
+        "mg32d_p_joycity": [
+          {
+            "end_char": 149,
+            "quote": "דכתיב והעיר שושן צהלה ושמחה",
+            "segment_id": "seg_68b6f7cc70f6564e4f16",
+            "start_char": 122,
+            "ref": "Megillah 11a:8"
+          }
+        ],
+        "mg32d_p_confusion": [
+          {
+            "end_char": 198,
+            "quote": "דכתיב והעיר שושן נבוכה",
+            "segment_id": "seg_68b6f7cc70f6564e4f16",
+            "start_char": 176,
+            "ref": "Megillah 11a:8"
+          }
+        ],
+        "mg32d_p_causative": [
+          {
+            "end_char": 82,
+            "quote": "ודיקא נמי דכתיב כן ישיש ולא כתיב ישוש ש\"מ",
+            "segment_id": "seg_9109798abb2f050a7c2b",
+            "start_char": 41,
+            "ref": "Megillah 10b:27"
+          }
+        ]
+      },
+      "reader_difference": "Reader scopes seven prooftexts to named prologues; this is not proof of their historical authorship. Reader explicitly qualifies10b27 alternatives. Its content should not be copied as certainty."
+    }
+  ],
+  "requirements": [
+    "Preserve original freeze; correction must be separately versioned and explicitly supersede affected records.",
+    "Carry changed record IDs/hashes into coverage, observations, dependencies, native tails and regenerated candidate as required.",
+    "Do not change substantive source claims, conditionals, occurrences, graph meaning or add core credit solely to resolve this qualification.",
+    "Return corrected freeze for independent recheck; do not send comparison labels to source-only reader."
+  ]
+}

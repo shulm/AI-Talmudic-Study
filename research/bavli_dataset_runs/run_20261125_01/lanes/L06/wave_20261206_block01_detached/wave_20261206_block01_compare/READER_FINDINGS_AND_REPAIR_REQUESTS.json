@@ -1,0 +1,93 @@
+{
+  "findings": [
+    {
+      "id": "W1_R1",
+      "side": "reader",
+      "status": "qualification_repair_requested",
+      "record_ids": [
+        "ind.m01.head.u",
+        "ind.m01.head.a",
+        "ind.m01.head.p",
+        "ind.m01.kill.u",
+        "ind.m01.kill.a",
+        "ind.m01.kill.p",
+        "ind.m01.destroy.u",
+        "ind.m01.destroy.a",
+        "ind.m01.destroy.p"
+      ],
+      "affected_cells": [
+        {
+          "segment_id": "seg_beaef45b26ab882580b4",
+          "layer": "structure"
+        },
+        {
+          "segment_id": "seg_beaef45b26ab882580b4",
+          "layer": "utterances"
+        },
+        {
+          "segment_id": "seg_beaef45b26ab882580b4",
+          "layer": "claims"
+        },
+        {
+          "segment_id": "seg_beaef45b26ab882580b4",
+          "layer": "attributions"
+        },
+        {
+          "segment_id": "seg_beaef45b26ab882580b4",
+          "layer": "questions"
+        },
+        {
+          "segment_id": "seg_beaef45b26ab882580b4",
+          "layer": "positions"
+        },
+        {
+          "segment_id": "seg_beaef45b26ab882580b4",
+          "layer": "edges"
+        },
+        {
+          "segment_id": "seg_beaef45b26ab882580b4",
+          "layer": "reconciliation"
+        }
+      ],
+      "evidence": [
+        {
+          "ref": "Megillah 11a:15",
+          "segment_id": "seg_beaef45b26ab882580b4",
+          "source_sha256": "1867903e8e200a22b7931d936bfdd6cc2fb9fc032c425427cba695944650fd87",
+          "start_char": 0,
+          "end_char": 271,
+          "quote": "אחשורוש אמר רב אחיו של ראש ובן גילו של ראש אחיו של ראש אחיו של נבוכדנצר הרשע שנקרא ראש שנאמר (דניאל ב, לח) אנת הוא רישא די דהבא בן גילו של ראש הוא הרג הוא ביקש להרוג הוא החריב הוא ביקש להחריב שנאמר (עזרא ד, ו) ובמלכות אחשורוש בתחלת מלכותו כתבו שטנה על יושבי יהודה וירושלם"
+        }
+      ],
+      "finding": "Reader assigns head/kill/destroy explanation exclusively to anonymous exposition, with empty uncertainty. The source names Rav and then continues explanations without a marked speaker switch. Anonymous editorial continuation is plausible but not established exclusively.",
+      "repair": "Preserve named exposition scope and alternatives of named continuation versus anonymous editorial voice; do not force Rav as historical speaker. Propagate qualification to affected utterances, attributions, positions, all active cell rationales, reconciliation and omission narrative. Preserve first/final originals with additive revisions.",
+      "producer_assessment": "Producer scoped Rav attribution and five proof/explanation positions preserve alternatives; no corresponding producer repair requested.",
+      "related_qualification": "Other proof composites (Hanina11a16 and baraita proofs11a23–24) are scope conventions, not authenticated historical voice. Do not normalize them into exclusive named or anonymous authorship."
+    },
+    {
+      "id": "W1_R2",
+      "side": "reader",
+      "status": "attribution_repair_requested",
+      "record_ids": [
+        "ind.m01.settled.u",
+        "ind.m01.settled.q"
+      ],
+      "evidence": [
+        {
+          "ref": "Megillah 11b:6",
+          "segment_id": "seg_a5f7a865fcf781e97208",
+          "source_sha256": "1867903e8e200a22b7931d936bfdd6cc2fb9fc032c425427cba695944650fd87",
+          "start_char": 59,
+          "end_char": 95,
+          "quote": "אמר רבא מאי כשבת לאחר שנתיישבה דעתו "
+        }
+      ],
+      "finding": "The atomic utterance for מאי כשבת is labeled anonymous dialectical voice, although אמר רבא immediately introduces that question and answer. The earlier וכתיב juxtaposition may be unmarked; it must not be conflated with this named rephrasing.",
+      "repair": "Correct or explicitly scope the atomic question voice to Rava, preserving separate anonymous introductory juxtaposition. Ensure attribution scope/links and active rationales agree; preserve originals.",
+      "producer_assessment": "Producer q_sitting has exact question evidence but no false anonymous utterance label; Rava scoped attribution and composite utterance retain the introduction. No producer repair requested."
+    }
+  ],
+  "reader_contact": false,
+  "producer_repair_requests": [],
+  "not_retroactive": "Reader first self-review14 replacements precede this comparison; neither original nor final is silently overwritten. These findings are not source-only reader observations."
+}

@@ -1,0 +1,30 @@
+import pathlib,sys,json,hashlib,copy
+sys.path.insert(0,str(pathlib.Path('research/bavli_production_v1').resolve()));import runner as r
+root=pathlib.Path('F:/Sefaria_QA/bavli_production_run_20261125_01/L06/megillah_cycle3_detached_20261203');out=root/'repair_v1/final';job=root.parent/'bavli_megillah';j,ss=r.load(job);actual=r.current(job);basehash=r.sha(r.encoded(actual));assert basehash=='1f9256cc6f62dfc2ec2dbe14eaf44e0ed34b69de33a496e692b6d713e631f2a5';r.authorize(job,'/root/bava_kamma_owner',2)
+s=r.empty()
+for h in actual['proposals']:
+ raw=(job/'proposals'/(h+'.json')).read_bytes();assert r.sha(raw)==h;prev=s['proposals'];s=r.validate_apply(s,json.loads(raw),ss,j);s['proposals']=prev+[h]
+assert r.encoded(s)==r.encoded(actual)
+for ppath in [root/'proposal.json',out/'correction_proposal.json']:
+ prev=s['proposals'];p=r.read(ppath);s=r.validate_apply(s,p,ss,j);s['proposals']=prev+[r.sha(ppath.read_bytes())]
+assert r.encoded(s)==(out/'candidate_snapshot.json').read_bytes();assert len(s['proposals'])==33
+f=r.read(out/'FREEZE.json');assert r.sha(r.encoded(s))==f['candidate_snapshot_sha256'];assert all(v==380 for v in r.report(s,ss)['completed_by_layer'].values())
+digest=lambda x:hashlib.sha256(json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest();active={x['id']:x for x in s['records'] if x['release_state']=='valid'};allrec={x['id']:x for x in s['records']};cells={(x['segment_id'],x['layer']):x for x in s['coverage']};mapping=r.read(out/'correction_mapping.json');delta=[]
+for old,new in mapping['supersession'].items():
+ a=allrec[old];b=allrec[new];assert a['release_state']=='superseded' and b['release_state']=='valid';assert a['evidence']==b['evidence'];assert a['links']==b['links'];delta.append(dict(old_id=old,new_id=new,old_record_hash=digest(a),new_record_hash=digest(b),content_changes={k:dict(before=a['content'].get(k),after=b['content'].get(k)) for k in set(a['content'])|set(b['content']) if a['content'].get(k)!=b['content'].get(k)},uncertainty_added=[u for u in b['uncertainty'] if u not in a['uncertainty']],evidence_unchanged=True,links_unchanged=True))
+obs=r.read(out/'production_observations.json');origin0=r.sha((root/'proposal.json').read_bytes());origin1=r.sha((out/'correction_proposal.json').read_bytes());changed={(c['segment_id'],c['layer']) for c in r.read(out/'correction_proposal.json')['coverage']};required={(c['segment_id'],c['layer']) for c in r.read(root/'proposal.json')['coverage'] if c['layer']=='reconciliation' or not c['record_ids']};assert {(x['segment_id'],x['layer']) for x in obs['cells']}==required
+for row in obs['cells']:
+ path=out/row['source_pass_evidence']['path'];assert r.sha(path.read_bytes())==row['source_pass_evidence']['sha256'];x=r.read(path);key=x['segment_id'],x['layer'];assert x['snapshot_sha256']==f['candidate_snapshot_sha256'];assert x['proposal_sha256']==(origin1 if key in changed else origin0);assert x['coverage_cell_sha256']==digest(cells[key]);assert ss[key[0]]['text'][x['start']:x['end']]==x['quote'];scope={k:v for k,v in active.items() if any(e['segment_id']==key[0] for e in v['evidence'])}
+ for item in x['observations']:
+  assert item['record_hashes']=={k:digest(v) for k,v in scope.items() if key[1]=='reconciliation' or v['layer']==key[1]}
+ if key[1]=='reconciliation':assert x['checked_record_hashes']=={k:digest(v) for k,v in scope.items()}
+d=r.read(out/'dependencies.json')
+for row in d['new_records']:
+ x=active[row['record_id']];c=x['content'];assert row['record_sha256']==digest(x);ds=sorted(set(x['links']+([c['claim_id']] if x['layer']=='positions' else [])+([c['source_id'],c['target_id']] if x['layer']=='edges' else [])));assert row['dependencies']==ds and all(k in active for k in ds)
+for key,h in d['external_record_dependencies'].items():assert digest(active[key])==h
+assert all(r.sha(pathlib.Path(p).read_bytes())==h for p,h in mapping['originals'].items());assert r.sha(r.encoded(r.current(job)))==basehash
+original=r.read(root/'candidate_snapshot.json');origrec={x['id']:x for x in original['records']};assert all(allrec[k]==v for k,v in origrec.items() if k not in mapping['supersession']);assert s['open_tails']==original['open_tails']
+semantic=dict(phase='post-review C3_P1',supersession_deltas=delta,changed_coverage_cells=[dict(segment_id=c['segment_id'],layer=c['layer'],before=next(z for z in original['coverage'] if z['segment_id']==c['segment_id'] and z['layer']==c['layer']),after=cells[(c['segment_id'],c['layer'])]) for c in r.read(out/'correction_proposal.json')['coverage']],observation_delta='All46 observations rebound to final snapshot; changed cells reference correction proposal, others retain original native proposal origin;5 reconciliation assessments qualify voice.',dependencies_delta='14 replacement IDs and record hashes; all existing links/claim IDs/evidence unchanged; no inbound semantic edges target superseded records.',claims_and_argument_edges_unchanged=True,core_delta=0,earlier_repair_draft='repair_v1 direct files retained; final removes residual exclusive anonymous label in10b27 textual_voice',reader_artifacts_accessed=False)
+r.immutable(out/'SEMANTIC_DEPENDENCY_DELTA.json',r.encoded(semantic));report=dict(status='PASS_DETACHED_REPAIR_ONLY',historical_proposals=31,detached_chain=[origin0,origin1],candidate_sha256=f['candidate_snapshot_sha256'],revisions=14,changed_cells=16,new_cores=0,observations=46,coverage=r.report(s,ss),originals_unchanged=True,canonical_unchanged=True,owner_unchanged=True,all_native_quotes_graph_partitions_tails_valid=True,exact_observation_origins_and_dependencies_valid=True,independent_recheck='pending',admission=False,ml_eligible=False);r.immutable(out/'validation.json',r.encoded(report))
+r.immutable(out/'ARTIFACT_MANIFEST.json',r.encoded(dict(files={p.relative_to(out).as_posix():r.sha(p.read_bytes()) for p in sorted(out.rglob('*')) if p.is_file() and p.name!='ARTIFACT_MANIFEST.json'})))
+print(json.dumps({n:r.sha((out/n).read_bytes()) for n in ['FREEZE.json','validation.json','SEMANTIC_DEPENDENCY_DELTA.json','ARTIFACT_MANIFEST.json']}))

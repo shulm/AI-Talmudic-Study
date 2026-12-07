@@ -1,0 +1,76 @@
+{
+  "status": "C3_P1_TYPED_REPAIR_SUPPORTED_PROPAGATION_RESIDUAL_REPAIR_REQUIRED",
+  "checks": {
+    "native_correction_apply_pass": true,
+    "candidate_records_coverage_tails_reproduced": true,
+    "supersessions": 14,
+    "positions": 8,
+    "attributions": 1,
+    "utterances": 5,
+    "changed_cells": 16,
+    "bounded_cells": 160,
+    "bounded_active_records": 216,
+    "producer_zero_cells": 26,
+    "observations": 46,
+    "new_cores": 0,
+    "original_claims_edges_and_other_unsuperseded_records_unchanged": true,
+    "evidence_links_and_position_claim_conditions_unchanged": true,
+    "native_endpoint_layers_FKs_partitions_tails_valid": true,
+    "zero_cell_results_unchanged": true,
+    "original_comparison_and_input_hashes_unchanged": true,
+    "typed_repair_semantics_pass": true,
+    "propagation_complete": false,
+    "canonical_writes": 0
+  },
+  "original_candidate_sha256": "d6d2038fea03bec176d6c26cacc0b836e7f81d22b83e1cd235f9170d9e44dd74",
+  "repair_candidate_sha256": "0adae139e679587f3d558e2e0f92c5925781ee29efc1f14c01aa35aab73b9c82",
+  "correction_sha256": "a25ef5f5b247c6a106f717bfbadcc1a9b27ed4929a2cc8da4de31b5f02dabd16",
+  "findings": [
+    {
+      "id": "C3_P1_RESIDUAL",
+      "kind": "active_coverage_observation_propagation",
+      "status": "repair_required",
+      "finding": "All14 typed supersessions resolve the voice ambiguity without forced normalization. Four current10b27 coverage rationales and the final questions observation still assert anonymous precision argument exclusively, so repair propagation remains incomplete.",
+      "cells": [
+        {
+          "ref": "Megillah 10b:27",
+          "layer": "edges",
+          "rationale": "Elazar distinguishes God not rejoicing himself from causing others to rejoice; anonymous precision argument contrasts ישיש with absent ישוש. Answer qualifies prior verse without erasing it. edges: local findings represented."
+        },
+        {
+          "ref": "Megillah 10b:27",
+          "layer": "claims",
+          "rationale": "Elazar distinguishes God not rejoicing himself from causing others to rejoice; anonymous precision argument contrasts ישיש with absent ישוש. Answer qualifies prior verse without erasing it. claims: local findings represented."
+        },
+        {
+          "ref": "Megillah 10b:27",
+          "layer": "questions",
+          "rationale": "Elazar distinguishes God not rejoicing himself from causing others to rejoice; anonymous precision argument contrasts ישיש with absent ישוש. Answer qualifies prior verse without erasing it. questions: no additional explicit feature beyond source content described above."
+        },
+        {
+          "ref": "Megillah 10b:27",
+          "layer": "structure",
+          "rationale": "Elazar distinguishes God not rejoicing himself from causing others to rejoice; anonymous precision argument contrasts ישיש with absent ישוש. Answer qualifies prior verse without erasing it. structure: local findings represented."
+        }
+      ],
+      "observations": [
+        {
+          "path": "F:\\Sefaria_QA\\bavli_production_run_20261125_01\\L06\\megillah_cycle3_detached_20261203\\repair_v1\\final\\observations\\10b_27_questions.json",
+          "sha256": "cff1d15ec6a0a9d4dcd0ec2ad4af607f6bed038817fe8b999c2093de8e9b2e16",
+          "ref": "Megillah 10b:27",
+          "layer": "questions",
+          "assessment": [
+            "Elazar distinguishes God not rejoicing himself from causing others to rejoice; anonymous precision argument contrasts ישיש with absent ישוש. Answer qualifies prior verse without erasing it. This exact source segment gives a declarative exposition, mapping, cited proof or resolution; it contains no new explicit interrogative or rhetorical challenge."
+          ]
+        }
+      ],
+      "requested_repair": "Version an additional correction to those four active cell rationales, replacing exclusive anonymous wording with unmarked inference plus the established alternatives; update affected question observation and all hashes/bindings/dependency delta. Preserve claim/edge/structure records and all zero results. Do not rewrite original or intermediate freezes."
+    }
+  ],
+  "limitations": [
+    "Native recheck here applies exact correction to verified original candidate; owner full31+original+repair replay is separately reported, not newly claimed as my full-chain replay.",
+    "Original C3 verdict and all C2_R1/R1–R3/D1–D7, direction/granularity, context and exposure qualifications remain historical and effective.",
+    "No new source-only credit, canonical promotion, publication, admission or certification.",
+    "Intermediate repair draft remains preserved; final typed utterance removed its residual exclusive wording, but active coverage and question observation still need propagation."
+  ]
+}

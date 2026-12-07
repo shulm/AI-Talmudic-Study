@@ -1,0 +1,114 @@
+{
+  "status": "READER_NATIVE_REPAIR_VERIFIED_PRODUCER_BOUNDED_SUPPORT_RETAINED_WITH_R1_R3_QUALIFIERS",
+  "missed_prior_checks": {
+    "prior_verdict_sha256": "e6032d7d46dda7f795f5ca2f5a2e5a1de8534ae9534657a25a3d05c5018933b5",
+    "disclosure": "My prior comparison checked FK existence but omitted native endpoint-layer restrictions and exact active open-tail-ID validation. Its all_foreign_keys_resolve flag remains true but must not be read as native graph PASS. Historical reader had invalid claim→utterance continuation and prose open_tails. Original final verdict and mappings are preserved; this receipt adds the missing checks."
+  },
+  "checks": {
+    "native_validate_apply_isolated_definition_reexecuted": true,
+    "reproduced_reader_frozen_synthetic_state_exactly": true,
+    "reader_active_records": 220,
+    "reader_active_edges": 47,
+    "reader_coverage_cells": 160,
+    "exact_active_nonclosed_tail_count": 5,
+    "explicit_supersession": true,
+    "source_spans_exact": true,
+    "all_active_edge_endpoint_types_valid": true,
+    "producer_candidate_unchanged": true,
+    "producer_bounded_edges_rechecked": 37,
+    "canonical_changes": 0
+  },
+  "semantic_delta": {
+    "replaced_edge": {
+      "old": {
+        "id": "readerL06.9b.19.edges.1",
+        "layer": "edges",
+        "evidence": [
+          {
+            "segment_id": "Megillah 9b:19",
+            "start_char": 0,
+            "end_char": 54,
+            "quote": "וכאן וכאן קדשי קדשים נאכלין לפנים מן הקלעים קדושת שילה"
+          },
+          {
+            "segment_id": "Megillah 10a:1",
+            "start_char": 0,
+            "end_char": 44,
+            "quote": "יש אחריה היתר וקדושת ירושלים אין אחריה היתר:"
+          }
+        ],
+        "content": {
+          "source_id": "readerL06.10a.1.claims.1",
+          "target_id": "readerL06.9b.19.utterances.1",
+          "relation": "continuation",
+          "explicitness": "source_explicit"
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [],
+        "links": [
+          "readerL06.10a.1.claims.1",
+          "readerL06.9b.19.utterances.1"
+        ]
+      },
+      "new": {
+        "id": "readerL06.9b.19.edges.v2.1",
+        "layer": "edges",
+        "evidence": [
+          {
+            "segment_id": "Megillah 9b:19",
+            "start_char": 0,
+            "end_char": 54,
+            "quote": "וכאן וכאן קדשי קדשים נאכלין לפנים מן הקלעים קדושת שילה"
+          },
+          {
+            "segment_id": "Megillah 10a:1",
+            "start_char": 0,
+            "end_char": 44,
+            "quote": "יש אחריה היתר וקדושת ירושלים אין אחריה היתר:"
+          }
+        ],
+        "content": {
+          "source_id": "readerL06.9b.19.structure.1",
+          "target_id": "readerL06.10a.1.structure.1",
+          "relation": "continuation",
+          "explicitness": "source_explicit"
+        },
+        "origin": "source_paraphrase",
+        "uncertainty": [
+          "Repairs historical endpoint type error: continuation connects the structure ending קדושת שילה to the following structure beginning יש אחריה היתר. No alternative relation substituted."
+        ],
+        "links": [
+          "readerL06.9b.19.structure.1",
+          "readerL06.10a.1.structure.1"
+        ],
+        "supersedes": "readerL06.9b.19.edges.1"
+      }
+    },
+    "coverage_changed_cells": [
+      [
+        "Megillah 9b:19",
+        "edges"
+      ]
+    ],
+    "open_tail_ids": [
+      "readerL06.10a.1.structure.1",
+      "readerL06.10a.11.structure.1",
+      "readerL06.10b.1.structure.1",
+      "readerL06.10b.4.structure.1",
+      "readerL06.9b.19.structure.1"
+    ],
+    "all_prior_claims_positions_questions_attributions_and_other_edges_unchanged": true
+  },
+  "reader_semantic_findings_remaining": [
+    "R1: inferred premises separately labelled retracted without sufficient source support.",
+    "R2: tannaitic response targets retraction-reason assertion instead of preceding legal objections.",
+    "R3: initial ורמינהו objection absent from typed reader graph; repaired producer preserves it."
+  ],
+  "bounded_producer_assessment": "Support for exact corrected producer candidate585e918f remains; P1–P3 resolved. Reader technical correction changes no source doctrine and does not repair or waive R1–R3.",
+  "limitations": [
+    "Synthetic reader validation only; no canonical job submission or promotion.",
+    "No producer/comparator semantic findings were sent to fresh reader by this comparator; exposure provenance remains coordinator-owned.",
+    "Sixteen prior comparator context overlaps persist; fresh source-only comparator credit0.",
+    "No human certification, full-tractate qualification or ML eligibility."
+  ]
+}
