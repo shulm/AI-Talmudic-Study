@@ -1,0 +1,13 @@
+# Prospective Arakhin authoring protocol — version 1
+
+This replaces the unsafe implicit `status='asserted locally'` authoring convention prospectively. It does not change the historical builders, runner schema, immutable contract, or accepted proposal chain. The correction packet is detached and cannot be submitted without the responsible coordinator's authorization and exact-version independent review.
+
+For each position, the author must supply a nondefault local-status explanation after reading the complete relevant source continuation. Record the voice/holder and distinguish the statement's initial assertion from its later disposition. Identify what is asserted by the quoted speaker, what the narrator merely proposes as a hypothesis, and what is later rejected, qualified, left unresolved, or reported in an alternative version. Read explicit איפוך, תסתיים, לא פליגי and איכא דאמרי markers and retain differing versions without resolving them by textual order.
+
+Do not copy a claim assertion-mode enum into status prose. An asserted report can be rejected later; a rejected explanatory rationale does not necessarily reject its underlying legal conclusion. Conversely, a hypothetical claim can accurately represent a reported participant's argument. Use the source to decide the scope and stage, and keep those distinctions in the prose.
+
+Supply exact source references for both the initial proposition and the relevant disposition. When the excerpt ends before resolution, label the limit rather than invent a final status. An independent source-only reader must freeze before seeing the production annotations; this repair author has seen the annotations and cannot act as that reader.
+
+For `אמר X אמר Y` or `X משום Y`, represent the occurrence of X as reporter/transmitter and Y as the quoted authority when that is the source's actual syntax. Do not turn the composite surface into a person, assign every chain member the same role, or mistake the report for a dispute. Preserve raw composite evidence and the ordered transmission chain; names remain candidate identities. Testimony constructions such as `א"ר יהודה העיד בן בוכרי` need separate analysis and must not be mechanically treated as an ordinary two-name אמר chain.
+
+`stage_aware_authoring.py` supplies only a fail-closed preparation helper: no default status, required stage/voice/disposition references, and rejection of the prior generic defaults and literal assertion-mode copying. Its checks cannot establish scholarly correctness. Keep its decision ledger with each proposal and obtain exact-version review. It never calls the production runner or writes a job store.

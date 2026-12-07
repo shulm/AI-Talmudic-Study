@@ -1,0 +1,1 @@
+Arakhin007 frozen; independent comparison pending. Snapshot 805b7026fa601c02367bf539f022f2faec850f3e017994b67c40b7dc0f4b311a; proposal e0311307e352870e1a7f469d1efb03d13e057c8c56f0527cc785f264d1b5c4d0.130/1183all8,next5a14[8,13]. Open ar.e1.b007.altar_valuation; reuse5a14contextanswer on next core. Source claims remain provisional. No further production without root dispatch.

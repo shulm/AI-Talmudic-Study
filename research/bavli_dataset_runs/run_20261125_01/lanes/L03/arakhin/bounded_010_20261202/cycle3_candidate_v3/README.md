@@ -1,0 +1,7 @@
+# Arakhin cycle3 v3 targeted repair
+
+A3-P1 addressed from producer-safe request only. Source6b:11 explicitly repeats Hanina’s condemned-person fixed-valuation permission and predetermined-amount rationale. Two source-bound claims and their Hanina quoted-premise positions now preserve that occurrence. A support edge links repeated reason to permission; two quotation edges link to unchanged6b:8 originals. Verse question and185–186 answer remain intact. Seven added records; all prior v2 records byte-equivalent. No new independent doctrine, unique-topic or core credit.
+
+Direct base3289d15b, owner L03/arakhin epoch3.274 proposal records;166 coverage rows =160 new plus6 inherited boundary/dependency updates. Candidate190 per layer; canonical170. Native full-chain replay and prerequisites pass. All15prior repairs, original failure/v1, v2, prior judgments and297 qualifications preserved. No fresh311 or full comparison access; this is a producer declaration, not telemetry. No canonical mutation or admission.
+
+DIFF.json binds exact added records and prior proposal/snapshot lineage. OBSERVATIONS.json binds160 updated new-core cells; INHERITED_OBSERVATIONS.json rebinds6 inherited cells. exports retains uncertainties. Replay with python -X utf8 verify_package.py using pinned runner and original source paths; unchanged-base guard intentionally stops if canonical state changes. Return exact frozen candidate to same comparator; root exact promotion authorization required. Next core after authorized promotion remains6b:17; no future expansion authorized.

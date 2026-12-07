@@ -1,0 +1,16 @@
+import sys
+from pathlib import Path
+sys.path.insert(0,'C:/Users/David/.codex/worktrees/bavli-global-coordination/AI Talmudic Study/research/bavli_production_v1');import runner as r
+root=Path(__file__).parent;v1=root/'producer_v1';out=root/'producer_v2';out.mkdir(exist_ok=True);job=Path('F:/Sefaria_QA/bavli_production_run_20261125_01/L03/bavli_arakhin');base=r.current(job);j,src=r.load(job);seg=list(src.values());pins=r.read(v1/'PINS.json');assert r.sha(r.encoded(base))==pins['base_snapshot_sha256'];p=r.read(v1/'INITIAL_PROPOSAL.json');s=seg[240];assert 'וסתמא כרבנן' in s['text'];print('SOURCE240',s['text'])
+rid='ar.e3.b013.v2.sages_identified_authority';p['records'].append(dict(id=rid,layer='attributions',evidence=[dict(segment_id=s['id'],start_char=0,end_char=len(s['text']),quote=s['text'])],content=dict(surface='וסתמא כרבנן',candidates=['Sages'],role='quoted_authority',scope='Anonymous Gemara identifies the repeated anonymous Mishnah formula as following the Sages; Sages are identified authority, not the Gemara narrator or a newly speaking voice.',transmission_chain=[]),links=[],uncertainty=[],origin='source_paraphrase'))
+o=r.read(v1/'PRODUCER_SOURCE_OBSERVATIONS.json');note=next(x for x in o['core_observations'] if x['ordinal']==240)
+note['layers']['attributions']='Anonymous Gemara narrator identifies the repeated anonymous Mishnah as following the Sages (וסתמא כרבנן); Sages are collective quoted authority, not narrator.'
+note['layers']['reconciliation']='Lower and upper intermediate sums and Sages alignment retained; explicit collective-authority attribution added separately from anonymous narrator. Earlier named Meir dissent remains.'
+for c in p['coverage']:
+ if c['segment_id']==s['id'] and c['layer'] in ['attributions','reconciliation']:
+  c['record_ids'].append(rid);c['extraction_result']='records_found';c['rationale']=note['layers'][c['layer']]+' Context read227–261; core230–249 only.'
+for n in o['core_observations']:
+ for layer in r.LAYERS:
+  c=next(c for c in p['coverage'] if c['segment_id']==n['segment_id'] and c['layer']==layer);assert c['rationale'].startswith(n['layers'][layer])
+r.immutable(out/'INITIAL_PROPOSAL.json',r.encoded(p));cand=r.validate_apply(base,p,src,j);ph=r.sha(r.encoded(p));cand['proposals']=base['proposals']+[ph];r.immutable(out/'CANDIDATE.json',r.encoded(cand));pins.update(proposal_sha256=ph,candidate_sha256=r.sha(r.encoded(cand)),prior_v1_proposal_sha256=r.sha((v1/'INITIAL_PROPOSAL.json').read_bytes()));r.immutable(out/'PINS.json',r.encoded(pins));r.immutable(out/'PRODUCER_SOURCE_OBSERVATIONS.json',r.encoded(o));r.immutable(out/'AUTHORIZATION.json',(v1/'AUTHORIZATION.json').read_bytes());r.immutable(out/'REPAIR_LOG.json',r.encoded(dict(request_source='Root-relayed producer-safe request only',ordinal=240,added_attribution=rid,changed_layers=['attributions','reconciliation'],claims_positions_ruling_unchanged=True,anonymous_narrator_preserved=True,meir_dissent_preserved=True,prior_v1_preserved=True,independent_reader_outputs_seen=False,coverage_observation_consistency_checked=True,canonical_submission=False)))
+(out/'verify_package.py').write_text((v1/'verify_package.py').read_text().replace('/producer_v1','/producer_v2'),encoding='utf-8');print(ph,pins['candidate_sha256'])

@@ -1,0 +1,49 @@
+{
+  "verdict": "REPAIR_REQUIRED_NO_PROMOTION",
+  "producer_candidate_sha256": "a4b29f3352acef45156d54019f1b574b3f9d869ade73e863caad0ad2e406f830",
+  "requests": [
+    {
+      "id": "P1",
+      "classification": "producer_defect",
+      "ordinals": [
+        193,
+        198
+      ],
+      "layers": [
+        "attributions",
+        "reconciliation"
+      ],
+      "record_ids": [
+        "ar.e3.b010.context.alt_yosef_attribution",
+        "ar.e3.b011.yosef_delay"
+      ],
+      "source_quote": "א\"ר יוסף",
+      "assessment": "Attribution surface expands the source to אמר רבי יוסף while candidates identify Rav Yosef. The original has the abbreviated א\"ר יוסף; the expanded רבי is not the literal surface and creates an avoidable title mismatch.",
+      "repair": "Preserve exact abbreviated source surface, with resolved Rav Yosef identity kept separately. Use a new immutable superseding record only where authorized; ordinal193 record is inherited, so do not silently change the canonical base or old proposal.",
+      "severity": "repair_required"
+    },
+    {
+      "id": "P2",
+      "classification": "producer_defect",
+      "ordinals": [
+        199,
+        200
+      ],
+      "layers": [
+        "edges",
+        "reconciliation"
+      ],
+      "record_ids": [
+        "ar.e3.b011.baraita_edit_q",
+        "ar.e3.b011.already_slaughtered"
+      ],
+      "source_quote": "אדתני חטא באותה שעה אין נזקקין לו ליפלוג וליתני בדידה",
+      "assessment": "The graph records the wording question and its later answers, but lacks the supported objection link from that question to the already-slaughtered explanation prompting it. This is a challenge to explanatory/formulational adequacy, not rejection of the condition as false.",
+      "repair": "Add an evidence-bound objection relation from the wording challenge to the prior explanation, retaining the subsequent resolution and both provisional/accepted stages; refresh affected edge and reconciliation observations.",
+      "severity": "repair_required"
+    }
+  ],
+  "originals_must_remain_immutable": true,
+  "root_exact_authority_required_for_later_promotion": true,
+  "reader_findings_included": false
+}

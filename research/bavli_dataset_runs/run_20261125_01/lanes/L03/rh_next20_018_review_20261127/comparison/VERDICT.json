@@ -1,0 +1,23 @@
+{
+  "verdict": "REWORK_TARGETED",
+  "agent_id": "/root/blind_review",
+  "model": null,
+  "route": "interactive_agent",
+  "snapshot_sha256": "616852734b13eb9f5d2ef8684baab242f51dae7b9f89de64a5c776f06d67395c",
+  "proposal_sha256": "f13bb77a7c174489daca22af3f50c967f7f8658ec760648c63d6f11bf6341bfa",
+  "core_count": 20,
+  "core_content_findings_represented": 37,
+  "core_findings_without_required_repair": 36,
+  "required_findings": [
+    "RH018-01"
+  ],
+  "context_findings_represented": 6,
+  "boundary_findings_uncounted": 1,
+  "provenance": "Same ongoing RH independent reader, never RH producer. First11cores13a8–13b2already read as RH017context and their producer labels independently compared;13b3was prior boundary reading. Thus12currentcores previously source-read,11withpriorcontextlabel exposure. No RH018producerlabels viewed. Purposive continuation, not fresh blindness/newrandomcohort.",
+  "integrity": "All160rows205spans,1025inventory,322primarypartitions,active dependencies,unchanged prior rows,24proposal pinned reconstruction and36exports verified.",
+  "limitations": [
+    "Independent provisional AI comparison, not human certification.",
+    "Purposive continuation with prior exposure; not a new blind/random cohort.",
+    "No whole tractate acceptance, delivery or ML eligibility."
+  ]
+}

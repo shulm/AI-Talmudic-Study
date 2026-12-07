@@ -1,0 +1,39 @@
+{
+  "findings": [
+    {
+      "assessment": "Only frame240 is active in attribution layer at240; it has candidates=[] and scope Anonymous Gemara. Although claims/positions correctly retain the identification, the explicit collective whose view the anonymous Mishnah follows is missing from typed attribution. This is an attribution-layer omission, not a change in legal interpretation.",
+      "id": "B02C01",
+      "layers": [
+        "attributions",
+        "reconciliation"
+      ],
+      "literal_evidence": "וסתמא כרבנן",
+      "ordinal": 240,
+      "ref": "Arakhin 8a:4",
+      "repair": "Add a source-anchored Sages collective attribution as identified/quoted authority of the repeated anonymous Mishnah, not speaker of the Gemara. Preserve anonymous frame and Meir dissent. Refresh240 attribution/reconciliation coverage and observations consistently; use immutable new version and verify bindings.",
+      "severity": "required_repair",
+      "title": "Explicit Sages identification missing from attribution layer"
+    }
+  ],
+  "historical_restrictions": "AI provisional/unreviewed, no ML eligibility/admission, no expert certification or halachic ruling; block1 source cautions and repair history unchanged.",
+  "nonblocking_differences": [
+    "232 implicit challenge need not become standalone explicit question.",
+    "239 elliptical repeated lemma retained as utterance and question, not new asserted claim.",
+    "242–249 list adjacency/specification is structural; zero explicit argumentative edges is acceptable with exact conditioned claims, positions and shared structure."
+  ],
+  "status": "REPAIRS_REQUIRED",
+  "unresolved": [
+    {
+      "issue": "Simultaneous-vow dilemma ends תיקו; both alternatives preserved, no verdict.",
+      "ref": "Arakhin8a2"
+    },
+    {
+      "issue": "Continuation attribution is contextual; no renewed local named formula.",
+      "ref": "Arakhin8a1"
+    },
+    {
+      "issue": "Reply attributed contextually to Rabbah from addressee; not a literal repeated name.",
+      "ref": "Arakhin8b5/context"
+    }
+  ]
+}
