@@ -1,0 +1,279 @@
+[
+  {
+    "id": "D01",
+    "affected": "producer",
+    "title": "Actual citation linked as quotation of a counterfactual",
+    "layer": "edges",
+    "producer_record_ids": [
+      "beh.n024.20261203.eb7quote",
+      "beh.n024.20261203.b7gentile",
+      "beh.n024.20261203.b7counter"
+    ],
+    "reader_record_ids": [
+      "sr024.cB7a",
+      "sr024.cB7b",
+      "sr024.qB7"
+    ],
+    "evidence": [
+      {
+        "ref": "Bekhorot 16b:7",
+        "segment_id": "seg_70b3ecf3e42afa329f8c",
+        "start_char": 5,
+        "end_char": 71,
+        "quote": "אדתני סיפא אבל מקבלין צאן ברזל מן העובד כוכבים ליפלוג וליתני בדידה"
+      }
+    ],
+    "category": "wrong_relation",
+    "severity": "major",
+    "analysis": "The gentile-permission clause is actually cited; the same-Israelite risk distinction is Rava’s counterfactual alternative. The former does not quote the latter. The reader keeps these separate and links the question to Abaye.",
+    "required_action": "Replace quotation edge with a source-grounded contrast/support-to-objection relation using appropriate endpoints; retain actual quotation versus hypothetical condition distinction.",
+    "resolution_state": "OPEN_FROZEN_COMPARISON"
+  },
+  {
+    "id": "D02",
+    "affected": "producer",
+    "title": "Ownership inference is not a quotation",
+    "layer": "edges",
+    "producer_record_ids": [
+      "beh.n024.20261203.eb3",
+      "beh.n024.20261203.b3infer",
+      "beh.n024.20261203.b1child"
+    ],
+    "reader_record_ids": [
+      "sr024.eB3",
+      "sr024.cB3",
+      "sr024.cB1a"
+    ],
+    "evidence": [
+      {
+        "ref": "Bekhorot 16b:3",
+        "segment_id": "seg_1321054f6b0347a94a87",
+        "start_char": 32,
+        "end_char": 79,
+        "quote": "למימרא דכיון דלא נקט מרא זוזי ברשותא דמרא קיימא"
+      }
+    ],
+    "category": "wrong_relation",
+    "severity": "major",
+    "analysis": "The Mishnah exemption grounds a queried inference about jurisdiction; b3infer does not quote b1child. Reader eB3 represents support from exemption to inference.",
+    "required_action": "Replace quotation with support directed from exemption to queried ownership inference; retain queried/nonfinal status.",
+    "resolution_state": "OPEN_FROZEN_COMPARISON"
+  },
+  {
+    "id": "D03",
+    "affected": "producer",
+    "title": "Category-to-rule support direction reversed",
+    "layer": "edges",
+    "producer_record_ids": [
+      "beh.n024.20261203.e9analogy",
+      "beh.n024.20261203.a9redeem",
+      "beh.n024.20261203.a9name"
+    ],
+    "reader_record_ids": [
+      "sr024.c09a",
+      "sr024.c09b"
+    ],
+    "evidence": [
+      {
+        "ref": "Bekhorot 16a:9",
+        "segment_id": "seg_d7bd8ff27cb4ceb21488",
+        "start_char": 16,
+        "end_char": 99,
+        "quote": "תמורת קדשים מיקריא מה קדשים לא מיתכלי אלא בפדיון אף תמורתן נמי לא מיתכלי אלא בפדיון"
+      }
+    ],
+    "category": "wrong_direction",
+    "severity": "moderate",
+    "analysis": "The category identification supports applying the redemption rule by analogy. e9analogy instead makes the redemption rule support the category name and calls that source-explicit. Reader does not assert that reverse edge.",
+    "required_action": "Reverse the support direction or encode an explicitly qualified analogy with suitable endpoints. Preserve the independent inability-to-redeem obstacle.",
+    "resolution_state": "OPEN_FROZEN_COMPARISON"
+  },
+  {
+    "id": "D04",
+    "affected": "producer",
+    "title": "Required attribution pass omits cited and inherited voices",
+    "layer": "attributions",
+    "producer_record_ids": [],
+    "reader_record_ids": [
+      "sr024.a11",
+      "sr024.a11anon",
+      "sr024.a12",
+      "sr024.a13",
+      "sr024.a14",
+      "sr024.a15",
+      "sr024.aB2",
+      "sr024.aB3",
+      "sr024.aB4",
+      "sr024.aB4t",
+      "sr024.aB10",
+      "sr024.aB10quote",
+      "sr024.aB12"
+    ],
+    "evidence": [
+      {
+        "ref": "Bekhorot 16a:11",
+        "segment_id": "seg_4d4fab23af8ddc2f6887",
+        "start_char": 0,
+        "end_char": 12,
+        "quote": "תניא נמי הכי"
+      },
+      {
+        "ref": "Bekhorot 16a:15",
+        "segment_id": "seg_43574a3005ba0d6bb79c",
+        "start_char": 13,
+        "end_char": 18,
+        "quote": "מתני׳"
+      },
+      {
+        "ref": "Bekhorot 16b:4",
+        "segment_id": "seg_3812457abd8c2b2bc289",
+        "start_char": 0,
+        "end_char": 34,
+        "quote": "ורמינהו אין מקבלין צאן ברזל מישראל"
+      },
+      {
+        "ref": "Bekhorot 16b:10",
+        "segment_id": "seg_ce2691727dd0be9cdae6",
+        "start_char": 0,
+        "end_char": 3,
+        "quote": "תנן"
+      },
+      {
+        "ref": "Bekhorot 16b:12",
+        "segment_id": "seg_ee786949d6a034a8a2fb",
+        "start_char": 0,
+        "end_char": 31,
+        "quote": "דאורחיה דעובד כוכבים למיתפס בנה"
+      }
+    ],
+    "category": "omission",
+    "severity": "major",
+    "analysis": "Ten producer attribution cells are zero despite quoted/anonymous voices or inherited named scope:16a11–15,16b2–4,16b10,16b12. Named-only extraction cannot justify completed none-found here because schema includes anonymous,collective,quoted_authority. Producer utterances/positions often preserve the semantics elsewhere; this is layer omission rather than a false named identity. Additional incomplete nonzero attribution cells16a10,16b1,16b7,16b9 omit cited authorities alongside retained named voices.",
+    "required_action": "Create evidence-anchored attribution records for these voices, including Rav Yehuda reconstructed continuation at16b12; distinguish cited teaching from quoting/objection voice; update coverage and omission observations. Do not invent a name for anonymous material.",
+    "resolution_state": "OPEN_FROZEN_COMPARISON"
+  },
+  {
+    "id": "D05",
+    "affected": "producer",
+    "title": "Asserted received tradition mislabeled as challenged",
+    "layer": "claims",
+    "producer_record_ids": [
+      "beh.n024.20261203.a11trad",
+      "beh.n024.20261203.a11trad.p",
+      "beh.n024.20261203.a12trad",
+      "beh.n024.20261203.a12trad.p",
+      "beh.n024.20261203.b6name",
+      "beh.n024.20261203.b6name.p",
+      "beh.n024.20261203.b6split",
+      "beh.n024.20261203.b6split.p"
+    ],
+    "reader_record_ids": [
+      "sr024.c11b",
+      "sr024.c12a",
+      "sr024.c12b",
+      "sr024.qB6a",
+      "sr024.qB6b"
+    ],
+    "evidence": [
+      {
+        "ref": "Bekhorot 16a:11",
+        "segment_id": "seg_4d4fab23af8ddc2f6887",
+        "start_char": 63,
+        "end_char": 93,
+        "quote": "חמש חטאות מתות הילכתא גמירי לה"
+      },
+      {
+        "ref": "Bekhorot 16a:12",
+        "segment_id": "seg_26662ad5c23f10b9cec2",
+        "start_char": 0,
+        "end_char": 48,
+        "quote": "תמורת אשם נמי הילכתא היא כל שבחטאת מתה באשם רועה"
+      },
+      {
+        "ref": "Bekhorot 16b:6",
+        "segment_id": "seg_d3ffa5e2bed052f6a420",
+        "start_char": 35,
+        "end_char": 66,
+        "quote": "צאן ברזל קרית ליה ועוד מאי פסקא"
+      }
+    ],
+    "category": "status_conflation",
+    "severity": "moderate",
+    "analysis": "Being used to challenge another claim is not itself being challenged. The tradition premises are retained in16a13, but producer labels their content and positions challenged. Rava’s two objections likewise receive generic challenged-locally positions, obscuring that they challenge Abaye and are not answered away. Reader asserts the tradition and uses questions for Rava.",
+    "required_action": "Use asserted for accepted tradition premises; preserve objection edges. For Rava use question records alone or explicit objection-role/status positions, without suggesting his objections were refuted. Preserve Abaye as challenged/replaced.",
+    "resolution_state": "OPEN_FROZEN_COMPARISON"
+  },
+  {
+    "id": "D06",
+    "affected": "reader",
+    "title": "Fallback seizure loses inherited nonpayment condition",
+    "layer": "claims",
+    "producer_record_ids": [
+      "beh.n024.20261203.b8young",
+      "beh.n024.20261203.b8young.p"
+    ],
+    "reader_record_ids": [
+      "sr024.cB8c",
+      "sr024.pB8c"
+    ],
+    "evidence": [
+      {
+        "ref": "Bekhorot 16b:8",
+        "segment_id": "seg_d580780a86463bb469e2",
+        "start_char": 75,
+        "end_char": 169,
+        "quote": "דאילו אתי עובד כוכבים בעי זוזי ולא יהיב ליה תפיס לה לבהמה ואי לא משכח לה לבהמה תפיס ולדות דידה"
+      }
+    ],
+    "category": "condition_omission",
+    "severity": "moderate",
+    "analysis": "Reader cB8c/pB8c retains only animal unavailable. The fallback remains inside the unpaid demand scenario, explicitly retained by producer b8young. A detached claim could otherwise imply unconditional seizure merely because the animal is absent.",
+    "required_action": "Add inherited demand-and-nonpayment condition to reader claim and position, or explicit dependency making inherited conditions machine-resolvable; preserve original reader artifact.",
+    "resolution_state": "OPEN_FROZEN_COMPARISON"
+  },
+  {
+    "id": "D07",
+    "affected": "producer",
+    "title": "Post-redemption condition absent from local death/redemption claims",
+    "layer": "claims",
+    "producer_record_ids": [
+      "beh.n024.20261203.a9weak",
+      "beh.n024.20261203.a9weak.p",
+      "beh.n024.20261203.a10death",
+      "beh.n024.20261203.a10death.p"
+    ],
+    "reader_record_ids": [
+      "sr024.c09c",
+      "sr024.p09c",
+      "sr024.c10a"
+    ],
+    "evidence": [
+      {
+        "ref": "Bekhorot 16a:6",
+        "segment_id": "seg_7456e8b43b439544e520",
+        "start_char": 68,
+        "end_char": 91,
+        "quote": "ותמורתו לאחר פדיונו מתה"
+      },
+      {
+        "ref": "Bekhorot 16a:9",
+        "segment_id": "seg_d7bd8ff27cb4ceb21488",
+        "start_char": 100,
+        "end_char": 126,
+        "quote": "והא לא אלימא למיתפס פדיונה"
+      },
+      {
+        "ref": "Bekhorot 16a:10",
+        "segment_id": "seg_78c46129f2764b3d81a0",
+        "start_char": 21,
+        "end_char": 52,
+        "quote": "מנין לתמורת פסולי המוקדשין שמתה"
+      }
+    ],
+    "category": "condition_omission",
+    "severity": "moderate",
+    "analysis": "Producer ties a10death by support edge to accepted context c6die, so the context is recoverable, but local claim/position conditions are empty and generic scope says only local argument. Reader expressly conditions c09c and qualifies c10a uncertainty. The death/ineffective redemption statement concerns post-redemption substitution rather than every substitute of disqualified offerings.",
+    "required_action": "Carry post-redemption substitution into conditions or an explicit scoped dependency for these claims/positions; do not remove contextual source wording or broaden the ruling.",
+    "resolution_state": "OPEN_FROZEN_COMPARISON"
+  }
+]

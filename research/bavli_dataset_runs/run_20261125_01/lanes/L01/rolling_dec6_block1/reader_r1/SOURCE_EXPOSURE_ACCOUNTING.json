@@ -1,0 +1,96 @@
+{
+  "phase": "POSTCOMPARISON bounded correction, explicitly not fresh blind reading",
+  "utc": "2026-12-06T18:37:01.048980+00:00",
+  "prior_accounting_sha256": "5599c558c5a881bfdd5e7d0c10355954a44a08e2a39b45d6e54730bc46ae2de6",
+  "prior_accounting": {
+    "frozen_utc": "2026-12-06T18:31:51.590820+00:00",
+    "pre_research_ack_utc": "2026-12-06T18:27:10Z",
+    "agent": "/root/bek_reader_dec6",
+    "semantic_input": "only neutral packet, pinned native source and common protocol/schema; required AGENT_HANDOFF exposure disclosed separately",
+    "source_edition": "Wikisource Talmud Bavli",
+    "source_url": "http://he.wikisource.org/wiki/%D7%AA%D7%9C%D7%9E%D7%95%D7%93_%D7%91%D7%91%D7%9C%D7%99",
+    "license": "CC-BY-SA",
+    "core_refs": [
+      "Bekhorot 17a:1",
+      "Bekhorot 17a:2",
+      "Bekhorot 17a:3",
+      "Bekhorot 17a:4",
+      "Bekhorot 17a:5",
+      "Bekhorot 17a:6",
+      "Bekhorot 17a:7",
+      "Bekhorot 17a:8",
+      "Bekhorot 17a:9",
+      "Bekhorot 17a:10",
+      "Bekhorot 17a:11",
+      "Bekhorot 17a:12",
+      "Bekhorot 17a:13",
+      "Bekhorot 17a:14",
+      "Bekhorot 17a:15",
+      "Bekhorot 17a:16",
+      "Bekhorot 17a:17",
+      "Bekhorot 17a:18",
+      "Bekhorot 17a:19",
+      "Bekhorot 17a:20"
+    ],
+    "core_segments": 20,
+    "coverage_cells": 160,
+    "context_credit": 0,
+    "context_read": "Relevant bounded reread: Bekhorot 16a:1–16b:13 and 17a:21–17b:8. Initial packet output also exposed portions of 15b and 18a–19b:8, unrelated following context; not counted as completed research or core credit. All packet/native strings mechanically compared.",
+    "continuation_assessment": "16b:9–13 supplies generation antecedent; 16b:2 supplies changed-appearance mishna; 17a:20 supplies reply; 17a:21 clearly transitions to new mishna. No further context required for these core threads.",
+    "exposure_exceptions": [
+      "Required AGENT_HANDOFF relative reads produced two differing handoff outputs (long modeling-history handoff then shorter source-index handoff), likely default/shared cwd variation. Both contained broad historical review summaries, not this Bekhorot block annotation. No referenced files, production outputs, tickets, authority, labels, candidate proposals or comparator findings opened. Initial large batched output truncated; bounded core and relevant context were reread separately.",
+      "No external web/secondary commentary consulted because this is expressly a pinned source-only reading."
+    ],
+    "status": "AI provisional; unreviewed; ineligible for ML; frozen before comparison",
+    "record_counts": {
+      "structure": 20,
+      "utterances": 20,
+      "claims": 49,
+      "attributions": 37,
+      "questions": 14,
+      "positions": 49,
+      "edges": 45,
+      "reconciliation": 0
+    },
+    "initial_errors": [
+      "No semantic revision or failed generation run before this freeze. Read-output truncation and handoff ambiguity retained as above."
+    ],
+    "validation": "JSON schema, 160 unique segment-layer cells, all literal offsets, source hashes, record links, exact primary structure partition checked mechanically; this does not certify scholarly accuracy.",
+    "inputs": {
+      "F:\\Sefaria_QA\\resume_20261206\\wave_queues\\Bekhorot\\block_01\\NEUTRAL_SOURCE_JOB.json": "d8aeccb576ce5dc216ff952d687c80ba21e84506481ec2cfc7df24faef9573db",
+      "F:\\Sefaria-Export-master\\json\\Talmud\\Bavli\\Seder Kodashim\\Bekhorot\\Hebrew\\Wikisource Talmud Bavli.json": "ed3f5e0c8646acca75ba0ba78526afe3f455d9e1bc293628bd067d991bba7bc8",
+      "C:\\Users\\David\\.codex\\worktrees\\bavli-global-coordination\\AI Talmudic Study\\research\\bavli_production_v1\\PROTOCOL.md": "ee727cd4cb9f19f893a2d4f2232c7df0e9e323647d7336c6eae3edbc86b1ceb2",
+      "C:\\Users\\David\\.codex\\worktrees\\bavli-global-coordination\\AI Talmudic Study\\research\\bavli_production_v1\\schema.json": "43638e2127e40eeb33124f5e884c980bcf8bd7a6a84ba37896b1c8f65cd7f7aa"
+    }
+  },
+  "new_exposure": [
+    "Comparator COMPARISON.json (initial huge output truncated, including cross-side findings and source evidence); machine read complete file for hash verification",
+    "Common runner.py implementation, canonical JOB.json and source_inventory.json; no canonical CURRENT or accepted annotations read",
+    "Original reader JSON and native source for source mapping validation"
+  ],
+  "authorized_findings": [
+    "D06",
+    "D07",
+    "D11"
+  ],
+  "additional_transport_fix": "original open_tails prose invalid under native contract, now exact open structure IDs",
+  "preserved_original_open_tail_prose": [
+    "No unresolved textual continuation at core end: 17a:20 replies, 17a:21 starts new mishna. Anonymous holders in 9–11 and inferred dialogical identities in 7/20 remain uncertain; no outside commentary used.",
+    "Owner/epoch are reader-local placeholders only; this is independent evidence, not an authorized canonical production submission."
+  ],
+  "original_failure_preserved": [
+    {
+      "artifact": "original frozen reader",
+      "error": "continuation endpoints must be structure",
+      "preserved": true
+    },
+    {
+      "artifact": "in-memory original with only D06 repaired, never saved as evidence",
+      "error": "open tails must exactly match active open structure",
+      "preserved": true
+    }
+  ],
+  "no_other_semantic_changes": true,
+  "canonical_writes": false,
+  "original_files_unchanged": true
+}
