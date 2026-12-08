@@ -6,12 +6,12 @@ import argparse,pathlib,json,hashlib,sys,tempfile
 P=pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(P/'engineering'));import compact
 sys.path.insert(0,str(P.parents[1]/'bavli_production_v1'));import runner
-ap=argparse.ArgumentParser();ap.add_argument('--job',required=True);args=ap.parse_args()
-j,src=runner.load(pathlib.Path(args.job));checkpoint=json.loads((P/'CHECKPOINT.json').read_bytes())
+ap=argparse.ArgumentParser();ap.add_argument('--job',required=True);ap.add_argument('--book',default='Moed_Katan');args=ap.parse_args()
+j,src=runner.load(pathlib.Path(args.job));checkpoint=json.loads((P/('CHECKPOINT.json' if args.book=='Moed_Katan' else 'CHECKPOINT_'+args.book.upper()+'.json')).read_bytes())
 assert j['source_sha256']==checkpoint['source_sha256']
 seen=set();count=0;unlinked=[]
 for b in checkpoint['batches']:
- d=P/'Moed_Katan'/b['batch'];ir=json.loads((d/'IR.json').read_bytes());ids=set(b['ids']);assert not seen&ids;seen|=ids
+ d=P/args.book/b['batch'];ir=json.loads((d/'IR.json').read_bytes());ids=set(b['ids']);assert not seen&ids;seen|=ids
  ordered=list(src);lo=ordered.index(b['ids'][0]);hi=ordered.index(b['ids'][-1]);assert ordered[lo:hi+1]==b['ids']
  assert set(b['context_ids'])==({ordered[lo-1]} if lo else set()) | ({ordered[hi+1]} if hi+1<len(ordered) else set())
  packet={'source_sha256':j['source_sha256'],'core':[src[i] for i in b['ids']],'context':[src[i] for i in b['context_ids']]}
