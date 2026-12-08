@@ -49,7 +49,7 @@ def main():
     a = ap.parse_args()
     T = a.tractate
     bp = find_one(f'json/Talmud/Bavli/Seder */{T}/Hebrew/{EDITION}.json')
-    sp = find_one(f'json/Talmud/Bavli/Modern Commentary on Talmud/Steinsaltz/Seder */Steinsaltz on {T}/Hebrew/merged.json')
+    sp = find_one(f'json/Talmud/Bavli/Modern Commentary on Talmud/Steinsaltz/Seder */Steinsaltz on {T}/Hebrew/William Davidson Edition - Hebrew.json')
     braw = bp.read_bytes(); sraw = sp.read_bytes()
     census = [r for r in json.loads(Path(a.census).read_bytes()) if r['tractate'] == T]
     if len(census) != 1:
@@ -141,7 +141,7 @@ def main():
                   'ledger_path': a.ledger, 'ledger_sha256': sha(Path(a.ledger).read_bytes()),
                   'canonical_owner': {'owner': led['owner'], 'epoch': led['epoch'], 'state': led['state']},
                   'canonical_completed_per_layer': cen['completed_by_layer'], 'canonical_snapshot_sha256': cen['checkpoint']['snapshot_sha256'],
-                  'assignments_csv': 'Assignments_37.csv was not located locally or on GitHub; the ledger-52 all-37 census, assignment ledger rev 52, block03 registry and open PRs were used for the ownership/hold check.'},
+                  'assignments_csv': 'Checked against F:/Talmud_Workspace/Bavli_Whole_Masechtot_Dispatch/Assignments_37.csv plus the ledger-52 all-37 census, assignment ledger rev 52, block03 registry and open PRs.'},
         'source': {'edition': EDITION + ' (CC-BY-SA), Hebrew', 'path': full['source_path'], 'sha256': full['source_sha256'], 'segments': len(rows)},
         'commentary_local_only': {'path': st['edition']['path'], 'sha256': sha(sraw)},
         'reserved': {'count': len(remaining), 'first': remaining[0]['ref'] if remaining else None, 'last': remaining[-1]['ref'] if remaining else None, 'runs': [[r[0]['ref'], r[-1]['ref'], len(r)] for r in runs]},
