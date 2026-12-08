@@ -13,7 +13,7 @@ seen=set();count=0;unlinked=[]
 for b in checkpoint['batches']:
  d=P/'Moed_Katan'/b['batch'];ir=json.loads((d/'IR.json').read_bytes());ids=set(b['ids']);assert not seen&ids;seen|=ids
  ordered=list(src);lo=ordered.index(b['ids'][0]);hi=ordered.index(b['ids'][-1]);assert ordered[lo:hi+1]==b['ids']
- assert set(b['context_ids'])=={ordered[lo-1],ordered[hi+1]}
+ assert set(b['context_ids'])==({ordered[lo-1]} if lo else set()) | ({ordered[hi+1]} if hi+1<len(ordered) else set())
  packet={'source_sha256':j['source_sha256'],'core':[src[i] for i in b['ids']],'context':[src[i] for i in b['context_ids']]}
  result=compact.validate(ir,packet);count+=len(result['B']['atoms'])
  m=json.loads((d/'output/manifest.json').read_bytes())
