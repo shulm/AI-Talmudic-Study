@@ -5,20 +5,19 @@ dispatch at F:/Talmud_Workspace/Bavli_Whole_Masechtot_Dispatch. Keep this branch
 and draft PR35; do not start another writer for X1 or reinterpret a context pause
 as a transfer. X2 is not claimed by this session.
 
-Saved Shevuot scope:5b:6–11b:11,169 new source coordinates,22 units,296 records.
-Next:11b:12. Existing canonical97 remain separate.1289 source coordinates remain
-before any newer ownership/provisional changes. The argument about unused
-offerings begins10b:7 and remains open at the broader-topic level; use those saved
-records plus original source as left context. Shabbat and Horayot have not started.
+Saved Shevuot scope:5b:6–14a:11,241 new source coordinates,33 units,430 records.
+Next:14a:12 (chapter two). Existing canonical97 remain separate;1217 source
+coordinates remain. Chapter-one end marker14a:11 is preserved as paratext.
+Shabbat and Horayot have not started.
 Before Horayot reconcile both held successor ranges in the dispatch CSV.
 
-Public records:Shevuot/Shevuot_001 throughShevuot_006. Each has authored IR and
+Public records:Shevuot/Shevuot_001 throughShevuot_009. Each has authored IR and
 deterministic output. Source/commentary packets remain external under
 F:/Sefaria_QA/provisional_X1_20261208. Original authoring scripts produce only their
 named batch and refuse an existing exporter output. Continue with a new batch.
 
 Use the named Hebrew Steinsaltz edition alongside every amud. Attribute additions;
-preserve the10a18 commentary discrepancy, original variants, rejected proofs and
+preserve the10a18 and12b4 commentary discrepancies, original variants, rejected proofs and
 speaker/transmitter distinctions. Do not treat source quote retention as full
 semantic extraction. All canonical pass/admission/ML gates remain unclaimed.
 
