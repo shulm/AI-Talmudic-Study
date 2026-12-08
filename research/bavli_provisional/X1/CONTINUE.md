@@ -6,12 +6,12 @@ and draft PR35; do not start another writer for X1 or reinterpret a context paus
 as a transfer. X2 now belongs to /root/production_x2; do not claim it. Three additional workers
 are active on X2, C2 and G2; see PARALLEL_PRODUCTION.json.
 
-Saved Shevuot scope:5b:6–19b:12,393 new source coordinates,63 units,728 records.
-Next:19b:13, chapter three. Existing canonical97 remain separate;1065 source
+Saved Shevuot scope:5b:6–22b:13,483 new source coordinates,77 units,899 records.
+Next:22b:14, next Mishnah. Existing canonical97 remain separate;975 source
 coordinates remain. Shabbat and Horayot have not started.
 Before Horayot reconcile both held successor ranges in the dispatch CSV.
 
-Public records:Shevuot/Shevuot_001 throughShevuot_016. Each has authored IR and
+Public records:Shevuot/Shevuot_001 throughShevuot_020. Each has authored IR and
 deterministic output. Source/commentary packets remain external under
 F:/Sefaria_QA/provisional_X1_20261208. Original authoring scripts produce only their
 named batch and refuse an existing exporter output. Continue with a new batch.
