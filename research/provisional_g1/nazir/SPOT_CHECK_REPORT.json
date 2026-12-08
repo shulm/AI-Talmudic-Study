@@ -1,0 +1,192 @@
+{
+  "ticket_id": "G1",
+  "tractate": "Nazir",
+  "sample_size": 15,
+  "sampling_design": {
+    "spread_count": 10,
+    "marker_difficult_count": 5,
+    "notes": "Blind source-first research subagent read ONLY Bavli-only nz_spot_check_neutral.json (no Steinsaltz, no producer JSONL)."
+  },
+  "artifacts_sha256": {
+    "neutral_packet_outside_git_sha256": "80d7bc416e51ca10f2db084093e48f27f02aa1c96145e2ba478c7e8b2f52640a",
+    "blind_findings_outside_git_sha256": "9e3fe9fe67966b00dd16c6559acabca7bc7e45873625473e2253f7bef81c5d25",
+    "pre_repair_v1_jsonl_sha256": "2723174e7036529e32ade2f6d9eb63ae690dc831e356683406f175c9585b0e20",
+    "repaired_provisional_jsonl_sha256": "4327755e066609150a3a80227db5cd2c18406f661c379f17999f3b94d430842d"
+  },
+  "sampled_coordinates": [
+    {
+      "core_index": 25,
+      "bucket": "spread",
+      "source_id": "seg_1f82bc07933dcdc4e8b2",
+      "ref": "Nazir 7a:7"
+    },
+    {
+      "core_index": 140,
+      "bucket": "spread",
+      "source_id": "seg_8e4b828d4530f8378832",
+      "ref": "Nazir 13a:10"
+    },
+    {
+      "core_index": 260,
+      "bucket": "spread",
+      "source_id": "seg_c56dc95e10ad9b11e283",
+      "ref": "Nazir 20b:1"
+    },
+    {
+      "core_index": 385,
+      "bucket": "spread",
+      "source_id": "seg_af538203d27f7386bdd6",
+      "ref": "Nazir 26b:5"
+    },
+    {
+      "core_index": 510,
+      "bucket": "spread",
+      "source_id": "seg_ab297546eedebf8dfbc8",
+      "ref": "Nazir 32b:6"
+    },
+    {
+      "core_index": 635,
+      "bucket": "spread",
+      "source_id": "seg_c9d5a98c78435c60f537",
+      "ref": "Nazir 39a:9"
+    },
+    {
+      "core_index": 755,
+      "bucket": "spread",
+      "source_id": "seg_ea8e2becda04aae38bc1",
+      "ref": "Nazir 45a:9"
+    },
+    {
+      "core_index": 885,
+      "bucket": "spread",
+      "source_id": "seg_b5a73b73f8fc311669f2",
+      "ref": "Nazir 51b:10"
+    },
+    {
+      "core_index": 1005,
+      "bucket": "spread",
+      "source_id": "seg_4c78e4560de344851f29",
+      "ref": "Nazir 58b:1"
+    },
+    {
+      "core_index": 1140,
+      "bucket": "spread",
+      "source_id": "seg_6a2453755ac70cfe78bf",
+      "ref": "Nazir 64b:5"
+    },
+    {
+      "core_index": 347,
+      "bucket": "marker_difficult",
+      "source_id": "seg_eb236d5aef7432c459f3",
+      "ref": "Nazir 24a:10"
+    },
+    {
+      "core_index": 441,
+      "bucket": "marker_difficult",
+      "source_id": "seg_afcd5857fece5551870e",
+      "ref": "Nazir 29b:4"
+    },
+    {
+      "core_index": 530,
+      "bucket": "marker_difficult",
+      "source_id": "seg_9fef2a54149f5edd3e52",
+      "ref": "Nazir 34b:4"
+    },
+    {
+      "core_index": 1017,
+      "bucket": "marker_difficult",
+      "source_id": "seg_010c6136d7714c24bd56",
+      "ref": "Nazir 59a:1"
+    },
+    {
+      "core_index": 1160,
+      "bucket": "marker_difficult",
+      "source_id": "seg_b6f6ea48933ebaea43cc",
+      "ref": "Nazir 65b:2"
+    }
+  ],
+  "findings_and_dispositions": [
+    {
+      "source_id": "seg_eb236d5aef7432c459f3",
+      "ref": "Nazir 24a:10",
+      "unit_id_or_line": "batch_06 line 4 (nz_u037)",
+      "finding": "nz37_p3 carried '(איכא דאמרי)' inside the holder field and omitted an explicit grounded question for 'איכא דאמרי מאן תנא'.",
+      "severity": "minor_holder_normalization",
+      "disposition": "repaired_v2",
+      "action_taken": "Normalized nz37_p3 holder to 'רב חסדא', moved version marker into text, and added nz37_q1b anchored to seg_eb236d5aef7432c459f3."
+    },
+    {
+      "source_id": "seg_af538203d27f7386bdd6",
+      "ref": "Nazir 26b:5",
+      "unit_id_or_line": "batch_07 line 3 (nz_u041)",
+      "finding": "Rav Shimi bar Ashi's question to Rav Pappa and 'אלא מעתה מעות ולא עופות' objection in 26b:5 lacked direct segment-grounded question items on seg_af538203d27f7386bdd6.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added nz41_q1a and nz41_q1b (holder='רב שימי בר אשי') anchored to seg_af538203d27f7386bdd6 with explicit relations."
+    },
+    {
+      "source_id": "seg_afcd5857fece5551870e",
+      "ref": "Nazir 29b:4",
+      "unit_id_or_line": "batch_08 line 2 (nz_u045)",
+      "finding": "nz45_c1 summarized the Stam 'מאי לאו תנאי היא' proposal together with Rabbi and R. Yose b. R. Yehudah's explanations on 29b:4.",
+      "severity": "material_speaker_attribution",
+      "disposition": "repaired_v2",
+      "action_taken": "Narrowed nz45_c1 to anonymous Stam (holder=None) 'מאי לאו תנאי היא' and added grounded positions nz45_p1b (רבי) and nz45_p2b (ר' יוסי ברבי יהודה) on seg_afcd5857fece5551870e."
+    },
+    {
+      "source_id": "seg_ab297546eedebf8dfbc8",
+      "ref": "Nazir 32b:6",
+      "unit_id_or_line": "batch_09 line 3 (nz_u050)",
+      "finding": "nz50_c4 and nz50_c5 used reporting_speaker equal to the Amora ('רב יוסף', 'אביי') instead of 'סתמא דגמרא' for 'אמר רב יוסף'/'אמר אביי'.",
+      "severity": "minor_reporting_consistency",
+      "disposition": "repaired_v2",
+      "action_taken": "Set reporting_speaker='סתמא דגמרא' on nz50_c4 and nz50_c5 while preserving holder='רב יוסף'/'אביי'."
+    },
+    {
+      "source_id": "seg_9fef2a54149f5edd3e52",
+      "ref": "Nazir 34b:4",
+      "unit_id_or_line": "batch_10 line 1 (nz_u053)",
+      "finding": "nz53_c2 bundled the 'דתניא רבי אלעזר אומר אפילו עלין ולולבין במשמע' citation inside Stam summary on 34b:4.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Scoped nz53_c2 strictly to Stam deduction on seg_9fef2a54149f5edd3e52 and added nz53_p6b (רבי אלעזר) anchored directly to seg_9fef2a54149f5edd3e52."
+    },
+    {
+      "source_id": "seg_010c6136d7714c24bd56",
+      "ref": "Nazir 59a:1",
+      "unit_id_or_line": "batch_18 line 1 (nz_u082)",
+      "finding": "nz82_c5 merged Rav, R. Chiyya b. Abba citing R. Yochanan (both lishnot), Baraita 'עובר משום לא ילבש גבר', Tanna Kamma, and R. Eliezer b. Yaakov into one item labeled holder='רבי יוחנן' with transmitter=None.",
+      "severity": "material_speaker_attribution",
+      "disposition": "repaired_v2",
+      "action_taken": "Scoped nz82_c5 strictly to R. Yochanan (transmitter='ר' חייא בר אבא') on 59a:1, added nz82_q5b + nz82_c5b on 59a:1, and split nz82_p3 (רב), nz82_p4 (ר' יוחנן via ר' חייא בר אבא), nz82_p5 (תנא דברייתא), nz82_p6 (תנא קמא), and nz82_p7 (ר' אליעזר בן יעקב) with explicit relations."
+    },
+    {
+      "source_id": "seg_b6f6ea48933ebaea43cc",
+      "ref": "Nazir 65b:2",
+      "unit_id_or_line": "batch_21 line 1 (nz_u092)",
+      "finding": "Rava's 'איכא דאמרי' statement in 65b:2 lacked a direct grounded position item on seg_b6f6ea48933ebaea43cc alongside nz92_q4 and Resh Lakish (nz92_p8).",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added nz92_p7b (holder='רבא') anchored to seg_b6f6ea48933ebaea43cc linked via nz92_r6b."
+    },
+    {
+      "source_id": "other_8_sampled_coords",
+      "ref": "7a:7, 13a:10, 20b:1, 39a:9, 45a:9, 51b:10, 58b:1, 64b:5",
+      "unit_id_or_line": "batches 01, 03, 05, 11, 14, 16, 18, 20",
+      "finding": "Blind source-first clauses match producer speaker/transmitter/holder and surrounding continuation units without discrepancy.",
+      "severity": "none",
+      "disposition": "verified_clean",
+      "action_taken": "No change needed."
+    }
+  ],
+  "post_repair_validation": {
+    "check_g1_passed": true,
+    "lines_parsed": 96,
+    "unique_evidence_quotes": 956,
+    "ambiguous_evidence_quotes": 0,
+    "absent_evidence_quotes": 0,
+    "covered_coords": 1189,
+    "tractate_core_total": 1189,
+    "validate_candidate_passed": true
+  }
+}
