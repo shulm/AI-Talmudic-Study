@@ -7,6 +7,6 @@
 - **Source edition:** Pinned `Wikisource Talmud Bavli` (`CC-BY-SA`), read alongside Hebrew `Steinsaltz` (`CC-BY-NC`, kept strictly outside Git). Commentary-only inferences carry `"origin": "commentary_attributed"` and `"commentary_ref"`.
 
 ## Queue & Progress
-1. **Keritot** — `0 / 1111` remaining coordinates (`100` canonical / `1211` total; `Keritot 4a:2–28b:9`) — IN PROGRESS
-2. **Bava Metzia** — `3576` gap coordinates (`84` canonical / `3660` total; preserve `21a–22b` pilot)
+1. **Keritot** — `1111 / 1111` remaining coordinates COMPLETE (`100` canonical / `1211` total; `Keritot 4a:2–28b:9`, `101` sugyot, `0` gaps; `check_g1.py`, `validate_candidate.py producer`, and 15-coord blind spot check + additive v2 repair all passed)
+2. **Bava Metzia** — `3576` gap coordinates (`84` canonical / `3660` total; preserve `21a–22b` pilot) — NEXT
 3. **Gittin** — `2882` gap coordinates (`110` canonical / `2992` total)
