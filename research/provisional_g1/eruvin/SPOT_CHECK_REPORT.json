@@ -1,0 +1,210 @@
+{
+  "ticket_id": "G1",
+  "tractate": "Eruvin",
+  "sample_size": 15,
+  "sampling_design": {
+    "spread_count": 10,
+    "marker_difficult_count": 5,
+    "notes": "Blind source-first research subagent read ONLY Bavli-only ev_spot_check_neutral.json (no Steinsaltz, no producer JSONL)."
+  },
+  "artifacts_sha256": {
+    "neutral_packet_outside_git_sha256": "3b82c6829b541ea2a68f7ae1d44721c5803d782e742a9e26ef51de93bf432581",
+    "blind_findings_outside_git_sha256": "7b21bd7cbd7aec4146d5ff0ca597ca7ba7f76ad63df35399c2a37248e2c5173d",
+    "pre_repair_v1_jsonl_sha256": "dfff19aeb78999f14e2034010cd69ecc5ecfb13a342d8c48e400e045bf31845a",
+    "repaired_provisional_jsonl_sha256": "7e39e2c8a00c65dfdd6713db70129b5caa33983d4bb2d3831b35b4a5469c6d04"
+  },
+  "sampled_coordinates": [
+    {
+      "core_index": 100,
+      "bucket": "spread",
+      "source_id": "seg_f5f0b787f7a27ca24083",
+      "ref": "Eruvin 10b:16"
+    },
+    {
+      "core_index": 450,
+      "bucket": "spread",
+      "source_id": "seg_3eaf77065dfdc25db63c",
+      "ref": "Eruvin 18b:16"
+    },
+    {
+      "core_index": 800,
+      "bucket": "spread",
+      "source_id": "seg_f619dafada89214585b2",
+      "ref": "Eruvin 27b:10"
+    },
+    {
+      "core_index": 1150,
+      "bucket": "spread",
+      "source_id": "seg_fea0294da16b4a319679",
+      "ref": "Eruvin 39a:2"
+    },
+    {
+      "core_index": 1500,
+      "bucket": "spread",
+      "source_id": "seg_2c9c610be43d8306f043",
+      "ref": "Eruvin 48a:16"
+    },
+    {
+      "core_index": 1850,
+      "bucket": "spread",
+      "source_id": "seg_60b8a072eae0b5e18445",
+      "ref": "Eruvin 58a:3"
+    },
+    {
+      "core_index": 2200,
+      "bucket": "spread",
+      "source_id": "seg_e506aca7ec964d0374c3",
+      "ref": "Eruvin 68b:12"
+    },
+    {
+      "core_index": 2550,
+      "bucket": "spread",
+      "source_id": "seg_b5b059a72b1e5da85738",
+      "ref": "Eruvin 79b:14"
+    },
+    {
+      "core_index": 2900,
+      "bucket": "spread",
+      "source_id": "seg_ae9a3578b6f0466c1c68",
+      "ref": "Eruvin 89b:7"
+    },
+    {
+      "core_index": 3250,
+      "bucket": "spread",
+      "source_id": "seg_9e3608796d2d8a336993",
+      "ref": "Eruvin 100a:11"
+    },
+    {
+      "core_index": 23,
+      "bucket": "marker_difficult",
+      "source_id": "seg_3e005d5ad9c9c68df930",
+      "ref": "Eruvin 8b:7"
+    },
+    {
+      "core_index": 370,
+      "bucket": "marker_difficult",
+      "source_id": "seg_1a25f2f50cdb5555728a",
+      "ref": "Eruvin 17a:6"
+    },
+    {
+      "core_index": 1093,
+      "bucket": "marker_difficult",
+      "source_id": "seg_2925433810fc2c2c973e",
+      "ref": "Eruvin 37b:3"
+    },
+    {
+      "core_index": 1953,
+      "bucket": "marker_difficult",
+      "source_id": "seg_8055096161609c5bcf5a",
+      "ref": "Eruvin 61a:19"
+    },
+    {
+      "core_index": 2960,
+      "bucket": "marker_difficult",
+      "source_id": "seg_2e9eaf1cb3d3e3b6e698",
+      "ref": "Eruvin 92a:7"
+    }
+  ],
+  "findings_and_dispositions": [
+    {
+      "source_id": "seg_f5f0b787f7a27ca24083",
+      "ref": "Eruvin 10b:16",
+      "unit_id_or_line": "batch_02 line 5 (ev_u010)",
+      "finding": "ev10_p3 summarized Abaye's characterization of Rav Dimi ('לדידך הוי עומד משתי רוחות') and Rabin ('לרבין מרוח אחת...') inside Abaye's single item without separate grounded items per holder.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Preserved ev10_p3 and added ev10_p3a (holder='רב דימי', reporting='אביי') and ev10_p3b (holder='רבין', reporting='אביי') anchored to seg_f5f0b787f7a27ca24083 with derives_from/contradicts relations."
+    },
+    {
+      "source_id": "seg_f619dafada89214585b2",
+      "ref": "Eruvin 27b:10",
+      "unit_id_or_line": "batch_13 line 1 (ev_u070)",
+      "finding": "Stam question ('בבקר למה לי') and rejected Stam proposal ('וכ\"ת אי לא כתב רחמנא בבקר...') lacked direct segment-grounded items on seg_f619dafada89214585b2.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added ev70_q1b and ev70_p1b (status='rejected', anonymous Stam) anchored to seg_f619dafada89214585b2 with explicit answers/supports links."
+    },
+    {
+      "source_id": "seg_2925433810fc2c2c973e",
+      "ref": "Eruvin 37b:3",
+      "unit_id_or_line": "batch_18 line 4 (ev_u097)",
+      "finding": "ev_u097_c6 and ev_u097_p9 recorded post-ipukh R. Yose attribution while omitting an explicit record of the pre-ipukh baraita attribution ('וחכ\"א צריך לעשר').",
+      "severity": "minor_retraction_history",
+      "disposition": "repaired_v2",
+      "action_taken": "Added ev_u097_p9b (holder='חכמים', status='retracted') anchored to seg_2925433810fc2c2c973e linked via retracts from ev_u097_c6."
+    },
+    {
+      "source_id": "seg_8055096161609c5bcf5a",
+      "ref": "Eruvin 61a:19",
+      "unit_id_or_line": "batch_32 line 1 (ev_u159)",
+      "finding": "ev159_c2 summarized the variant transmission ('רב כהנא מתני הכי רב טביומי מתני הכי') and ev159_un1 flagged ambiguity, without explicit unassigned 'חד אמר / וחד אמר' position items on seg_8055096161609c5bcf5a.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added ev159_p_v2_1 and ev159_p_v2_2 (status='ambiguous', unassigned holders) anchored directly to seg_8055096161609c5bcf5a."
+    },
+    {
+      "source_id": "seg_e506aca7ec964d0374c3",
+      "ref": "Eruvin 68b:12",
+      "unit_id_or_line": "batch_36 line 1 (ev_u174)",
+      "finding": "ev174_p3 recorded Rava's overarching objection (transmitted by Rav Acha bar Tachlifa) without explicit grounded claim items for Rava's attribution of 'קנסו שוגג אטו מזיד' vs 'לא קנסו' to R. Meir and R. Yehudah.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added ev174_c3a (holder='רבי מאיר', reporting='רבא', transmitter='רב אחא בר תחליפא') and ev174_c3b (holder='רבי יהודה', reporting='רבא', transmitter='רב אחא בר תחליפא') on seg_e506aca7ec964d0374c3."
+    },
+    {
+      "source_id": "seg_b5b059a72b1e5da85738",
+      "ref": "Eruvin 79b:14",
+      "unit_id_or_line": "batch_43 line 1 (ev_u195)",
+      "finding": "Rav Chaviva's Pumbedita tradition and Rav Yehudah citing Shmuel ('עושין מדורה לחיה בשבת') lacked direct items anchored on seg_b5b059a72b1e5da85738.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added ev195_c_v2_1 (holder='רב חביבא') and ev195_p_v2_1 (holder='שמואל', transmitter='רב יהודה', reporting='רב חביבא') anchored to seg_b5b059a72b1e5da85738."
+    },
+    {
+      "source_id": "seg_ae9a3578b6f0466c1c68",
+      "ref": "Eruvin 89b:7",
+      "unit_id_or_line": "batch_48 line 3 (ev_u217)",
+      "finding": "Shmuel's clause ('אבל אין דיורין על זה ועל זה שניהן מותרין') cited by Abaye to Rav Yosef (later contested in 89b:8) lacked a direct position item on seg_ae9a3578b6f0466c1c68.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added ev217_p_v2_1 (holder='שמואל', transmitter='רב יוסף, רב יהודה', reporting='אביי', status='rejected') anchored to seg_ae9a3578b6f0466c1c68."
+    },
+    {
+      "source_id": "seg_2e9eaf1cb3d3e3b6e698",
+      "ref": "Eruvin 92a:7",
+      "unit_id_or_line": "batch_49 line 1 (ev_u219)",
+      "finding": "ev_u219 p10 folded the 'ואם תאמר... התם כיון דמנטרי...' hypothetical objection and answer into the Ika d'Amrei position summary instead of separate Stam Q/A nodes.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added ev219_q_v2_1 and ev219_p_v2_1 (anonymous Stam) anchored to seg_2e9eaf1cb3d3e3b6e698 with explicit answers/supports links."
+    },
+    {
+      "source_id": "legacy_batches_01_12_unlinked_questions",
+      "ref": "11a:8, 14b:14, 15b, 16b:14, 17b, 18a, 19b, 20a, 20b, 21a",
+      "unit_id_or_line": "ev_u011, ev_u024, ev_u027, ev_u028, ev_u030, ev_u032, ev_u040, ev_u041, ev_u042, ev_u044, ev_u051",
+      "finding": "15 legacy Batches 01-12 questions marked status='answered' lacked an explicit incoming 'answers' relation (either missing link or genuinely unresolved dilemma/unrefuted objection).",
+      "severity": "legacy_relation_cleanup",
+      "disposition": "repaired_v2",
+      "action_taken": "Marked 4 genuinely unrefuted/unresolved items as status='open' (ev11_q3, ev40_q3, ev41_q3, ev41_q4) and added explicit grounded answers + relations for the remaining 11 questions; post-repair unlinked=0 across all 251 units."
+    },
+    {
+      "source_id": "other_7_sampled_coords",
+      "ref": "8b:7, 17a:6, 18b:16, 39a:2, 48a:16, 58a:3, 100a:11",
+      "unit_id_or_line": "batches 01, 05, 07, 19, 25, 30, 53",
+      "finding": "Blind source-first clauses match producer speaker/transmitter/holder, ambiguity handling, and exact quotes without discrepancy.",
+      "severity": "none",
+      "disposition": "verified_clean",
+      "action_taken": "No change needed."
+    }
+  ],
+  "post_repair_validation": {
+    "check_g1_passed": true,
+    "lines_parsed": 251,
+    "unique_evidence_quotes": 2838,
+    "ambiguous_evidence_quotes": 0,
+    "absent_evidence_quotes": 0,
+    "covered_coords": 3456,
+    "tractate_core_total": 3456,
+    "validate_candidate_passed": true
+  }
+}

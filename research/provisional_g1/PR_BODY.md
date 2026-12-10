@@ -38,8 +38,27 @@
   - `research/provisional_g1/nazir/MANIFEST.json`
   - `research/provisional_g1/nazir/CHECKPOINT.json`
 
+### 3. Eruvin (`3456 / 3456` remaining coordinates — COMPLETE)
+- **Canonical already covered:** `190` (`3646` total in tractate; `0` remaining gap coordinates)
+- **New provisional span:** `Eruvin 8a:4–105a:12` (`3456` coordinates across `56` batches / `251` sugyot)
+- **Output path:** `research/provisional_g1/eruvin/eruvin_provisional.jsonl`
+  - Repaired JSONL SHA-256: `7e39e2c8a00c65dfdd6713db70129b5caa33983d4bb2d3831b35b4a5469c6d04`
+  - Pre-repair v1 snapshot (`eruvin_provisional_v1.jsonl`) SHA-256: `dfff19aeb78999f14e2034010cd69ecc5ecfb13a342d8c48e400e045bf31845a`
+- **Graph & grounding counts:** `251` sugyot, `743` questions, `994` claims, `1015` positions, `1555` relations, `84` uncertainties, `12` `commentary_attributed` items, `2838` unique exact Bavli quotes (`0` absent, `0` ambiguous).
+- **Verification:**
+  - `check_g1.py --expect-prefix 3456`: `passed: true` (`3456/3456` exact coverage)
+  - `validate_candidate.py producer`: `0` errors (`3456/3456` core coverage, `0` dangling endpoints, `0` absent/ambiguous quotes)
+  - Blind source-first spot check (`15` coordinates: `10` spread + `5` marker-difficult; report in `research/provisional_g1/eruvin/SPOT_CHECK_REPORT.json`): additive v2 repair applied cleanly across `8` sampled units (`ev_u010` `10b:16`, `ev_u070` `27b:10`, `ev_u097` `37b:3`, `ev_u159` `61a:19`, `ev_u174` `68b:12`, `ev_u195` `79b:14`, `ev_u217` `89b:7`, `ev_u219` `92a:7`) plus cleanup of `15` legacy Batches `01–12` unlinked-question items (`unlinked: 0`, `bad_holders: 0`), and re-validated.
+- **Manifest & checkpoint:**
+  - `research/provisional_g1/eruvin/MANIFEST.json`
+  - `research/provisional_g1/eruvin/CHECKPOINT.json`
+
 ## Queue & Next Reference
-- **Active next in Ticket G1:**
-  - `Eruvin`: `3456` gap coordinates (`190` canonical / `3646` total)
+- **Ticket G1 COMPLETE (`5328 / 5328` new provisional coordinates, `0` gaps):**
+  - `Rosh Hashanah`: `683` (`1025` total with `342` canonical)
+  - `Nazir`: `1189` (`1299` total with `110` canonical)
+  - `Eruvin`: `3456` (`3646` total with `190` canonical)
+- **Next queue ticket (separate branch `provisional/masechtot-g2`):**
+  - `G2` (`Moed Katan`, `Makkot`, `Pesachim`)
 - **Manual PR link (if `gh` CLI TLS fails in environment):**
   `https://github.com/shulm/AI-Talmudic-Study/compare/dataset/bavli-coordination-v1...provisional/masechtot-g1`
