@@ -8,5 +8,5 @@
 
 ## Queue & Progress
 1. **Keritot** — `1111 / 1111` remaining coordinates COMPLETE (`100` canonical / `1211` total; `Keritot 4a:2–28b:9`, `101` sugyot, `0` gaps; `check_g1.py`, `validate_candidate.py producer`, and 15-coord blind spot check + additive v2 repair all passed)
-2. **Bava Metzia** — `3576` gap coordinates (`84` canonical / `3660` total; preserve `21a–22b` pilot) — NEXT
+2. **Bava Metzia** — IN PROGRESS (`0 / 3576` remaining coords; `84` canonical excluded in L02 snapshot `6ae7d3ff...` at `2a:1–4a:18` [76] and `22b:11–23a:2` [8]; `research/bavli_sugya_corpus_v1/` `21a–22b` `schema_v1` interior pilot preserved untouched)
 3. **Gittin** — `2882` gap coordinates (`110` canonical / `2992` total)
