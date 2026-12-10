@@ -1,0 +1,2401 @@
+{
+ "source_sha256": "a5d8d42dbfddb121a824a9b996a4d51360457559e7a5da3750d3b7351e40a63a",
+ "units": [
+  {
+   "id": "c007_u01",
+   "title_he": "מה בין תם למועד; פירוש \"עלייה\"",
+   "summary_he": "המשנה מבחינה בין תם, המשלם חצי נזק מגופו, לבין מועד, המשלם נזק שלם מן העלייה. רבי אלעזר מפרש \"עלייה\" כמשובח שבנכסים, ומביא ראיה מ\"במעלה קברי בני דוד\" שפירושו ליד החשובים שבמשפחה, דוד ושלמה.",
+   "source_ids": [
+    "seg_19e10756977659644a7c",
+    "seg_dc73aaeb6c42272e0c34",
+    "seg_8bf5673f97e07992a44a",
+    "seg_1c8398cbd6a43ba10b86"
+   ],
+   "source_read": true,
+   "atoms": [
+    {
+     "id": "b1",
+     "kind": "boundary",
+     "text": "המשנה האחרונה בפרק ארבע אבות פותחת כאן (16b:15) ומיד אחריה הגמרא מפרשת את המילה \"עלייה\"; הדרשה על קבורת חזקיהו פותחת שרשרת אגדית הנמשכת ביחידות הבאות עד סוף הפרק (17a:12).",
+     "origin": "editorial_inference",
+     "status": "structural",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_19e10756977659644a7c",
+       "quote": "מה בין תם למועד"
+      },
+      {
+       "source_id": "seg_8bf5673f97e07992a44a",
+       "quote": "מאי עלייה"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "q1",
+     "kind": "question",
+     "text": "המשנה שואלת מה ההבדל בין שור תם לשור מועד.",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "מתני׳",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_19e10756977659644a7c",
+       "quote": "מה בין תם למועד"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c1",
+     "kind": "claim",
+     "text": "תם משלם חצי נזק, והתשלום הוא מגופו של המזיק בלבד.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "מתני׳",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "שור תם"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_dc73aaeb6c42272e0c34",
+       "quote": "שהתם משלם חצי נזק מגופו"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q1"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "kind": "claim",
+     "text": "מועד משלם נזק שלם, והתשלום הוא \"מן העלייה\".",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "מתני׳",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "שור מועד"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_dc73aaeb6c42272e0c34",
+       "quote": "ומועד משלם נזק שלם מן העלייה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q1"
+      }
+     ]
+    },
+    {
+     "id": "c1b",
+     "kind": "claim",
+     "text": "המשנה מנוסחת כ\"אין בין ... אלא\": ההבדל בין תם למועד מוגדר כאן רק בשיעור התשלום (חצי/שלם) ובמקור הגבייה (גופו/עלייה).",
+     "origin": "editorial_inference",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_dc73aaeb6c42272e0c34",
+       "quote": "אלא שהתם"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "q1"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "kind": "question",
+     "text": "הגמרא שואלת מה פירוש \"עלייה\" שבמשנה.",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "מאי עלייה",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_8bf5673f97e07992a44a",
+       "quote": "מאי עלייה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "cites",
+       "target": "c2"
+      }
+     ]
+    },
+    {
+     "id": "u1",
+     "kind": "utterance",
+     "text": "רבי אלעזר: \"עלייה\" פירושה החלק המשובח ביותר שבנכסי המזיק.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "רבי אלעזר",
+       "resolution": "רבי אלעזר"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_8bf5673f97e07992a44a",
+       "quote": "אמר רבי אלעזר במעולה שבנכסיו"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q2"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "kind": "claim",
+     "text": "ראיה מן הכתוב על קבורת חזקיהו \"במעלה קברי בני דוד\": לשון \"מעלה\" מציינת מעלה וחשיבות.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "וכן הוא אומר",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1c8398cbd6a43ba10b86",
+       "quote": "וכן הוא אומר"
+      },
+      {
+       "source_id": "seg_1c8398cbd6a43ba10b86",
+       "quote": "ויקברוהו במעלה קברי בני דוד"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "u1"
+      }
+     ]
+    },
+    {
+     "id": "u2",
+     "kind": "utterance",
+     "text": "רבי אלעזר: \"במעלה\" – ליד החשובים שבמשפחה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "ר' אלעזר",
+       "resolution": "רבי אלעזר"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1c8398cbd6a43ba10b86",
+       "quote": "ואמר ר' אלעזר במעלה אצל מעולים שבמשפחה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "c3"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "kind": "question",
+     "text": "מיהם החשובים שבמשפחה שליד קבריהם נקבר חזקיהו?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ומאן נינהו",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1c8398cbd6a43ba10b86",
+       "quote": "ומאן נינהו"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c4",
+     "kind": "claim",
+     "text": "החשובים שבמשפחה הם דוד ושלמה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ומאן נינהו",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1c8398cbd6a43ba10b86",
+       "quote": "דוד ושלמה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q3"
+      }
+     ]
+    },
+    {
+     "id": "x1",
+     "kind": "uncertainty",
+     "text": "לא ברור מן הלשון אם \"וכן הוא אומר\" והשאלה \"ומאן נינהו דוד ושלמה\" הם המשך דברי רבי אלעזר או תוספת של סתם הגמרא; סומנו כסתמא.",
+     "origin": "editorial_inference",
+     "status": "unresolved",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1c8398cbd6a43ba10b86",
+       "quote": "וכן הוא אומר"
+      },
+      {
+       "source_id": "seg_1c8398cbd6a43ba10b86",
+       "quote": "ומאן נינהו"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "x2",
+     "kind": "uncertainty",
+     "text": "רבי אלעזר כאן הוא כנראה האמורא (בן זוגו של רבי שמואל בר נחמני ביחידה הבאה), אך הגמרא אינה מפרטת את זהותו; לא הוכרע.",
+     "origin": "editorial_inference",
+     "status": "unresolved",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_8bf5673f97e07992a44a",
+       "quote": "אמר רבי אלעזר"
+      }
+     ],
+     "relations": []
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נרשם גבול: משנה חדשה בסוף הפרק, ותחילת שרשרת אגדית הנמשכת ליחידות הבאות.",
+     "atoms": [
+      "b1"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שתי אמירות של רבי אלעזר: פירוש עלייה ופירוש במעלה.",
+     "atoms": [
+      "u1",
+      "u2"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "דיני תם ומועד במשנה, הראיה מן הפסוק וזיהוי דוד ושלמה.",
+     "atoms": [
+      "c1",
+      "c2",
+      "c1b",
+      "c3",
+      "c4"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שתי האמירות מיוחסות במפורש לרבי אלעזר בלי שרשרת מסירה.",
+     "atoms": [
+      "u1",
+      "u2"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שאלת המשנה \"מה בין\", \"מאי עלייה\" ו\"מאן נינהו\" – כולן נענו.",
+     "atoms": [
+      "q1",
+      "q2",
+      "q3"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין מחלוקת ביחידה זו: רבי אלעזר לבדו מפרש את עלייה ואין דעה חולקת.",
+     "atoms": []
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "קשרי תשובה ותמיכה בין השאלות, דברי רבי אלעזר והראיה.",
+     "atoms": [
+      "c1",
+      "c2",
+      "c1b",
+      "q2",
+      "u1",
+      "c3",
+      "u2",
+      "c4"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדקו ארבעת המקטעים; נרשמו ספקות בזיהוי הדובר והאמורא.",
+     "atoms": [
+      "x1",
+      "x2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c007_u02",
+   "title_he": "מחלוקות רבי אלעזר ורבי שמואל בר נחמני בפסוקים",
+   "summary_he": "רבי אלעזר ורבי שמואל בר נחמני נחלקים בפירוש \"בשמים וזנים\" ובטיב החשד שטפלו על ירמיהו (זונה או אשת איש). הגמרא מקשה על כל שיטה מלשון הפסוקים ומתרצת את שתיהן. רבא דורש שירמיהו ביקש שגם צדקתם של רודפיו לא תזכה אותם בשכר.",
+   "source_ids": [
+    "seg_b0c429e69fbc1cecad44",
+    "seg_ddf2bc4d05eac31b9404",
+    "seg_717ddb1d1bc09be850fc",
+    "seg_8f2750c2ed0df7745327",
+    "seg_9012b45305b63f05d5ec"
+   ],
+   "source_read": true,
+   "atoms": [
+    {
+     "id": "b2",
+     "kind": "boundary",
+     "text": "לפי ביאור שטיינזלץ, הסוגיה מביאה פסוק דומה על קבורת מלך אחר ובעקבותיו מחלוקות נוספות בין רבי אלעזר לרבי שמואל בר נחמני בפירוש פסוקים; זו הרחבה אגדית ואינה המשך דיון הלכתי.",
+     "origin": "commentary_attributed",
+     "status": "structural",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_b0c429e69fbc1cecad44",
+       "quote": "ויקברוהו בקברותיו אשר כרה לו בעיר דוד"
+      }
+     ],
+     "relations": [],
+     "commentary_ref": "Steinsaltz on Bava Kamma 16b:19"
+    },
+    {
+     "id": "q4",
+     "kind": "question",
+     "text": "מה פירוש \"בשמים וזנים\" בפסוק על הקבורה?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "מאי בשמים וזנים",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_b0c429e69fbc1cecad44",
+       "quote": "מאי בשמים וזנים"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "p1",
+     "kind": "position",
+     "text": "רבי אלעזר: \"זנים\" הם מינים שונים של בשמים.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "רבי אלעזר",
+       "resolution": "רבי אלעזר"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_b0c429e69fbc1cecad44",
+       "quote": "רבי אלעזר אמר זיני זיני"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q4"
+      },
+      {
+       "type": "alternative_to",
+       "target": "p2"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "kind": "position",
+     "text": "רבי שמואל בר נחמני: אלה בשמים שריחם מביא את המריח לידי זימה, ומכאן \"זנים\".",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ר' שמואל בר נחמני",
+       "resolution": "רבי שמואל בר נחמני"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_b0c429e69fbc1cecad44",
+       "quote": "ר' שמואל בר נחמני אמר בשמים שכל המריח בהן בא לידי זימה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q4"
+      },
+      {
+       "type": "alternative_to",
+       "target": "p1"
+      }
+     ]
+    },
+    {
+     "id": "k1",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ, הפסוק \"ויקברוהו בקברותיו\" עוסק בקבורת המלך אסא; הגמרא עצמה אינה מזכירה את שמו.",
+     "origin": "commentary_attributed",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_b0c429e69fbc1cecad44",
+       "quote": "ויקברוהו בקברותיו"
+      }
+     ],
+     "relations": [],
+     "commentary_ref": "Steinsaltz on Bava Kamma 16b:19"
+    },
+    {
+     "id": "c5",
+     "kind": "claim",
+     "text": "הפסוק בירמיהו \"כי כרו שוחה ללכדני ופחים טמנו לרגלי\" נדרש כעלילה שטפלו על ירמיהו.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "כי כרו שוחה",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ddf2bc4d05eac31b9404",
+       "quote": "כי כרו שוחה ללכדני ופחים טמנו לרגלי"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "p3",
+     "kind": "position",
+     "text": "רבי אלעזר: חשדו את ירמיהו בזונה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "רבי אלעזר",
+       "resolution": "רבי אלעזר"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ddf2bc4d05eac31b9404",
+       "quote": "רבי אלעזר אמר שחשדוהו מזונה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "p4"
+      },
+      {
+       "type": "derives_from",
+       "target": "c5"
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "kind": "position",
+     "text": "רבי שמואל בר נחמני: חשדו אותו באשת איש.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ר' שמואל בר נחמני",
+       "resolution": "רבי שמואל בר נחמני"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ddf2bc4d05eac31b9404",
+       "quote": "ר' שמואל בר נחמני אמר שחשדוהו מאשת איש"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "p3"
+      },
+      {
+       "type": "derives_from",
+       "target": "c5"
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "kind": "claim",
+     "text": "לשיטת החושד בזונה \"שוחה\" מתיישב, שהרי במשלי זונה נקראת \"שוחה עמוקה\".",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "בשלמא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_717ddb1d1bc09be850fc",
+       "quote": "בשלמא למ\"ד שחשדוהו מזונה היינו דכתיב"
+      },
+      {
+       "source_id": "seg_717ddb1d1bc09be850fc",
+       "quote": "כי שוחה עמוקה זונה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "p3"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "kind": "question",
+     "text": "קושיה על שיטת אשת איש: מה פשר הלשון \"שוחה\", שהיא כינוי לזונה?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אלא למ\"ד",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_717ddb1d1bc09be850fc",
+       "quote": "אלא למ\"ד שחשדוהו מאשת איש מאי שוחה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "p4"
+      }
+     ]
+    },
+    {
+     "id": "a1",
+     "kind": "claim",
+     "text": "תשובה: אשת איש שזינתה אינה יוצאת מכלל זונה, ולכן \"שוחה\" מתאים גם לשיטה זו.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אטו",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_717ddb1d1bc09be850fc",
+       "quote": "אטו אשת איש מי נפקא מכלל זונה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q5"
+      },
+      {
+       "type": "supports",
+       "target": "p4"
+      }
+     ]
+    },
+    {
+     "id": "c7",
+     "kind": "claim",
+     "text": "לשיטת החושד באשת איש מתיישב \"עצתם עלי למות\" בירמיהו.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "בשלמא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_8f2750c2ed0df7745327",
+       "quote": "בשלמא למ\"ד שחשדוהו מאשת איש היינו דכתיב"
+      },
+      {
+       "source_id": "seg_8f2750c2ed0df7745327",
+       "quote": "ואתה ה' ידעת את כל עצתם עלי למות"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "p4"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ, \"למות\" מתאים לאשת איש משום שעל ניאוף עם אשת איש חייבים מיתה, מה שאין כן בזונה.",
+     "origin": "commentary_attributed",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_8f2750c2ed0df7745327",
+       "quote": "עצתם עלי למות"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "c7"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Bava Kamma 16b:22"
+    },
+    {
+     "id": "q6",
+     "kind": "question",
+     "text": "קושיה על שיטת זונה: מה פשר \"למות\"?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אלא למאן דאמר",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_8f2750c2ed0df7745327",
+       "quote": "אלא למאן דאמר שחשדוהו מזונה מאי למות"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "p3"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "kind": "claim",
+     "text": "תשובה: \"למות\" מכוון להשלכתו לבאר הטיט, ולא לעונש על החשד.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "שהשליכוהו",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_8f2750c2ed0df7745327",
+       "quote": "שהשליכוהו לבאר טיט"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q6"
+      },
+      {
+       "type": "supports",
+       "target": "p3"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "kind": "question",
+     "text": "רבא שואל מה פירוש \"יהיו מוכשלים לפניך בעת אפך עשה בהם\".",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "רבא",
+       "resolution": "רבא"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_9012b45305b63f05d5ec",
+       "quote": "דרש רבא מאי דכתיב"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "u3",
+     "kind": "utterance",
+     "text": "דרשת רבא: ירמיהו ביקש מהקב\"ה שגם כשרודפיו נותנים צדקה, תזדמן להם לפני אנשים שאינם ראויים, כדי שלא יקבלו שכר על צדקתם.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "רבא",
+       "resolution": "רבא"
+      },
+      {
+       "role": "quoted_authority",
+       "surface": "ירמיה",
+       "resolution": "ירמיהו הנביא"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_9012b45305b63f05d5ec",
+       "quote": "אמר ירמיה לפני הקדוש ברוך הוא"
+      },
+      {
+       "source_id": "seg_9012b45305b63f05d5ec",
+       "quote": "הכשילם בבני אדם שאינן מהוגנים כדי שלא יקבלו עליהן שכר"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q7"
+      }
+     ]
+    },
+    {
+     "id": "x3",
+     "kind": "uncertainty",
+     "text": "הגמרא אינה מכריעה בין רבי אלעזר לרבי שמואל בר נחמני; שתי הקושיות (\"בשלמא ... אלא\") מתורצות ושתי השיטות נשארות עומדות.",
+     "origin": "editorial_inference",
+     "status": "unresolved",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_717ddb1d1bc09be850fc",
+       "quote": "אטו אשת איש מי נפקא מכלל זונה"
+      },
+      {
+       "source_id": "seg_8f2750c2ed0df7745327",
+       "quote": "שהשליכוהו לבאר טיט"
+      }
+     ],
+     "relations": []
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נרשם גבול: הרחבה אגדית בעקבות פסוק קבורה דומה, לפי שטיינזלץ.",
+     "atoms": [
+      "b2"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "דרשת רבא בשם ירמיהו נרשמה כאמירה; דברי רבי אלעזר ורבי שמואל בר נחמני נרשמו כעמדות.",
+     "atoms": [
+      "u3"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הפסוקים, הראיות של \"בשלמא\" והתירוצים נרשמו כטענות.",
+     "atoms": [
+      "k1",
+      "c5",
+      "c6",
+      "a1",
+      "c7",
+      "k2",
+      "a2"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "אמירת רבא המצטטת את ירמיהו; העמדות מיוחסות במפורש.",
+     "atoms": [
+      "u3"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "מאי בשמים וזנים, שתי קושיות \"אלא למ\"ד\" ושאלת רבא – כולן נענו.",
+     "atoms": [
+      "q4",
+      "q5",
+      "q6",
+      "q7"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שתי מחלוקות בין רבי אלעזר לרבי שמואל בר נחמני.",
+     "atoms": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "קשרי תשובה, קושיה, תמיכה וחלופה בין העמדות.",
+     "atoms": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "c6",
+      "q5",
+      "a1",
+      "c7",
+      "k2",
+      "q6",
+      "a2",
+      "u3"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדקו חמשת המקטעים; נרשם שהמחלוקות אינן מוכרעות.",
+     "atoms": [
+      "x3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c007_u03",
+   "title_he": "וכבוד עשו לו במותו – הכבוד לחזקיהו",
+   "summary_he": "הגמרא דורשת \"וכבוד עשו לו במותו\": ישבו ישיבה על קברו, ורבי נתן וחכמים נחלקו בשיעורה. בברייתא רבי יהודה מפרש שליוו אותו שלושים ושישה אלף איש, ורבי נחמיה דוחה זאת ומפרש שהניחו ספר תורה על מיטתו. הגמרא דנה במנהג בזמנה, ורבי יוחנן (בדברי רבה בר בר חנה) מסביר שאומרים \"קיים\" אבל לא \"לימד\", כי הוראה לאחרים גדולה.",
+   "source_ids": [
+    "seg_29fad9b9988dcdd65e3c",
+    "seg_4b1588f9622c386db148",
+    "seg_5804c645648a3fb07640",
+    "seg_bc44259976a76b2602f3",
+    "seg_27f7cb96a334064951de",
+    "seg_02c9ad23dedeb4dda964",
+    "seg_2bae83b76e3845ddd407",
+    "seg_e298e7a2b99ac24250e1",
+    "seg_4579fd27bd13863911d8"
+   ],
+   "source_read": true,
+   "atoms": [
+    {
+     "id": "b3",
+     "kind": "boundary",
+     "text": "הגמרא חוזרת לפסוק קבורת חזקיהו (דברי הימים ב לב, לג) שהובא לעיל ודורשת את המשכו \"וכבוד עשו לו במותו\"; הדיון נמשך עד דברי רבי יוחנן על \"קיים\" ו\"לימד\".",
+     "origin": "editorial_inference",
+     "status": "structural",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_29fad9b9988dcdd65e3c",
+       "quote": "וכבוד עשו לו במותו מלמד"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c8",
+     "kind": "claim",
+     "text": "\"וכבוד עשו לו במותו\" מלמד שקבעו ישיבה ליד קברו.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "מלמד",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_29fad9b9988dcdd65e3c",
+       "quote": "מלמד שהושיבו ישיבה על קברו"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "t1",
+     "kind": "attribution",
+     "text": "רבי נתן וחכמים נחלקו בשיעור הישיבה על הקבר, והגמרא אינה מזהה מי מהם אמר כל דעה.",
+     "origin": "source_explicit",
+     "status": "disputed_attribution",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ר' נתן",
+       "resolution": "רבי נתן"
+      },
+      {
+       "role": "holder",
+       "surface": "רבנן",
+       "resolution": "חכמים"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_4b1588f9622c386db148",
+       "quote": "פליגי בה ר' נתן ורבנן"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "p5",
+     "kind": "position",
+     "text": "דעה אחת: ישבו שלושה (לא נאמר במה נמדד).",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "חד",
+       "resolution": "unidentified: ר' נתן או רבנן"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_4b1588f9622c386db148",
+       "quote": "חד אמר שלשה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "p6"
+      },
+      {
+       "type": "qualifies",
+       "target": "c8"
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "kind": "position",
+     "text": "דעה שנייה: ישבו שבעה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "וחד",
+       "resolution": "unidentified: ר' נתן או רבנן"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_5804c645648a3fb07640",
+       "quote": "וחד אמר שבעה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "p5"
+      },
+      {
+       "type": "qualifies",
+       "target": "c8"
+      }
+     ]
+    },
+    {
+     "id": "p7",
+     "kind": "position",
+     "text": "גרסה אחרת (\"ואמרי לה\"): שלושים.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ואמרי לה",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_5804c645648a3fb07640",
+       "quote": "ואמרי לה שלשים"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "p6"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "kind": "attribution",
+     "text": "\"ואמרי לה\" מציג מסורת חלופית לשיעור, כנראה במקום \"שבעה\" של הדעה השנייה.",
+     "origin": "editorial_inference",
+     "status": "alternative_version",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ואמרי לה",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_5804c645648a3fb07640",
+       "quote": "ואמרי לה"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "x4",
+     "kind": "uncertainty",
+     "text": "לא נאמר בגמרא מי מבין רבי נתן וחכמים אמר שלושה ומי שבעה, ולא נאמרה יחידת המידה (שטיינזלץ מפרש ימים). אין לייחס לפי סדר הדברים.",
+     "origin": "editorial_inference",
+     "status": "unresolved",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_4b1588f9622c386db148",
+       "quote": "חד אמר שלשה"
+      },
+      {
+       "source_id": "seg_5804c645648a3fb07640",
+       "quote": "וחד אמר שבעה"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "u4",
+     "kind": "utterance",
+     "text": "ברייתא, דברי רבי יהודה: הכבוד לחזקיהו היה שיצאו לפניו שלושים ושישה אלף איש חלוצי כתף.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "transmitter",
+       "surface": "ת\"ר",
+       "resolution": "anonymous (ברייתא)"
+      },
+      {
+       "role": "speaker",
+       "surface": "ר' יהודה",
+       "resolution": "רבי יהודה (תנא)"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_bc44259976a76b2602f3",
+       "quote": "ת\"ר"
+      },
+      {
+       "source_id": "seg_bc44259976a76b2602f3",
+       "quote": "שיצאו לפניו שלשים וששה אלף חלוצי כתף דברי ר' יהודה"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "p8",
+     "kind": "position",
+     "text": "רבי יהודה: הכבוד היה בליווי המוני של שלושים ושישה אלף חלוצי כתף.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ר' יהודה",
+       "resolution": "רבי יהודה (תנא)"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_bc44259976a76b2602f3",
+       "quote": "זה חזקיה מלך יהודה שיצאו לפניו"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "p9"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "kind": "question",
+     "text": "רבי נחמיה מקשה לרבי יהודה: הרי כך עשו גם לאחאב, ומה כבוד מיוחד יש כאן? הגמרא אינה מביאה תגובה של רבי יהודה.",
+     "origin": "source_explicit",
+     "status": "open_unanswered",
+     "roles": [
+      {
+       "role": "questioner",
+       "surface": "ר' נחמיה",
+       "resolution": "רבי נחמיה (תנא)"
+      },
+      {
+       "role": "addressee",
+       "surface": "א\"ל",
+       "resolution": "רבי יהודה"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_27f7cb96a334064951de",
+       "quote": "א\"ל ר' נחמיה והלא לפני אחאב עשו כן"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "p8"
+      }
+     ]
+    },
+    {
+     "id": "p9",
+     "kind": "position",
+     "text": "רבי נחמיה: הכבוד היה שהניחו ספר תורה על מיטתו ואמרו שקיים את כל הכתוב בו.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ר' נחמיה",
+       "resolution": "רבי נחמיה (תנא)"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_02c9ad23dedeb4dda964",
+       "quote": "אלא שהניחו ס\"ת על מטתו ואמרו קיים זה מה שכתוב בזה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "p8"
+      }
+     ]
+    },
+    {
+     "id": "q9",
+     "kind": "question",
+     "text": "הגמרא מקשה: גם היום עושים כך, ומה ייחודו של הכבוד לחזקיהו?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "והאידנא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_2bae83b76e3845ddd407",
+       "quote": "והאידנא נמי עבדינן הכי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "p9"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "kind": "claim",
+     "text": "תירוץ ראשון: היום מוציאים ספר תורה לפני המת, אבל אין מניחים אותו על המיטה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אפוקי מפקינן",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_2bae83b76e3845ddd407",
+       "quote": "אפוקי מפקינן אנוחי לא מנחינן"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q9"
+      },
+      {
+       "type": "alternative_to",
+       "target": "a4"
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "kind": "claim",
+     "text": "תירוץ שני (\"ואיבעית אימא\"): גם מניחים, אבל אין אומרים \"קיים זה מה שכתוב בזה\".",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ואיבעית אימא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_2bae83b76e3845ddd407",
+       "quote": "ואיבעית אימא אנוחי נמי מנחינן קיים לא אמרינן"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q9"
+      },
+      {
+       "type": "alternative_to",
+       "target": "a3"
+      }
+     ]
+    },
+    {
+     "id": "u5",
+     "kind": "utterance",
+     "text": "רבה בר בר חנה מספר שליווה את רבי יוחנן כדי לשאול שמועה; כשיצא מבית הכסא ושאלוהו, לא השיב עד שרחץ ידיו, הניח תפילין ובירך.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "narrator",
+       "surface": "רבה בר בר חנה",
+       "resolution": "רבה בר בר חנה"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_e298e7a2b99ac24250e1",
+       "quote": "אמר רבה בר בר חנה הוה אזילנא בהדיה דר' יוחנן למשאל שמעתא"
+      },
+      {
+       "source_id": "seg_e298e7a2b99ac24250e1",
+       "quote": "לא פשיט לן עד דמשי ידיה ומנח תפילין ומברך"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "u6",
+     "kind": "utterance",
+     "text": "רבי יוחנן (כפי שמסר רבה בר בר חנה): אומרים אפילו \"קיים\", אבל \"לימד\" אין אומרים.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "אמר לן",
+       "resolution": "רבי יוחנן"
+      },
+      {
+       "role": "transmitter",
+       "surface": "רבה בר בר חנה",
+       "resolution": "רבה בר בר חנה"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_e298e7a2b99ac24250e1",
+       "quote": "והדר אמר לן אפילו קיים אמרינן לימד לא אמרינן"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "a4"
+      }
+     ]
+    },
+    {
+     "id": "x5",
+     "kind": "uncertainty",
+     "text": "דברי רבי יוחנן (\"אפילו קיים אמרינן\") סותרים לכאורה את התירוץ השני (\"קיים לא אמרינן\"); הגמרא אינה מיישבת זאת במפורש, ולא נקבע אם הם מכריעים כתירוץ הראשון.",
+     "origin": "editorial_inference",
+     "status": "unresolved",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_2bae83b76e3845ddd407",
+       "quote": "קיים לא אמרינן"
+      },
+      {
+       "source_id": "seg_e298e7a2b99ac24250e1",
+       "quote": "אפילו קיים אמרינן"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "q10",
+     "kind": "question",
+     "text": "קושיה מדברי \"מר\": גדול תלמוד שמביא לידי מעשה – משמע שהמעשה עיקר, וקשה מדוע \"לימד\" גדול מ\"קיים\".",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "והאמר",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "quoted_authority",
+       "surface": "מר",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_4579fd27bd13863911d8",
+       "quote": "והאמר מר גדול למוד תורה שהלמוד מביא לידי מעשה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "u6"
+      }
+     ]
+    },
+    {
+     "id": "a5",
+     "kind": "claim",
+     "text": "תירוץ: אין סתירה – לגבי לימוד לעצמו המעשה גדול, ולגבי הוראה לאחרים הלימוד גדול.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ל\"ק",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "למיגמר – לימוד לעצמו",
+      "לאגמורי – הוראה לאחרים"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_4579fd27bd13863911d8",
+       "quote": "ל\"ק הא למיגמר הא לאגמורי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q10"
+      },
+      {
+       "type": "supports",
+       "target": "u6"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ, הקושיה מבינה שהמעשה עדיף על הלימוד, ולכן \"קיים\" צריך להיות שבח גדול מ\"לימד\"; התירוץ מעמיד את עדיפות ההוראה דווקא בלימוד לאחרים.",
+     "origin": "commentary_attributed",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_4579fd27bd13863911d8",
+       "quote": "שהלמוד מביא לידי מעשה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "q10"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Bava Kamma 17a:7"
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נרשם גבול: חזרה לפסוק חזקיהו והמשך עד דברי רבי יוחנן.",
+     "atoms": [
+      "b3"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הברייתא של רבי יהודה, סיפור רבה בר בר חנה ודברי רבי יוחנן.",
+     "atoms": [
+      "u4",
+      "u5",
+      "u6"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "דרשת הישיבה, שני התירוצים לגבי היום, התירוץ \"הא למיגמר הא לאגמורי\".",
+     "atoms": [
+      "c8",
+      "a3",
+      "a4",
+      "a5",
+      "k3"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "מחלוקת רבי נתן ורבנן בלי זיהוי, \"ואמרי לה\", ת\"ר בשם רבי יהודה, רבי יוחנן דרך רבה בר בר חנה.",
+     "atoms": [
+      "t1",
+      "t2",
+      "u4",
+      "u5",
+      "u6"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "קושיית רבי נחמיה (בלי תגובה), \"והאידנא\" ו\"והאמר מר\" – האחרונות נענו.",
+     "atoms": [
+      "q8",
+      "q9",
+      "q10"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שלוש/שבעה/שלושים; רבי יהודה מול רבי נחמיה.",
+     "atoms": [
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9"
+     ]
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "קושיות, תשובות וחלופות בין העמדות והתירוצים.",
+     "atoms": [
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "q8",
+      "p9",
+      "q9",
+      "a3",
+      "a4",
+      "u6",
+      "q10",
+      "a5",
+      "k3"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדקו תשעת המקטעים; נרשמו ספקות בזיהוי חד/חד ובסתירה בין רבי יוחנן לאיבעית אימא.",
+     "atoms": [
+      "x4",
+      "x5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c007_u04",
+   "title_he": "אשריכם זורעי על כל מים – סיום הפרק",
+   "summary_he": "רבי יוחנן בשם רבי שמעון בן יוחאי דורש שהעוסק בתורה ובגמילות חסדים זוכה לנחלת שני שבטים: \"זורעי\" רומז לצדקה ו\"מים\" לתורה. שני פירושים לשבטים: כילה כיוסף ונחלה כיששכר, או נפילת אויבים כיוסף ובינה כיששכר. כאן מסתיים פרק ארבע אבות.",
+   "source_ids": [
+    "seg_b13abe79eefe6a34968f",
+    "seg_bbbcb5c85328b7b6a65e",
+    "seg_4870eb54d68f56351156",
+    "seg_1d8cb86a4c4bcb062376",
+    "seg_6176a065b49df9ad5541"
+   ],
+   "source_read": true,
+   "atoms": [
+    {
+     "id": "b4",
+     "kind": "boundary",
+     "text": "דרשת סיום לפרק ארבע אבות על הפסוק \"משלחי רגל השור והחמור\"; המקטע 17a:12 הוא סימן סיום הפרק.",
+     "origin": "editorial_inference",
+     "status": "structural",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_b13abe79eefe6a34968f",
+       "quote": "משלחי רגל השור והחמור"
+      },
+      {
+       "source_id": "seg_6176a065b49df9ad5541",
+       "quote": "הדרן עלך ארבע אבות"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "q11",
+     "kind": "question",
+     "text": "מה פירוש הפסוק \"אשריכם זורעי על כל מים משלחי רגל השור והחמור\"?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "ר\"ש בן יוחאי",
+       "resolution": "רבי שמעון בן יוחאי"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_b13abe79eefe6a34968f",
+       "quote": "מאי דכתיב"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "u7",
+     "kind": "utterance",
+     "text": "רבי יוחנן בשם רבי שמעון בן יוחאי: מי שעוסק בתורה ובגמילות חסדים זוכה לנחלת שני שבטים.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "transmitter",
+       "surface": "א\"ר יוחנן",
+       "resolution": "רבי יוחנן"
+      },
+      {
+       "role": "quoted_authority",
+       "surface": "ר\"ש בן יוחאי",
+       "resolution": "רבי שמעון בן יוחאי"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_b13abe79eefe6a34968f",
+       "quote": "א\"ר יוחנן משום ר\"ש בן יוחאי"
+      },
+      {
+       "source_id": "seg_b13abe79eefe6a34968f",
+       "quote": "כל העוסק בתורה ובגמילות חסדים זוכה לנחלת שני שבטים"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q11"
+      }
+     ]
+    },
+    {
+     "id": "c9",
+     "kind": "claim",
+     "text": "\"זורעי\" רומז לצדקה, על פי \"זרעו לכם לצדקה\" בהושע.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "שנאמר",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_bbbcb5c85328b7b6a65e",
+       "quote": "ואין זריעה אלא צדקה"
+      },
+      {
+       "source_id": "seg_bbbcb5c85328b7b6a65e",
+       "quote": "זרעו לכם לצדקה וקצרו לפי חסד"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "u7"
+      }
+     ]
+    },
+    {
+     "id": "c10",
+     "kind": "claim",
+     "text": "\"מים\" רומזים לתורה, על פי \"הוי כל צמא לכו למים\".",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "שנאמר",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_bbbcb5c85328b7b6a65e",
+       "quote": "ואין מים אלא תורה"
+      },
+      {
+       "source_id": "seg_bbbcb5c85328b7b6a65e",
+       "quote": "הוי כל צמא לכו למים"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "u7"
+      }
+     ]
+    },
+    {
+     "id": "p10",
+     "kind": "position",
+     "text": "פירוש ראשון לשני השבטים: זוכה לכילה כיוסף (שנאמר בו \"עלי שור\"), וזוכה לנחלת יששכר (\"חמור גרם\").",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "זוכה לכילה",
+       "resolution": "anonymous / המשך הדרשה"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_4870eb54d68f56351156",
+       "quote": "זוכה לכילה כיוסף"
+      },
+      {
+       "source_id": "seg_4870eb54d68f56351156",
+       "quote": "וזוכה לנחלת יששכר דכתיב"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "u7"
+      },
+      {
+       "type": "alternative_to",
+       "target": "p11"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "kind": "attribution",
+     "text": "\"אית דאמרי\" מביא מסורת חלופית לפירוש שני השבטים, בלי שם אומר.",
+     "origin": "source_explicit",
+     "status": "alternative_version",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אית דאמרי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1d8cb86a4c4bcb062376",
+       "quote": "אית דאמרי"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "p11",
+     "kind": "position",
+     "text": "פירוש שני (\"אית דאמרי\"): אויביו נופלים לפניו כיוסף (\"בהם עמים ינגח\"), וזוכה לבינה כיששכר (\"יודעי בינה לעתים\").",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "אית דאמרי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1d8cb86a4c4bcb062376",
+       "quote": "אויביו נופלין לפניו כיוסף"
+      },
+      {
+       "source_id": "seg_1d8cb86a4c4bcb062376",
+       "quote": "וזוכה לבינה כיששכר"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "u7"
+      },
+      {
+       "type": "alternative_to",
+       "target": "p10"
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "kind": "claim",
+     "text": "השור בפסוק מכוון ליוסף והחמור ליששכר, על פי הפסוקים שהגמרא מביאה (עלי שור; חמור גרם).",
+     "origin": "editorial_inference",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_4870eb54d68f56351156",
+       "quote": "בנות צעדה עלי שור"
+      },
+      {
+       "source_id": "seg_4870eb54d68f56351156",
+       "quote": "יששכר חמור גרם"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "p10"
+      }
+     ]
+    },
+    {
+     "id": "x6",
+     "kind": "uncertainty",
+     "text": "לא ברור אם הפירוטים שבמקטעים 17a:9–17a:10 הם עדיין דברי רבי שמעון בן יוחאי שמסר רבי יוחנן או הסבר של סתם הגמרא; \"אית דאמרי\" מראה שלפחות הפירוט של השבטים נמסר בכמה נוסחים.",
+     "origin": "editorial_inference",
+     "status": "unresolved",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_bbbcb5c85328b7b6a65e",
+       "quote": "שנאמר אשריכם זורעי"
+      },
+      {
+       "source_id": "seg_1d8cb86a4c4bcb062376",
+       "quote": "אית דאמרי"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c12",
+     "kind": "claim",
+     "text": "סיום פרק ראשון של בבא קמא, \"ארבע אבות\".",
+     "origin": "source_explicit",
+     "status": "structural_marker",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "הדרן עלך",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_6176a065b49df9ad5541",
+       "quote": "הדרן עלך ארבע אבות"
+      }
+     ],
+     "relations": []
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נרשם גבול: דרשת סיום וסימן הדרן.",
+     "atoms": [
+      "b4"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "אמירת רבי יוחנן בשם רבי שמעון בן יוחאי.",
+     "atoms": [
+      "u7"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "דרשות זריעה=צדקה, מים=תורה, זיהוי שור/חמור וסימן סוף הפרק.",
+     "atoms": [
+      "c9",
+      "c10",
+      "c11",
+      "c12"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שרשרת רבי יוחנן ← רשב\"י, ו\"אית דאמרי\".",
+     "atoms": [
+      "u7",
+      "t3"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "\"מאי דכתיב\" נענה בדרשה.",
+     "atoms": [
+      "q11"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שני פירושים חלופיים לנחלת שני השבטים.",
+     "atoms": [
+      "p10",
+      "p11"
+     ]
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "קשרי תמיכה, הגבלה וחלופה בין הדרשה ופירושיה.",
+     "atoms": [
+      "u7",
+      "c9",
+      "c10",
+      "p10",
+      "p11",
+      "c11"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדקו חמשת המקטעים; נרשם ספק בזהות הדובר בפירוטים.",
+     "atoms": [
+      "x6"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c007_u05",
+   "title_he": "משנה: כיצד הרגל מועדת",
+   "summary_he": "פרק שני פותח בפירוט דין רגל: בהמה מועדת לשבור בדרך הליכתה ומשלמת נזק שלם. בעיטה וצרורות, וכן כלי שני שנשבר מנפילת הראשון, הם חצי נזק. כך גם תרנגולים: בדרך הליכתם נזק שלם, ובדליל קשור או בקפיצה חצי נזק.",
+   "source_ids": [
+    "seg_1ad184664da7321440be",
+    "seg_858edc748a2ea4f33c8d",
+    "seg_12459149963a83a77819"
+   ],
+   "source_read": true,
+   "atoms": [
+    {
+     "id": "b5",
+     "kind": "boundary",
+     "text": "תחילת פרק שני (כיצד הרגל): המשנה מפרטת את דין רגל המועדת; הגמרא עליה מתחילה ב-17b ונמשכת אחרי גבול החתיכה.",
+     "origin": "editorial_inference",
+     "status": "structural",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1ad184664da7321440be",
+       "quote": "הרגל מועדת לשבר בדרך הלוכה"
+      },
+      {
+       "source_id": "seg_3d44cfdacea770ac0a8e",
+       "quote": "היינו רגל היינו בהמה"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "q12",
+     "kind": "question",
+     "text": "המשנה שואלת כיצד הרגל מועדת (המשך לקביעה בפרק הקודם שהרגל מועדת).",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "מתני׳",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1ad184664da7321440be",
+       "quote": "<big><strong>כיצד</strong></big> הרגל"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c13",
+     "kind": "claim",
+     "text": "הרגל מועדת לשבור בדרך הליכתה: בהמה מועדת ללכת כדרכה ולשבור תוך כך.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "מתני׳",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "בדרך הילוכה",
+      "כדרכה"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_1ad184664da7321440be",
+       "quote": "הרגל מועדת לשבר בדרך הלוכה"
+      },
+      {
+       "source_id": "seg_1ad184664da7321440be",
+       "quote": "הבהמה מועדת להלך כדרכה ולשבר"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q12"
+      }
+     ]
+    },
+    {
+     "id": "c14",
+     "kind": "claim",
+     "text": "בהמה שבעטה, או שצרורות ניתזו מתחת רגליה ושברו כלים – משלם חצי נזק.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "מתני׳",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "בעיטה",
+      "צרורות הניתזים מתחת לרגליה"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_858edc748a2ea4f33c8d",
+       "quote": "היתה מבעטת או שהיו צרורות מנתזין מתחת רגליה ושברה את הכלים משלם חצי נזק"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "c13"
+      }
+     ]
+    },
+    {
+     "id": "c15",
+     "kind": "claim",
+     "text": "דרסה על כלי ושברה אותו, והכלי נפל על כלי אחר ושברו: על הראשון נזק שלם, על השני חצי נזק.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "מתני׳",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "הכלי הראשון נשבר בדריסה ישירה",
+      "הכלי השני נשבר מכוח נפילת הראשון"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_858edc748a2ea4f33c8d",
+       "quote": "דרסה על הכלי ושברתו ונפל על כלי ושברו"
+      },
+      {
+       "source_id": "seg_858edc748a2ea4f33c8d",
+       "quote": "על הראשון משלם נזק שלם ועל האחרון משלם חצי נזק"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "c13"
+      }
+     ]
+    },
+    {
+     "id": "c16",
+     "kind": "claim",
+     "text": "תרנגולים מועדים ללכת כדרכם ולשבור.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "מתני׳",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "כדרכן"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_12459149963a83a77819",
+       "quote": "התרנגולין מועדין להלך כדרכן ולשבר"
+      }
+     ],
+     "relations": [
+      {
+       "type": "parallels",
+       "target": "c13"
+      }
+     ]
+    },
+    {
+     "id": "c17",
+     "kind": "claim",
+     "text": "אם היה חוט (דליל) קשור לרגלי התרנגול, או שהיה מקפץ ושבר כלים – משלם חצי נזק.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "מתני׳",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "דליל קשור ברגליו",
+      "מהדס"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_12459149963a83a77819",
+       "quote": "היה דליל קשור ברגליו או שהיה מהדס ומשבר את הכלים משלם חצי נזק"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "c16"
+      },
+      {
+       "type": "parallels",
+       "target": "c14"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ, הכלי השני נידון כ\"צרורות\" (נשבר מכוח הבהמה ולא מגופה), ולכן חצי נזק; והדליל וההידוס אינם כדרכו של התרנגול.",
+     "origin": "commentary_attributed",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_858edc748a2ea4f33c8d",
+       "quote": "ועל האחרון משלם חצי נזק"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "c15"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Bava Kamma 17a:14"
+    },
+    {
+     "id": "x7",
+     "kind": "uncertainty",
+     "text": "המשנה אינה מנמקת למה כל מקרה של חצי נזק הוא חצי נזק (בעיטה כקרן או צרורות כהלכה מיוחדת); ההבחנה בין \"היינו רגל היינו בהמה\" ובין צרורות נדונה בגמרא שאחרי החתיכה (17b), ולא הוכרעה כאן.",
+     "origin": "editorial_inference",
+     "status": "unresolved",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_858edc748a2ea4f33c8d",
+       "quote": "היתה מבעטת"
+      },
+      {
+       "source_id": "seg_3d44cfdacea770ac0a8e",
+       "quote": "א\"ל רבינא לרבא"
+      }
+     ],
+     "relations": []
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נרשם גבול: תחילת פרק כיצד הרגל, הגמרא נמשכת ב-17b.",
+     "atoms": [
+      "b5"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין אמירה של חכם בשמו: כל המקטעים הם סתם משנה, ונרשמו כטענות עם תפקיד תנא.",
+     "atoms": []
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "כל דיני המשנה: רגל, בעיטה וצרורות, שני כלים, תרנגולים, דליל והידוס.",
+     "atoms": [
+      "c13",
+      "c14",
+      "c15",
+      "c16",
+      "c17",
+      "k4"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין שרשרת ייחוס: סתם משנה בלי שם תנא, ובלי איכא דאמרי או חלופות.",
+     "atoms": []
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "\"כיצד\" של המשנה נענה בפירוט.",
+     "atoms": [
+      "q12"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין מחלוקת: המשנה סתמית ואין בה דעות חולקות בתוך החתיכה.",
+     "atoms": []
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "קשרי תשובה, הגבלה והקבלה בין דיני המשנה.",
+     "atoms": [
+      "c13",
+      "c14",
+      "c15",
+      "c16",
+      "c17",
+      "k4"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדקו שלושת המקטעים; נרשם שהטעמים לחצי נזק אינם מפורשים כאן.",
+     "atoms": [
+      "x7"
+     ]
+    }
+   }
+  }
+ ]
+}
