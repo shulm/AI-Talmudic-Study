@@ -1,0 +1,2548 @@
+{
+  "source_sha256": "ca2b205e20bd401000af94a7f6d9da4ba9fa5208b9a0f78c5f50aa2bda618efd",
+  "units": [
+    {
+      "id": "Makkot_012_u01",
+      "source_ids": [
+        "seg_a3141e9c760ad8801665"
+      ],
+      "title_he": "בכורים: מאימתי מחייבין עליהן",
+      "summary_he": "מימרת רבא בר אדא בשם ר' יצחק שהחיוב על בכורים מתחיל משראו פני הבית, ומזוהה עם ברייתת ר' אליעזר שהחלק שבחוץ כחולין והחלק שבפנים כהקדש.",
+      "source_read": true,
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "המימרה נפתחת בהקשר הקודם (18b:15) ונחתמת בברייתא.",
+          "atoms": [
+            "a01"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מימרת רבא בר אדא בשם ר' יצחק, שאלת \"כמאן\" בסתם וזיהוי הברייתא.",
+          "atoms": [
+            "a02",
+            "a03",
+            "a04"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "המסקנה מן הזיהוי ופירוש שטיינזלץ לסוג החיוב.",
+          "atoms": [
+            "a06",
+            "a07"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שרשרת רבא בר אדא–ר' יצחק ושיוך הברייתא לר' אליעזר.",
+          "atoms": [
+            "a02",
+            "a04"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שאלת \"כמאן\" נענית בזיהוי הברייתא.",
+          "atoms": [
+            "a03"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "עמדת ר' אליעזר בברייתא; אין בקטע עמדה חולקת מפורשת.",
+          "atoms": [
+            "a05"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "answers, supports, derives_from, qualifies.",
+          "atoms": [
+            "a04",
+            "a05",
+            "a06",
+            "a07"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נבדק הקטע היחיד מול האטומים; נותרה אי-ודאות בסוג החיוב.",
+          "atoms": [
+            "a08"
+          ]
+        }
+      },
+      "atoms": [
+        {
+          "id": "a01",
+          "kind": "boundary",
+          "text": "המימרה בדין בכורים מתחילה בהקשר שלפני החתיכה (18b:15, שם נפתחת מימרת רבא בר אדא בשם ר' יצחק במילה \"בכורים\") ונמשכת כאן בשאלת זמן החיוב; היחידה מסתיימת בברייתא של ר' אליעזר, ואחריה פותחת מימרת רב ששת נושא חדש.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_18e402cfc8a97adb7dd2",
+              "quote": "אמר רבא בר אדא אמר ר' יצחק בכורים"
+            },
+            {
+              "source_id": "seg_a3141e9c760ad8801665",
+              "quote": "מאימתי מחייבין עליהן משיראו פני הבית"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a02",
+          "kind": "utterance",
+          "text": "רבא בר אדא בשם ר' יצחק: על בכורים מתחייבים (באכילה שלא כדין) רק מן השעה שנכנסו ו\"ראו פני הבית\".",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "ר' יצחק",
+              "resolution": "רבי יצחק"
+            },
+            {
+              "role": "transmitter",
+              "surface": "רבא בר אדא",
+              "resolution": "רבא בר אדא"
+            }
+          ],
+          "conditions": [
+            "בכורים",
+            "משעה שראו פני הבית"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_a3141e9c760ad8801665",
+              "quote": "מאימתי מחייבין עליהן משיראו פני הבית"
+            },
+            {
+              "source_id": "seg_18e402cfc8a97adb7dd2",
+              "quote": "אמר רבא בר אדא אמר ר' יצחק בכורים"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a03",
+          "kind": "question",
+          "text": "הגמרא שואלת: כשיטת איזה תנא נאמרה מימרה זו?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "כמאן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a3141e9c760ad8801665",
+              "quote": "כמאן כי האי תנא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a04",
+          "kind": "attribution",
+          "text": "הגמרא מזהה את המימרה עם ברייתא שבה ר' אליעזר מדבר על בכורים שחלקם בחוץ וחלקם בפנים.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "כי האי תנא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבי אליעזר",
+              "resolution": "רבי אליעזר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a3141e9c760ad8801665",
+              "quote": "כי האי תנא דתניא רבי אליעזר אומר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a03"
+            }
+          ]
+        },
+        {
+          "id": "a05",
+          "kind": "position",
+          "text": "ר' אליעזר: בכורים שמקצתם מחוץ ומקצתם בפנים — החלק שבחוץ דינו כחולין לכל דבר, והחלק שבפנים דינו כהקדש לכל דבר.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבי אליעזר",
+              "resolution": "רבי אליעזר"
+            },
+            {
+              "role": "tanna",
+              "surface": "דתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "בכורים שמקצתם בחוץ ומקצתם בפנים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_a3141e9c760ad8801665",
+              "quote": "שבחוץ הרי הן כחולין לכל דבריהם"
+            },
+            {
+              "source_id": "seg_a3141e9c760ad8801665",
+              "quote": "שבפנים הרי הן כהקדש לכל דבריהם"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a02"
+            }
+          ]
+        },
+        {
+          "id": "a06",
+          "kind": "claim",
+          "text": "מסקנה מן הזיהוי: הכניסה פנימה היא הקובעת את חלות דין ההקדש על הבכורים, ולכן אין חיוב לפני שראו פני הבית.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "כמאן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a3141e9c760ad8801665",
+              "quote": "כמאן כי האי תנא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "a05"
+            },
+            {
+              "type": "supports",
+              "target": "a02"
+            }
+          ]
+        },
+        {
+          "id": "a07",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ החיוב הנדון הוא עונש מיתה על זר שאכל בכורים, והגבול הוא כניסתם לתחום המקדש.",
+          "origin": "commentary_attributed",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a3141e9c760ad8801665",
+              "quote": "מאימתי מחייבין עליהן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "a02"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Makkot 19a:1"
+        },
+        {
+          "id": "a08",
+          "kind": "uncertainty",
+          "text": "הבבלי בקטע זה אינו מפרש איזה חיוב (מלקות על אכילה חוץ לחומה כבמשנה, או מיתה לזר) ועל איזה אוכל מדובר; פירוש שטיינזלץ (a07) אינו עולה מלשון הבבלי לבדה.",
+          "origin": "editorial_inference",
+          "status": "open_uncertain",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a3141e9c760ad8801665",
+              "quote": "מאימתי מחייבין עליהן"
+            }
+          ],
+          "relations": []
+        }
+      ]
+    },
+    {
+      "id": "Makkot_012_u02",
+      "source_ids": [
+        "seg_1007c35817839bf2cc9c",
+        "seg_632693677a886d02b9a1",
+        "seg_d292cd6a3ddbe11811b6",
+        "seg_8704bb6891e4eccf0c27",
+        "seg_561d63ef1e3c07e7dd3d",
+        "seg_d789f2a514c5f48c1bde",
+        "seg_4df83caaf1c75c902073",
+        "seg_b9858c2d2e396d912dc8",
+        "seg_22a6162c5b34b9ebdc31",
+        "seg_a194ba9691d6e9e69387",
+        "seg_547032d5bf1e88e0bf86"
+      ],
+      "title_he": "הנחה וקריאה בבכורים; מעשר שני בזמן הזה",
+      "summary_he": "רב ששת: הנחה מעכבת בבכורים וקריאה אינה מעכבת, ומביאים לו סיוע מברייתת ר' ישמעאל שמעשר שני אינו נאכל בזמן הזה מהיקש מעשר לבכור; רב אשי דוחה את הראיה בגלל בכורי גר. הגמרא דנה בשיטת ר' ישמעאל בקדושה ראשונה, ורבינא מעמיד בבכור שדמו נזרק לפני החורבן, ומתרצת את קושיית למד מן הלמד.",
+      "source_read": true,
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מימרת רב ששת ועד \"דם ובשר חדא מילתא\"; אחריה חזרה למשנה.",
+          "atoms": [
+            "a01"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "רב ששת, ר' ישמעאל בברייתא, רב אשי פעמיים, רבינא, וקטעי הסתם.",
+          "atoms": [
+            "a02",
+            "a04",
+            "a05",
+            "a12",
+            "a13",
+            "a19"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שלבי הדין והפירכות בברייתא, הראיה לרב ששת, תירוצי הסתם.",
+          "atoms": [
+            "a06",
+            "a07",
+            "a08",
+            "a09",
+            "a10",
+            "a11",
+            "a15",
+            "a21",
+            "a25"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ר' יוסי בשם שלושה זקנים—ר' ישמעאל; רב ששת; רב אשי; רבינא.",
+          "atoms": [
+            "a02",
+            "a04",
+            "a13",
+            "a19"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כמאן; יכול יעלה; קושיית רב אשי; מה הצד; מאי קסבר; למד מן הלמד; בתר מלמד.",
+          "atoms": [
+            "a03",
+            "a05",
+            "a12",
+            "a14",
+            "a16",
+            "a20",
+            "a22"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שתי האפשרויות בקדושה ראשונה ושתי השיטות בלמד/מלמד.",
+          "atoms": [
+            "a17",
+            "a18",
+            "a23",
+            "a24"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "answers, challenges, supports, resolves, alternative_to, derives_from, qualifies.",
+          "atoms": [
+            "a04",
+            "a06",
+            "a07",
+            "a08",
+            "a09",
+            "a10",
+            "a11",
+            "a12",
+            "a13",
+            "a15",
+            "a17",
+            "a18",
+            "a19",
+            "a20",
+            "a21",
+            "a22",
+            "a23",
+            "a24",
+            "a25",
+            "a26"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נבדקו 11 קטעי הליבה מול האטומים; נרשמו אי-ודאויות על מעמד הראיה לרב ששת ועל \"תבעי\".",
+          "atoms": [
+            "a26",
+            "a27"
+          ]
+        }
+      },
+      "atoms": [
+        {
+          "id": "a01",
+          "kind": "boundary",
+          "text": "יחידה חדשה: מימרת רב ששת בדין הנחה וקריאה בבכורים, והדיון בברייתת ר' ישמעאל על מעשר שני בזמן הזה, עד תירוץ \"דם ובשר חדא מילתא\". אחריה חוזרת הגמרא למשנה (\"קדשי קדשים וכו'\").",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1007c35817839bf2cc9c",
+              "quote": "אמר רב ששת בכורים"
+            },
+            {
+              "source_id": "seg_547032d5bf1e88e0bf86",
+              "quote": "דם ובשר חדא מילתא היא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a02",
+          "kind": "utterance",
+          "text": "רב ששת: בבכורים ההנחה (לפני המזבח) מעכבת, והקריאה (מקרא בכורים) אינה מעכבת.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב ששת",
+              "resolution": "רב ששת"
+            }
+          ],
+          "conditions": [
+            "בכורים",
+            "עיכוב ולא לכתחילה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_1007c35817839bf2cc9c",
+              "quote": "הנחה מעכבת בהן קרייה אין מעכבת בהן"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a03",
+          "kind": "question",
+          "text": "הגמרא שואלת: כשיטת איזה תנא אמר רב ששת את דבריו?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "כמאן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_632693677a886d02b9a1",
+              "quote": "כמאן כי האי תנא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a04",
+          "kind": "attribution",
+          "text": "הגמרא מביאה ברייתא: ר' יוסי אומר שלושה דברים בשם שלושה זקנים, ואחד מהם הוא דברי ר' ישמעאל על מעשר שני.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "כי האי תנא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "transmitter",
+              "surface": "רבי יוסי",
+              "resolution": "רבי יוסי"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבי ישמעאל",
+              "resolution": "רבי ישמעאל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_632693677a886d02b9a1",
+              "quote": "רבי יוסי אומר שלשה דברים משום שלשה זקנים רבי ישמעאל אומר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a03"
+            }
+          ]
+        },
+        {
+          "id": "a05",
+          "kind": "question",
+          "text": "ר' ישמעאל שואל: האם רשאי אדם להעלות מעשר שני לירושלים בזמן הזה (בלא בית) ולאוכלו?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "רבי ישמעאל",
+              "resolution": "רבי ישמעאל"
+            },
+            {
+              "role": "tanna",
+              "surface": "דתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_632693677a886d02b9a1",
+              "quote": "יכול יעלה אדם מעשר שני בזמן הזה בירושלים ויאכלנו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a06",
+          "kind": "claim",
+          "text": "הצעת דין (קל וחומר/השוואה): בכור טעון הבאת מקום ומעשר שני טעון הבאת מקום; כשם שבכור אינו אלא בפני הבית כך מעשר.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי ישמעאל",
+              "resolution": "רבי ישמעאל"
+            }
+          ],
+          "conditions": [
+            "בזמן שאין בית"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_632693677a886d02b9a1",
+              "quote": "בכור טעון הבאת מקום ומעשר שני טעון הבאת מקום"
+            },
+            {
+              "source_id": "seg_632693677a886d02b9a1",
+              "quote": "מה בכור אינו אלא בפני הבית אף מעשר אינו אלא בפני הבית"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a05"
+            }
+          ]
+        },
+        {
+          "id": "a07",
+          "kind": "claim",
+          "text": "פירכה: בכור שונה, שהוא טעון מתן דם ואימורים למזבח.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי ישמעאל",
+              "resolution": "רבי ישמעאל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d292cd6a3ddbe11811b6",
+              "quote": "מה לבכור שכן טעון מתן דמים ואימורין לגבי מזבח"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "a06"
+            }
+          ]
+        },
+        {
+          "id": "a08",
+          "kind": "claim",
+          "text": "תשובה לפירכה: בכורים יוכיחו — אין בהם מתן דמים ואימורים ובכל זאת (אינם אלא בפני הבית).",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי ישמעאל",
+              "resolution": "רבי ישמעאל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d292cd6a3ddbe11811b6",
+              "quote": "בכורים יוכיחו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a07"
+            },
+            {
+              "type": "supports",
+              "target": "a06"
+            }
+          ]
+        },
+        {
+          "id": "a09",
+          "kind": "claim",
+          "text": "פירכה על בכורים: הם שונים שהרי טעונים הנחה (לפני המזבח).",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי ישמעאל",
+              "resolution": "רבי ישמעאל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d292cd6a3ddbe11811b6",
+              "quote": "מה לבכורים שכן טעונים הנחה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "a08"
+            }
+          ]
+        },
+        {
+          "id": "a10",
+          "kind": "claim",
+          "text": "מסקנת הברייתא מן הכתוב \"ואכלת לפני ה' אלהיך\": הכתוב מקיש מעשר לבכור, ולכן מעשר אינו נאכל אלא בפני הבית.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי ישמעאל",
+              "resolution": "רבי ישמעאל"
+            },
+            {
+              "role": "tanna",
+              "surface": "ת\"ל",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "בזמן שאין בית"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_8704bb6891e4eccf0c27",
+              "quote": "מקיש מעשר לבכור מה בכור אינו אלא לפני הבית אף מעשר אינו אלא לפני הבית"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a05"
+            },
+            {
+              "type": "resolves",
+              "target": "a09"
+            }
+          ]
+        },
+        {
+          "id": "a11",
+          "kind": "claim",
+          "text": "הגמרא מוכיחה מן הברייתא לרב ששת: אילו קריאה הייתה מעכבת, היה התנא פורך \"מה לבכורים שטעונים קריאה והנחה\"; מכאן שקריאה אינה מעכבת.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואם איתא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8704bb6891e4eccf0c27",
+              "quote": "ואם איתא ליפרוך מה לבכורים שכן טעונין קרייה והנחה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a02"
+            },
+            {
+              "type": "derives_from",
+              "target": "a09"
+            }
+          ]
+        },
+        {
+          "id": "a12",
+          "kind": "question",
+          "text": "רב אשי מקשה על הראיה: גם אם אין בקריאה עיכוב, הרי יש בה מצוה; היה התנא יכול לפרוך מכוח המצוה, ושתיקתו אינה מלמדת על העיכוב.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "רב אשי",
+              "resolution": "רב אשי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_561d63ef1e3c07e7dd3d",
+              "quote": "נהי דעיכובא ליכא מצוה מי ליכא ולימא מצוה וליפרוך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "a11"
+            }
+          ]
+        },
+        {
+          "id": "a13",
+          "kind": "utterance",
+          "text": "רב אשי מסביר אחרת את שתיקת הברייתא: בכורי גר מובאים בלי קריאה, כי הגר אינו יכול לומר \"אשר נשבע לאבותינו\"; לכן הקריאה אינה דין גורף בבכורים ואי אפשר לפרוך בה.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב אשי",
+              "resolution": "רב אשי"
+            }
+          ],
+          "conditions": [
+            "בכורי גר"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_561d63ef1e3c07e7dd3d",
+              "quote": "אלא אמר רב אשי כיון דאיכא בכורי הגר"
+            },
+            {
+              "source_id": "seg_561d63ef1e3c07e7dd3d",
+              "quote": "ולא מצי אמר לא פסיקא ליה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a12"
+            },
+            {
+              "type": "challenges",
+              "target": "a11"
+            }
+          ]
+        },
+        {
+          "id": "a14",
+          "kind": "question",
+          "text": "הגמרא שואלת: מדוע נצרך התנא להיקש? יחזור הדין ויילמד ב\"מה הצד\" מבכור ומבכורים.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וליהדר דינא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d789f2a514c5f48c1bde",
+              "quote": "וליהדר דינא ותיתי במה הצד"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a15",
+          "kind": "claim",
+          "text": "תשובה: אפשר לפרוך את הצד השווה — בשניהם יש צד מזבח, מה שאין במעשר.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "משום דאיכא למיפרך",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d789f2a514c5f48c1bde",
+              "quote": "מה להצד השוה שבהן שכן יש בהן צד מזבח"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a14"
+            }
+          ]
+        },
+        {
+          "id": "a16",
+          "kind": "question",
+          "text": "הגמרא שואלת מה סובר ר' ישמעאל בקדושה ראשונה: אם קידשה לעתיד לבוא — גם בכור יהיה נוהג בזמן הזה; ואם לא קידשה — גם בכור עצמו מוטל בספק, ואיך הוא משמש מקור פשוט.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ומאי קסבר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4df83caaf1c75c902073",
+              "quote": "ומאי קסבר"
+            },
+            {
+              "source_id": "seg_4df83caaf1c75c902073",
+              "quote": "אפילו בכור נמי תבעי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a17",
+          "kind": "position",
+          "text": "אפשרות (נדחית): ר' ישמעאל סובר שקדושה ראשונה קידשה לשעתה וקידשה לעתיד לבוא — ואז אף בכור נוהג בזמן הזה.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "קסבר",
+              "resolution": "רבי ישמעאל (הנחה בשאלת הגמרא)"
+            }
+          ],
+          "conditions": [
+            "הנחה היפותטית בשאלת הגמרא"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_4df83caaf1c75c902073",
+              "quote": "אי קסבר קדושה ראשונה קדשה לשעתה וקדשה לעתיד לבא אפי' בכור נמי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "a18"
+            }
+          ]
+        },
+        {
+          "id": "a18",
+          "kind": "position",
+          "text": "אפשרות: ר' ישמעאל סובר שקדושה ראשונה קידשה לשעתה ולא לעתיד לבוא — ואז דין בכור עצמו צריך עיון.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "קסבר",
+              "resolution": "רבי ישמעאל (הנחה בשאלת הגמרא)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4df83caaf1c75c902073",
+              "quote": "אי קסבר קדושה ראשונה קדשה לשעתה ולא קדשה לעתיד לבא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "a17"
+            }
+          ]
+        },
+        {
+          "id": "a19",
+          "kind": "utterance",
+          "text": "רבינא: ר' ישמעאל אכן סובר שלא קידשה לעתיד לבוא, והברייתא עוסקת בבכור שדמו נזרק לפני החורבן ובשרו קיים אחריו; בשרו מוקש לדמו (כשם שהדם במזבח כך הבשר), ומעשר מוקש לבכור.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבינא",
+              "resolution": "רבינא"
+            }
+          ],
+          "conditions": [
+            "בכור שדמו נזרק קודם החורבן ובשרו קיים אחריו"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_b9858c2d2e396d912dc8",
+              "quote": "אמר רבינא לעולם קסבר קדשה לשעתה ולא קדשה לעתיד לבא"
+            },
+            {
+              "source_id": "seg_b9858c2d2e396d912dc8",
+              "quote": "בבכור שנזרק דמו קודם חורבן הבית וחרב הבית ועדיין בשרו קיים"
+            },
+            {
+              "source_id": "seg_b9858c2d2e396d912dc8",
+              "quote": "ומקשינן בשרו לדמו מה דמו במזבח אף בשרו במזבח ומקיש מעשר לבכור"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a16"
+            },
+            {
+              "type": "supports",
+              "target": "a18"
+            }
+          ]
+        },
+        {
+          "id": "a20",
+          "kind": "question",
+          "text": "קושיה: האם דבר הנלמד בהיקש חוזר ומלמד בהיקש? (בשר בכור נלמד מדמו, ומעשר נלמד מבשר הבכור).",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וכי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_22a6162c5b34b9ebdc31",
+              "quote": "וכי דבר הלמד בהקש חוזר ומלמד בהקש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "a19"
+            }
+          ]
+        },
+        {
+          "id": "a21",
+          "kind": "claim",
+          "text": "תשובה: מעשר דגן חולין הוא, ולכן הכלל שאין למדים למד מן הלמד בקדשים אינו חל עליו.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מעשר דגן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_22a6162c5b34b9ebdc31",
+              "quote": "מעשר דגן חולין הוא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a20"
+            }
+          ]
+        },
+        {
+          "id": "a22",
+          "kind": "question",
+          "text": "הגמרא מקשה: התשובה מתאימה למי שהולך אחר הלמד; אבל למי שהולך אחר המלמד (בשר הבכור, שהוא קודש) — מה יש לומר?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "הניחא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a194ba9691d6e9e69387",
+              "quote": "הניחא למאן דאמר בתר למד אזלינן"
+            },
+            {
+              "source_id": "seg_a194ba9691d6e9e69387",
+              "quote": "אלא למאן דאמר בתר מלמד אזלינן מאי איכא למימר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "a21"
+            }
+          ]
+        },
+        {
+          "id": "a23",
+          "kind": "position",
+          "text": "שיטה אחת (בעלה אינו נזכר כאן): בדין למד מן הלמד הולכים אחר הלמד.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "מאן דאמר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a194ba9691d6e9e69387",
+              "quote": "הניחא למאן דאמר בתר למד אזלינן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "a24"
+            }
+          ]
+        },
+        {
+          "id": "a24",
+          "kind": "position",
+          "text": "שיטה שנייה (בעלה אינו נזכר כאן): הולכים אחר המלמד.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "מאן דאמר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a194ba9691d6e9e69387",
+              "quote": "אלא למאן דאמר בתר מלמד אזלינן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "a23"
+            }
+          ]
+        },
+        {
+          "id": "a25",
+          "kind": "claim",
+          "text": "תשובה: דם ובשר עניין אחד הם, ולכן אין כאן היקש כפול אלא היקש אחד בלבד.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "דם ובשר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_547032d5bf1e88e0bf86",
+              "quote": "דם ובשר חדא מילתא היא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a22"
+            }
+          ]
+        },
+        {
+          "id": "a26",
+          "kind": "uncertainty",
+          "text": "לא נאמר במפורש אם אחרי דברי רב אשי נשאר זיהוי רב ששת עם הברייתא; משמעות \"אלא אמר רב אשי\" היא שהראיה מן השתיקה נדחית, אבל דברי רב ששת עצמם אינם נדחים. גם שני דבריו האחרים של ר' יוסי משלושת הזקנים אינם מובאים כאן.",
+          "origin": "editorial_inference",
+          "status": "open_uncertain",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_561d63ef1e3c07e7dd3d",
+              "quote": "לא פסיקא ליה"
+            },
+            {
+              "source_id": "seg_632693677a886d02b9a1",
+              "quote": "שלשה דברים משום שלשה זקנים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "a11"
+            }
+          ]
+        },
+        {
+          "id": "a27",
+          "kind": "uncertainty",
+          "text": "הגמרא אינה מפרשת כאן לאיזה עניין נצרך ההיקש בשאלת קדושה ראשונה בדיוק (\"תבעי\" ללא פירוט); הקישור לבכור שנזרק דמו לפני החורבן מתברר רק מדברי רבינא.",
+          "origin": "editorial_inference",
+          "status": "open_uncertain",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4df83caaf1c75c902073",
+              "quote": "אפילו בכור נמי תבעי"
+            }
+          ],
+          "relations": []
+        }
+      ]
+    },
+    {
+      "id": "Makkot_012_u03",
+      "source_ids": [
+        "seg_cc59e19ace329dcba732",
+        "seg_f3fc3e7ae43f925179e3",
+        "seg_6748d2a29f6e07a13c9a",
+        "seg_16d028df5dc07b700aad",
+        "seg_8d916dfe0c1b696607b9"
+      ],
+      "title_he": "מעשר שני בטומאה וחוץ לחומה: שתי משניות",
+      "summary_he": "הגמרא שואלת למה נשנה מעשר שני פעמיים, ור' יוסי בר חנינא מחלק: כאן מעשר טהור חוץ לחומה, ושם מעשר טמא בירושלים. מקור האזהרה על אכילת מעשר טמא נלמד מהשוואת \"בשעריך\" במעשר ובבכור בעל מום.",
+      "source_read": true,
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נפתח בדיבור המתחיל מן המשנה ומסתיים לפני שאלת \"בר פדייה\".",
+          "atoms": [
+            "a01"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ר' יוסי בר חנינא; ר' שמעון בברייתא; דבי ר' ישמעאל; הסתם.",
+          "atoms": [
+            "a03",
+            "a08",
+            "a12"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "חלוקת המשניות, צמצום השאלה, הפסוקים והמסקנה.",
+          "atoms": [
+            "a04",
+            "a05",
+            "a09",
+            "a11",
+            "a13"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ר' יוסי בר חנינא, ר\"ש, דבי ר' ישמעאל.",
+          "atoms": [
+            "a03",
+            "a07",
+            "a12"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "תנינא חדא זימנא; מנלן; היכן מוזהר; טומאת עצמו מנין.",
+          "atoms": [
+            "a02",
+            "a06",
+            "a08",
+            "a10"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "עמדת ר\"ש בפירוש \"בטמא\"; אין עמדה חולקת מפורשת.",
+          "atoms": [
+            "a07"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "answers, qualifies, supports, derives_from.",
+          "atoms": [
+            "a03",
+            "a04",
+            "a05",
+            "a07",
+            "a09",
+            "a11",
+            "a12",
+            "a13"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נבדקו 5 הקטעים; נרשמה אי-ודאות בזיהוי הדובר ובצירוף הטומאות.",
+          "atoms": [
+            "a14"
+          ]
+        }
+      },
+      "atoms": [
+        {
+          "id": "a01",
+          "kind": "boundary",
+          "text": "חזרה לדיבור המתחיל במשנה (\"קדשי קדשים וכו'\"), שהמשנה עצמה קודמת לחתיכה; הדיון במקור האיסור לאכול מעשר בטומאה מסתיים ב-19b:7, ואחריו שאלה חדשה על פדיון מעשר טמא.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cc59e19ace329dcba732",
+              "quote": "קדשי קדשים וכו'"
+            },
+            {
+              "source_id": "seg_8d916dfe0c1b696607b9",
+              "quote": "הכא לא תיכול"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a02",
+          "kind": "question",
+          "text": "קושיה: דין מעשר שני כבר נשנה פעם אחת במשנה (\"מעשר שני והקדש שלא נפדו\"), ולמה חוזר ונשנה כאן?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "תנינא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cc59e19ace329dcba732",
+              "quote": "תנינא חדא זימנא מעשר שני והקדש שלא נפדו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a03",
+          "kind": "utterance",
+          "text": "ר' יוסי בר חנינא מחלק בין שתי המשניות: הסיפא (כאן) — מעשר טהור ואדם טהור שאוכל חוץ לחומה; הרישא — מעשר טמא ואדם טמא שאוכל בירושלים.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי יוסי בר חנינא",
+              "resolution": "רבי יוסי בר חנינא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cc59e19ace329dcba732",
+              "quote": "אמר רבי יוסי בר חנינא"
+            },
+            {
+              "source_id": "seg_cc59e19ace329dcba732",
+              "quote": "סיפא במעשר שני טהור וגברא טהור דקא אכיל חוץ לחומה"
+            },
+            {
+              "source_id": "seg_cc59e19ace329dcba732",
+              "quote": "רישא במעשר שני טמא וגברא טמא וקא אכיל ליה בירושלים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a02"
+            }
+          ]
+        },
+        {
+          "id": "a04",
+          "kind": "claim",
+          "text": "במשנתנו האיסור הוא מקום האכילה (חוץ לחומה) במעשר ובאדם טהורים.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי יוסי בר חנינא",
+              "resolution": "רבי יוסי בר חנינא"
+            }
+          ],
+          "conditions": [
+            "מעשר טהור",
+            "אדם טהור",
+            "חוץ לחומה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_cc59e19ace329dcba732",
+              "quote": "דקא אכיל חוץ לחומה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "a03"
+            }
+          ]
+        },
+        {
+          "id": "a05",
+          "kind": "claim",
+          "text": "במשנה הראשונה האיסור הוא אכילה בטומאה, אף בתוך ירושלים.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי יוסי בר חנינא",
+              "resolution": "רבי יוסי בר חנינא"
+            }
+          ],
+          "conditions": [
+            "מעשר טמא",
+            "אדם טמא",
+            "בירושלים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_cc59e19ace329dcba732",
+              "quote": "וקא אכיל ליה בירושלים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "a03"
+            }
+          ]
+        },
+        {
+          "id": "a06",
+          "kind": "question",
+          "text": "הגמרא שואלת: מנין שחייבים (מלקות) על מעשר שני משום טומאה?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ומנ\"ל",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f3fc3e7ae43f925179e3",
+              "quote": "ומנ\"ל דמחייב עליה משום טומאה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a07",
+          "kind": "position",
+          "text": "ר' שמעון בברייתא: \"לא בערתי ממנו בטמא\" כולל גם אדם טמא ומעשר טהור וגם אדם טהור ומעשר טמא.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר\"ש",
+              "resolution": "רבי שמעון"
+            },
+            {
+              "role": "tanna",
+              "surface": "דתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f3fc3e7ae43f925179e3",
+              "quote": "בין שאני טמא והוא טהור בין שאני טהור והוא טמא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a06"
+            }
+          ]
+        },
+        {
+          "id": "a08",
+          "kind": "question",
+          "text": "ר' שמעון עצמו אומר שאינו יודע היכן נאמרה האזהרה על האכילה (הלאו הנדרש למלקות).",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ר\"ש",
+              "resolution": "רבי שמעון"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f3fc3e7ae43f925179e3",
+              "quote": "והיכן מוזהר על אכילה איני יודע"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a09",
+          "kind": "claim",
+          "text": "מצמצמים את השאלה: לטומאת הגוף יש פסוק מפורש (\"ולא יאכל מן הקדשים\"); השאלה היא רק על טומאת המעשר עצמו.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "בהדיא כתיב",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6748d2a29f6e07a13c9a",
+              "quote": "טומאת הגוף בהדיא כתיב"
+            },
+            {
+              "source_id": "seg_6748d2a29f6e07a13c9a",
+              "quote": "ולא יאכל מן הקדשים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "a08"
+            }
+          ]
+        },
+        {
+          "id": "a10",
+          "kind": "question",
+          "text": "אלא טומאת המעשר עצמו — מנין שיש עליה אזהרה?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6748d2a29f6e07a13c9a",
+              "quote": "אלא טומאת עצמו מנין"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a11",
+          "kind": "claim",
+          "text": "המקור: \"לא תוכל לאכול בשעריך\" במעשר, ולהלן בבכור בעל מום \"בשעריך תאכלנו הטמא והטהור\".",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "דכתיב",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_16d028df5dc07b700aad",
+              "quote": "לא תוכל לאכול בשעריך ולהלן הוא אומר"
+            },
+            {
+              "source_id": "seg_16d028df5dc07b700aad",
+              "quote": "בשעריך תאכלנו הטמא והטהור"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a10"
+            },
+            {
+              "type": "answers",
+              "target": "a08"
+            }
+          ]
+        },
+        {
+          "id": "a12",
+          "kind": "attribution",
+          "text": "דבי ר' ישמעאל שנו: (בבכור בעל מום) אפילו טמא וטהור אוכלים בקערה אחת ואין חוששים.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "דבי רבי ישמעאל",
+              "resolution": "בית מדרשו של רבי ישמעאל"
+            },
+            {
+              "role": "stam",
+              "surface": "ותניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8d916dfe0c1b696607b9",
+              "quote": "ותניא דבי רבי ישמעאל אפילו טמא וטהור אוכלין בקערה אחת ואין חוששין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a11"
+            }
+          ]
+        },
+        {
+          "id": "a13",
+          "kind": "claim",
+          "text": "המסקנה מן ההשוואה: אותו טמא שהותר שם (בבכור) יחד עם הטהור — כאן (במעשר) אסור לאכול.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וקאמר רחמנא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8d916dfe0c1b696607b9",
+              "quote": "וקאמר רחמנא היאך טמא דשרי לך גבי טהור התם הכא לא תיכול"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "a11"
+            },
+            {
+              "type": "derives_from",
+              "target": "a12"
+            },
+            {
+              "type": "answers",
+              "target": "a10"
+            }
+          ]
+        },
+        {
+          "id": "a14",
+          "kind": "uncertainty",
+          "text": "לא ברור מן הלשון אם קטעים 19b:5–7 הם המשך הברייתא של ר' שמעון או דברי הגמרא בסתם; גם \"טמא וגברא טמא\" ברישא אינו מפרש אם צריך את שתיהן יחד או שדי באחת, וברייתת ר' שמעון מונה כל אחת בנפרד.",
+          "origin": "editorial_inference",
+          "status": "open_uncertain",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6748d2a29f6e07a13c9a",
+              "quote": "טומאת הגוף בהדיא כתיב"
+            },
+            {
+              "source_id": "seg_cc59e19ace329dcba732",
+              "quote": "רישא במעשר שני טמא וגברא טמא"
+            }
+          ],
+          "relations": []
+        }
+      ]
+    },
+    {
+      "id": "Makkot_012_u04",
+      "source_ids": [
+        "seg_53a77115c5f083538a0a",
+        "seg_d8e1b92924743f44b8ba",
+        "seg_49536646b0471c903cb6",
+        "seg_97055c24868369eaca81",
+        "seg_abffbf8ee8c59fc89c67",
+        "seg_d71eeee72f5c8f5c5b23",
+        "seg_8dc93422f495c03bbf45"
+      ],
+      "title_he": "פדיון מעשר שני טמא ומעשר בפתח ירושלים",
+      "summary_he": "מעשר שני טמא נפדה אף בירושלים מ\"לא תוכל שאתו\" (שאת = אכילה), ומאותו פסוק נלמד גם פדיון מעשר טהור פסיעה אחת חוץ לחומה (\"ש\"מ תרתי\"). רב חנינא ורב הושעיא שואלים על פתח ירושלים, ונענים \"ממילואך\"; שאלת רב פפא בקנה נשארת בתיקו.",
+      "source_read": true,
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מ\"בר פדייה\" ועד התיקו של רב פפא.",
+          "atoms": [
+            "a01"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ר\"א, ר' ביבי בשם ר' אסי, רב חנינא ורב הושעיא, הזקן, רב פפא.",
+          "atoms": [
+            "a03",
+            "a05",
+            "a10",
+            "a13"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דרשת שאת=אכילה, תשובות הסתם, הפשיטא של השואלים, פירוש ממילואך.",
+          "atoms": [
+            "a04",
+            "a07",
+            "a09",
+            "a11",
+            "a14"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ר\"א; ר' ביבי–ר' אסי; הזקן בשם דבי רשב\"י.",
+          "atoms": [
+            "a03",
+            "a05",
+            "a13"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מנלן בר פדייה; האי מבעי ליה; ואימא כולו; פתחא דירושלים; בעיית רב פפא (תיקו).",
+          "atoms": [
+            "a02",
+            "a06",
+            "a08",
+            "a12",
+            "a15"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "none_found: אין כאן מחלוקת עמדות; הדרשות משתלבות ב\"ש\"מ תרתי\" והבעיות נשאלות ונענות או נשארות בתיקו.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "answers, challenges, resolves, supports, qualifies.",
+          "atoms": [
+            "a03",
+            "a04",
+            "a06",
+            "a07",
+            "a08",
+            "a09",
+            "a11",
+            "a13",
+            "a14"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נבדקו 7 הקטעים; נרשמו אי-ודאויות בפענוח קיצורי השמות ובמשמעות ההכרעה.",
+          "atoms": [
+            "a16",
+            "a17"
+          ]
+        }
+      },
+      "atoms": [
+        {
+          "id": "a01",
+          "kind": "boundary",
+          "text": "המשך לחלוקת ר' יוסי בר חנינא (\"מעשר שני טמא... שלא נפדו\"): מנין שמעשר טמא ניתן לפדייה, ושאלות נלוות על גבול החומה; מסתיים בתיקו של רב פפא, ואחריו מימרה חדשה של ר' אסי בשם ר' יוחנן.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_53a77115c5f083538a0a",
+              "quote": "ומנ\"ל דבר פדייה הוא"
+            },
+            {
+              "source_id": "seg_8dc93422f495c03bbf45",
+              "quote": "בעי רב פפא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a02",
+          "kind": "question",
+          "text": "הגמרא שואלת: מנין שמעשר שני טמא בר פדייה הוא?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ומנ\"ל",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_53a77115c5f083538a0a",
+              "quote": "ומנ\"ל דבר פדייה הוא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a03",
+          "kind": "utterance",
+          "text": "ר\"א: מעשר שני שנטמא פודים אותו אפילו בירושלים, מן \"כי לא תוכל שאתו\".",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ר\"א",
+              "resolution": "unresolved"
+            },
+            {
+              "role": "stam",
+              "surface": "דאמר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "מעשר שני שנטמא",
+            "אפילו בירושלים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_d8e1b92924743f44b8ba",
+              "quote": "מנין למעשר שני שנטמא שפודין אותו אפילו בירושלים"
+            },
+            {
+              "source_id": "seg_d8e1b92924743f44b8ba",
+              "quote": "ת\"ל (דברים יד, כד) כי לא תוכל שאתו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a02"
+            }
+          ]
+        },
+        {
+          "id": "a04",
+          "kind": "claim",
+          "text": "\"שאת\" פירושו אכילה, כבפסוק \"וישא משאות מאת פניו\"; ולכן \"לא תוכל שאתו\" = לא תוכל לאוכלו (מחמת טומאה).",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ר\"א",
+              "resolution": "unresolved"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d8e1b92924743f44b8ba",
+              "quote": "ואין שאת אלא אכילה שנאמר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a03"
+            }
+          ]
+        },
+        {
+          "id": "a05",
+          "kind": "utterance",
+          "text": "ר' ביבי בשם ר' אסי: מעשר שני טהור פודים אותו אפילו פסיעה אחת מחוץ לחומה, מן \"כי לא תוכל שאתו\".",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "א\"ר ביבי",
+              "resolution": "unresolved (ר' ביבי או רב ביבי)"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "א\"ר אסי",
+              "resolution": "unresolved (ר' אסי או רב אסי)"
+            }
+          ],
+          "conditions": [
+            "מעשר טהור",
+            "פסיעה אחת חוץ לחומה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_49536646b0471c903cb6",
+              "quote": "מנין למעשר שני טהור שפודין אותו אפילו בפסיעה אחת חוץ לחומה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a06",
+          "kind": "question",
+          "text": "קושיה: הפסוק הזה נצרך לדרשת ר' אליעזר (מעשר טמא).",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "האי מבעי ליה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_49536646b0471c903cb6",
+              "quote": "האי מבעי ליה לכדרבי אליעזר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "a05"
+            }
+          ]
+        },
+        {
+          "id": "a07",
+          "kind": "claim",
+          "text": "תשובה: אילו נצרך רק לכך היה הכתוב אומר \"לא תוכל לאוכלו\"; הלשון \"שאתו\" מלמדת דבר נוסף.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "א\"כ",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_97055c24868369eaca81",
+              "quote": "א\"כ לימא קרא לא תוכל לאוכלו מאי שאתו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a06"
+            }
+          ]
+        },
+        {
+          "id": "a08",
+          "kind": "question",
+          "text": "ואולי כל הפסוק בא לדרשה זו (פדיון טהור סמוך לחומה) ולא לדרשת הטמא?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_97055c24868369eaca81",
+              "quote": "ואימא כולו להכי הוא דאתא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "a07"
+            }
+          ]
+        },
+        {
+          "id": "a09",
+          "kind": "claim",
+          "text": "תשובה: אילו כן היה נאמר \"לא תוכל ליטלו\"; מן \"שאתו\" (המשמע גם אכילה) למדים שתי הדרשות.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ש\"מ",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_97055c24868369eaca81",
+              "quote": "א\"כ לימא קרא לא תוכל ליטלו מאי שאתו ש\"מ תרתי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a08"
+            },
+            {
+              "type": "resolves",
+              "target": "a06"
+            }
+          ]
+        },
+        {
+          "id": "a10",
+          "kind": "utterance",
+          "text": "רב חנינא ורב הושעיא ישבו ושאלו: מה הדין (במעשר) בפתח ירושלים?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "narrator",
+              "surface": "יתיב",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "רב חנינא",
+              "resolution": "רב חנינא"
+            },
+            {
+              "role": "questioner",
+              "surface": "רב הושעיא",
+              "resolution": "רב הושעיא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_abffbf8ee8c59fc89c67",
+              "quote": "יתיב רב חנינא ורב הושעיא וקא מבעיא להו אפיתחא דירושלים מהו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a11",
+          "kind": "claim",
+          "text": "פשוט להם: אם הוא בחוץ ומשאו בפנים — המחיצות קלטו את המעשר.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב חנינא ורב הושעיא",
+              "resolution": "רב חנינא ורב הושעיא"
+            }
+          ],
+          "conditions": [
+            "הנושא בחוץ והמשא בפנים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_abffbf8ee8c59fc89c67",
+              "quote": "פשיטא הוא בחוץ ומשאו בפנים קלטוהו מחיצות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "a10"
+            }
+          ]
+        },
+        {
+          "id": "a12",
+          "kind": "question",
+          "text": "שאלתם: הוא בפנים ומשאו בחוץ — מהו?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "רב חנינא ורב הושעיא",
+              "resolution": "רב חנינא ורב הושעיא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_abffbf8ee8c59fc89c67",
+              "quote": "הוא בפנים ומשאו בחוץ מהו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a13",
+          "kind": "utterance",
+          "text": "זקן אחד שנה להם מבית מדרשו של ר' שמעון בן יוחי: \"כי ירחק ממך המקום\" — \"ממך\" היינו ממילואך.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ההוא סבא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "דבי רבי שמעון בן יוחי",
+              "resolution": "בית מדרשו של רבי שמעון בן יוחי"
+            },
+            {
+              "role": "addressee",
+              "surface": "להו",
+              "resolution": "רב חנינא ורב הושעיא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d71eeee72f5c8f5c5b23",
+              "quote": "תנא להו ההוא סבא בדבי רבי שמעון בן יוחי"
+            },
+            {
+              "source_id": "seg_d71eeee72f5c8f5c5b23",
+              "quote": "כי ירחק ממך המקום ממילואך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a12"
+            }
+          ]
+        },
+        {
+          "id": "a14",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ \"ממילואך\" כולל את האדם ואת מה שהוא נושא, ולכן כשהאדם בפנים אף המשא נחשב בפנים והמעשר אינו נפדה.",
+          "origin": "commentary_attributed",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d71eeee72f5c8f5c5b23",
+              "quote": "ממילואך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "a13"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Makkot 19b:13"
+        },
+        {
+          "id": "a15",
+          "kind": "question",
+          "text": "רב פפא שואל: אם החזיק את המעשר בקנה (והוא בפנים והמעשר בחוץ) — מה הדין? נשאר בתיקו.",
+          "origin": "source_explicit",
+          "status": "open_teiku",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "רב פפא",
+              "resolution": "רב פפא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8dc93422f495c03bbf45",
+              "quote": "בעי רב פפא נקיט ליה בקניא מאי תיקו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a16",
+          "kind": "uncertainty",
+          "text": "הקיצור ר\"א ב-19b:9 אינו מפוענח בוודאות: ב-19b:10 הבבלי מפנה לדרשה זו כ\"רבי אליעזר\" בכתיב מלא, ושטיינזלץ מפרש ר' אלעזר; גם \"א\"ר ביבי א\"ר אסי\" יכול להיקרא ר' או רב.",
+          "origin": "editorial_inference",
+          "status": "open_uncertain",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d8e1b92924743f44b8ba",
+              "quote": "דאמר ר\"א"
+            },
+            {
+              "source_id": "seg_49536646b0471c903cb6",
+              "quote": "לכדרבי אליעזר"
+            },
+            {
+              "source_id": "seg_49536646b0471c903cb6",
+              "quote": "א\"ר ביבי א\"ר אסי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a17",
+          "kind": "uncertainty",
+          "text": "הבבלי אינו מפרש מה הנפקא מינה בשאלת \"פתחא דירושלים\" (פדיון או אכילה) ואינו מפרש במפורש כיצד \"ממילואך\" מכריע את השאלה; ההכרעה בפועל נשענת על הפירוש (a14).",
+          "origin": "editorial_inference",
+          "status": "open_uncertain",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_abffbf8ee8c59fc89c67",
+              "quote": "אפיתחא דירושלים מהו"
+            }
+          ],
+          "relations": []
+        }
+      ]
+    },
+    {
+      "id": "Makkot_012_u05",
+      "source_ids": [
+        "seg_b7b0e03cef8739153bae",
+        "seg_382242cc8581eabf2361"
+      ],
+      "title_he": "מעשר שני: חיוב משראה פני החומה",
+      "summary_he": "ר' אסי בשם ר' יוחנן: אין חיוב על אכילת מעשר שני חוץ לחומה עד שראה פני החומה, מכריכת \"לפני ה' תאכלנו\" ב\"לא תוכל לאכול בשעריך\". מקשים עליו מברייתת ר' יוסי בתאנת טבל, והדיון נמשך אחרי החתיכה.",
+      "source_read": true,
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "הקושיה נמשכת אל 20a.",
+          "atoms": [
+            "a01"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ר' אסי בשם ר' יוחנן; מיתיבי בסתם.",
+          "atoms": [
+            "a02",
+            "a05"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "הטעם מן הפסוקים ופירוש שטיינזלץ לקושיה.",
+          "atoms": [
+            "a04",
+            "a07"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ר' אסי–ר' יוחנן; ברייתת ר' יוסי.",
+          "atoms": [
+            "a02",
+            "a06"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מ\"ט נענה; מיתיבי פתוח בחתיכה.",
+          "atoms": [
+            "a03",
+            "a05"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "עמדת ר' יוסי בברייתא המובאת כקושיה.",
+          "atoms": [
+            "a06"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "answers, supports, challenges, qualifies.",
+          "atoms": [
+            "a04",
+            "a05",
+            "a06",
+            "a07"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נבדקו שני הקטעים; הקושיה נשארת פתוחה בגבול החתיכה.",
+          "atoms": [
+            "a08"
+          ]
+        }
+      },
+      "atoms": [
+        {
+          "id": "a01",
+          "kind": "boundary",
+          "text": "מימרת ר' אסי בשם ר' יוחנן והקושיה עליה מברייתת ר' יוסי; הברייתא נמשכת ב-20a:1 (\"לוקה אחת\"), והדיוק והתירוצים באים אחרי החתיכה.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b7b0e03cef8739153bae",
+              "quote": "אמר ר' אסי אמר ר' יוחנן"
+            },
+            {
+              "source_id": "seg_75508f03777b5ae65f34",
+              "quote": "לוקה אחת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a02",
+          "kind": "utterance",
+          "text": "ר' אסי בשם ר' יוחנן: על מעשר שני מתחייבים (באכילה חוץ לחומה) רק משראה פני החומה.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "ר' יוחנן",
+              "resolution": "רבי יוחנן"
+            },
+            {
+              "role": "transmitter",
+              "surface": "ר' אסי",
+              "resolution": "רבי אסי"
+            }
+          ],
+          "conditions": [
+            "מעשר שני",
+            "משראה פני החומה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_b7b0e03cef8739153bae",
+              "quote": "מעשר שני מאימתי חייבין עליו משראה פני החומה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a03",
+          "kind": "question",
+          "text": "מה הטעם?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מ\"ט",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b7b0e03cef8739153bae",
+              "quote": "מ\"ט דאמר קרא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a04",
+          "kind": "claim",
+          "text": "הטעם: \"לפני ה' אלהיך תאכלנו\" ו\"לא תוכל לאכול בשעריך\" כרוכים זה בזה — כל מקום שקוראים בו את הראשון קוראים בו את הלאו, ובמקום שאין קוראים את הראשון אין בו הלאו.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "דאמר קרא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b7b0e03cef8739153bae",
+              "quote": "כל היכא דקרינן ביה לפני ה' אלהיך תאכלנו קרינן ביה לא תוכל לאכול בשעריך"
+            },
+            {
+              "source_id": "seg_b7b0e03cef8739153bae",
+              "quote": "וכל היכא דלא קרינן ביה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a03"
+            },
+            {
+              "type": "supports",
+              "target": "a02"
+            }
+          ]
+        },
+        {
+          "id": "a05",
+          "kind": "question",
+          "text": "מיתיבי: מקשים על ר' יוחנן מברייתת ר' יוסי על כהן שקבע בתאנת טבל תרומה בעוקצה, מעשר ראשון בצפונה ומעשר שני (או עני) בדרומה. עיקר הקושיה והתשובה עליה באים אחרי החתיכה.",
+          "origin": "source_explicit",
+          "status": "open_unanswered_in_chunk",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מיתיבי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_382242cc8581eabf2361",
+              "quote": "מיתיבי רבי יוסי אומר כהן שעלתה בידו תאנה של טבל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "a02"
+            }
+          ]
+        },
+        {
+          "id": "a06",
+          "kind": "position",
+          "text": "ר' יוסי: כהן שקבע כך בתאנת טבל ואכלה — לוקה אחת, בשנת מעשר שני כשהוא בירושלים או בשנת מעשר עני כשהוא בגבולין.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבי יוסי",
+              "resolution": "רבי יוסי"
+            },
+            {
+              "role": "tanna",
+              "surface": "מיתיבי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "כהן",
+            "שנת מעשר שני והוא בירושלים",
+            "או שנת מעשר עני והוא בגבולין"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_382242cc8581eabf2361",
+              "quote": "תאנה זו תרומתה בעוקצה מעשר ראשון בצפונה ומעשר שני לדרומה"
+            },
+            {
+              "source_id": "seg_382242cc8581eabf2361",
+              "quote": "והיא שנת מעשר שני והוא בירושלים או מעשר עני והוא בגבולין אכלה"
+            },
+            {
+              "source_id": "seg_75508f03777b5ae65f34",
+              "quote": "לוקה אחת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a05"
+            }
+          ]
+        },
+        {
+          "id": "a07",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ הקושיה נובעת מדיוק בברייתא: אילו היה המעשר השני בגבולין היה לוקה שלוש, אף שלא ראה פני החומה — בניגוד לר' יוחנן.",
+          "origin": "commentary_attributed",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_382242cc8581eabf2361",
+              "quote": "והוא בירושלים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "a05"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Makkot 20a:3"
+        },
+        {
+          "id": "a08",
+          "kind": "uncertainty",
+          "text": "בתוך החתיכה לא מנוסח הדיוק שממנו נובעת הקושיה ולא באה תשובה; הקושיה נשארת פתוחה כאן וממשיכה ב-20a.",
+          "origin": "editorial_inference",
+          "status": "open_uncertain",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_382242cc8581eabf2361",
+              "quote": "מיתיבי"
+            }
+          ],
+          "relations": []
+        }
+      ]
+    }
+  ]
+}
