@@ -1,0 +1,2276 @@
+{
+  "source_sha256": "dd24d48aef18159564471380f7ba200302cc9889b22380aef724d2fb086a9d38",
+  "units": [
+    {
+      "id": "Berakhot_016_u01",
+      "title_he": "עד ועד בכלל בזמני התפילה לרבי יהודה",
+      "summary_he": "נבדק אם ״עד״ של רבי יהודה כולל: דיון מפלג המנחה וממוסף ומנחה שזמנם חופף, עם תירוץ שהפלג הוא הראשון. רב נחמן מוכיח מעדות על תמיד בארבע שעות שעד ועד בכלל, ורב כהנא פוסק כרבי יהודה.",
+      "source_read": true,
+      "source_ids": [
+        "seg_db3029b3406cfe4cb320",
+        "seg_7044b3a56f052dfd72fe",
+        "seg_c15b5a45b1fb6acf25db",
+        "seg_ddacbf7504b88e66f493",
+        "seg_5e9cea24509a59e2520a",
+        "seg_d0ecf815588211118498",
+        "seg_c40517974707ff12c848",
+        "seg_aa41515d7b92c1f0b635"
+      ],
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "היחידה מתחילה באמצע: האיבעיא אם ״עד ארבע שעות״ של רבי יהודה הוא עד ועד בכלל, וההוכחה מ״עד פלג המנחה״ נפתחו ב-26b:15; 27a:1 משלים את המשפט.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ca85172848334977f5b8",
+              "quote": "אלא אי אמרת עד ועד בכלל ר' יהודה"
+            },
+            {
+              "source_id": "seg_db3029b3406cfe4cb320",
+              "quote": "היינו רבנן"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q0",
+          "kind": "question",
+          "text": "האיבעיא: האם ״עד ארבע שעות״ לרבי יהודה כולל את השעה הרביעית או לא?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "איבעיא להו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ca85172848334977f5b8",
+              "quote": "איבעיא להו עד ועד בכלל או דלמא עד ולא עד בכלל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "אם עד כולל, שיטת רבי יהודה (עד פלג המנחה) זהה לשיטת רבנן; מכאן קושיה על ההבנה שעד ועד בכלל.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ca85172848334977f5b8",
+              "quote": "אלא אי אמרת עד ועד בכלל ר' יהודה"
+            },
+            {
+              "source_id": "seg_db3029b3406cfe4cb320",
+              "quote": "היינו רבנן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p_incl"
+            }
+          ]
+        },
+        {
+          "id": "p_incl",
+          "kind": "position",
+          "text": "צד באיבעיא: ״עד״ הוא ועד בכלל.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ca85172848334977f5b8",
+              "quote": "עד ועד בכלל או דלמא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q0"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p_excl"
+            }
+          ]
+        },
+        {
+          "id": "p_excl",
+          "kind": "position",
+          "text": "צד באיבעיא: ״עד״ הוא ולא עד בכלל.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ca85172848334977f5b8",
+              "quote": "דלמא עד ולא עד בכלל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q0"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p_incl"
+            }
+          ]
+        },
+        {
+          "id": "u_q2",
+          "kind": "question",
+          "text": "קושיה: אלא אם נאמר עד ולא עד בכלל, קשה מהסיפא של המשנה והברייתא על מוסף ומנחה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלא מאי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "אלא מאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7044b3a56f052dfd72fe",
+              "quote": "אלא מאי עד ולא עד בכלל אימא סיפא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p_excl"
+            }
+          ]
+        },
+        {
+          "id": "u_sefa",
+          "kind": "utterance",
+          "text": "ציטוט הסיפא: מוסף כל היום, ולרבי יהודה עד שבע שעות.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ושל מוספין כל היום",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "holder",
+              "surface": "ר' יהודה",
+              "resolution": "רבי יהודה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7044b3a56f052dfd72fe",
+              "quote": "ושל מוספין כל היום ר' יהודה אומר עד שבע שעות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "cites",
+              "target": "u_q2"
+            }
+          ]
+        },
+        {
+          "id": "p_tk",
+          "kind": "position",
+          "text": "תנא קמא בברייתא: מי שלפניו מנחה ומוסף מקדים מנחה, משום שהיא תדירה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ותניא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "holder",
+              "surface": "ותניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "שתי התפילות לפניו"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_7044b3a56f052dfd72fe",
+              "quote": "היו לפניו שתי תפלות אחת של מוסף ואחת של מנחה מתפלל של מנחה ואחר כך של מוסף שזו תדירה וזו אינה תדירה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p_ry"
+            },
+            {
+              "type": "cites",
+              "target": "u_q2"
+            }
+          ]
+        },
+        {
+          "id": "p_ry",
+          "kind": "position",
+          "text": "רבי יהודה בברייתא: מקדים מוסף, משום שהוא תפילה העוברת והמנחה אינה עוברת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבי יהודה",
+              "resolution": "רבי יהודה"
+            }
+          ],
+          "conditions": [
+            "שתי התפילות לפניו"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_7044b3a56f052dfd72fe",
+              "quote": "רבי יהודה אומר מתפלל של מוסף ואחר כך של מנחה שזו עוברת וזו אינה עוברת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p_tk"
+            },
+            {
+              "type": "cites",
+              "target": "u_q2"
+            }
+          ]
+        },
+        {
+          "id": "c_bish",
+          "kind": "claim",
+          "text": "אם עד ועד בכלל, יש זמן שבו מוסף ומנחה מזדמנים יחד.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c15b5a45b1fb6acf25db",
+              "quote": "אי אמרת בשלמא עד ועד בכלל היינו דמשכחת להו שתי תפלות בהדי הדדי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p_incl"
+            },
+            {
+              "type": "derives_from",
+              "target": "p_ry"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "אבל אם עד ולא עד בכלל, איך יזדמנו שתי התפילות יחד?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "היכי משכחת",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c15b5a45b1fb6acf25db",
+              "quote": "אלא אי אמרת עד ולא עד בכלל היכי משכחת להו שתי תפלות בהדי הדדי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p_excl"
+            }
+          ]
+        },
+        {
+          "id": "c_over",
+          "kind": "claim",
+          "text": "שהרי כשמגיע זמן מנחה כבר עבר זמן מוסף.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c15b5a45b1fb6acf25db",
+              "quote": "כיון דאתיא לה של מנחה אזלא לה של מוספין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "c_comm",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, ״עד שבע שעות״ בלא הכללה מסתיים בחצות, ומנחה מתחילה חצי שעה אחר כך.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c15b5a45b1fb6acf25db",
+              "quote": "כיון דאתיא לה של מנחה אזלא לה של מוספין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "c_over"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 27a:3"
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "אלא אם עד ועד בכלל, קשה הרישא: מה ההבדל בין רבי יהודה לרבנן בזמן המנחה?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "קשיא רישא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ddacbf7504b88e66f493",
+              "quote": "אלא מאי עד ועד בכלל קשיא רישא מאי איכא בין רבי יהודה לרבנן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p_incl"
+            }
+          ]
+        },
+        {
+          "id": "a4",
+          "kind": "claim",
+          "text": "תירוץ: ״פלג המנחה״ של רבי יהודה אינו פלג האחרונה אלא פלג הראשונה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "מי סברת",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ddacbf7504b88e66f493",
+              "quote": "מי סברת דהאי פלג מנחה פלג אחרונה קאמר פלג ראשונה קאמר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            },
+            {
+              "type": "supports",
+              "target": "p_incl"
+            }
+          ]
+        },
+        {
+          "id": "a4b",
+          "kind": "claim",
+          "text": "ומה שנאמר י״א שעות חסר רביע הוא גבול המעבר: שם יוצא הפלג הראשון ונכנס האחרון.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "והכי קאמר",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ddacbf7504b88e66f493",
+              "quote": "והכי קאמר אימת נפיק פלג ראשונה ועייל פלג אחרונה מכי נפקי י\"א שעות חסר רביע"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "a4"
+            }
+          ]
+        },
+        {
+          "id": "unc4",
+          "kind": "uncertainty",
+          "text": "התירוץ מפרש מחדש ברייתא שאמרה במפורש ״פלג המנחה אחרונה אמרו״ (26b:13, הקשר); היחס המדויק לניסוח ההוא נשאר דחוק ואינו נדון בקטע.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ddacbf7504b88e66f493",
+              "quote": "פלג ראשונה קאמר והכי קאמר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "a4b"
+            }
+          ]
+        },
+        {
+          "id": "u5",
+          "kind": "utterance",
+          "text": "רב נחמן: גם אנו שנינו סיוע לכך במשנה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב נחמן",
+              "resolution": "רב נחמן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5e9cea24509a59e2520a",
+              "quote": "אמר רב נחמן אף אנן נמי תנינא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p_incl"
+            }
+          ]
+        },
+        {
+          "id": "u6",
+          "kind": "utterance",
+          "text": "מובאת עדות ר׳ יהודה בן בבא על חמישה דברים, הראשון: ממאנין את הקטנה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבי יהודה בן בבא",
+              "resolution": "רבי יהודה בן בבא"
+            },
+            {
+              "role": "tanna",
+              "surface": "העיד",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d0ecf815588211118498",
+              "quote": "רבי יהודה בן בבא העיד חמשה דברים שממאנין את הקטנה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "cites",
+              "target": "u5"
+            }
+          ]
+        },
+        {
+          "id": "u6b",
+          "kind": "claim",
+          "text": "עדות: משיאין את האשה על פי עד אחד.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבי יהודה בן בבא",
+              "resolution": "רבי יהודה בן בבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d0ecf815588211118498",
+              "quote": "ושמשיאין את האשה על פי עד אחד"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u6c",
+          "kind": "claim",
+          "text": "עדות: תרנגול נסקל בירושלים על שהרג נפש.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבי יהודה בן בבא",
+              "resolution": "רבי יהודה בן בבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d0ecf815588211118498",
+              "quote": "ועל תרנגול שנסקל בירושלים על שהרג את הנפש"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u6d",
+          "kind": "claim",
+          "text": "עדות: יין בן ארבעים יום נתנסך על המזבח.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבי יהודה בן בבא",
+              "resolution": "רבי יהודה בן בבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d0ecf815588211118498",
+              "quote": "ועל יין בן ארבעים יום שנתנסך על גבי המזבח"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u6e",
+          "kind": "claim",
+          "text": "עדות: תמיד של שחר קרב בארבע שעות.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבי יהודה בן בבא",
+              "resolution": "רבי יהודה בן בבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d0ecf815588211118498",
+              "quote": "ועל תמיד של שחר שקרב בארבע שעות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c7",
+          "kind": "claim",
+          "text": "מסקנה: למדים מכאן שעד ועד בכלל.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c40517974707ff12c848",
+              "quote": "ש\"מ עד ועד בכלל ש\"מ"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "q0"
+            },
+            {
+              "type": "resolves",
+              "target": "u_q2"
+            },
+            {
+              "type": "resolves",
+              "target": "q3"
+            },
+            {
+              "type": "derives_from",
+              "target": "u6e"
+            },
+            {
+              "type": "supports",
+              "target": "p_incl"
+            }
+          ]
+        },
+        {
+          "id": "p_rk",
+          "kind": "position",
+          "text": "רב כהנא: הלכה כרבי יהודה (בזמן תפילת השחר), משום ששנוי כמותו בבחירתא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רב כהנא",
+              "resolution": "רב כהנא"
+            },
+            {
+              "role": "speaker",
+              "surface": "רב כהנא",
+              "resolution": "רב כהנא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_aa41515d7b92c1f0b635",
+              "quote": "אמר רב כהנא הלכה כרבי יהודה הואיל ותנן בבחירתא כוותיה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "u6e"
+            }
+          ]
+        },
+        {
+          "id": "at8",
+          "kind": "attribution",
+          "text": "פסיקת הלכה כרבי יהודה מיוחסת לרב כהנא, בנימוק של משנת בחירתא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב כהנא",
+              "resolution": "רב כהנא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_aa41515d7b92c1f0b635",
+              "quote": "אמר רב כהנא הלכה כרבי יהודה"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנו גבולות היחידה והמשכה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל פסוקית דוברת נרשמה עם קולה.",
+          "atoms": [
+            "u_sefa",
+            "u5",
+            "u6"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הטענות, ההוכחות והמסקנות.",
+          "atoms": [
+            "c1",
+            "c_bish",
+            "c_over",
+            "c_comm",
+            "a4",
+            "a4b",
+            "u6b",
+            "u6c",
+            "u6d",
+            "u6e",
+            "c7"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשראות ייחוס מפורשות.",
+          "atoms": [
+            "at8"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה למענה.",
+          "atoms": [
+            "q0",
+            "u_q2",
+            "q3",
+            "q4"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו עמדות המחלוקת.",
+          "atoms": [
+            "p_incl",
+            "p_excl",
+            "p_tk",
+            "p_ry",
+            "p_rk"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הקשרים בין האטומים.",
+          "atoms": [
+            "c1",
+            "p_incl",
+            "p_excl",
+            "u_q2",
+            "u_sefa",
+            "p_tk",
+            "p_ry",
+            "c_bish",
+            "q3",
+            "c_over",
+            "c_comm",
+            "q4",
+            "a4",
+            "a4b",
+            "unc4",
+            "u5",
+            "u6",
+            "c7",
+            "p_rk"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו 27a:1-8 מול האטומים; כל פסוקית מיוצגת. נרשמה אי-ודאות בתירוץ הפלג.",
+          "atoms": [
+            "unc4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_016_u02",
+      "title_he": "זמן ״וחם השמש ונמס״",
+      "summary_he": "הגמרא שואלת מי התנא הקובע שהמן נמס בארבע שעות, ומקשה שאינו כרבי יהודה ולא כרבנן. מתורץ שאפשר להעמיד כשניהם מדרשת ״בבקר בבקר״, ורבי אחא בר יעקב לומד את השעה מלשון הפסוק.",
+      "source_read": true,
+      "source_ids": [
+        "seg_995a143b0ecf43362768",
+        "seg_927e9ac3fad2b22081c8",
+        "seg_80b3fa83766f8f9de100",
+        "seg_96c13e923f8ad81fab72"
+      ],
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "היחידה נפתחת בציטוט סעיף מעדות ר׳ יהודה בן בבא שהובאה ביחידה הקודמת (27a:6).",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_995a143b0ecf43362768",
+              "quote": "ועל תמיד של שחר שקרב בארבע שעות: מאן תנא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q9",
+          "kind": "question",
+          "text": "מי התנא ששנה ש״וחם השמש ונמס״ הוא בארבע שעות?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "מאן תנא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_995a143b0ecf43362768",
+              "quote": "מאן תנא להא דתנן (שמות טז, כא) וחם השמש ונמס בארבע שעות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c10a",
+          "kind": "claim",
+          "text": "מהלך הברייתא: אפשר היה לומר שהשעה היא שש, אך ״כחום היום״ מלמד על שש שעות, ולכן ״וחם השמש ונמס״ בארבע.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "אתה אומר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_927e9ac3fad2b22081c8",
+              "quote": "אתה אומר בארבע שעות או אינו אלא בשש שעות כשהוא אומר (בראשית יח, א) כחום היום הרי שש שעות אמור הא מה אני מקיים וחם השמש ונמס בארבע שעות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q10",
+          "kind": "question",
+          "text": "ברייתא זו כשיטת מי? אינה לא כרבי יהודה ולא כרבנן.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "מני",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_927e9ac3fad2b22081c8",
+              "quote": "מני לא רבי יהודה ולא רבנן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "q9"
+            }
+          ]
+        },
+        {
+          "id": "c10b",
+          "kind": "claim",
+          "text": "אם כרבי יהודה, גם עד ארבע שעות הוא עדיין בוקר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_927e9ac3fad2b22081c8",
+              "quote": "אי רבי יהודה עד ארבע שעות נמי צפרא הוא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q10"
+            }
+          ]
+        },
+        {
+          "id": "c10c",
+          "kind": "claim",
+          "text": "ואם כרבנן, גם עד חצות הוא עדיין בוקר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_927e9ac3fad2b22081c8",
+              "quote": "אי רבנן עד חצות נמי צפרא הוא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q10"
+            }
+          ]
+        },
+        {
+          "id": "u11a",
+          "kind": "utterance",
+          "text": "פתיחת התירוץ: אפשר להעמיד כרבי יהודה ואפשר כרבנן.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אי בעית אימא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "answerer",
+              "surface": "אי בעית אימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_80b3fa83766f8f9de100",
+              "quote": "אי בעית אימא רבי יהודה אי בעית אימא רבנן אי בעית אימא רבנן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q10"
+            }
+          ]
+        },
+        {
+          "id": "c11b",
+          "kind": "claim",
+          "text": "כרבנן: ״בבקר בבקר״ מחלק את הבוקר לשני בקרים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אי בעית אימא רבנן",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_80b3fa83766f8f9de100",
+              "quote": "אמר קרא בבקר בבקר חלקהו לשני בקרים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q10"
+            },
+            {
+              "type": "derives_from",
+              "target": "u11a"
+            }
+          ]
+        },
+        {
+          "id": "c11c",
+          "kind": "claim",
+          "text": "כרבי יהודה: ״בקר״ היתר מקדים את הזמן בשעה אחת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "ואי בעית אימא רבי יהודה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_80b3fa83766f8f9de100",
+              "quote": "ואי בעית אימא רבי יהודה האי בקר יתירא להקדים לו שעה אחת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q10"
+            },
+            {
+              "type": "alternative_to",
+              "target": "c11b"
+            }
+          ]
+        },
+        {
+          "id": "c11d",
+          "kind": "claim",
+          "text": "מכל מקום, לדעת הכול ״וחם השמש ונמס״ הוא בארבע שעות.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_80b3fa83766f8f9de100",
+              "quote": "דכולא עלמא מיהא וחם השמש ונמס בארבע שעות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "c11b"
+            },
+            {
+              "type": "derives_from",
+              "target": "c11c"
+            },
+            {
+              "type": "answers",
+              "target": "q9"
+            }
+          ]
+        },
+        {
+          "id": "c11comm",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, שני הבקרים לרבנן הם שני חלקי הבוקר שנמשך עד חצות, והלקיטה הייתה בחלקו הראשון.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_80b3fa83766f8f9de100",
+              "quote": "חלקהו לשני בקרים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "c11b"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 27a:11"
+        },
+        {
+          "id": "unc11",
+          "kind": "uncertainty",
+          "text": "בנוסח הקטע מופיע ״אי בעית אימא רבנן״ פעמיים (פעם בהצעה ופעם בפתיחת הפירוט), ושאלת מי התנא (27a:9) אינה נענית בשם תנא מסוים אלא בהעמדה כפולה.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_80b3fa83766f8f9de100",
+              "quote": "אי בעית אימא רבנן אי בעית אימא רבנן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u11a"
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "question",
+          "text": "מניין משתמע מהפסוק שזה בארבע שעות?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "מאי משמע",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_96c13e923f8ad81fab72",
+              "quote": "מאי משמע"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a12",
+          "kind": "claim",
+          "text": "רבי אחא בר יעקב: ״וחם השמש ונמס״ הוא השעה שהשמש חמה והצל עדיין צונן, והיא ארבע שעות.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי אחא בר יעקב",
+              "resolution": "רבי אחא בר יעקב"
+            },
+            {
+              "role": "answerer",
+              "surface": "רבי אחא בר יעקב",
+              "resolution": "רבי אחא בר יעקב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_96c13e923f8ad81fab72",
+              "quote": "אמר רבי אחא בר יעקב אמר קרא וחם השמש ונמס איזו היא שעה שהשמש חם והצל צונן הוי אומר בארבע שעות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q12"
+            },
+            {
+              "type": "supports",
+              "target": "c11d"
+            }
+          ]
+        },
+        {
+          "id": "at12",
+          "kind": "attribution",
+          "text": "הדרשה על השמש החמה והצל הצונן מיוחסת לרבי אחא בר יעקב.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי אחא בר יעקב",
+              "resolution": "רבי אחא בר יעקב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_96c13e923f8ad81fab72",
+              "quote": "אמר רבי אחא בר יעקב אמר קרא"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנו גבולות היחידה והמשכה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל פסוקית דוברת נרשמה עם קולה.",
+          "atoms": [
+            "u11a"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הטענות, ההוכחות והמסקנות.",
+          "atoms": [
+            "c10a",
+            "c10b",
+            "c10c",
+            "c11b",
+            "c11c",
+            "c11d",
+            "c11comm",
+            "a12"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשראות ייחוס מפורשות.",
+          "atoms": [
+            "at12"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה למענה.",
+          "atoms": [
+            "q9",
+            "q10",
+            "q12"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "עבר על היחידה: אין עמדות חלוקות של בעלי שם; רק טענות ומעשים.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הקשרים בין האטומים.",
+          "atoms": [
+            "q10",
+            "c10b",
+            "c10c",
+            "u11a",
+            "c11b",
+            "c11c",
+            "c11d",
+            "c11comm",
+            "unc11",
+            "a12"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו 27a:9-12 מול האטומים; כפילות ״רבנן״ והיעדר תנא מסוים נרשמו כאי-ודאות.",
+          "atoms": [
+            "unc11"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_016_u03",
+      "title_he": "הלכה בזמן תפילת המנחה",
+      "summary_he": "רב חסדא שואל את רב יצחק מה ההלכה בזמן המנחה, והלה שותק. מובאות ראיות סותרות ממנהגו של רב וממנהג רב הונא ורבנן, ומסקנת הגמרא שמי שעשה כאחד מהם עשה.",
+      "source_read": true,
+      "source_ids": [
+        "seg_389cc065846d1f281962",
+        "seg_cbcf2535792f31f6c5a9"
+      ],
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "היחידה פותחת דיון חדש על ״תפלת המנחה עד הערב״ במשנה, ומסתמכת על פסק רב כהנא (27a:8).",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_389cc065846d1f281962",
+              "quote": "תפלת המנחה עד הערב וכו':"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q13",
+          "kind": "question",
+          "text": "רב חסדא לרב יצחק: בשחרית פסק רב כהנא כרבי יהודה; מה ההלכה כאן, בזמן המנחה?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "רב חסדא",
+              "resolution": "רב חסדא"
+            },
+            {
+              "role": "speaker",
+              "surface": "רב חסדא",
+              "resolution": "רב חסדא"
+            },
+            {
+              "role": "addressee",
+              "surface": "לרב יצחק",
+              "resolution": "רב יצחק"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רב כהנא",
+              "resolution": "רב כהנא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_389cc065846d1f281962",
+              "quote": "אמר ליה רב חסדא לרב יצחק התם אמר רב כהנא הלכה כרבי יהודה הואיל ותנן בבחירתא כוותיה הכא מאי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u13b",
+          "kind": "utterance",
+          "text": "רב יצחק שתק ולא השיב כלום.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "narrator",
+              "surface": "אישתיק",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_389cc065846d1f281962",
+              "quote": "אישתיק ולא אמר ליה ולא מידי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "q13"
+            }
+          ]
+        },
+        {
+          "id": "c13c",
+          "kind": "claim",
+          "text": "רב חסדא: נלמד מכך שרב התפלל תפילת שבת בערב שבת מבעוד יום, שהלכה כרבי יהודה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב חסדא",
+              "resolution": "רב חסדא"
+            },
+            {
+              "role": "answerer",
+              "surface": "רב חסדא",
+              "resolution": "רב חסדא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "מדרב",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_389cc065846d1f281962",
+              "quote": "אמר רב חסדא נחזי אנן מדרב מצלי של שבת בערב שבת מבעוד יום ש\"מ הלכה כרבי יהודה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q13"
+            },
+            {
+              "type": "alternative_to",
+              "target": "c14a"
+            }
+          ]
+        },
+        {
+          "id": "c13comm",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, ההנחה היא שלרבי יהודה משעבר פלג המנחה נגמר זמן מנחה ואפשר כבר להתפלל ערבית.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_389cc065846d1f281962",
+              "quote": "מדרב מצלי של שבת בערב שבת מבעוד יום"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "c13c"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 27a:13"
+        },
+        {
+          "id": "c14a",
+          "kind": "claim",
+          "text": "דחייה: אדרבה, מכך שרב הונא ורבנן לא התפללו עד הערב יש ללמוד שאין הלכה כרבי יהודה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אדרבה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רב הונא ורבנן",
+              "resolution": "רב הונא ורבנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cbcf2535792f31f6c5a9",
+              "quote": "אדרבה מדרב הונא ורבנן לא הוו מצלו עד אורתא שמע מינה אין הלכה כרבי יהודה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c13c"
+            },
+            {
+              "type": "alternative_to",
+              "target": "c13c"
+            }
+          ]
+        },
+        {
+          "id": "c14b",
+          "kind": "claim",
+          "text": "מסקנה: כיון שלא נאמרה הלכה כאחד מהם, העושה כזה עשה והעושה כזה עשה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "לא נפסקה הלכה כאחד מהצדדים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_cbcf2535792f31f6c5a9",
+              "quote": "השתא דלא אתמר הלכתא לא כמר ולא כמר דעבד כמר עבד ודעבד כמר עבד"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "q13"
+            }
+          ]
+        },
+        {
+          "id": "unc13",
+          "kind": "uncertainty",
+          "text": "לא מפורש אם שתיקת רב יצחק מורה על היעדר מסורת או על טעם אחר.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "narrator",
+              "surface": "אישתיק",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_389cc065846d1f281962",
+              "quote": "אישתיק ולא אמר ליה ולא מידי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u13b"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנו גבולות היחידה והמשכה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל פסוקית דוברת נרשמה עם קולה.",
+          "atoms": [
+            "u13b"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הטענות, ההוכחות והמסקנות.",
+          "atoms": [
+            "c13c",
+            "c13comm",
+            "c14a",
+            "c14b"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "עבר על היחידה: אין שרשרת ייחוס נפרדת; הקול סתמא דגמרא או ברייתא והדוברים רשומים בתפקידים.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה למענה.",
+          "atoms": [
+            "q13"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "עבר על היחידה: אין עמדות חלוקות של בעלי שם; רק טענות ומעשים.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הקשרים בין האטומים.",
+          "atoms": [
+            "u13b",
+            "c13c",
+            "c13comm",
+            "c14a",
+            "c14b",
+            "unc13"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו 27a:13-14 מול האטומים; כל פסוקית מיוצגת, ונרשמה אי-ודאות בשתיקת רב יצחק.",
+          "atoms": [
+            "unc13"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_016_u04",
+      "title_he": "מעשה רב בבית גניבא ושלושה דינים",
+      "summary_he": "מתפילת רב בבית גניבא ורבי ירמיה בר אבא מאחוריו נלמדים שלושה דינים, ומובא סיוע לרבי יהושע בן לוי עם תירוץ למנהג רבי אמי ורבי אסי. לבסוף מוקשה על רבי ירמיה מדברי רב שאין להתפלל אחורי רבו, והמענה בהמשך.",
+      "source_read": true,
+      "source_ids": [
+        "seg_bbf03a17a80b189a0554",
+        "seg_1d3a45c198b74cb9c29e",
+        "seg_3222c42a7406728757a3"
+      ],
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "היחידה נמשכת מעבר לחתך: הקושיה מדברי רב בשם רב יהודה נשלמת ב-27b:1 והמשכה ותירוצה בהמשך 27b.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3222c42a7406728757a3",
+              "quote": "לעולם אל יתפלל אדם"
+            },
+            {
+              "source_id": "seg_2c63786a112e466fd49b",
+              "quote": "לא כנגד רבו ולא אחורי רבו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u15a",
+          "kind": "utterance",
+          "text": "מעשה: רב הזדמן לבית גניבא והתפלל שם תפילת שבת בערב שבת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "narrator",
+              "surface": "רב איקלע",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רב",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bbf03a17a80b189a0554",
+              "quote": "רב איקלע לבי גניבא וצלי של שבת בערב שבת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u15b",
+          "kind": "utterance",
+          "text": "רבי ירמיה בר אבא התפלל מאחורי רב, ורב סיים ולא הפסיק את תפילתו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "narrator",
+              "surface": "והוה מצלי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bbf03a17a80b189a0554",
+              "quote": "והוה מצלי רבי ירמיה בר אבא לאחוריה דרב וסיים רב ולא פסקיה לצלותיה דרבי ירמיה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "u15a"
+            }
+          ]
+        },
+        {
+          "id": "c15c",
+          "kind": "claim",
+          "text": "נלמד מהמעשה: מתפלל אדם של שבת בערב שבת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "שמע מינה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bbf03a17a80b189a0554",
+              "quote": "שמע מינה תלת שמע מינה מתפלל אדם של שבת בערב שבת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "u15a"
+            }
+          ]
+        },
+        {
+          "id": "c15d",
+          "kind": "claim",
+          "text": "נלמד מהמעשה: מתפלל תלמיד מאחורי רבו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bbf03a17a80b189a0554",
+              "quote": "ושמע מינה מתפלל תלמיד אחורי רבו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "u15b"
+            }
+          ]
+        },
+        {
+          "id": "c15e",
+          "kind": "claim",
+          "text": "נלמד מהמעשה: אסור לעבור כנגד המתפללים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bbf03a17a80b189a0554",
+              "quote": "ושמע מינה אסור לעבור כנגד המתפללין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "u15b"
+            }
+          ]
+        },
+        {
+          "id": "c16a",
+          "kind": "claim",
+          "text": "הדין האחרון מסייע לרבי יהושע בן לוי.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1d3a45c198b74cb9c29e",
+              "quote": "מסייע ליה לרבי יהושע בן לוי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p16"
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "position",
+          "text": "רבי יהושע בן לוי: אסור לעבור כנגד המתפללים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבי יהושע בן לוי",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1d3a45c198b74cb9c29e",
+              "quote": "דאמר רבי יהושע בן לוי אסור לעבור כנגד המתפללין"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "at16",
+          "kind": "attribution",
+          "text": "האיסור לעבור כנגד המתפללים מיוחס לרבי יהושע בן לוי.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי יהושע בן לוי",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1d3a45c198b74cb9c29e",
+              "quote": "דאמר רבי יהושע בן לוי אסור לעבור"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q16",
+          "kind": "question",
+          "text": "קושיה: והרי רבי אמי ורבי אסי עברו לפני מתפללים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "איני",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1d3a45c198b74cb9c29e",
+              "quote": "איני והא רבי אמי ורבי אסי חלפי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p16"
+            }
+          ]
+        },
+        {
+          "id": "a16",
+          "kind": "claim",
+          "text": "תירוץ: רבי אמי ורבי אסי עברו מחוץ לארבע אמות.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "חוץ לארבע אמות",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "מעבר מחוץ לארבע אמות של המתפלל"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_1d3a45c198b74cb9c29e",
+              "quote": "רבי אמי ורבי אסי חוץ לארבע אמות הוא דחלפי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q16"
+            },
+            {
+              "type": "qualifies",
+              "target": "p16"
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "question",
+          "text": "קושיה: כיצד התפלל רבי ירמיה מאחורי רב, והרי נאמר שלא יתפלל אדם כנגד רבו ולא אחורי רבו? התירוץ מעבר לחתך.",
+          "origin": "source_explicit",
+          "status": "open_unanswered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "היכי עביד הכי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3222c42a7406728757a3",
+              "quote": "ורבי ירמיה היכי עביד הכי והא אמר רב יהודה אמר רב לעולם אל יתפלל אדם"
+            },
+            {
+              "source_id": "seg_2c63786a112e466fd49b",
+              "quote": "לא כנגד רבו ולא אחורי רבו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c15d"
+            }
+          ]
+        },
+        {
+          "id": "at17",
+          "kind": "attribution",
+          "text": "האיסור להתפלל כנגד רבו ואחורי רבו מובא מפי רב יהודה בשם רב.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רב יהודה",
+              "resolution": "רב יהודה"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רב",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3222c42a7406728757a3",
+              "quote": "והא אמר רב יהודה אמר רב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p17",
+          "kind": "position",
+          "text": "רב (במסירת רב יהודה): לעולם לא יתפלל אדם כנגד רבו ולא אחורי רבו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רב",
+              "resolution": "רב"
+            },
+            {
+              "role": "transmitter",
+              "surface": "רב יהודה",
+              "resolution": "רב יהודה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3222c42a7406728757a3",
+              "quote": "אמר רב יהודה אמר רב לעולם אל יתפלל אדם"
+            },
+            {
+              "source_id": "seg_2c63786a112e466fd49b",
+              "quote": "לא כנגד רבו ולא אחורי רבו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q17"
+            }
+          ]
+        },
+        {
+          "id": "unc17",
+          "kind": "uncertainty",
+          "text": "הקושיה על רבי ירמיה נענית בהמשך (27b:3, תלמיד חבר), מחוץ לטווח הליבה; כאן היא מסומנת כלא נענית בתוך היחידה.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3222c42a7406728757a3",
+              "quote": "ורבי ירמיה היכי עביד הכי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "q17"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנו גבולות היחידה והמשכה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל פסוקית דוברת נרשמה עם קולה.",
+          "atoms": [
+            "u15a",
+            "u15b"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הטענות, ההוכחות והמסקנות.",
+          "atoms": [
+            "c15c",
+            "c15d",
+            "c15e",
+            "c16a",
+            "a16"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשראות ייחוס מפורשות.",
+          "atoms": [
+            "at16",
+            "at17"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה למענה.",
+          "atoms": [
+            "q16",
+            "q17"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו עמדות המחלוקת.",
+          "atoms": [
+            "p16",
+            "p17"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הקשרים בין האטומים.",
+          "atoms": [
+            "u15b",
+            "c15c",
+            "c15d",
+            "c15e",
+            "c16a",
+            "q16",
+            "a16",
+            "q17",
+            "p17",
+            "unc17"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו 27a:15-17 מול האטומים, כולל סיום המשפט ב-27b:1; התירוץ ב-27b:3 מחוץ לטווח.",
+          "atoms": [
+            "unc17"
+          ]
+        }
+      }
+    }
+  ]
+}

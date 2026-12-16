@@ -1,0 +1,2181 @@
+{
+  "source_sha256": "dd24d48aef18159564471380f7ba200302cc9889b22380aef724d2fb086a9d38",
+  "units": [
+    {
+      "id": "Berakhot_005_u01",
+      "source_ids": [
+        "seg_70306303c6dd6f5aa118"
+      ],
+      "title_he": "צריכא לשני דיני שמואל בחזרה על תפלה",
+      "summary_he": "הגמרא מסיימת את ההסבר מדוע נאמרו שני הדינים: מן הדין האחד לא היינו יודעים את חברו, משום ההבדל בין יחיד לציבור ובין מי שהתחיל למי שלא התחיל.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "היחידה היא סוף ה\"צריכא\" שהחלה ב-21a:17, על שני דינים שאמר רב יהודה אמר שמואל (21a:14, 21a:16): הפסקה למי שנזכר באמצע תפלה שכבר התפלל, ודין הנכנס לבית הכנסת לאחר שהתפלל.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ea88bd353f2fd8144b77",
+              "quote": "וצריכא דאי אשמעינן קמייתא"
+            },
+            {
+              "source_id": "seg_70306303c6dd6f5aa118",
+              "quote": "ואי אשמעינן הכא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "לו נאמר רק הדין הראשון, היה אפשר לומר שהוא חל ביחיד ויחיד או בציבור וציבור, אך יחיד שהתפלל ובא אל ציבור ייחשב כמי שלא התפלל; הדין השני בא ללמד שאינו כן.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "קמ\"ל",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ea88bd353f2fd8144b77",
+              "quote": "ה\"מ יחיד ויחיד"
+            },
+            {
+              "source_id": "seg_70306303c6dd6f5aa118",
+              "quote": "אבל יחיד לגבי צבור כמאן דלא צלי דמי קמ\"ל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "לו נאמר רק הדין בנכנס לבית הכנסת, היה אפשר לומר שאינו חוזר משום שעדיין לא התחיל, אבל מי שכבר התחיל לא יפסוק; לכן נצרך גם הדין הראשון.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "צריכא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_70306303c6dd6f5aa118",
+              "quote": "ואי אשמעינן הכא משום דלא אתחיל בה"
+            },
+            {
+              "source_id": "seg_70306303c6dd6f5aa118",
+              "quote": "אבל התם דאתחיל בה אימא לא צריכא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "e1",
+          "kind": "edge",
+          "text": "שני צדדי ה\"צריכא\" משלימים זה את זה ומצדיקים את אמירת שני הדינים.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_70306303c6dd6f5aa118",
+              "quote": "אימא לא צריכא"
+            }
+          ],
+          "relations": [],
+          "from": "c2",
+          "to": "c1",
+          "relation": "supports"
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנו גבולות הסוגיה והמשכיותה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין כאן אמירה חדשה בשם דובר; המקטע כולו הסבר סתמי שנרשם כטענות.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו טענות ומקורות שהגמרא מביאה.",
+          "atoms": [
+            "c1",
+            "c2"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין במקטע שם או שרשרת מסירה; הייחוס לשמואל נמצא מחוץ ליחידה.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין במקטע שאלה מפורשת; זהו הסבר הצריכותא בלבד.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין מחלוקת במקטע, אלא נימוק לשני דינים של אותו בעל שמועה.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו קשרי מענה, תמיכה ודחייה.",
+          "atoms": [
+            "e1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נבדקו כל מקטעי היחידה פסוקית אחר פסוקית מול האטומים, כולל זיהוי הדובר בכל פסוקית; לא נמצאה השמטה.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Berakhot_005_u02",
+      "source_ids": [
+        "seg_364d0315982083a858ad",
+        "seg_8aa8370f2e1ac4dc1485",
+        "seg_d42de12059727e7b5df2",
+        "seg_c1251453ce7e8ef4028c",
+        "seg_11f3fec576f00472df8e",
+        "seg_42079772a43145759020"
+      ],
+      "title_he": "הנכנס לבית הכנסת, קדושה ביחיד והפסקה ליהא שמו הגדול מבורך",
+      "summary_he": "רב הונא וריב\"ל חולקים עד היכן צריך הנכנס להספיק את תפלתו, ויסוד המחלוקת הוא אם יחיד אומר קדושה; מובא מקור שאין יחיד אומרה. נשאל אם מפסיקים ליהא שמו הגדול מבורך, ומובאת דעה מתירה שאין הלכה כמותה.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "סוגיה חדשה: הנכנס לבית הכנסת כשהציבור מתפלל, ומתוך כך אמירת קדושה ביחיד והפסקה מתפלה.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_364d0315982083a858ad",
+              "quote": "הנכנס לבית הכנסת ומצא צבור שמתפללין"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "רב הונא: הנכנס ומצא ציבור מתפלל, אם יכול להתחיל ולסיים קודם ששליח הציבור מגיע ל\"מודים\" — יתפלל.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב הונא",
+              "resolution": "רב הונא"
+            }
+          ],
+          "conditions": [
+            "יכול להתחיל ולגמור לפני ששליח הציבור מגיע למודים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_364d0315982083a858ad",
+              "quote": "אמר רב הונא הנכנס לבית הכנסת"
+            },
+            {
+              "source_id": "seg_364d0315982083a858ad",
+              "quote": "עד שלא יגיע ש\"ץ למודים יתפלל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "רב הונא: אם אינו יכול — לא יתפלל אז.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב הונא",
+              "resolution": "רב הונא"
+            }
+          ],
+          "conditions": [
+            "אינו יכול לסיים לפני מודים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_364d0315982083a858ad",
+              "quote": "למודים יתפלל ואם לאו אל יתפלל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "ריב\"ל: יתפלל רק אם יכול להתחיל ולסיים קודם ששליח הציבור מגיע לקדושה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ריב\"ל",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [
+            "יכול להתחיל ולגמור לפני ששליח הציבור מגיע לקדושה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_364d0315982083a858ad",
+              "quote": "ריב\"ל אמר אם יכול להתחיל ולגמור"
+            },
+            {
+              "source_id": "seg_364d0315982083a858ad",
+              "quote": "ש\"צ לקדושה יתפלל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t4",
+          "kind": "utterance",
+          "text": "ריב\"ל: ואם אינו יכול — לא יתפלל אז.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ריב\"ל",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [
+            "אינו יכול לסיים לפני קדושה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_364d0315982083a858ad",
+              "quote": "לקדושה יתפלל ואם לאו אל יתפלל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "מהו יסוד המחלוקת בין רב הונא לריב\"ל?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "במאי קא מפלגי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "קא מפלגי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8aa8370f2e1ac4dc1485",
+              "quote": "במאי קא מפלגי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t5",
+          "kind": "utterance",
+          "text": "תשובת הגמרא: צד אחד סבור שיחיד אומר קדושה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "מר סבר",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "holder",
+              "surface": "מר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8aa8370f2e1ac4dc1485",
+              "quote": "מר סבר יחיד אומר קדושה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "kind": "utterance",
+          "text": "תשובת הגמרא: הצד האחר סבור שאין יחיד אומר קדושה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "ומר סבר",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "holder",
+              "surface": "מר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8aa8370f2e1ac4dc1485",
+              "quote": "ומר סבר אין יחיד אומר קדושה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "לפי ביאור שטיינזלץ, רב הונא סבור שיחיד אומר קדושה, ולכן די שיסיים לפני \"מודים\".",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רב הונא",
+              "resolution": "רב הונא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8aa8370f2e1ac4dc1485",
+              "quote": "מר סבר יחיד אומר קדושה"
+            },
+            {
+              "source_id": "seg_364d0315982083a858ad",
+              "quote": "ש\"ץ למודים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 21b:3"
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "לפי ביאור שטיינזלץ, ריב\"ל סבור שאין יחיד אומר קדושה, ולכן עליו לסיים קודם לה כדי לאומרה עם הציבור.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ריב\"ל",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8aa8370f2e1ac4dc1485",
+              "quote": "אין יחיד אומר קדושה"
+            },
+            {
+              "source_id": "seg_364d0315982083a858ad",
+              "quote": "ש\"צ לקדושה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 21b:3"
+        },
+        {
+          "id": "t7",
+          "kind": "utterance",
+          "text": "רב אדא בר אהבה אומר כצד השני, ושואל מנין שאין היחיד אומר קדושה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב אדא בר אהבה",
+              "resolution": "רב אדא בר אהבה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d42de12059727e7b5df2",
+              "quote": "וכן אמר רב אדא בר אהבה מנין שאין היחיד אומר קדושה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "מנין שאין היחיד אומר קדושה?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "רב אדא בר אהבה",
+              "resolution": "רב אדא בר אהבה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d42de12059727e7b5df2",
+              "quote": "מנין שאין היחיד אומר קדושה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "מן הפסוק \"ונקדשתי בתוך בני ישראל\" (ויקרא כב, לב) למדים שכל דבר שבקדושה אינו בפחות מעשרה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב אדא בר אהבה",
+              "resolution": "רב אדא בר אהבה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d42de12059727e7b5df2",
+              "quote": "ונקדשתי בתוך בני ישראל כל דבר שבקדושה לא יהא פחות מעשרה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            },
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "כיצד משתמע מן הפסוק שנדרשים עשרה?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "מאי משמע",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c1251453ce7e8ef4028c",
+              "quote": "מאי משמע"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "at1",
+          "kind": "attribution",
+          "text": "הלימוד נמסר בלשון \"דתני\" בשם רבנאי, אחיו של רבי חייא בר אבא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבנאי אחוה דרבי חייא בר אבא",
+              "resolution": "רבנאי, אחי רבי חייא בר אבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c1251453ce7e8ef4028c",
+              "quote": "דתני רבנאי אחוה דרבי חייא בר אבא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "גזירה שוה \"תוך\" \"תוך\": \"בתוך בני ישראל\" ו\"מתוך העדה הזאת\" (במדבר טז, כא); מה שם עשרה אף כאן עשרה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבנאי",
+              "resolution": "רבנאי, אחי רבי חייא בר אבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c1251453ce7e8ef4028c",
+              "quote": "אתיא תוך תוך"
+            },
+            {
+              "source_id": "seg_c1251453ce7e8ef4028c",
+              "quote": "הבדלו מתוך העדה הזאת מה להלן עשרה אף כאן עשרה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            },
+            {
+              "type": "supports",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "n1",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, המספר עשרה ב\"להלן\" נלמד בעצמו מגזירה שוה \"עדה\" \"עדה\" מפרשת המרגלים; הדבר אינו מפורש כאן בגמרא.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c1251453ce7e8ef4028c",
+              "quote": "מה להלן עשרה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c2"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 21b:5"
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "לדברי הכל, מכל מקום, אין מפסיקים (מתפלה).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ודכולי עלמא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_11f3fec576f00472df8e",
+              "quote": "ודכולי עלמא מיהת מפסק לא פסיק"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "n2",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, הכוונה שלשתי הדעות אין מפסיקים את התפלה כדי לענות קדושה.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_11f3fec576f00472df8e",
+              "quote": "מפסק לא פסיק"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "c3"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 21b:6"
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "איבעיא להו: האם מפסיקים כדי לענות \"יהא שמו הגדול מבורך\"?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "איבעיא להו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_42079772a43145759020",
+              "quote": "איבעיא להו מהו להפסיק ליהא שמו הגדול מבורך"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "at2",
+          "kind": "attribution",
+          "text": "רב דימי, בבואו, מסר שרבי יהודה ורבי שמעון תלמידי רבי יוחנן אומרים את הדין.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רב דימי",
+              "resolution": "רב דימי"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר' יהודה",
+              "resolution": "רבי יהודה תלמיד רבי יוחנן"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר\"ש",
+              "resolution": "רבי שמעון תלמיד רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_42079772a43145759020",
+              "quote": "כי אתא רב דימי אמר ר' יהודה ור\"ש תלמידי דרבי יוחנן אמרי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "אין מפסיקים לשום דבר חוץ מ\"יהא שמו הגדול מבורך\", ואף העוסק במעשה מרכבה פוסק בשבילו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר' יהודה",
+              "resolution": "רבי יהודה תלמיד רבי יוחנן"
+            },
+            {
+              "role": "holder",
+              "surface": "ר\"ש",
+              "resolution": "רבי שמעון תלמיד רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_42079772a43145759020",
+              "quote": "לכל אין מפסיקין חוץ מן יהא שמו הגדול מבורך"
+            },
+            {
+              "source_id": "seg_42079772a43145759020",
+              "quote": "שאפילו עוסק במעשה מרכבה פוסק"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "הגמרא מסיקה שאין הלכה כדעה זו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ולית הלכתא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_42079772a43145759020",
+              "quote": "ולית הלכתא כותיה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "rejects",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "u1",
+          "kind": "uncertainty",
+          "text": "הלשון \"כותיה\" ביחיד, אף שהדעה נמסרה בשם שני חכמים; לא ברור מן הלשון למי היא מוסבת. כמו כן הדוגמה של מעשה מרכבה עוסקת בלימוד, והאיבעיא נשאלה בהקשר התפלה; היקף ה\"הפסקה\" שנדחתה אינו מפורש.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_42079772a43145759020",
+              "quote": "ולית הלכתא כותיה"
+            },
+            {
+              "source_id": "seg_42079772a43145759020",
+              "quote": "עוסק במעשה מרכבה"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנו גבולות הסוגיה והמשכיותה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "פורקו הדברים לפסוקיות לפי דובר.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו טענות ומקורות שהגמרא מביאה.",
+          "atoms": [
+            "c1",
+            "c2",
+            "n1",
+            "c3",
+            "n2",
+            "c4"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשרות מסירה וייחוסים מפורשים.",
+          "atoms": [
+            "at1",
+            "at2"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שאלות וקושיות וקושרו לתשובותיהן.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3",
+            "q4"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו עמדות בעלי המחלוקת.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו קשרי מענה, תמיכה ודחייה.",
+          "atoms": [
+            "t5",
+            "t6",
+            "p1",
+            "p2",
+            "t7",
+            "c1",
+            "q3",
+            "c2",
+            "n1",
+            "n2",
+            "p3",
+            "c4"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נבדקו כל מקטעי היחידה פסוקית אחר פסוקית מול האטומים, כולל זיהוי הדובר בכל פסוקית; לא נמצאה השמטה.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Berakhot_005_u03",
+      "source_ids": [
+        "seg_c13d5e5dedcf03baa51e",
+        "seg_eff7cb9f6e1b74285d97",
+        "seg_cabf2f1827ceaaf1abb1",
+        "seg_0847898c8dcd8701ee49",
+        "seg_38211b46720d97592af9",
+        "seg_01866b31f0d63213b2bb",
+        "seg_7a78a74e778b6ecfb78d",
+        "seg_b82dd1777f435d34dbd2"
+      ],
+      "title_he": "רבי יהודה בבעל קרי ודרשת סמוכים",
+      "summary_he": "דברי רבי יהודה שבעל קרי מברך מקשים על האיסור שלמד ריב\"ל מסמיכות פסוקים. הגמרא דוחה שרבי יהודה אינו דורש סמוכים, מוכיחה שבמשנה תורה הוא דורשם, ומתרצת שסמיכות זו נצרכת לו לדרשה אחרת.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "סוגיה חדשה על דעת רבי יהודה במשנה בבעל קרי ובדברי תורה.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c13d5e5dedcf03baa51e",
+              "quote": "ר' יהודה אומר מברך לפניהם ולאחריהם:"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "רבי יהודה במשנה: (בעל קרי) מברך לפניהם ולאחריהם.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר' יהודה",
+              "resolution": "רבי יהודה"
+            },
+            {
+              "role": "tanna",
+              "surface": "ר' יהודה",
+              "resolution": "רבי יהודה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c13d5e5dedcf03baa51e",
+              "quote": "ר' יהודה אומר מברך לפניהם ולאחריהם:"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "האם סבור רבי יהודה שבעל קרי מותר בדברי תורה? והרי ריב\"ל לומד מן המקרא שהוא אסור.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "למימרא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ריב\"ל",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c13d5e5dedcf03baa51e",
+              "quote": "למימרא דקסבר רבי יהודה בעל קרי מותר בדברי תורה"
+            },
+            {
+              "source_id": "seg_c13d5e5dedcf03baa51e",
+              "quote": "והאמר ריב\"ל מנין לבעל קרי שאסור בדברי תורה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "ריב\"ל: מסמיכות \"והודעתם לבניך ולבני בניך\" ל\"יום אשר עמדת\" למדים: כשם שבמעמד הר סיני בעלי קריין היו אסורים, כך בדברי תורה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "ריב\"ל",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c13d5e5dedcf03baa51e",
+              "quote": "והודעתם לבניך ולבני בניך וסמיך ליה יום אשר עמדת"
+            },
+            {
+              "source_id": "seg_c13d5e5dedcf03baa51e",
+              "quote": "מה להלן בעלי קריין אסורין אף כאן בעלי קריין אסורין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "הצעת תירוץ: אולי רבי יהודה אינו דורש סמוכים.",
+          "origin": "source_explicit",
+          "status": "rejected",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וכי תימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_eff7cb9f6e1b74285d97",
+              "quote": "וכי תימא רבי יהודה לא דריש סמוכים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "at1",
+          "kind": "attribution",
+          "text": "הדחייה נשענת על מימרת רב יוסף.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רב יוסף",
+              "resolution": "רב יוסף"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_eff7cb9f6e1b74285d97",
+              "quote": "והאמר רב יוסף"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "רב יוסף: אף מי שאינו דורש סמוכים בכל התורה, דורש אותם במשנה תורה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רב יוסף",
+              "resolution": "רב יוסף"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_eff7cb9f6e1b74285d97",
+              "quote": "אפילו מאן דלא דריש סמוכים בכל התורה במשנה תורה דריש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "refutes",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "וראיה: רבי יהודה אינו דורש סמוכים בכל התורה, ובמשנה תורה דורש.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "דהא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_eff7cb9f6e1b74285d97",
+              "quote": "דהא רבי יהודה לא דריש סמוכין בכל התורה כולה ובמשנה תורה דריש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c2"
+            }
+          ]
+        },
+        {
+          "id": "u1",
+          "kind": "uncertainty",
+          "text": "לא ברור מן הלשון אם המשפט \"דהא רבי יהודה...\" הוא המשך דברי רב יוסף או הנמקה של סתם הגמרא; יוחס כאן לסתם בזהירות.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_eff7cb9f6e1b74285d97",
+              "quote": "דהא רבי יהודה לא דריש"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "מנין שרבי יהודה אינו דורש סמוכים בכל התורה?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "מנא לן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cabf2f1827ceaaf1abb1",
+              "quote": "ובכל התורה כולה מנא לן דלא דריש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c3"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "בן עזאי: מסמיכות \"מכשפה לא תחיה\" ל\"כל שוכב עם בהמה מות יומת\" — כשם שהשוכב עם בהמה בסקילה, אף מכשפה בסקילה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "בן עזאי",
+              "resolution": "בן עזאי"
+            },
+            {
+              "role": "tanna",
+              "surface": "בן עזאי",
+              "resolution": "בן עזאי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cabf2f1827ceaaf1abb1",
+              "quote": "סמכו ענין לו לומר מה שוכב עם בהמה בסקילה אף מכשפה נמי בסקילה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "רבי יהודה משיב לבן עזאי: וכי משום הסמיכות בלבד נוציאו לסקילה?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ר' יהודה",
+              "resolution": "רבי יהודה"
+            },
+            {
+              "role": "addressee",
+              "surface": "ליה",
+              "resolution": "בן עזאי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0847898c8dcd8701ee49",
+              "quote": "אמר ליה ר' יהודה וכי מפני שסמכו ענין לו נוציא לזה לסקילה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "רבי יהודה: אוב וידעוני היו בכלל המכשפים ויצאו כדי להקיש אליהם — כשם שהם בסקילה, אף מכשפה בסקילה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר' יהודה",
+              "resolution": "רבי יהודה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0847898c8dcd8701ee49",
+              "quote": "אלא אוב וידעוני בכלל כל המכשפים היו"
+            },
+            {
+              "source_id": "seg_0847898c8dcd8701ee49",
+              "quote": "מה אוב וידעוני בסקילה אף מכשפה בסקילה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            },
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "n1",
+          "kind": "claim",
+          "text": "מן הברייתא מוכח שרבי יהודה מקבל את הדין אך דוחה את לימודו מן הסמיכות, ולומדו מדבר שיצא מן הכלל; מכאן שאינו דורש סמוכים כאן.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0847898c8dcd8701ee49",
+              "quote": "ולמה יצאו להקיש להן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c3"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "ומנין שבמשנה תורה רבי יהודה כן דורש סמוכים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "מנא לן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_38211b46720d97592af9",
+              "quote": "ובמשנה תורה מנא לן דדריש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c3"
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "position",
+          "text": "רבי אליעזר בברייתא: מותר לאדם לשאת את אנוסת אביו ומפותתו ואת אנוסת בנו ומפותתו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבי אליעזר",
+              "resolution": "רבי אליעזר"
+            },
+            {
+              "role": "tanna",
+              "surface": "רבי אליעזר",
+              "resolution": "רבי אליעזר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_38211b46720d97592af9",
+              "quote": "רבי אליעזר אומר נושא אדם אנוסת אביו ומפותת אביו אנוסת בנו ומפותת בנו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p5"
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "position",
+          "text": "רבי יהודה אוסר באנוסת אביו ובמפותת אביו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר' יהודה",
+              "resolution": "רבי יהודה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_01866b31f0d63213b2bb",
+              "quote": "ר' יהודה אוסר באנוסת אביו ובמפותת אביו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p4"
+            },
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "at2",
+          "kind": "attribution",
+          "text": "טעמו של רבי יהודה נמסר על ידי רב גידל בשם רב.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רב גידל",
+              "resolution": "רב גידל"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רב",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_01866b31f0d63213b2bb",
+              "quote": "ואמר רב גידל אמר רב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "מהו טעמו של רבי יהודה?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "מאי טעמא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_01866b31f0d63213b2bb",
+              "quote": "מאי טעמא דר' יהודה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "מן \"ולא יגלה כנף אביו\" (דברים כג, א): כנף שראה אביו — לא יגלה הבן.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רב",
+              "resolution": "רב"
+            },
+            {
+              "role": "transmitter",
+              "surface": "רב גידל",
+              "resolution": "רב גידל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_01866b31f0d63213b2bb",
+              "quote": "ולא יגלה (את) כנף אביו כנף שראה אביו לא יגלה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            },
+            {
+              "type": "supports",
+              "target": "p5"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "question",
+          "text": "ומנין שהפסוק עוסק באנוסת אביו?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "וממאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7a78a74e778b6ecfb78d",
+              "quote": "וממאי דבאנוסת אביו כתיב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c4"
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "claim",
+          "text": "משום שסמוך לו \"ונתן האיש השוכב עמה\", העוסק באונס; נמצא שרבי יהודה דורש סמוכים במשנה תורה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "דסמיך ליה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7a78a74e778b6ecfb78d",
+              "quote": "דסמיך ליה ונתן האיש השוכב עמה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q5"
+            },
+            {
+              "type": "supports",
+              "target": "c4"
+            },
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "תשובת הגמרא: אכן במשנה תורה רבי יהודה דורש סמוכים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אמרי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b82dd1777f435d34dbd2",
+              "quote": "אמרי אין במשנה תורה דריש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "claim",
+          "text": "אלא שסמוכים אלה נצרכים לו לדרשה אחרת של ריב\"ל, ולכן אינו לומד מהם איסור בעל קרי.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "מבעי ליה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b82dd1777f435d34dbd2",
+              "quote": "והני סמוכין מבעי ליה לאידך דריב\"ל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "q1"
+            },
+            {
+              "type": "challenges",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "at3",
+          "kind": "attribution",
+          "text": "הדרשה האחרת נמסרת בשם ריב\"ל עצמו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "ריב\"ל",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b82dd1777f435d34dbd2",
+              "quote": "דאמר ריב\"ל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c7",
+          "kind": "claim",
+          "text": "ריב\"ל: כל המלמד את בנו תורה — מעלה עליו הכתוב כאילו קבלה מהר חורב, מסמיכות \"והודעתם לבניך\" ל\"יום אשר עמדת ... בחורב\".",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "ריב\"ל",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b82dd1777f435d34dbd2",
+              "quote": "כל המלמד לבנו תורה מעלה עליו הכתוב כאלו קבלה מהר חורב"
+            },
+            {
+              "source_id": "seg_b82dd1777f435d34dbd2",
+              "quote": "וכתיב בתריה יום אשר עמדת לפני ה' אלהיך בחורב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c6"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנו גבולות הסוגיה והמשכיותה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "פורקו הדברים לפסוקיות לפי דובר.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו טענות ומקורות שהגמרא מביאה.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "n1",
+            "c4",
+            "c5",
+            "c6",
+            "c7"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשרות מסירה וייחוסים מפורשים.",
+          "atoms": [
+            "at1",
+            "at2",
+            "at3"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שאלות וקושיות וקושרו לתשובותיהן.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3",
+            "q4",
+            "q5"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו עמדות בעלי המחלוקת.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו קשרי מענה, תמיכה ודחייה.",
+          "atoms": [
+            "q1",
+            "c1",
+            "t1",
+            "c2",
+            "c3",
+            "q2",
+            "p2",
+            "t2",
+            "p3",
+            "n1",
+            "q3",
+            "p4",
+            "p5",
+            "c4",
+            "q5",
+            "c5",
+            "t3",
+            "c6",
+            "c7"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נבדקו כל מקטעי היחידה פסוקית אחר פסוקית מול האטומים, כולל זיהוי הדובר בכל פסוקית; לא נמצאה השמטה.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Berakhot_005_u04",
+      "source_ids": [
+        "seg_069c35befdb9ae96984a",
+        "seg_647e36359d0a16f736d4",
+        "seg_32e6a2cd91cde0ec1967",
+        "seg_bf22ad4209a7f107da1a"
+      ],
+      "title_he": "דעת רבי יהודה בטבילת בעל קרי מתוך משנת זב שראה קרי",
+      "summary_he": "ממחלוקת המשנה מדייקים שרבי יהודה פטר רק בזב שראה קרי ומחייב טבילה בבעל קרי סתם. האפשרות שהוא פוטר בכל בעל קרי נדחית מן הסיפא, שמתפרשת לשיטתו ובדווקא.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "בירור נוסף בדעת רבי יהודה מתוך משנה על טבילה; הדיון נמשך אל 22a:1, שם המסקנה מדבריה ולגבי \"מברך\" של רבי יהודה.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_069c35befdb9ae96984a",
+              "quote": "תנן זב שראה קרי"
+            },
+            {
+              "source_id": "seg_8599d891a7517fa1333f",
+              "quote": "לא תימא מברך אלא מהרהר"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "תנא קמא במשנה: זב שראה קרי, נדה שפלטה שכבת זרע, ומשמשת שראתה דם — צריכים טבילה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "תנן",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "תנן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_069c35befdb9ae96984a",
+              "quote": "זב שראה קרי ונדה שפלטה שכבת זרע המשמשת וראתה דם צריכין טבילה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "רבי יהודה פוטר (מטבילה) במשנה זו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבי יהודה",
+              "resolution": "רבי יהודה"
+            },
+            {
+              "role": "tanna",
+              "surface": "רבי יהודה",
+              "resolution": "רבי יהודה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_069c35befdb9ae96984a",
+              "quote": "ורבי יהודה פוטר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "n1",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, הטבילה שבמשנה היא מטומאת קרי, כדי להתיר בדברי תורה.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_069c35befdb9ae96984a",
+              "quote": "צריכין טבילה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "p1"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 21b:16"
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "דיוק: רבי יהודה פטר רק בזב שראה קרי, שמעיקרו אינו בר טבילה, אבל בעל קרי סתם הוא מחייב.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "עד כאן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_647e36359d0a16f736d4",
+              "quote": "עד כאן לא פטר רבי יהודה אלא בזב שראה קרי דמעיקרא לאו בר טבילה הוא"
+            },
+            {
+              "source_id": "seg_647e36359d0a16f736d4",
+              "quote": "אבל בעל קרי גרידא מחייב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "שמא רבי יהודה פוטר אף בעל קרי סתם, ונחלקו בזב שראה קרי רק כדי להודיע את כוחם של חכמים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "וכי תימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_32e6a2cd91cde0ec1967",
+              "quote": "וכי תימא ה\"ה דאפילו בעל קרי גרידא נמי פטר רבי יהודה"
+            },
+            {
+              "source_id": "seg_32e6a2cd91cde0ec1967",
+              "quote": "להודיעך כחן דרבנן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "הגמרא דוחה מתוך הסיפא: \"המשמשת וראתה דם צריכה טבילה\".",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אימא סיפא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_32e6a2cd91cde0ec1967",
+              "quote": "אימא סיפא המשמשת וראתה דם צריכה טבילה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "refutes",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "לפי שיטת מי נשנתה הסיפא?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "למאן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bf22ad4209a7f107da1a",
+              "quote": "למאן קתני לה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "אם לשיטת חכמים — הדבר פשוט: אם חייבו זב שראה קרי, שמעיקרו אינו בר טבילה, כל שכן משמשת שראתה דם, שמעיקרה בת טבילה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אילימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bf22ad4209a7f107da1a",
+              "quote": "אילימא לרבנן פשיטא"
+            },
+            {
+              "source_id": "seg_bf22ad4209a7f107da1a",
+              "quote": "המשמשת וראתה דם דמעיקרא בת טבילה היא לא כל שכן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers_partially",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "אלא נשנתה לשיטת רבי יהודה, ובדווקא: במשמשת שראתה דם.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אלא לאו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bf22ad4209a7f107da1a",
+              "quote": "אלא לאו ר' יהודה היא ודוקא קתני לה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            },
+            {
+              "type": "supports",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "המשך ב-22a:1: דוקא משמשת שראתה נדה אינה צריכה טבילה, אבל בעל קרי סתם חייב; לכן \"מברך\" של רבי יהודה פירושו מהרהר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "לא תימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8599d891a7517fa1333f",
+              "quote": "משמשת וראתה נדה אינה צריכה טבילה אבל בעל קרי גרידא מחייב"
+            },
+            {
+              "source_id": "seg_8599d891a7517fa1333f",
+              "quote": "לא תימא מברך אלא מהרהר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c1"
+            },
+            {
+              "type": "qualifies",
+              "target": "c3"
+            }
+          ]
+        },
+        {
+          "id": "u1",
+          "kind": "uncertainty",
+          "text": "לשון הסיפא כפי שצוטטה ב-21b:18 היא \"צריכה טבילה\" (כדעת חכמים), ואילו ב-22a:1 נאמר שהמשמשת \"אינה צריכה טבילה\" (לרבי יהודה). כנראה הכוונה שהזכרת המשמשת במשנה באה לתחום את פטורו של רבי יהודה אליה דווקא, אך הדבר תמציתי ואינו מפורש.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_32e6a2cd91cde0ec1967",
+              "quote": "צריכה טבילה"
+            },
+            {
+              "source_id": "seg_8599d891a7517fa1333f",
+              "quote": "אינה צריכה טבילה"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנו גבולות הסוגיה והמשכיותה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "פורקו הדברים לפסוקיות לפי דובר.",
+          "atoms": [
+            "t1"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו טענות ומקורות שהגמרא מביאה.",
+          "atoms": [
+            "n1",
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה או ייחוס שנוי; המשנה מובאת ב\"תנן\" ודעת רבי יהודה נרשמה כעמדה.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שאלות וקושיות וקושרו לתשובותיהן.",
+          "atoms": [
+            "q1",
+            "q2"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו עמדות בעלי המחלוקת.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו קשרי מענה, תמיכה ודחייה.",
+          "atoms": [
+            "p1",
+            "p2",
+            "n1",
+            "c1",
+            "q1",
+            "t1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נבדקו כל מקטעי היחידה פסוקית אחר פסוקית מול האטומים, כולל זיהוי הדובר בכל פסוקית; לא נמצאה השמטה.",
+          "atoms": []
+        }
+      }
+    }
+  ]
+}
