@@ -1,0 +1,2827 @@
+{
+  "source_sha256": "7f0e982f0560b600515ef2de7c978537accacdff9f74d616e3c68a33ea60fd9e",
+  "units": [
+    {
+      "id": "Shabbat_009_u01",
+      "title_he": "שלמה גזר לקדשים והם הוסיפו לתרומה",
+      "summary_he": "סיום תשובת הגמרא לשאלה ״ואכתי שלמה גזר״: גזרת שלמה היתה לעניין קדשים, והחכמים המאוחרים הרחיבו אותה אף לתרומה.",
+      "source_read": true,
+      "source_ids": [
+        "seg_cfdf20282623feeeaf30"
+      ],
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "הקטע הוא סיום תשובת הסוגיה שהחלה בדף יד ע״ב (ואכתי שלמה גזר), ועל כן הוא פותח את היחידה כהמשך מן הקטע הקודם.",
+          "origin": "editorial_inference",
+          "status": "continues_before_chunk",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cfdf20282623feeeaf30",
+              "quote": "שלמה גזר לקדשים"
+            },
+            {
+              "source_id": "seg_e870218e128f620cc7fe",
+              "quote": "ואכתי שלמה גזר"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "ועדיין קשה: הרי את גזירת נטילת הידיים גזר שלמה, ואם כן כיצד ייחסו הגזירה לשמאי והלל או לתלמידיהם? (השאלה מצויה בקטע ההקשר שלפני הצ׳אנק.)",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "ואכתי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e870218e128f620cc7fe",
+              "quote": "ואכתי שלמה גזר"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "התשובה: שלמה גזר לעניין הקדשים, ואלה שבאו אחריו גזרו גם לעניין התרומה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "ואתו אינהו",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "שלמה גזר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cfdf20282623feeeaf30",
+              "quote": "שלמה גזר לקדשים ואתו אינהו וגזור אף לתרומה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, הדבר שגזר שלמה הוא טומאת הידיים, והוא גזר אותה לגבי קדשים בלבד, ואילו ״אינהו״ הוסיפו אותה גם לגבי תרומה.",
+          "origin": "commentary_attributed",
+          "status": "stated",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cfdf20282623feeeaf30",
+              "quote": "אף לתרומה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u1"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Shabbat 15a:1"
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנה התחלת היחידה כהמשך מדף יד ע״ב.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "התשובה האנונימית נרשמה כאמירה.",
+          "atoms": [
+            "u1"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמה הקביעה בדבר היקף הגזירה לפי הקריאה בשטיינזלץ.",
+          "atoms": [
+            "c1"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין ביחידה שרשרת מסירה או ייחוס חלופי; גזירת שלמה נזכרת כטענה ישירה.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "השאלה ״ואכתי שלמה גזר״ נמצאת בקטע ההקשר הכוכב ונרשמה כאן כדי לקשור אליה את התשובה.",
+          "atoms": [
+            "q1"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין מחלוקת ביחידה אלא תשובה אחת.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "התשובה מקושרת לשאלה והפירוש לתשובה.",
+          "atoms": [
+            "u1",
+            "c1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נבדק הקטע היחיד: כל פסוקיותיו (גזר לקדשים, גזרו לתרומה) מיוצגות; זהות ״אינהו״ אינה מפורשת בקטע ולא נקבעה.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Shabbat_009_u02",
+      "title_he": "י״ח דבר ושלושה מקומות שנחלקו שמאי והלל",
+      "summary_he": "הגמרא דנה באמירות רב יהודה בשם שמואל ורב הונא: מיישבת סתירה לברייתא, מפרטת את שלוש המחלוקות (חלה, מים שאובים, נידה) ודוחה קושיות על מחלוקות נוספות (סמיכה ובוצר לגת).",
+      "source_read": true,
+      "source_ids": [
+        "seg_02fd7b78b5933746980f",
+        "seg_ffefaa841ff63f826b72",
+        "seg_9fc4508166e8b23ae1ed",
+        "seg_95168a627bebf5661ab3",
+        "seg_93c66868fb5c6b29838f",
+        "seg_69a86f50201cd5fc894f"
+      ],
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "היחידה היא דיון ״גופא״ באמירות רב יהודה אמר שמואל ורב הונא שהוזכרו בדף יד ע״ב; היא נפתחת מתוך הסוגיה על י״ח דבר וממשיכה לדיון בסיום הדף על גזירות ארץ העמים.",
+          "origin": "editorial_inference",
+          "status": "continues_before_chunk",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_02fd7b78b5933746980f",
+              "quote": "גופא אמר רב יהודה אמר שמואל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "רב יהודה בשם שמואל: י״ח דברים גזרו, ובי״ח דברים נחלקו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רב יהודה",
+              "resolution": "רב יהודה"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "שמואל",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_02fd7b78b5933746980f",
+              "quote": "אמר רב יהודה אמר שמואל י\"ח גזרו ובי\"ח נחלקו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "קושיה מברייתא על דברי שמואל: הרי שנינו שהושוו, כלומר שבי״ח הדברים לא נחלקו.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "והתניא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "והתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_02fd7b78b5933746980f",
+              "quote": "והתניא הושוו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "התשובה: ביום הגזירה נחלקו, ולמחר הושוו.",
+          "origin": "commentary_attributed",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "בו ביום",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_02fd7b78b5933746980f",
+              "quote": "בו ביום נחלקו ולמחר הושוו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Shabbat 15a:2"
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "לפי ביאור שטיינזלץ, ״בו ביום נחלקו ולמחר הושוו״ הוא תירוץ הגמרא ולא המשך לשון הברייתא; הלשון עצמה אינה מסמנת את הגבול בין הברייתא לתירוץ. הפרדה זו נשענת על הביאור.",
+          "origin": "commentary_attributed",
+          "status": "uncertain",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_02fd7b78b5933746980f",
+              "quote": "והתניא הושוו בו ביום נחלקו"
+            }
+          ],
+          "relations": [],
+          "commentary_ref": "Steinsaltz on Shabbat 15a:2"
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "רב הונא: בשלושה מקומות נחלקו שמאי והלל.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב הונא",
+              "resolution": "רב הונא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ffefaa841ff63f826b72",
+              "quote": "אמר רב הונא בג' מקומות נחלקו שמאי והלל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "שמאי: שיעור החלה הוא מקב.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "שמאי",
+              "resolution": "שמאי"
+            }
+          ],
+          "conditions": [
+            "שיעור חיוב חלה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_ffefaa841ff63f826b72",
+              "quote": "שמאי אומר מקב חלה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "הלל: שיעור החלה הוא מקביים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "הלל",
+              "resolution": "הלל"
+            }
+          ],
+          "conditions": [
+            "שיעור חיוב חלה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_ffefaa841ff63f826b72",
+              "quote": "והלל אומר מקביים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "חכמים: לא כשמאי ולא כהלל, אלא קב ומחצה חייב בחלה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "וחכמים אומרים",
+              "resolution": "חכמים (אנונימי)"
+            },
+            {
+              "role": "holder",
+              "surface": "וחכמים",
+              "resolution": "חכמים"
+            }
+          ],
+          "conditions": [
+            "שיעור חיוב חלה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_ffefaa841ff63f826b72",
+              "quote": "וחכמים אומרים לא כדברי זה ולא כדברי זה אלא קב ומחצה חייב בחלה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "position",
+          "text": "לאחר שהגדילו את המידות אמרו שחמשת רבעים קמח חייבים בחלה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "אמרו",
+              "resolution": "אנונימי"
+            }
+          ],
+          "conditions": [
+            "לאחר הגדלת המידות"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_ffefaa841ff63f826b72",
+              "quote": "משהגדילו המדות אמרו חמשת רבעים קמח חייבין בחלה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p5"
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "position",
+          "text": "ר׳ יוסי: חמשה רבעים פטורים, וחמשה ועוד חייבים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר' יוסי",
+              "resolution": "ר' יוסי"
+            }
+          ],
+          "conditions": [
+            "לאחר הגדלת המידות"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_ffefaa841ff63f826b72",
+              "quote": "ר' יוסי אומר ה' פטורין ה' ועוד חייבין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p4"
+            }
+          ]
+        },
+        {
+          "id": "u4",
+          "kind": "utterance",
+          "text": "מקום שני: הלל אומר שמלוא הין מים שאובים פוסל את המקוה, והסיבה ללשון ״הין״ היא שחייב אדם לומר בלשון רבו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "הלל",
+              "resolution": "הלל"
+            },
+            {
+              "role": "stam",
+              "surface": "ואידך",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "מקוה שלא הושלם שיעורו"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_9fc4508166e8b23ae1ed",
+              "quote": "הלל אומר מלא הין מים שאובים פוסלים את המקוה"
+            },
+            {
+              "source_id": "seg_9fc4508166e8b23ae1ed",
+              "quote": "שחייב אדם לומר בלשון רבו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p6"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p7"
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "position",
+          "text": "שמאי: תשעה קבין מים שאובים פוסלים את המקוה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "שמאי",
+              "resolution": "שמאי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9fc4508166e8b23ae1ed",
+              "quote": "שמאי אומר תשעה קבין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "u4"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p7"
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "position",
+          "text": "חכמים: לא כשמאי ולא כהלל, ונשארה ההכרעה פתוחה עד שבאו שני גרדיים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "וחכמים אומרים",
+              "resolution": "חכמים (אנונימי)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9fc4508166e8b23ae1ed",
+              "quote": "וחכמים אומרים לא כדברי זה ולא כדברי זה עד שבאו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "u4"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p6"
+            }
+          ]
+        },
+        {
+          "id": "u5",
+          "kind": "utterance",
+          "text": "שני גרדיים משער האשפה העידו בשם שמעיה ואבטליון ששלושה לוגין מים שאובים פוסלים את המקוה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ב' גרדיים",
+              "resolution": "שני גרדיים"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "שמעיה ואבטליון",
+              "resolution": "שמעיה ואבטליון"
+            }
+          ],
+          "conditions": [
+            "מקוה שלא הושלם שיעורו"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_9fc4508166e8b23ae1ed",
+              "quote": "שבאו ב' גרדיים משער האשפה שבירושלים והעידו משום שמעיה ואבטליון ששלשה לוגין מים שאובין פוסלים את המקוה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "p7"
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "חכמים קיימו את דבריהם של העדים (שלושה לוגין) כנגד דברי הלל ושמאי.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "וקיימו חכמים",
+              "resolution": "חכמים"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9fc4508166e8b23ae1ed",
+              "quote": "וקיימו חכמים את דבריהם"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u5"
+            }
+          ]
+        },
+        {
+          "id": "u6",
+          "kind": "utterance",
+          "text": "מקום שלישי: שמאי אומר שכל הנשים דיין שעתן.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "שמאי",
+              "resolution": "שמאי"
+            },
+            {
+              "role": "stam",
+              "surface": "ואידך",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "טומאת נידה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_95168a627bebf5661ab3",
+              "quote": "שמאי אומר כל הנשים דיין שעתן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p8"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p9"
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "position",
+          "text": "הלל: מפקידה לפקידה, ואפילו לימים הרבה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "הלל",
+              "resolution": "הלל"
+            }
+          ],
+          "conditions": [
+            "טומאת נידה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_95168a627bebf5661ab3",
+              "quote": "והלל אומר מפקידה לפקידה ואפילו לימים הרבה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "u6"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p9"
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "position",
+          "text": "חכמים: לא כשמאי ולא כהלל, אלא מעת לעת, וכל אחד משני המדדים ממעט על ידי השני.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "וחכמים אומרים",
+              "resolution": "חכמים (אנונימי)"
+            }
+          ],
+          "conditions": [
+            "טומאת נידה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_95168a627bebf5661ab3",
+              "quote": "וחכמים אומרים לא כדברי זה ולא כדברי זה אלא מעת לעת ממעט ע\"י מפקידה לפקידה ומפקידה לפקידה ממעט על יד מעת לעת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "u6"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p8"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "האם אין עוד מחלוקות של שמאי והלל מלבד השלוש? והרי יש מחלוקתם בעניין סמיכה (הלל לסמוך ושמאי שלא לסמוך).",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "ותו ליכא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_93c66868fb5c6b29838f",
+              "quote": "ותו ליכא והאיכא"
+            },
+            {
+              "source_id": "seg_93c66868fb5c6b29838f",
+              "quote": "הלל אומר לסמוך ושמאי אומר שלא לסמוך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u3"
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "position",
+          "text": "הלל: לסמוך.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "הלל",
+              "resolution": "הלל"
+            }
+          ],
+          "conditions": [
+            "סמיכה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_93c66868fb5c6b29838f",
+              "quote": "הלל אומר לסמוך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p11"
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "position",
+          "text": "שמאי: שלא לסמוך.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "שמאי",
+              "resolution": "שמאי"
+            }
+          ],
+          "conditions": [
+            "סמיכה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_93c66868fb5c6b29838f",
+              "quote": "שמאי אומר שלא לסמוך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p10"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, מחלוקת הסמיכה היא על סמיכה בקרבנות ביום טוב.",
+          "origin": "commentary_attributed",
+          "status": "stated",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_93c66868fb5c6b29838f",
+              "quote": "הלל אומר לסמוך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "p10"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Shabbat 15a:6"
+        },
+        {
+          "id": "u7",
+          "kind": "utterance",
+          "text": "התשובה: רב הונא דיבר במקום שאין מחלוקת של ״רבוותא״ עמהם.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "כי קאמר",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "speaker",
+              "surface": "רב הונא",
+              "resolution": "רב הונא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_93c66868fb5c6b29838f",
+              "quote": "כי קאמר רב הונא היכא דליכא פלוגתא דרבוותא בהדייהו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, ״רבוותא״ הם חכמי הזוגות הקודמים, ומחלוקת הסמיכה כבר נתקיימה ביניהם.",
+          "origin": "commentary_attributed",
+          "status": "stated",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_93c66868fb5c6b29838f",
+              "quote": "דרבוותא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u7"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Shabbat 15a:6"
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "ועוד קושיה: והרי יש מחלוקתם בבוצר לגת (שמאי: הוכשר; הלל: לא הוכשר).",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "והאיכא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_69a86f50201cd5fc894f",
+              "quote": "והאיכא הבוצר לגת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u3"
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "position",
+          "text": "שמאי: הבוצר לגת הוכשר.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "שמאי",
+              "resolution": "שמאי"
+            }
+          ],
+          "conditions": [
+            "בוצר לגת"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_69a86f50201cd5fc894f",
+              "quote": "שמאי אומר הוכשר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p13"
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "position",
+          "text": "הלל: הבוצר לגת לא הוכשר.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "הלל",
+              "resolution": "הלל"
+            }
+          ],
+          "conditions": [
+            "בוצר לגת"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_69a86f50201cd5fc894f",
+              "quote": "הלל אומר לא הוכשר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p12"
+            }
+          ]
+        },
+        {
+          "id": "u8",
+          "kind": "utterance",
+          "text": "התשובה: ״בר מיניה״ — שם הלל שתק לשמאי.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "בר מיניה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "narrator",
+              "surface": "קא שתיק ליה הלל לשמאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_69a86f50201cd5fc894f",
+              "quote": "בר מיניה דההיא דהתם קא שתיק ליה הלל לשמאי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, שתיקת הלל משמעה שבסוף קיבל את דעת שמאי, ולכן אין זו מחלוקת שנשארה.",
+          "origin": "commentary_attributed",
+          "status": "stated",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_69a86f50201cd5fc894f",
+              "quote": "קא שתיק ליה הלל לשמאי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u8"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Shabbat 15a:7"
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומן המשך הדיון ״גופא״ מדף יד ע״ב.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אמירות רב יהודה, רב הונא, העדים, והתשובות האנונימיות.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3",
+            "u4",
+            "u5",
+            "u6",
+            "u7",
+            "u8"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הקביעות הנלוות והקריאות לפי שטיינזלץ.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמה שרשרת רב יהודה אמר שמואל, ועדות שני הגרדיים בשם שמעיה ואבטליון; ונשמרה אי-ודאות בגבול הברייתא והתירוץ.",
+          "atoms": [
+            "u1",
+            "u5",
+            "x1"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הקושיה מן הברייתא, קושיית ״ותו ליכא״ והקושיה בעניין הבוצר.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שיטות שמאי, הלל, חכמים ור׳ יוסי בכל המחלוקות.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו קשרי קושיה-תשובה, חלופות בין שיטות והכרעה בעדות.",
+          "atoms": [
+            "q1",
+            "u2",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "u5",
+            "p8",
+            "p9",
+            "q2",
+            "u7",
+            "q3",
+            "u8"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו מחדש כל ששת קטעי היחידה מול האטומים; נרשמה אי-ודאות בעניין גבול הברייתא והתירוץ בקטע הראשון. ״שחייב אדם לומר בלשון רבו״ נרשם בתוך האמירה על הלל ללא הכרעה אם הוא לשון הברייתא או הערת הגמרא.",
+          "atoms": [
+            "x1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Shabbat_009_u03",
+      "title_he": "זמן גזירת ארץ העמים: שלבי הגזירה ואושא",
+      "summary_he": "הגמרא מקשה על ייחוס גזירת ארץ העמים ליוסי בן יועזר ויוסי בן יוחנן מדברי ר׳ ישמעאל בשם אביו, ומציעה שלבים של גזירה (לשרוף ולתלות על גוש ועל אויר), עד שהמשנה באושא וקביעת עולא מובילות לתשובה סופית.",
+      "source_read": true,
+      "source_ids": [
+        "seg_ecc9cb5a85fe0ca7a008",
+        "seg_dacb26128a65fdb5629b",
+        "seg_4080cc94c7e5ffaa55be",
+        "seg_b7cf0c87fae5680824e2",
+        "seg_fb23a455804c56c69677",
+        "seg_e32fcf842bfaa56d8745",
+        "seg_c4f7c5a849258bf9dd17",
+        "seg_775f51f8f077e280e6d1",
+        "seg_9674ee7c19d629b3020f"
+      ],
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "היחידה נפתחת בהמשך הברייתא שהובאה בדף יד ע״ב (גזירות יוסי בן יועזר ויוסי בן יוחנן) ועוסקת בשאלת זמן הגזירה על ארץ העמים; הדיון על כלי הזכוכית שבהמשך נמשך ביחידה הבאה.",
+          "origin": "editorial_inference",
+          "status": "continues_before_chunk",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ecc9cb5a85fe0ca7a008",
+              "quote": "יוסי בן יועזר איש צרידה ויוסי בן יוחנן איש ירושלים גזרו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "הברייתא מייחסת לשני חכמי הזוגות הראשונים (איש צרידה ואיש ירושלים) גזירת טומאה על אדמת ארץ העמים ועל כלי זכוכית.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "יוסי בן יועזר ... גזרו",
+              "resolution": "אנונימי (ברייתא)"
+            },
+            {
+              "role": "holder",
+              "surface": "יוסי בן יועזר איש צרידה",
+              "resolution": "יוסי בן יועזר"
+            },
+            {
+              "role": "holder",
+              "surface": "יוסי בן יוחנן איש ירושלים",
+              "resolution": "יוסי בן יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ecc9cb5a85fe0ca7a008",
+              "quote": "יוסי בן יועזר איש צרידה ויוסי בן יוחנן איש ירושלים גזרו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "קושיה: הרי חכמי שמונים השנה האחרונות לפני החורבן הם שגזרו את הגזירה (ולא חכמי הזוגות הקדומים).",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "והא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ecc9cb5a85fe0ca7a008",
+              "quote": "והא רבנן דשמנים שנה גזור"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "רב כהנא: כשחלה ר׳ ישמעאל בר׳ יוסי שלחו לו לומר להם שניים או שלושה דברים ששמע משום אביו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב כהנא",
+              "resolution": "רב כהנא"
+            },
+            {
+              "role": "addressee",
+              "surface": "ר' ישמעאל בר' יוסי",
+              "resolution": "ר' ישמעאל בר' יוסי"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "שלחו לו",
+              "resolution": "חכמים שלא נתפרשו (שולחי השאלה)"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "אביך",
+              "resolution": "ר' יוסי (אביו של ר' ישמעאל)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ecc9cb5a85fe0ca7a008",
+              "quote": "דאמר רב כהנא כשחלה"
+            },
+            {
+              "source_id": "seg_ecc9cb5a85fe0ca7a008",
+              "quote": "שלחו לו ר' אמור לנו ב' וג' דברים"
+            },
+            {
+              "source_id": "seg_ecc9cb5a85fe0ca7a008",
+              "quote": "משום אביך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "ר׳ ישמעאל בשם אביו: מאה ושמונים שנה לפני החורבן פשטה מלכות הרשעה על ישראל.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ר' ישמעאל",
+              "resolution": "ר׳ ישמעאל בר׳ יוסי"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "אבא",
+              "resolution": "ר׳ יוסי (אביו של ר׳ ישמעאל, לפי שם הבן)"
+            },
+            {
+              "role": "addressee",
+              "surface": "להם",
+              "resolution": "חכמים שלא נתפרשו"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_dacb26128a65fdb5629b",
+              "quote": "שלח להם כך אמר אבא"
+            },
+            {
+              "source_id": "seg_dacb26128a65fdb5629b",
+              "quote": "ק\"פ שנה עד שלא חרב הבית פשטה מלכות הרשעה על ישראל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "שמונים שנה לפני החורבן גזרו טומאה על ארץ העמים ועל כלי זכוכית.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "אבא",
+              "resolution": "ר׳ יוסי (אביו של ר׳ ישמעאל, לפי שם הבן)"
+            }
+          ],
+          "conditions": [
+            "נאמר בשם אבי ר׳ ישמעאל"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_dacb26128a65fdb5629b",
+              "quote": "פ' שנה עד שלא חרב הבית גזרו טומאה על ארץ העמים ועל כלי זכוכית"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "ארבעים שנה לפני החורבן גלתה הסנהדרין וישבה בחנויות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "אבא",
+              "resolution": "ר׳ יוסי (אביו של ר׳ ישמעאל, לפי שם הבן)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_dacb26128a65fdb5629b",
+              "quote": "מ' שנה עד שלא חרב הבית גלתה לה סנהדרין וישבה לה בחנויות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "למאי הילכתא נאמר עניין גלות הסנהדרין?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "למאי הילכתא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_dacb26128a65fdb5629b",
+              "quote": "למאי הילכתא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c2"
+            }
+          ]
+        },
+        {
+          "id": "u4",
+          "kind": "utterance",
+          "text": "ר׳ יצחק בר אבדימי: לומר שלא דנו דיני קנסות.",
+          "origin": "source_explicit",
+          "status": "rejected",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "ר׳ יצחק בר אבדימי",
+              "resolution": "ר׳ יצחק בר אבדימי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_dacb26128a65fdb5629b",
+              "quote": "א\"ר יצחק בר אבדימי לומר שלא דנו דיני קנסות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "הצעה מתמיהה: האם עולה על הדעת לומר שלא דנו דיני קנסות?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "ס\"ד",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_dacb26128a65fdb5629b",
+              "quote": "דיני קנסות ס\"ד"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u4"
+            }
+          ]
+        },
+        {
+          "id": "u5",
+          "kind": "utterance",
+          "text": "התיקון: אמור שלא דנו דיני נפשות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_dacb26128a65fdb5629b",
+              "quote": "אלא אימא שלא דנו דיני נפשות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            },
+            {
+              "type": "resolves",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "אם תאמר שבשמונים שנה (לפני החורבן) גם יוסי בן יועזר ויוסי בן יוחנן היו — הרי הם קדומים הרבה.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "וכי תימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4080cc94c7e5ffaa55be",
+              "quote": "וכי תימא בפ' שנה נמי אינהו הוו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "u6",
+          "kind": "utterance",
+          "text": "הברייתא: הלל, שמעון, גמליאל ושמעון נהגו נשיאותם מאה שנה לפני הבית, ואילו יוסי בן יועזר ויוסי בן יוחנן היו קדומים הרבה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "והתניא",
+              "resolution": "אנונימי (ברייתא)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4080cc94c7e5ffaa55be",
+              "quote": "הלל ושמעון גמליאל ושמעון נהגו נשיאותן"
+            },
+            {
+              "source_id": "seg_4080cc94c7e5ffaa55be",
+              "quote": "הוו קדמי טובא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, הפער בין זמן יוסי בן יועזר ויוסי בן יוחנן לבין שמונים השנה האחרונות מוכיח שהם לא היו באותה תקופה, ולכן יש לשער שלבים בגזירה.",
+          "origin": "commentary_attributed",
+          "status": "stated",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4080cc94c7e5ffaa55be",
+              "quote": "הוו קדמי טובא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u6"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Shabbat 15a:10"
+        },
+        {
+          "id": "u7",
+          "kind": "utterance",
+          "text": "הצעה לשלבי הגזירה: יוסי בן יועזר ויוסי בן יוחנן גזרו על גוש (ארץ העמים) לשרוף ועל האויר לא גזרו, ובאו חכמי שמונים השנה וגזרו על האויר לתלות.",
+          "origin": "source_explicit",
+          "status": "rejected",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אלא אתו",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "holder",
+              "surface": "אינהו",
+              "resolution": "יוסי בן יועזר ויוסי בן יוחנן (לפי ההקשר)"
+            },
+            {
+              "role": "holder",
+              "surface": "רבנן דפ' שנה",
+              "resolution": "חכמי שמונים השנה האחרונות"
+            }
+          ],
+          "conditions": [
+            "גוש מול אויר של ארץ העמים",
+            "שריפה מול תלייה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_b7cf0c87fae5680824e2",
+              "quote": "אלא אתו אינהו גזור אגושא לשרוף ואאוירא ולא כלום"
+            },
+            {
+              "source_id": "seg_b7cf0c87fae5680824e2",
+              "quote": "ואתו רבנן דפ' שנה גזור אאוירא לתלות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "question",
+          "text": "האם משמע שגזירה אחת היתה לשריפה — והרי אמר אילפא שרק ידים תחילת גזירתן לשריפה.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "למימרא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_fb23a455804c56c69677",
+              "quote": "למימרא דחדא גזירתא הוה לשריפה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u7"
+            }
+          ]
+        },
+        {
+          "id": "u8",
+          "kind": "utterance",
+          "text": "אילפא: ידים תחילת גזירתן לשריפה; ומכאן (דיוק): ידים בלבד, ולא דבר אחר.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אילפא",
+              "resolution": "אילפא"
+            },
+            {
+              "role": "stam",
+              "surface": "ידים הוא דתחלת",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_fb23a455804c56c69677",
+              "quote": "והאמר אילפא ידים תחלת גזירתן לשריפה"
+            },
+            {
+              "source_id": "seg_fb23a455804c56c69677",
+              "quote": "ידים הוא דתחלת גזירתן לשריפה הא מידי אחרינא לא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q5"
+            }
+          ]
+        },
+        {
+          "id": "u9",
+          "kind": "utterance",
+          "text": "הצעה מתוקנת: יוסי בן יועזר ויוסי בן יוחנן גזרו על גוש לתלות ועל האויר לא גזרו כלום; ובאו חכמי שמונים השנה וגזרו על הגוש לשרוף ועל האויר לתלות.",
+          "origin": "source_explicit",
+          "status": "rejected",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אלא אתו",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "holder",
+              "surface": "אינהו",
+              "resolution": "יוסי בן יועזר ויוסי בן יוחנן (לפי ההקשר)"
+            },
+            {
+              "role": "holder",
+              "surface": "רבנן דפ' שנה",
+              "resolution": "חכמי שמונים השנה האחרונות"
+            }
+          ],
+          "conditions": [
+            "גוש מול אויר של ארץ העמים",
+            "שריפה מול תלייה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_e32fcf842bfaa56d8745",
+              "quote": "אלא אתו אינהו גזור אגושא לתלות ואאוירא ולא כלום"
+            },
+            {
+              "source_id": "seg_e32fcf842bfaa56d8745",
+              "quote": "ואתו רבנן דפ' שנה גזור אגושא לשרוף ואאוירא לתלות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q5"
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "question",
+          "text": "ועדיין: הרי באושא גזרו (על שריפה בספק עפר מארץ העמים), כמבואר במשנה.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "ואכתי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c4f7c5a849258bf9dd17",
+              "quote": "ואכתי באושא גזור"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u9"
+            }
+          ]
+        },
+        {
+          "id": "u10",
+          "kind": "utterance",
+          "text": "המשנה: על ששה ספקות שורפין את התרומה — בית הפרס, עפר הבא מארץ העמים, בגדי עם הארץ, כלים הנמצאין, הרוקין ומי רגלי אדם שכנגד מי רגלי בהמה; על ודאי מגען וספק טומאתן שורפין.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "דתנן",
+              "resolution": "אנונימי (משנה)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c4f7c5a849258bf9dd17",
+              "quote": "על ו' ספקות שורפין את התרומה"
+            },
+            {
+              "source_id": "seg_c4f7c5a849258bf9dd17",
+              "quote": "ועל ספק עפר הבא מארץ העמים"
+            },
+            {
+              "source_id": "seg_c4f7c5a849258bf9dd17",
+              "quote": "ספק טומאתן שורפין את התרומה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q6"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "ר׳ יוסי: אף על ספק מגען ברשות היחיד שורפין.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר' יוסי",
+              "resolution": "ר' יוסי"
+            }
+          ],
+          "conditions": [
+            "ספק מגען ברשות היחיד"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_775f51f8f077e280e6d1",
+              "quote": "ר' יוסי אומר אף על ספק מגען ברה\"י שורפין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "חכמים: ברשות היחיד תולין, וברשות הרבים טהורין.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "חכ\"א",
+              "resolution": "חכמים (אנונימי)"
+            }
+          ],
+          "conditions": [
+            "ספק מגען"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_775f51f8f077e280e6d1",
+              "quote": "וחכ\"א ברה\"י תולין ברה\"ר טהורין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "u11",
+          "kind": "utterance",
+          "text": "עולא: אלו ששת הספיקות באושא התקינו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "עולא",
+              "resolution": "עולא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9674ee7c19d629b3020f",
+              "quote": "ואמר עולא אלו ו' ספיקות באושא התקינו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q6"
+            }
+          ]
+        },
+        {
+          "id": "u12",
+          "kind": "utterance",
+          "text": "התשובה הסופית: יוסי בן יועזר ויוסי בן יוחנן גזרו על גוש לתלות ועל האויר לא כלום; חכמי שמונים השנה גזרו על זה ועל זה לתלות; ובאושא גזרו על הגוש לשרוף, ועל האויר כמות שהוא.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אלא אתו",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "holder",
+              "surface": "אינהו",
+              "resolution": "יוסי בן יועזר ויוסי בן יוחנן (לפי ההקשר)"
+            },
+            {
+              "role": "holder",
+              "surface": "רבנן דשמנים שנה",
+              "resolution": "חכמי שמונים השנה האחרונות"
+            },
+            {
+              "role": "holder",
+              "surface": "באושא",
+              "resolution": "חכמי אושא"
+            }
+          ],
+          "conditions": [
+            "גוש מול אויר של ארץ העמים",
+            "שריפה מול תלייה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_9674ee7c19d629b3020f",
+              "quote": "אלא אתו אינהו גזור אגושא לתלות ואאוירא ולא כלום"
+            },
+            {
+              "source_id": "seg_9674ee7c19d629b3020f",
+              "quote": "ואתו רבנן דשמנים שנה גזור אידי ואידי לתלות"
+            },
+            {
+              "source_id": "seg_9674ee7c19d629b3020f",
+              "quote": "ואתו באושא גזור אגושא לשרוף ואאוירא כדקאי קאי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "q6"
+            },
+            {
+              "type": "qualifies",
+              "target": "u9"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, ״גוש״ הוא גוש עפר מארץ העמים ו״אויר״ הוא כניסת התרומה לאויר ארץ העמים; השלבים מתארים החמרה הדרגתית.",
+          "origin": "commentary_attributed",
+          "status": "stated",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e32fcf842bfaa56d8745",
+              "quote": "גזור אגושא לתלות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u9"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Shabbat 15b:3"
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "בין ההצעה השנייה (15b:3) לתשובה הסופית (15b:6) משתנה דינם של חכמי שמונים השנה על הגוש: בראשונה לשרוף ובאחרונה לתלות; הגמרא אינה מסבירה במפורש את שינוי הסדר אלא מציגה את הצעת עולא כסיבה.",
+          "origin": "editorial_inference",
+          "status": "uncertain",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e32fcf842bfaa56d8745",
+              "quote": "ואתו רבנן דפ' שנה גזור אגושא לשרוף ואאוירא לתלות"
+            },
+            {
+              "source_id": "seg_9674ee7c19d629b3020f",
+              "quote": "ואתו רבנן דשמנים שנה גזור אידי ואידי לתלות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u12"
+            }
+          ]
+        },
+        {
+          "id": "x2",
+          "kind": "uncertainty",
+          "text": "הלשון ״אינהו״ אינה מזהה במפורש את המדברים; הזיהוי עם יוסי בן יועזר ויוסי בן יוחנן הוא מההקשר. כמו כן ״ר׳ יוסי״ במשנה (15b:5) לא נתפרש עוד.",
+          "origin": "editorial_inference",
+          "status": "uncertain",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b7cf0c87fae5680824e2",
+              "quote": "אלא אתו אינהו גזור"
+            },
+            {
+              "source_id": "seg_775f51f8f077e280e6d1",
+              "quote": "ר' יוסי אומר"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנה המשכיות מן הברייתא בדף יד ע״ב.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אמירות הברייתא, רב כהנא, ר׳ ישמעאל, ר׳ יצחק בר אבדימי, אילפא, המשנה, עולא ותשובות הגמרא.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3",
+            "u4",
+            "u5",
+            "u6",
+            "u7",
+            "u8",
+            "u9",
+            "u10",
+            "u11",
+            "u12"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו טענות הזמנים של הגזירה, גלות הסנהדרין וקריאות לפי שטיינזלץ.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשרות רב כהנא ← ר׳ ישמעאל ← אבא, ושאלת זיהוי ״אינהו״ ו״ר׳ יוסי״.",
+          "atoms": [
+            "u2",
+            "u3",
+            "x2"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו כל הקושיות: על ייחוס הגזירה, למאי הילכתא, ס״ד, וכי תימא, למימרא, ואכתי באושא.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3",
+            "q4",
+            "q5",
+            "q6"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמה מחלוקת ר׳ יוסי וחכמים במשנה על ספק מגען.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו כל קשרי קושיה-תשובה והחלפת ההצעות.",
+          "atoms": [
+            "u2",
+            "u4",
+            "u5",
+            "u6",
+            "u7",
+            "u9",
+            "u10",
+            "u11",
+            "u12",
+            "p1",
+            "p2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו מחדש כל תשעת הקטעים; נשמרו אי-ודאויות בזיהוי ״אינהו״ ובשינוי בין ההצעה לתשובה הסופית.",
+          "atoms": [
+            "x1",
+            "x2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Shabbat_009_u04",
+      "title_he": "טעם טומאת כלי זכוכית",
+      "summary_he": "הגמרא שואלת על טעם גזירת הטומאה בכלי זכוכית: ריש לקיש משווה לכלי חרס; קושיות על טבילה ועל טומאת הגב מובילות להשוואה לכלי מתכות, ואחריה לקושיית טומאה ישנה ופשוטי הכלים, והגמרא מיישבת בנימוק של טומאה דרבנן ובהיכר.",
+      "source_read": true,
+      "source_ids": [
+        "seg_0cf151c8c0e9b1d392ee",
+        "seg_74a00aa475bdd5e48e5e",
+        "seg_8e664297239ac3d4d44f",
+        "seg_d5bca1c2e470d607a164",
+        "seg_b10fd0b7d3a473d0d9b0",
+        "seg_5dc40f67ef3a548f75eb",
+        "seg_066d7ddea7a3bba3801f"
+      ],
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "היחידה עוסקת בטעם גזירת טומאת כלי זכוכית, והיא נמשכת בדף טז ע״ב (רב אשי ושמעון בן שטח) מעבר לגבול הצ׳אנק.",
+          "origin": "editorial_inference",
+          "status": "continues_after_chunk",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0cf151c8c0e9b1d392ee",
+              "quote": "כלי זכוכית מ\"ט גזור בהו רבנן טומאה"
+            },
+            {
+              "source_id": "seg_34a85fcccb053846cecc",
+              "quote": "רב אשי אמר לעולם לכלי חרס דמו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "מה הטעם שגזרו חכמים טומאה על כלי זכוכית?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "מ\"ט",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0cf151c8c0e9b1d392ee",
+              "quote": "כלי זכוכית מ\"ט גזור בהו רבנן טומאה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "ר׳ יוחנן בשם ריש לקיש: הואיל ותחילת ברייתן מן החול, שוו אותם חכמים לכלי חרס.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "ר\"י",
+              "resolution": "ר׳ יוחנן"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר\"ל",
+              "resolution": "ריש לקיש"
+            },
+            {
+              "role": "answerer",
+              "surface": "א\"ר יוחנן",
+              "resolution": "ר׳ יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0cf151c8c0e9b1d392ee",
+              "quote": "א\"ר יוחנן אמר ר\"ל הואיל ותחלת ברייתן מן החול שוינהו רבנן ככלי חרס"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "אלא מעתה (אם הם ככלי חרס) לא תהיה להם טהרה במקוה — ומדוע שנינו שהזפת והמור חוצצים בכלי זכוכית?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "אלא מעתה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "תנן",
+              "resolution": "אנונימי (משנה)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0cf151c8c0e9b1d392ee",
+              "quote": "אלא מעתה לא תהא להן טהרה במקוה"
+            },
+            {
+              "source_id": "seg_0cf151c8c0e9b1d392ee",
+              "quote": "אלמה תנן ואלו חוצצין בכלים הזפת והמור בכלי זכוכית"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "התשובה: מדובר בכלי זכוכית שניקבו והטיפו לתוכם אבר (עופרת), וזו שיטת ר״מ שהכל הולך אחר המעמיד.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "הכא במאי עסקינן",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "holder",
+              "surface": "ר\"מ",
+              "resolution": "ר׳ מאיר"
+            }
+          ],
+          "conditions": [
+            "כלי זכוכית שניקבו והטיף לתוכן אבר"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_74a00aa475bdd5e48e5e",
+              "quote": "הכא במאי עסקינן כגון שניקבו והטיף לתוכן אבר"
+            },
+            {
+              "source_id": "seg_74a00aa475bdd5e48e5e",
+              "quote": "ור\"מ היא דאמר הכל הולך אחר המעמיד"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "ר״מ: כלי זכוכית שניקבו והטיף לתוכם אבר — מטמא.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר\"מ",
+              "resolution": "ר׳ מאיר"
+            },
+            {
+              "role": "tanna",
+              "surface": "אמר רבן שמעון ב\"ג",
+              "resolution": "רבן שמעון בן גמליאל (מוסר השיטות)"
+            }
+          ],
+          "conditions": [
+            "כלי זכוכית שניקבו והטיף לתוכן אבר"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_74a00aa475bdd5e48e5e",
+              "quote": "ר\"מ מטמא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            },
+            {
+              "type": "supports",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "חכמים: כלי זכוכית שניקבו והטיף לתוכם אבר — מטהרים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "חכמים",
+              "resolution": "חכמים"
+            }
+          ],
+          "conditions": [
+            "כלי זכוכית שניקבו והטיף לתוכן אבר"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_74a00aa475bdd5e48e5e",
+              "quote": "וחכמים מטהרין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "a1",
+          "kind": "attribution",
+          "text": "הברייתא מוסרת את מחלוקת ר״מ וחכמים בשם רבן שמעון בן גמליאל.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רבן שמעון ב\"ג",
+              "resolution": "רבן שמעון בן גמליאל"
+            },
+            {
+              "role": "tanna",
+              "surface": "דתניא",
+              "resolution": "אנונימי (ברייתא)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_74a00aa475bdd5e48e5e",
+              "quote": "אמר רבן שמעון ב\"ג ר\"מ מטמא וחכמים מטהרין"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "הגמרא אינה מפרשת במה ״מטמא/מטהרין״ נוגע (קבלת טומאה או טהרה בטבילה) ולא מי מהשיטות מתאים לתשובה; שטיינזלץ מקשר זאת לטבילה, אך הלשון עצמה אינה מכריעה.",
+          "origin": "editorial_inference",
+          "status": "uncertain",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_74a00aa475bdd5e48e5e",
+              "quote": "ר\"מ מטמא"
+            },
+            {
+              "source_id": "seg_74a00aa475bdd5e48e5e",
+              "quote": "וחכמים מטהרין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "אלא מעתה (אם הם ככלי חרס) — שלא ייטמאו מגבן (מצידם החיצון), ומדוע שנינו שכלי חרס וכלי נתר אינם מיטמאים מגביהן ושבירתן מטהרתן?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "אלא מעתה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "תנן",
+              "resolution": "אנונימי (משנה)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8e664297239ac3d4d44f",
+              "quote": "אלא מעתה"
+            },
+            {
+              "source_id": "seg_d5bca1c2e470d607a164",
+              "quote": "לא ליטמו מגבן"
+            },
+            {
+              "source_id": "seg_d5bca1c2e470d607a164",
+              "quote": "אלמה תנן. כלי חרס וכלי נתר טומאתן שוה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "המשנה: כלי חרס וכלי נתר טומאתן שוה, מיטמאין ומטמאין מאויריהן ומאחוריהן, ואינם מיטמאין מגביהן, ושבירתן מטהרתן; ומשמע שרק הם ולא דבר אחר.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "תנן",
+              "resolution": "אנונימי (משנה)"
+            },
+            {
+              "role": "stam",
+              "surface": "הוא דטומאתן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d5bca1c2e470d607a164",
+              "quote": "ואין מיטמאין מגביהן ושבירתן מטהרתן"
+            },
+            {
+              "source_id": "seg_d5bca1c2e470d607a164",
+              "quote": "כלי נתר וכלי חרס הוא דטומאתן שוה אבל מידי אחרינא לא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "התשובה: כיון שכשנשברו יש להם תקנה (אפשר להתיך), שוו אותם חכמים לכלי מתכות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אמרי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d5bca1c2e470d607a164",
+              "quote": "דכי נשתברו יש להם תקנה שוינהו ככלי מתכות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "אלא מעתה (אם הם ככלי מתכות) יחזרו לטומאתם הישנה — והרי במשנה בכלי זכוכית ״מכאן ולהבא אין למפרע לא״.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "אלא מעתה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b10fd0b7d3a473d0d9b0",
+              "quote": "אלא מעתה יחזרו לטומאתן ישנה ככלי מתכות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u3"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "המשנה: כלי מתכות, פשוטיהן ומקבליהן טמאין, אם נשברו טהרו, ואם חזר ועשה מהם כלים חזרו לטומאתן הישנה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "דתנן",
+              "resolution": "אנונימי (משנה)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b10fd0b7d3a473d0d9b0",
+              "quote": "כלי מתכות פשוטיהן ומקבליהן טמאין נשברו טהרו חזר ועשה מהן כלים חזרו לטומאתן ישנה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q4"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "המשנה: בכלי עץ, עור, עצם וזכוכית פשוטיהן טהורין ומקבליהן טמאין; אם נשברו טהרו, ואם חזר ועשה מהם כלים מקבלין טומאה מכאן ולהבא ולא למפרע.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "תנן",
+              "resolution": "אנונימי (משנה)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b10fd0b7d3a473d0d9b0",
+              "quote": "כלי עץ וכלי עור וכלי עצם וכלי זכוכית פשוטיהן טהורין ומקבליהן טמאין"
+            },
+            {
+              "source_id": "seg_b10fd0b7d3a473d0d9b0",
+              "quote": "מקבלין טומאה מכאן ולהבא מכאן ולהבא אין למפרע לא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q4"
+            }
+          ]
+        },
+        {
+          "id": "u4",
+          "kind": "utterance",
+          "text": "התשובה: טומאת כלי זכוכית דרבנן וטומאה ישנה דרבנן; בטומאה דאורייתא החמירו חכמים (טומאה ישנה), בטומאה דרבנן לא החמירו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "טומאת כלי זכוכית דרבנן",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "אחיתו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "כלי זכוכית שנשברו וחזרו להיעשות כלים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_5dc40f67ef3a548f75eb",
+              "quote": "טומאת כלי זכוכית דרבנן וטומאה ישנה דרבנן"
+            },
+            {
+              "source_id": "seg_5dc40f67ef3a548f75eb",
+              "quote": "בטומאה דאורייתא אחיתו בה רבנן טומאה"
+            },
+            {
+              "source_id": "seg_5dc40f67ef3a548f75eb",
+              "quote": "בטומאה דרבנן לא אחיתו לה רבנן טומאה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "question",
+          "text": "לפחות פשוטי כלי זכוכית ייטמאו, שהרי פשוטי כלי מתכות דאורייתא.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "מיהא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_066d7ddea7a3bba3801f",
+              "quote": "פשוטיהן מיהא ליטמא דהא פשוטי כלי מתכות דאורייתא נינהו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u4"
+            }
+          ]
+        },
+        {
+          "id": "u5",
+          "kind": "utterance",
+          "text": "התשובה: עשו חכמים היכר, כדי שלא ישרפו עליהם תרומה וקדשים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "עבדי בהו רבנן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_066d7ddea7a3bba3801f",
+              "quote": "עבדי בהו רבנן הכירא כי היכי דלא לשרוף עלייהו תרומה וקדשים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q5"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, ההיכר הוא שפשוטי כלי זכוכית אינם מקבלים טומאה, כדי שייראה שטומאתם אינה מן התורה ולא ישרפו עליהם.",
+          "origin": "commentary_attributed",
+          "status": "stated",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_066d7ddea7a3bba3801f",
+              "quote": "עבדי בהו רבנן הכירא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u5"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Shabbat 16a:4"
+        },
+        {
+          "id": "x2",
+          "kind": "uncertainty",
+          "text": "תשובת רב אשי (16b:1) באה אחרי יחידה זו ומציעה תשובה חלופית לקושיית ״לא ליטמו מגבן״; היא מחוץ לצ׳אנק ולא נותחה כאן.",
+          "origin": "editorial_inference",
+          "status": "open_unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_34a85fcccb053846cecc",
+              "quote": "רב אשי אמר לעולם לכלי חרס דמו"
+            },
+            {
+              "source_id": "seg_d5bca1c2e470d607a164",
+              "quote": "לא ליטמו מגבן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "u3"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומן המשך היחידה אל דף טז ע״ב (רב אשי).",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אמירת ר׳ יוחנן בשם ריש לקיש והתשובות האנונימיות.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3",
+            "u4",
+            "u5"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו המשניות הנזכרות והקריאה בשטיינזלץ.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשרת ר׳ יוחנן ← ריש לקיש ושמסירת רבן שמעון בן גמליאל.",
+          "atoms": [
+            "u1",
+            "a1"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו כל הקושיות: מ״ט, טבילה, מגבן, טומאה ישנה ופשוטיהן.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3",
+            "q4",
+            "q5"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמה מחלוקת ר״מ וחכמים בברייתא.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו כל קשרי הקושיה והתשובה.",
+          "atoms": [
+            "u1",
+            "q2",
+            "u2",
+            "q3",
+            "u3",
+            "q4",
+            "u4",
+            "q5",
+            "u5",
+            "p1",
+            "p2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו מחדש כל שבעת הקטעים מול האטומים; נשארה אי-ודאות במשמעות ״מטמא/מטהרין״ ובתשובה החלופית של רב אשי שמחוץ לצ׳אנק.",
+          "atoms": [
+            "x1",
+            "x2"
+          ]
+        }
+      }
+    }
+  ]
+}
