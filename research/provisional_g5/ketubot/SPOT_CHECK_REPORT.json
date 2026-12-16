@@ -1,0 +1,201 @@
+{
+  "ticket_id": "G5",
+  "tractate": "Ketubot",
+  "sample_size": 15,
+  "sampling_design": {
+    "spread_count": 10,
+    "marker_difficult_count": 5,
+    "notes": "Blind source-first research subagent (b147adf3) read ONLY Bavli-only kt_spot_check_neutral.json (no Steinsaltz, no producer JSONL)."
+  },
+  "artifacts_sha256": {
+    "neutral_packet_outside_git_sha256": "5823476fdca1395138151ebb543547a03e76d4551423f31dd79224f1b183ec4d",
+    "blind_findings_outside_git_sha256": "64a60b7783e37d552dc1335a7d845177472c0068c89018713f1feb818fb1ee29",
+    "pre_repair_v1_jsonl_sha256": "8b640b3dab11f95e6778bc919c5244515e50a5eda2744fea827be1e2fe048ec2",
+    "repaired_provisional_jsonl_sha256": "bdf197600a3342bce26f4e9b86e7ac2300256f0129c5fd1d528be36de4eb0842"
+  },
+  "sampled_coordinates": [
+    {
+      "core_index": 136,
+      "bucket": "spread",
+      "source_id": "seg_f5f4532e7825cf59ca64",
+      "ref": "Ketubot 19b:1"
+    },
+    {
+      "core_index": 408,
+      "bucket": "spread",
+      "source_id": "seg_3b80ec30147d081b5cdb",
+      "ref": "Ketubot 30b:5"
+    },
+    {
+      "core_index": 681,
+      "bucket": "spread",
+      "source_id": "seg_46768832cac5af646916",
+      "ref": "Ketubot 43a:16"
+    },
+    {
+      "core_index": 954,
+      "bucket": "spread",
+      "source_id": "seg_d3b937b64fd16386398a",
+      "ref": "Ketubot 53a:4"
+    },
+    {
+      "core_index": 1226,
+      "bucket": "spread",
+      "source_id": "seg_11e6870d348dec468ddb",
+      "ref": "Ketubot 62b:11"
+    },
+    {
+      "core_index": 1499,
+      "bucket": "spread",
+      "source_id": "seg_7e499929190c15988fd9",
+      "ref": "Ketubot 72a:11"
+    },
+    {
+      "core_index": 1771,
+      "bucket": "spread",
+      "source_id": "seg_c86e56c6035977db905f",
+      "ref": "Ketubot 83a:4"
+    },
+    {
+      "core_index": 2044,
+      "bucket": "spread",
+      "source_id": "seg_2bdd4aa6a7940a96a1a2",
+      "ref": "Ketubot 92a:8"
+    },
+    {
+      "core_index": 2317,
+      "bucket": "spread",
+      "source_id": "seg_defd8b4bdcd499b699c0",
+      "ref": "Ketubot 101b:3"
+    },
+    {
+      "core_index": 2589,
+      "bucket": "spread",
+      "source_id": "seg_586067a4f251f683880a",
+      "ref": "Ketubot 109a:10"
+    },
+    {
+      "core_index": 216,
+      "bucket": "marker_difficult",
+      "source_id": "seg_3f08abec9be33d223b85",
+      "ref": "Ketubot 23a:4"
+    },
+    {
+      "core_index": 243,
+      "bucket": "marker_difficult",
+      "source_id": "seg_8e35bd6a9d4583e1700f",
+      "ref": "Ketubot 23b:13"
+    },
+    {
+      "core_index": 633,
+      "bucket": "marker_difficult",
+      "source_id": "seg_280e846efebd06b4f182",
+      "ref": "Ketubot 41b:5"
+    },
+    {
+      "core_index": 579,
+      "bucket": "marker_difficult",
+      "source_id": "seg_af8b64640696888bea7a",
+      "ref": "Ketubot 39a:4"
+    },
+    {
+      "core_index": 1410,
+      "bucket": "marker_difficult",
+      "source_id": "seg_a79188e1fe64587567fe",
+      "ref": "Ketubot 69a:11"
+    }
+  ],
+  "findings_and_dispositions": [
+    {
+      "source_id": "seg_f5f4532e7825cf59ca64",
+      "ref": "Ketubot 19b:1",
+      "unit_id_or_line": "unit #19",
+      "finding": "Claim c2 combined Rav Sheshet b. Rav Idi's inference with the anonymous Gemara's 'מאי טעמא' question and 'כיון דעולה הוא...' rationale.",
+      "severity": "role_and_qa_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Scoped c2 strictly to Rav Sheshet b. Rav Idi's inference, added Stam question q2 ('מאי טעמא'), Stam rationale claim c4 ('כיון דעולה הוא אעולה לא חתמי'), and relation r6 (c4 answers q2)."
+    },
+    {
+      "source_id": "seg_3f08abec9be33d223b85",
+      "ref": "Ketubot 23a:4",
+      "unit_id_or_line": "unit #32",
+      "finding": "Disputed 'איפוך' position p2 (Rav Ashi) carried status='asserted' instead of 'disputed'.",
+      "severity": "status_precision",
+      "disposition": "repaired_v2",
+      "action_taken": "Updated p2.status to 'disputed'."
+    },
+    {
+      "source_id": "seg_8e35bd6a9d4583e1700f",
+      "ref": "Ketubot 23b:13",
+      "unit_id_or_line": "unit #36",
+      "finding": "Positions p1..p4 had reporting_speaker='סתמא דמתניתין' rather than 'סתמא דגמרא', p4 merged transmitter רשב\"ג with holder רבי שמעון בן הסגן, p2/p3/p4 had status='asserted', and opening Mishnah clause was missing a dedicated position.",
+      "severity": "role_status_and_coverage_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Normalized p1..p4 reporting_speaker='סתמא דגמרא', split p4 (holder='רבי שמעון בן הסגן', transmitter='רבן שמעון בן גמליאל'), set p2/p3/p4 status='disputed', and added opening Mishnah position p5."
+    },
+    {
+      "source_id": "seg_af8b64640696888bea7a",
+      "ref": "Ketubot 39a:4",
+      "unit_id_or_line": "unit #73",
+      "finding": "Question q1 swallowed Mar b. Rav Ashi's parallel dilemma ('מר בר רב אשי בעי לה הכי...') and final 'תיקו'.",
+      "severity": "qa_and_uncertainty_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Scoped q1 to Rava's dilemma, added open question q2 (holder='מר בר רב אשי'), and added explicit 'תיקו' claim c3 (status='uncertain')."
+    },
+    {
+      "source_id": "seg_a79188e1fe64587567fe",
+      "ref": "Ketubot 69a:11",
+      "unit_id_or_line": "unit #159",
+      "finding": "Retracted position u159_p2 (אמימר) had status='asserted', u159_p3 (רב אשי) had reporting_speaker='רב אשי' and merged 'ואף אמימר הדר ביה', and Rav Minyumi b. Rav Nihumi's supporting eyewitness report was unextracted.",
+      "severity": "retraction_and_role_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Set u159_p2.status='retracted', scoped u159_p3 with reporting_speaker='סתמא דגמרא', added u159_c3 ('ואף אמימר הדר ביה') and u159_c4 (Rav Minyumi eyewitness report), linked by retracts/supports relations u159_r4 and u159_r5."
+    },
+    {
+      "source_id": "seg_2bdd4aa6a7940a96a1a2",
+      "ref": "Ketubot 92a:8",
+      "unit_id_or_line": "unit #223",
+      "finding": "Question u223_q1 derived from Rabbah's case-ruling on 92a:8, but Rabbah's ruling itself lacked an explicit position entry alongside u223_c1.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added position u223_p1 (holder='רבה', reporting_speaker='סתמא דגמרא') anchored to seg_2bdd4aa6a7940a96a1a2 and relation u223_r2 (u223_q1 derives_from u223_p1)."
+    },
+    {
+      "source_id": "seg_defd8b4bdcd499b699c0",
+      "ref": "Ketubot 101b:3",
+      "unit_id_or_line": "unit #248",
+      "finding": "Position u248_p5 (חכמים) had reporting_speaker='חכמים' and status='asserted' without transmitter 'רבי יוחנן', and Rabbah b. Bar Chana's okimta ('אמר רבה בר בר חנה א\"ר יוחנן זו דברי רבי מנחם סתימתאה') lacked a separate qualification claim.",
+      "severity": "role_and_qualification_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Normalized u248_p5 (reporting_speaker='סתמא דגמרא', transmitter='רבי יוחנן', status='disputed'), added okimta claim u248_c4 (holder='רבי יוחנן', transmitter='רבה בר בר חנה', reporting_speaker='סתמא דגמרא'), and linked u248_r4 (u248_c4 qualifies u248_p4)."
+    },
+    {
+      "source_id": "remaining_8_coordinates",
+      "ref": "30b:5, 41b:5, 43a:16, 53a:4, 62b:11, 72a:11, 83a:4, 109a:10",
+      "unit_id_or_line": "units #59, #81, #84, #113, #142, #168, #196, #275",
+      "finding": "Blind boundary placements, speakers, Stam/baraita distinctions, and clause decompositions aligned with producer records.",
+      "severity": "ok",
+      "disposition": "verified",
+      "action_taken": "No change needed."
+    }
+  ],
+  "summary": {
+    "total_sampled": 15,
+    "verified_without_change": 8,
+    "coordinates_repaired_in_v2": 7,
+    "units_repaired_in_v2": 7,
+    "unresolved_material_errors": 0,
+    "validation_after_repair": {
+      "check_g1_passed": true,
+      "validate_candidate_passed": true,
+      "evidence_unique": 1920,
+      "evidence_ambiguous": 0,
+      "evidence_absent": 0,
+      "commentary_leakage": 0,
+      "unlinked_questions": 0,
+      "bad_holders": 0,
+      "covered": 2726,
+      "total": 2726
+    }
+  }
+}
