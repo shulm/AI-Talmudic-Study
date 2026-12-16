@@ -1,0 +1,192 @@
+{
+  "ticket_id": "G5",
+  "tractate": "Bekhorot",
+  "sample_size": 15,
+  "sampling_design": {
+    "spread_count": 10,
+    "marker_difficult_count": 5,
+    "notes": "Blind source-first research subagent (3b5a31a5) read ONLY Bavli-only bk_spot_check_neutral.json (no Steinsaltz, no producer JSONL)."
+  },
+  "artifacts_sha256": {
+    "neutral_packet_outside_git_sha256": "51b6658b64f77b1de6396455c842125fe7253956604c233c93c2b5e4fc93f401",
+    "blind_findings_outside_git_sha256": "43acb8c4997401180100f92491468591d89fbfe6f7a295d55c6293ba170a5fa3",
+    "pre_repair_v1_jsonl_sha256": "f414453fbc6755d43f0972d6fe0b892e475d3cf97d5899b0e6dd0a37fedc893f",
+    "repaired_provisional_jsonl_sha256": "33b3d93ddf3f6c121c18fe62d22195bbf9d45830872ded5b9ed7915b4e194eae"
+  },
+  "sampled_coordinates": [
+    {
+      "core_index": 65,
+      "bucket": "spread",
+      "source_id": "seg_100e70d75b9d22b429e4",
+      "ref": "Bekhorot 22a:4"
+    },
+    {
+      "core_index": 197,
+      "bucket": "spread",
+      "source_id": "seg_fc02ff401b6917270b98",
+      "ref": "Bekhorot 27a:3"
+    },
+    {
+      "core_index": 329,
+      "bucket": "spread",
+      "source_id": "seg_b4cc886171b19e4e42c1",
+      "ref": "Bekhorot 31b:10"
+    },
+    {
+      "core_index": 460,
+      "bucket": "spread",
+      "source_id": "seg_43f9f8f5971d5b9183e8",
+      "ref": "Bekhorot 35a:18"
+    },
+    {
+      "core_index": 592,
+      "bucket": "spread",
+      "source_id": "seg_8d6c40bdcad4e7331121",
+      "ref": "Bekhorot 38b:7"
+    },
+    {
+      "core_index": 723,
+      "bucket": "spread",
+      "source_id": "seg_e9384c2026cf3c238bfc",
+      "ref": "Bekhorot 42a:5"
+    },
+    {
+      "core_index": 855,
+      "bucket": "spread",
+      "source_id": "seg_7655d13c0989c9e4272c",
+      "ref": "Bekhorot 45b:5"
+    },
+    {
+      "core_index": 987,
+      "bucket": "spread",
+      "source_id": "seg_b75558ff0a7710587fff",
+      "ref": "Bekhorot 50a:2"
+    },
+    {
+      "core_index": 1118,
+      "bucket": "spread",
+      "source_id": "seg_b9b2cb845e1f30437e16",
+      "ref": "Bekhorot 55a:6"
+    },
+    {
+      "core_index": 1250,
+      "bucket": "spread",
+      "source_id": "seg_67d4265046796661a0da",
+      "ref": "Bekhorot 59b:3"
+    },
+    {
+      "core_index": 44,
+      "bucket": "marker_difficult",
+      "source_id": "seg_64011f38f1844321a6b7",
+      "ref": "Bekhorot 20b:7"
+    },
+    {
+      "core_index": 285,
+      "bucket": "marker_difficult",
+      "source_id": "seg_b15fc17dca6dd725b2cb",
+      "ref": "Bekhorot 30a:13"
+    },
+    {
+      "core_index": 59,
+      "bucket": "marker_difficult",
+      "source_id": "seg_da39b3256aaac5aea7da",
+      "ref": "Bekhorot 21b:8"
+    },
+    {
+      "core_index": 119,
+      "bucket": "marker_difficult",
+      "source_id": "seg_69f368f2964a049c9648",
+      "ref": "Bekhorot 24b:4"
+    },
+    {
+      "core_index": 1106,
+      "bucket": "marker_difficult",
+      "source_id": "seg_0b655a82341b22d2d681",
+      "ref": "Bekhorot 54b:9"
+    }
+  ],
+  "findings_and_dispositions": [
+    {
+      "source_id": "seg_64011f38f1844321a6b7, seg_da39b3256aaac5aea7da",
+      "ref": "Bekhorot 20b:7, 21b:8",
+      "unit_id_or_line": "unit #4",
+      "finding": "Disputed R. Yehoshua / R. Akiva positions on 20b:7 carried status='asserted' instead of 'disputed' alongside Stam's 'איפוך' claim c1, and 21b:8 omitted the supporting baraita claim and 'תיובתא' question prior to c3.",
+      "severity": "status_and_grounding_precision",
+      "disposition": "repaired_v2",
+      "action_taken": "Scoped c1 to 'אלא איפוך', set p1/p2 status='disputed', and added baraita claim c4, question q4 ('לימא תיהוי תיובתא...'), and relations r12/r13."
+    },
+    {
+      "source_id": "seg_b4cc886171b19e4e42c1",
+      "ref": "Bekhorot 31b:10",
+      "unit_id_or_line": "unit #21",
+      "finding": "Dictum c2 ('כל תלמיד חכם שאומרים דבר שמועה מפיו...') had holder='סתמא דגמרא' instead of holder='רבי שמעון בן יוחי', transmitter='רבי יוחנן', and omitted David's prayer claim.",
+      "severity": "attribution_and_transmission",
+      "disposition": "repaired_v2",
+      "action_taken": "Set c2.holder='רבי שמעון בן יוחי', c2.transmitter='רבי יוחנן' with full attribution quote, and added David claim c4 + relation r9."
+    },
+    {
+      "source_id": "seg_8d6c40bdcad4e7331121",
+      "ref": "Bekhorot 38b:7",
+      "unit_id_or_line": "unit #37",
+      "finding": "Answer claim c2 ('איהו נמי מורה ובא הוה מעיקרא:') lacked the cited R. Abba / Rav Huna objection question and transmitted rule.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added question q4, transmitted position p4 (holder='רב הונא', transmitter='רבי אבא'), and relations r7/r8."
+    },
+    {
+      "source_id": "seg_7655d13c0989c9e4272c",
+      "ref": "Bekhorot 45b:5",
+      "unit_id_or_line": "unit #55",
+      "finding": "Mishnah dissenters R. Shimon b. Gamliel (p2) and R. Elazar (p3) carried reporting_speaker='סתמא דמתניתין' rather than 'סתמא דגמרא'.",
+      "severity": "role_normalization",
+      "disposition": "repaired_v2",
+      "action_taken": "Normalized p2.reporting_speaker and p3.reporting_speaker to 'סתמא דגמרא'."
+    },
+    {
+      "source_id": "seg_b75558ff0a7710587fff",
+      "ref": "Bekhorot 50a:2",
+      "unit_id_or_line": "unit #64",
+      "finding": "Stam arithmetic emendation p2 ('אלא דל זוזא ושתותא...') was attributed to holder='רבי יוחנן' instead of 'סתמא דגמרא' and omitted the rejected calculation step ('אלא דל שתותא וזוזא...').",
+      "severity": "attribution_and_rejected_alternative",
+      "disposition": "repaired_v2",
+      "action_taken": "Corrected p2.holder to 'סתמא דגמרא' with full emendation quote, added rejected claim c5, objection q5, and relations r5/r6."
+    },
+    {
+      "source_id": "seg_0b655a82341b22d2d681",
+      "ref": "Bekhorot 54b:9",
+      "unit_id_or_line": "unit #69",
+      "finding": "Alternative resolutions c4 ('הדר ביה רבא מההיא ואיבעית אימא חדא מיניה רב פפא אמרה:') were merged under status='asserted' without a separate retracted claim for Rava's prior ruling.",
+      "severity": "retraction_and_variant_precision",
+      "disposition": "repaired_v2",
+      "action_taken": "Separated c4 ('הדר ביה רבא מההיא', status='uncertain') and c6 ('ואיבעית אימא חדא מיניה רב פפא אמרה', status='uncertain'), added retracted Rava claim c5 (status='retracted'), and linked r5/r6."
+    },
+    {
+      "source_id": "remaining_8_coordinates",
+      "ref": "22a:4, 27a:3, 30a:13, 24b:4, 35a:18, 42a:5, 55a:6, 59b:3",
+      "unit_id_or_line": "units #5, #6, #11, #19, #28, #47, #71, #76",
+      "finding": "Blind boundary placements, speakers, 'חד אמר... וחד אמר...', 'ואמרי לה', and 'תיקו' uncertainty flags aligned with producer records.",
+      "severity": "ok",
+      "disposition": "verified",
+      "action_taken": "No change needed."
+    }
+  ],
+  "summary": {
+    "total_sampled": 15,
+    "verified_without_change": 8,
+    "coordinates_repaired_in_v2": 7,
+    "units_repaired_in_v2": 6,
+    "unresolved_material_errors": 0,
+    "validation_after_repair": {
+      "check_g1_passed": true,
+      "validate_candidate_passed": true,
+      "evidence_unique": 700,
+      "evidence_ambiguous": 0,
+      "evidence_absent": 0,
+      "commentary_leakage": 0,
+      "unlinked_questions": 0,
+      "bad_holders": 0,
+      "covered": 1316,
+      "total": 1316
+    }
+  }
+}
