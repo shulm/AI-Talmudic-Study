@@ -1,0 +1,3798 @@
+{
+  "source_sha256": "dd24d48aef18159564471380f7ba200302cc9889b22380aef724d2fb086a9d38",
+  "units": [
+    {
+      "id": "Berakhot_012_u01",
+      "source_ids": [
+        "seg_d585f82a4cf8b086e4e1"
+      ],
+      "title_he": "כיסוי הלב לתפילה",
+      "summary_he": "בהמשך לדין הטלית החגורה על המתניים לקריאת שמע נאמר שלתפילה נדרש שיכסה את לבו.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "היחידה ממשיכה את הסוגיה מעמוד 24ב: אחרי הדין בטלית החגורה על המתניים לענין קריאת שמע בא כאן הדין לענין תפילה.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d585f82a4cf8b086e4e1",
+              "quote": "אבל לתפלה עד שיכסה את לבו"
+            },
+            {
+              "source_id": "seg_ed08a9554d0aab5ba7f8",
+              "quote": "היתה טליתו חגורה לו על מתניו מותר לקרות ק\"ש"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "לענין תפילה, בשונה מקריאת שמע, אין די בחגורה על המתניים עד שיכסה את לבו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אבל לתפלה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "תפילה (בניגוד לק\"ש)",
+            "בהקשר של טלית החגורה על המתניים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_d585f82a4cf8b086e4e1",
+              "quote": "אבל לתפלה עד שיכסה את לבו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "b1"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, טעם החומרה הוא הפנייה הישירה אל ה' בתפילה, המחייבת לבוש הולם.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d585f82a4cf8b086e4e1",
+              "quote": "אבל לתפלה עד שיכסה את לבו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c1"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 25a:1"
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "לא מפורש מי הדובר: המשך דברי רב הונא, המשך הברייתא שבסוף עמוד 24ב, או קול סתמי. נרשם כקול סתמי.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d585f82a4cf8b086e4e1",
+              "quote": "אבל לתפלה עד שיכסה את לבו"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין דובר מפורש בקטע; המשפט נרשם כטענה בקול סתמי.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "c1",
+            "c2"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שרשרת מסירה מורכבת או ייחוס מסופק ביחידה; הדוברים נרשמו ישירות באטומים.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שאלה: הקטע הוא קביעה הלכתית קצרה ללא דיון.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין מחלוקת בקטע; מובאת הלכה אחת בלבד.",
+          "atoms": []
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נבדקו כל קטעי הליבה של היחידה ונרשמו אי-הוודאויות שנותרו.",
+          "atoms": [
+            "n1"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, קושיה, תמיכה ועמדה בין האטומים של היחידה.",
+          "atoms": [
+            "c1",
+            "c2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_012_u02",
+      "source_ids": [
+        "seg_9e843e21ee24588b5c03"
+      ],
+      "title_he": "שכח ונכנס בתפילין לבית הכסא",
+      "summary_he": "רב הונא: מניח ידו על התפילין עד שיגמור; רב נחמן בר יצחק מפרש עד עמוד ראשון, ואינו פוסק מיד משום הסכנה שבברייתא של רשב\"ג.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "רב הונא: מי ששכח ונכנס בתפילין לבית הכסא מניח ידו עליהן עד שיגמור.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "א\"ר הונא",
+              "resolution": "רב הונא"
+            }
+          ],
+          "conditions": [
+            "שכח ונכנס בתפילין לבית הכסא"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_9e843e21ee24588b5c03",
+              "quote": "וא\"ר הונא שכח ונכנס בתפילין לבית הכסא מניח ידו עליהן עד שיגמור"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "האם אפשר שהכוונה עד שיגמור את כל צרכיו?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ס\"ד",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "ס\"ד",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9e843e21ee24588b5c03",
+              "quote": "עד שיגמור ס\"ד"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "רב נחמן בר יצחק, כפי שהגמרא מצטטת: עד שיגמור עמוד ראשון.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "ר\"נ בר יצחק",
+              "resolution": "רב נחמן בר יצחק"
+            },
+            {
+              "role": "stam",
+              "surface": "אלא כדאמר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "עמוד ראשון בלבד"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_9e843e21ee24588b5c03",
+              "quote": "כדאמר ר\"נ בר יצחק עד שיגמור עמוד ראשון"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "מדוע לא יפסיק מיד ויקום?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ולפסוק לאלתר וליקום",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "ולפסוק לאלתר וליקום",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9e843e21ee24588b5c03",
+              "quote": "ולפסוק לאלתר וליקום"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "התשובה: משום דברי רשב\"ג.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "משום דרשב\"ג",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "משום דרשב\"ג",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "דרשב\"ג",
+              "resolution": "רבן שמעון בן גמליאל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9e843e21ee24588b5c03",
+              "quote": "משום דרשב\"ג"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "רשב\"ג בברייתא: עמוד החוזר מביא את האדם לידי הדרוקן, וסילון החוזר מביא לידי ירקון.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רשב\"ג",
+              "resolution": "רבן שמעון בן גמליאל"
+            },
+            {
+              "role": "stam",
+              "surface": "דתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9e843e21ee24588b5c03",
+              "quote": "רשב\"ג אומר עמוד החוזר מביא את האדם לידי הדרוקן"
+            },
+            {
+              "source_id": "seg_9e843e21ee24588b5c03",
+              "quote": "סילון החוזר מביא את האדם לידי ירקון"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, מדובר בעצירת צואה ובעצירת קילוח מי רגלים, ובשל סכנת המחלה לא חייבוהו לצאת באמצע.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9e843e21ee24588b5c03",
+              "quote": "עמוד החוזר מביא את האדם לידי הדרוקן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u3"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 25a:2"
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "היחידה מתחילה ומסתיימת בתוך הצ'אנק ואין בה המשך מוצהר אל קטעי ההקשר.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "c1",
+            "c2"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שרשרת מסירה מורכבת או ייחוס מסופק ביחידה; הדוברים נרשמו ישירות באטומים.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "q1",
+            "q2"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין מחלוקת בין בעלי דעות; רב נחמן בר יצחק מובא כפירוש לדברי רב הונא.",
+          "atoms": []
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נבדק שכל פסוקית בקטע 2 מיוצגת: דברי רב הונא, הקושיה, פירוש רב נחמן, השאלה, התשובה והברייתא.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, קושיה, תמיכה ועמדה בין האטומים של היחידה.",
+          "atoms": [
+            "q1",
+            "u2",
+            "c1",
+            "u3",
+            "c2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_012_u03",
+      "source_ids": [
+        "seg_851db7df42ffd7411fd9",
+        "seg_9e60ad16aafc01e0a70e"
+      ],
+      "title_he": "צואה על בשרו או ידו בבית הכסא",
+      "summary_he": "רב הונא מתיר לקרוא ק\"ש ורב חסדא אוסר; רבא מבאר שטעם רב הונא מ\"כל הנשמה תהלל יה\", וטעם רב חסדא מ\"כל עצמותי תאמרנה\".",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "נפתחת מחלוקת בשני מקרים: צואה על בשרו, או ידו מונחת בבית הכסא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אתמר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "צואה על בשרו",
+            "או ידו מונחת בבית הכסא"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_851db7df42ffd7411fd9",
+              "quote": "אתמר צואה על בשרו או ידו מונחת בבית הכסא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "רב הונא: מותר לקרוא ק\"ש.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רב הונא",
+              "resolution": "רב הונא"
+            }
+          ],
+          "conditions": [
+            "צואה על בשרו או ידו בבית הכסא"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_851db7df42ffd7411fd9",
+              "quote": "רב הונא אמר מותר לקרות ק\"ש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "רב חסדא: אסור לקרוא ק\"ש.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רב חסדא",
+              "resolution": "רב חסדא"
+            }
+          ],
+          "conditions": [
+            "צואה על בשרו או ידו בבית הכסא"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_851db7df42ffd7411fd9",
+              "quote": "רב חסדא אמר אסור לקרות ק\"ש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "רבא: מה טעמו של רב הונא?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רבא",
+              "resolution": "רבא"
+            },
+            {
+              "role": "questioner",
+              "surface": "מ\"ט דרב הונא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_851db7df42ffd7411fd9",
+              "quote": "מ\"ט דרב הונא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "רבא: טעם רב הונא מן הפסוק \"כל הנשמה תהלל יה\".",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רבא",
+              "resolution": "רבא"
+            },
+            {
+              "role": "answerer",
+              "surface": "אמר רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_851db7df42ffd7411fd9",
+              "quote": "דכתיב (תהלים קנ, ו) כל הנשמה תהלל יה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "supports",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, הפסוק נדרש על הנשימה: כשהפה המהלל במקום טהור, מצב שאר האברים אינו מעכב.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_851db7df42ffd7411fd9",
+              "quote": "כל הנשמה תהלל יה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u1"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 25a:3"
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "חזרה על שיטת רב חסדא לשם בירור טעמו: אסור לקרוא ק\"ש.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ורב חסדא אמר",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "holder",
+              "surface": "רב חסדא",
+              "resolution": "רב חסדא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9e60ad16aafc01e0a70e",
+              "quote": "ורב חסדא אמר אסור לקרות ק\"ש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "cites",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "מה טעמו של רב חסדא?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מ\"ט דרב חסדא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "מ\"ט דרב חסדא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9e60ad16aafc01e0a70e",
+              "quote": "מ\"ט דרב חסדא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "טעם רב חסדא מן הפסוק \"כל עצמותי תאמרנה ה' מי כמוך\".",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "דכתיב",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "דכתיב",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9e60ad16aafc01e0a70e",
+              "quote": "כל עצמותי תאמרנה ה' מי כמוך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            },
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, ההילול מוטל על הגוף כולו, ולכן די באבר אחד שאינו נקי כדי לאסור.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9e60ad16aafc01e0a70e",
+              "quote": "כל עצמותי תאמרנה ה' מי כמוך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c4"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 25a:4"
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "בקטע 4 לא מפורש אם הנימוק לרב חסדא הוא המשך דברי רבא או קול סתמי; נרשם כקול סתמי.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9e60ad16aafc01e0a70e",
+              "quote": "מ\"ט דרב חסדא"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "היחידה מתחילה ומסתיימת בתוך הצ'אנק ואין בה המשך מוצהר אל קטעי ההקשר.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "u1"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שרשרת מסירה מורכבת או ייחוס מסופק ביחידה; הדוברים נרשמו ישירות באטומים.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "q1",
+            "q2"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נבדקו כל קטעי הליבה של היחידה ונרשמו אי-הוודאויות שנותרו.",
+          "atoms": [
+            "n1"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, קושיה, תמיכה ועמדה בין האטומים של היחידה.",
+          "atoms": [
+            "p1",
+            "p2",
+            "u1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_012_u04",
+      "source_ids": [
+        "seg_7daa3fca25c4f0546640",
+        "seg_6e7cd541c43639be47af",
+        "seg_13a2102b616423f982de",
+        "seg_47a216d4c64cf91de91b"
+      ],
+      "title_he": "ריח רע שיש לו עיקר ושאין לו עיקר",
+      "summary_he": "מחלוקת רב הונא ורב חסדא במרחק מריח רע שיש לו עיקר; מובאת ברייתא כרב חסדא, רבא קובע שאין הלכה כמותה אלא כברייתא אחרת, ורב ששת נשאל על ריח שאין לו עיקר.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "נפתחת מחלוקת בדין ריח רע שיש לו עיקר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אתמר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "ריח רע שיש לו עיקר"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_7daa3fca25c4f0546640",
+              "quote": "אתמר ריח רע שיש לו עיקר"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "רב הונא: מרחיק ארבע אמות וקורא ק\"ש.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רב הונא",
+              "resolution": "רב הונא"
+            }
+          ],
+          "conditions": [
+            "ריח רע שיש לו עיקר"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_7daa3fca25c4f0546640",
+              "quote": "רב הונא אמר מרחיק ד' אמות וקורא ק\"ש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "רב חסדא: מרחיק ארבע אמות ממקום שפסק הריח וקורא ק\"ש.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רב חסדא",
+              "resolution": "רב חסדא"
+            }
+          ],
+          "conditions": [
+            "ריח רע שיש לו עיקר"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_7daa3fca25c4f0546640",
+              "quote": "רב חסדא אמר מרחיק ד' אמות ממקום שפסק הריח וקורא ק\"ש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, ארבע האמות של רב הונא נמדדות ממקור הריח, ושל רב חסדא מקצה התפשטותו.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7daa3fca25c4f0546640",
+              "quote": "רב הונא אמר מרחיק ד' אמות וקורא ק\"ש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "p1"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 25a:5"
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "יש ברייתא השנויה כשיטת רב חסדא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "תניא כותיה דרב חסדא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6e7cd541c43639be47af",
+              "quote": "תניא כותיה דרב חסדא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "הברייתא: אין לקרוא ק\"ש כנגד צואת אדם, כלבים, חזירים, תרנגולים, או צואת אשפה שריחה רע.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "לא יקרא אדם",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6e7cd541c43639be47af",
+              "quote": "לא יקרא אדם ק\"ש לא כנגד צואת אדם ולא כנגד צואת כלבים ולא כנגד צואת חזירים ולא כנגד צואת תרנגולים ולא כנגד צואת אשפה שריחה רע"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "הברייתא: בהפרש גובה של עשרה טפחים, למעלה או למטה, יושב בצדו וקורא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ואם היה מקום",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "מקום גבוה או נמוך עשרה טפחים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_6e7cd541c43639be47af",
+              "quote": "ואם היה מקום גבוה עשרה טפחים או נמוך עשרה טפחים יושב בצדו וקורא ק\"ש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "הברייתא: בלא הפרש כזה מרחיק מלוא עיניו, והוא הדין לתפילה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ואם לאו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "אין הפרש גובה של עשרה טפחים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_6e7cd541c43639be47af",
+              "quote": "ואם לאו מרחיק מלא עיניו וכן לתפלה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u4",
+          "kind": "utterance",
+          "text": "הברייתא: מריח רע שיש לו עיקר מרחיק ארבע אמות ממקום הריח וקורא ק\"ש.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ריח רע שיש לו עיקר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "ריח רע שיש לו עיקר"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_6e7cd541c43639be47af",
+              "quote": "ריח רע שיש לו עיקר מרחיק ד' אמות ממקום הריח וקורא ק\"ש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p2"
+            },
+            {
+              "type": "supports",
+              "target": "c3"
+            }
+          ]
+        },
+        {
+          "id": "u5",
+          "kind": "utterance",
+          "text": "רבא: אין הלכה כברייתא זו (ובנוסח שבסוגריים: בכל השמועות הללו), אלא כברייתא אחרת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_13a2102b616423f982de",
+              "quote": "אמר רבא לית הלכתא כי הא מתניתא (בכל הני שמעתתא) אלא כי הא דתניא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u6",
+          "kind": "utterance",
+          "text": "הברייתא השנייה: אין לקרוא ק\"ש כנגד צואת אדם, חזירים וכלבים בזמן שנתן עורות לתוכן.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "דתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "בזמן שנתן עורות לתוכן"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_13a2102b616423f982de",
+              "quote": "לא יקרא אדם ק\"ש לא כנגד צואת אדם ולא כנגד צואת חזירים ולא כנגד צואת כלבים בזמן שנתן עורות לתוכן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u5"
+            },
+            {
+              "type": "alternative_to",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "ריח רע שאין לו עיקר, מה דינו?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "בעו מיניה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "addressee",
+              "surface": "מרב ששת",
+              "resolution": "רב ששת"
+            }
+          ],
+          "conditions": [
+            "ריח רע שאין לו עיקר"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_47a216d4c64cf91de91b",
+              "quote": "בעו מיניה מרב ששת ריח רע שאין לו עיקר מהו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u7",
+          "kind": "utterance",
+          "text": "רב ששת משיב בהצבעה על מחצלות בית המדרש, שעליהן אלה ישנים ואלה לומדים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר להו",
+              "resolution": "רב ששת"
+            },
+            {
+              "role": "answerer",
+              "surface": "אמר להו",
+              "resolution": "רב ששת"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_47a216d4c64cf91de91b",
+              "quote": "אמר להו אתו חזו הני ציפי דבי רב דהני גנו והני גרסי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "ההיתר הוא בדברי תורה, אבל לא בקריאת שמע.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וה\"מ",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "דברי תורה ולא ק\"ש"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_47a216d4c64cf91de91b",
+              "quote": "וה\"מ בדברי תורה אבל בק\"ש לא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u7"
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "claim",
+          "text": "אף בדברי תורה ההיתר נאמר רק בריח הבא מחבירו, ולא בריח של עצמו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "לא אמרן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "ריח של חבירו בלבד"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_47a216d4c64cf91de91b",
+              "quote": "ודברי תורה נמי לא אמרן אלא דחבריה אבל דידיה לא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "c4"
+            }
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, ריח שאין לו עיקר הוא ריח בלא מקור נראה, כגון נפיחה, ומעשה המחצלות מלמד שאין חוששים לו בלימוד.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_47a216d4c64cf91de91b",
+              "quote": "ריח רע שאין לו עיקר מהו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u7"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 25a:8"
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "לא מפורש אם ההגבלות \"וה\"מ בדברי תורה\" ו\"ודברי תורה נמי לא אמרן\" הן המשך דברי רב ששת או הערת הגמרא; נרשמו כקול סתמי.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_47a216d4c64cf91de91b",
+              "quote": "וה\"מ בדברי תורה אבל בק\"ש לא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "n2",
+          "kind": "uncertainty",
+          "text": "היקף דחיית רבא לא מפורש (המילים \"בכל הני שמעתתא\" באות בסוגריים), ובפרט יחסה למחלוקת רב הונא ורב חסדא בריח שיש לו עיקר; לא הוכרע.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_13a2102b616423f982de",
+              "quote": "אמר רבא לית הלכתא כי הא מתניתא"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "היחידה מתחילה ומסתיימת בתוך הצ'אנק ואין בה המשך מוצהר אל קטעי ההקשר.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3",
+            "u4",
+            "u5",
+            "u6",
+            "u7"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "c6"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שרשרת מסירה מורכבת או ייחוס מסופק ביחידה; הדוברים נרשמו ישירות באטומים.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "q1"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נבדקו כל קטעי הליבה של היחידה ונרשמו אי-הוודאויות שנותרו.",
+          "atoms": [
+            "n1",
+            "n2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, קושיה, תמיכה ועמדה בין האטומים של היחידה.",
+          "atoms": [
+            "p1",
+            "p2",
+            "c2",
+            "c3",
+            "u2",
+            "u3",
+            "u4",
+            "u5",
+            "u6",
+            "u7",
+            "c4",
+            "c5",
+            "c6"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_012_u05",
+      "source_ids": [
+        "seg_d2c636cd25a3c6f91884",
+        "seg_85fe7076a20236ba2b0f",
+        "seg_adc65451e690d83c6767",
+        "seg_a4bf1ee771432906882c"
+      ],
+      "title_he": "צואה עוברת ופי חזיר",
+      "summary_he": "אביי מתיר לקרוא כנגד צואה עוברת ומביא ראיה ממשנת הטמא תחת האילן; רבא מחלק שטומאת מצורע תלויה בקביעות ואוסר מ\"והיה מחניך קדוש\"; רב פפא אומר שפי חזיר כצואה עוברת.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "נפתחת מחלוקת בדין צואה עוברת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אתמר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "צואה עוברת"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_d2c636cd25a3c6f91884",
+              "quote": "אתמר צואה עוברת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "אביי: מותר לקרוא ק\"ש.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אביי",
+              "resolution": "אביי"
+            }
+          ],
+          "conditions": [
+            "צואה עוברת"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_d2c636cd25a3c6f91884",
+              "quote": "אביי אמר מותר לקרות ק\"ש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "רבא: אסור לקרוא ק\"ש.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [
+            "צואה עוברת"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_d2c636cd25a3c6f91884",
+              "quote": "רבא אמר אסור לקרות ק\"ש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "אביי: מנין אני אומר את ההלכה הזו?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר אביי",
+              "resolution": "אביי"
+            },
+            {
+              "role": "questioner",
+              "surface": "מנא אמינא לה",
+              "resolution": "אביי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_85fe7076a20236ba2b0f",
+              "quote": "אמר אביי מנא אמינא לה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "המשנה שמביא אביי: כשהטמא עומד תחת האילן והטהור עובר, הטהור נטמא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר אביי",
+              "resolution": "אביי"
+            },
+            {
+              "role": "tanna",
+              "surface": "דתנן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_85fe7076a20236ba2b0f",
+              "quote": "דתנן הטמא עומד תחת האילן והטהור עובר טמא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "המשנה: כשהטהור עומד תחת האילן והטמא עובר, טהור; ואם עמד הטמא, טמא; וכן באבן המנוגעת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "דתנן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_85fe7076a20236ba2b0f",
+              "quote": "טהור עומד תחת האילן וטמא עובר טהור ואם עמד טמא וכן באבן המנוגעת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "supports",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, הראיה היא שטומאה מתפשטת במקום רק כשמקורה קבוע ולא כשהוא עובר, ואביי מדמה לכך צואה עוברת.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_85fe7076a20236ba2b0f",
+              "quote": "טהור עומד תחת האילן וטמא עובר טהור"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p1"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 25a:10"
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "תשובת רבא: שם הדבר תלוי בקביעות, שנאמר \"בדד ישב מחוץ למחנה מושבו\".",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ורבא",
+              "resolution": "רבא"
+            },
+            {
+              "role": "answerer",
+              "surface": "ורבא אמר לך",
+              "resolution": "רבא"
+            },
+            {
+              "role": "stam",
+              "surface": "אמר לך",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "טומאת מצורע תלויה בקביעות"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_adc65451e690d83c6767",
+              "quote": "ורבא אמר לך התם בקביעותא תליא מילתא דכתיב (ויקרא יג, מו) בדד ישב מחוץ למחנה מושבו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "refutes",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "כאן התורה דרשה \"והיה מחניך קדוש\", ותנאי זה אינו מתקיים כשיש צואה אף אם היא עוברת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ורבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [
+            "צואה עוברת"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_adc65451e690d83c6767",
+              "quote": "הכא (דברים כג, טו) והיה מחניך קדוש אמר רחמנא והא ליכא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "u4",
+          "kind": "utterance",
+          "text": "רב פפא: פי חזיר דינו כצואה עוברת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "א\"ר פפא",
+              "resolution": "רב פפא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a4bf1ee771432906882c",
+              "quote": "א\"ר פפא פי חזיר כצואה עוברת דמי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "הרי זה פשוט, ומה חידש רב פפא?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "פשיטא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "פשיטא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a4bf1ee771432906882c",
+              "quote": "פשיטא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u4"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "נצרך לומר זאת אף כשהחזיר עלה זה עתה מן הנהר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "לא צריכא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "stam",
+              "surface": "לא צריכא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "חזיר שעלה מן הנהר"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_a4bf1ee771432906882c",
+              "quote": "לא צריכא אע\"ג דסליק מנהרא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "דברי רב פפא מדמים פי חזיר לצואה עוברת, אך הקטע אינו מפרש אם לדעתו הדין כאביי או כרבא.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a4bf1ee771432906882c",
+              "quote": "א\"ר פפא פי חזיר כצואה עוברת דמי"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "היחידה מתחילה ומסתיימת בתוך הצ'אנק ואין בה המשך מוצהר אל קטעי ההקשר.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3",
+            "u4"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שרשרת מסירה מורכבת או ייחוס מסופק ביחידה; הדוברים נרשמו ישירות באטומים.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "q1",
+            "q2"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נבדקו כל קטעי הליבה של היחידה ונרשמו אי-הוודאויות שנותרו.",
+          "atoms": [
+            "n1"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, קושיה, תמיכה ועמדה בין האטומים של היחידה.",
+          "atoms": [
+            "p1",
+            "p2",
+            "u1",
+            "u2",
+            "c2",
+            "u3",
+            "c3",
+            "q2",
+            "c4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_012_u06",
+      "source_ids": [
+        "seg_13ce1ab33db5c8fdc6bb",
+        "seg_0b7a0027a4eadd12b5fa",
+        "seg_acf488199de4a82fe22d",
+        "seg_b741e97bc2433984a47c",
+        "seg_0cc73cccf0e2e426a9cf",
+        "seg_f5a9e6d382845b1ba223",
+        "seg_acbb66c0166d558d265d",
+        "seg_98146e229b2dcd75a01a",
+        "seg_b34ef10f4abf49869a14"
+      ],
+      "title_he": "ספק צואה, ספק מי רגלים ושיעור האיסור",
+      "summary_he": "שתי גרסאות בדברי רב יהודה על ספק צואה וספק מי רגלים, ויסוד ההיתר שמן התורה נאסרו מי רגלים רק כנגד עמוד. מתברר השיעור במי רגלים ודאיים (מטפיחין או רשומן ניכר), ונדון דין צואה שקרמו פניה וצואה כחרס.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "רב יהודה: ספק צואה אסורה, ספק מי רגלים מותרים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "א\"ר יהודה",
+              "resolution": "רב יהודה"
+            }
+          ],
+          "conditions": [
+            "ספק צואה",
+            "ספק מי רגלים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_13ce1ab33db5c8fdc6bb",
+              "quote": "א\"ר יהודה ספק צואה אסורה ספק מי רגלים מותרים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "at1",
+          "kind": "attribution",
+          "text": "מסורת אחרת של דברי רב יהודה, המובאת ב\"א\"ד\".",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "א\"ד",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רב יהודה",
+              "resolution": "רב יהודה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_13ce1ab33db5c8fdc6bb",
+              "quote": "א\"ד אמר רב יהודה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "בגרסה השנייה, רב יהודה: ספק צואה בבית מותרת ובאשפה אסורה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רב יהודה",
+              "resolution": "רב יהודה"
+            }
+          ],
+          "conditions": [
+            "ספק צואה: בית לעומת אשפה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_13ce1ab33db5c8fdc6bb",
+              "quote": "ספק צואה בבית מותרת באשפה אסורה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "בגרסה השנייה, רב יהודה: ספק מי רגלים מותרים אף באשפה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רב יהודה",
+              "resolution": "רב יהודה"
+            }
+          ],
+          "conditions": [
+            "ספק מי רגלים, אפילו באשפה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_13ce1ab33db5c8fdc6bb",
+              "quote": "ספק מי רגלים אפילו באשפה נמי מותרין"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "הגמרא מבארת שהוא סובר כרב המנונא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "סבר לה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רב המנונא",
+              "resolution": "רב המנונא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0b7a0027a4eadd12b5fa",
+              "quote": "סבר לה כי הא דרב המנונא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u3"
+            }
+          ]
+        },
+        {
+          "id": "u4",
+          "kind": "utterance",
+          "text": "רב המנונא: התורה לא אסרה אלא כנגד עמוד בלבד.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "דאמר רב המנונא",
+              "resolution": "רב המנונא"
+            }
+          ],
+          "conditions": [
+            "איסור תורה כנגד עמוד בלבד"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_0b7a0027a4eadd12b5fa",
+              "quote": "דאמר רב המנונא לא אסרה תורה אלא כנגד עמוד בלבד"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "u5",
+          "kind": "utterance",
+          "text": "ר' יונתן מקשה מפסוק היציאה אל מחוץ למחנה על פסוק היתד וכיסוי הצואה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ר' יונתן",
+              "resolution": "רבי יונתן"
+            },
+            {
+              "role": "stam",
+              "surface": "וכדרבי יונתן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_acf488199de4a82fe22d",
+              "quote": "וכדרבי יונתן דר' יונתן רמי כתיב (דברים כג, יג) ויד תהיה לך מחוץ למחנה ויצאת שמה חוץ"
+            },
+            {
+              "source_id": "seg_acf488199de4a82fe22d",
+              "quote": "וכתיב (דברים כג, יד) ויתד תהיה לך וגו' וכסית את צאתך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u4"
+            }
+          ]
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "כיצד מתיישבים שני הפסוקים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "הא כיצד",
+              "resolution": "רבי יונתן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b741e97bc2433984a47c",
+              "quote": "הא כיצד"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "פסוק אחד עוסק בצרכים גדולים והאחר בקטנים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "כאן בגדולים",
+              "resolution": "רבי יונתן"
+            }
+          ],
+          "conditions": [
+            "צרכים גדולים לעומת קטנים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_b741e97bc2433984a47c",
+              "quote": "כאן בגדולים כאן בקטנים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "הגמרא מסיקה שבקטנים לא אסרה תורה אלא כנגד עמוד.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלמא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "צרכים קטנים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_b741e97bc2433984a47c",
+              "quote": "אלמא קטנים לא אסרה תורה אלא כנגד עמוד בלבד"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "c2"
+            },
+            {
+              "type": "supports",
+              "target": "u4"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "משנפלו לארץ מותרים מן התורה, ורבנן הם שגזרו בהם.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "הא נפול לארעא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "מי רגלים שנפלו לארץ"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_b741e97bc2433984a47c",
+              "quote": "הא נפול לארעא שרי ורבנן הוא דגזרו בהו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "c3"
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "claim",
+          "text": "גזירת חכמים היא בוודאי מי רגלים בלבד ולא בספק.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וכי גזרו בהו רבנן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "ודאי לעומת ספק"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_b741e97bc2433984a47c",
+              "quote": "וכי גזרו בהו רבנן בודאן אבל בספקן לא גזור"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u1"
+            },
+            {
+              "type": "supports",
+              "target": "u3"
+            },
+            {
+              "type": "qualifies",
+              "target": "c4"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "במי רגלים ודאיים, עד מתי האיסור?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ובודאן עד כמה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "ובודאן עד כמה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0cc73cccf0e2e426a9cf",
+              "quote": "ובודאן עד כמה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u6",
+          "kind": "utterance",
+          "text": "רב יהודה אמר שמואל: כל זמן שמטפיחין.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "אמר רב יהודה",
+              "resolution": "רב יהודה"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "שמואל",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0cc73cccf0e2e426a9cf",
+              "quote": "אמר רב יהודה אמר שמואל כל זמן שמטפיחין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "u7",
+          "kind": "utterance",
+          "text": "גם לר' יוחנן, במסירת רבה בר בר חנה, השיעור הוא טפיחה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רבה בב\"ח",
+              "resolution": "רבה בר בר חנה"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "א\"ר יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0cc73cccf0e2e426a9cf",
+              "quote": "וכן אמר רבה בב\"ח א\"ר יוחנן כל זמן שמטפיחין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "u8",
+          "kind": "utterance",
+          "text": "עולא: כל זמן שמטפיחין.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "עולא",
+              "resolution": "עולא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0cc73cccf0e2e426a9cf",
+              "quote": "וכן אמר עולא כל זמן שמטפיחין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "שיטת שמואל, ר' יוחנן ועולא כפי שנמסרה: האיסור נמשך כל זמן שמטפיחין.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "שמואל",
+              "resolution": "שמואל"
+            },
+            {
+              "role": "holder",
+              "surface": "א\"ר יוחנן",
+              "resolution": "רבי יוחנן"
+            },
+            {
+              "role": "holder",
+              "surface": "עולא",
+              "resolution": "עולא"
+            }
+          ],
+          "conditions": [
+            "מי רגלים ודאיים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_0cc73cccf0e2e426a9cf",
+              "quote": "אמר רב יהודה אמר שמואל כל זמן שמטפיחין"
+            },
+            {
+              "source_id": "seg_0cc73cccf0e2e426a9cf",
+              "quote": "וכן אמר עולא כל זמן שמטפיחין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "שיטת רב במסירת גניבא: האיסור נמשך כל זמן שרשומן ניכר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "גניבא",
+              "resolution": "גניבא"
+            },
+            {
+              "role": "holder",
+              "surface": "משמיה דרב",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [
+            "מי רגלים ודאיים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_0cc73cccf0e2e426a9cf",
+              "quote": "גניבא משמיה דרב אמר כל זמן שרשומן ניכר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            },
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "at2",
+          "kind": "attribution",
+          "text": "השיעור \"רשומן ניכר\" מיוחס לרב במסירת גניבא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "גניבא",
+              "resolution": "גניבא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "משמיה דרב",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0cc73cccf0e2e426a9cf",
+              "quote": "גניבא משמיה דרב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u9",
+          "kind": "utterance",
+          "text": "רב יוסף מגיב על גניבא בלשון \"שרא ליה מריה\".",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "א\"ר יוסף",
+              "resolution": "רב יוסף"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f5a9e6d382845b1ba223",
+              "quote": "א\"ר יוסף שרא ליה מריה לגניבא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, זו בקשת מחילה לגניבא, משום שלא ייתכן בעיני רב יוסף שרב אמר כך.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f5a9e6d382845b1ba223",
+              "quote": "שרא ליה מריה לגניבא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u9"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 25a:18"
+        },
+        {
+          "id": "c7",
+          "kind": "claim",
+          "text": "רב יוסף: אפילו צואה מותרת משקרמו פניה לפי מה שמסר רב יהודה בשם רב, וקל וחומר מי רגלים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "א\"ר יוסף",
+              "resolution": "רב יוסף"
+            },
+            {
+              "role": "transmitter",
+              "surface": "רב יהודה",
+              "resolution": "רב יהודה"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "אמר רב כיון",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [
+            "צואה שקרמו פניה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_f5a9e6d382845b1ba223",
+              "quote": "השתא צואה אמר רב יהודה אמר רב כיון שקרמו פניה מותר מי רגלים מיבעיא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u9"
+            },
+            {
+              "type": "challenges",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "אביי: מה ראית לסמוך על מסורת זו ולא על האחרת?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "א\"ל אביי",
+              "resolution": "אביי"
+            },
+            {
+              "role": "questioner",
+              "surface": "מאי חזית",
+              "resolution": "אביי"
+            },
+            {
+              "role": "addressee",
+              "surface": "א\"ל",
+              "resolution": "רב יוסף"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_acbb66c0166d558d265d",
+              "quote": "א\"ל אביי מאי חזית דסמכת אהא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c7"
+            }
+          ]
+        },
+        {
+          "id": "c8",
+          "kind": "claim",
+          "text": "אביי: אפשר לסמוך על מה שמסר רבה בר רב הונא בשם רב, שצואה אסורה אפילו כשהיא כחרס.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "א\"ל אביי",
+              "resolution": "אביי"
+            },
+            {
+              "role": "transmitter",
+              "surface": "רבה בר רב הונא",
+              "resolution": "רבה בר רב הונא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "אמר רב צואה",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [
+            "צואה כחרס"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_acbb66c0166d558d265d",
+              "quote": "סמוך אהא דאמר רבה בר רב הונא אמר רב צואה אפילו כחרס אסורה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            },
+            {
+              "type": "alternative_to",
+              "target": "c7"
+            }
+          ]
+        },
+        {
+          "id": "at3",
+          "kind": "attribution",
+          "text": "שתי מסורות סותרות בשם רב בדין צואה יבשה: רב יהודה (קרמו פניה מותר) ורבה בר רב הונא (אפילו כחרס אסורה).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רבה בר רב הונא",
+              "resolution": "רבה בר רב הונא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "אמר רב",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_acbb66c0166d558d265d",
+              "quote": "דאמר רבה בר רב הונא אמר רב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "parallels",
+              "target": "c8"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "איזו צואה נקראת צואה כחרס?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "והיכי דמי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "והיכי דמי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_98146e229b2dcd75a01a",
+              "quote": "והיכי דמי צואה כחרס"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u10",
+          "kind": "utterance",
+          "text": "ר' יוחנן, במסירת רבה בר בר חנה: סימנה שאינה מתפוררת כשזורקים אותה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רבה בב\"ח",
+              "resolution": "רבה בר בר חנה"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "א\"ר יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_98146e229b2dcd75a01a",
+              "quote": "אמר רבה בב\"ח א\"ר יוחנן כל זמן שזורקה ואינה נפרכת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            },
+            {
+              "type": "alternative_to",
+              "target": "at4"
+            }
+          ]
+        },
+        {
+          "id": "at4",
+          "kind": "attribution",
+          "text": "נוסח אחר: כל זמן שגוללה ואינה נפרכת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "וא\"ד",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_98146e229b2dcd75a01a",
+              "quote": "וא\"ד כל זמן שגוללה ואינה נפרכת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            },
+            {
+              "type": "alternative_to",
+              "target": "u10"
+            }
+          ]
+        },
+        {
+          "id": "u11",
+          "kind": "utterance",
+          "text": "רבינא מספר שעמד לפני רב יהודה מדפתי כשזה ראה צואה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "narrator",
+              "surface": "אמר רבינא",
+              "resolution": "רבינא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b34ef10f4abf49869a14",
+              "quote": "אמר רבינא הוה קאימנא קמיה דרב יהודה מדפתי חזא צואה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u12",
+          "kind": "utterance",
+          "text": "רב יהודה מדפתי לרבינא: בדוק אם קרמו פניה או לא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר לי",
+              "resolution": "רב יהודה מדפתי"
+            },
+            {
+              "role": "addressee",
+              "surface": "לי",
+              "resolution": "רבינא"
+            },
+            {
+              "role": "narrator",
+              "surface": "אמר לי",
+              "resolution": "רבינא"
+            }
+          ],
+          "conditions": [
+            "צואה שקרמו פניה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_b34ef10f4abf49869a14",
+              "quote": "אמר לי עיין אי קרמו פניה אי לא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "at5",
+          "kind": "attribution",
+          "text": "נוסח אחר של דבריו: בדוק אם היא \"מפלאי אפלויי\".",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "א\"ד",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "speaker",
+              "surface": "א\"ל",
+              "resolution": "רב יהודה מדפתי"
+            },
+            {
+              "role": "addressee",
+              "surface": "א\"ל",
+              "resolution": "רבינא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b34ef10f4abf49869a14",
+              "quote": "א\"ד הכי א\"ל עיין אי מפלאי אפלויי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "u12"
+            }
+          ]
+        },
+        {
+          "id": "c9",
+          "kind": "claim",
+          "text": "לפי ביאור שטיינזלץ, לפי הנוסח השני הבדיקה היא אם נוצרו בה סדקים, שהם סימן ליובש.",
+          "origin": "commentary_attributed",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b34ef10f4abf49869a14",
+              "quote": "עיין אי מפלאי אפלויי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "at5"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Berakhot 25a:21"
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "בקטע 19 הנמען של אביי אינו נקוב בשמו; זוהה כרב יוסף לפי ההקשר.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_acbb66c0166d558d265d",
+              "quote": "א\"ל אביי מאי חזית"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "n2",
+          "kind": "uncertainty",
+          "text": "בקטע 20 לא מפורש אם הנוסח \"גוללה\" הוא מסירה אחרת של דברי ר' יוחנן או דעה אחרת.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_98146e229b2dcd75a01a",
+              "quote": "וא\"ד כל זמן שגוללה ואינה נפרכת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "n3",
+          "kind": "uncertainty",
+          "text": "בקטע 16 לא מסומן היכן נגמרים דברי ר' יונתן ומתחיל המשא ומתן הסתמי; השאלה \"הא כיצד\" ותשובתה יוחסו לר' יונתן כבעל הרמיה, וההסקה מ\"אלמא\" לסתם.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b741e97bc2433984a47c",
+              "quote": "הא כיצד כאן בגדולים כאן בקטנים"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "היחידה מתחילה ומסתיימת בתוך הצ'אנק ואין בה המשך מוצהר אל קטעי ההקשר. פסק רבא בצואה כחרס נפתח ביחידה הבאה.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3",
+            "u4",
+            "u5",
+            "u6",
+            "u7",
+            "u8",
+            "u9",
+            "u10",
+            "u11",
+            "u12"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "c6",
+            "c7",
+            "c8",
+            "c9"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "at1",
+            "at2",
+            "at3",
+            "at4",
+            "at5"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3",
+            "q4"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נבדקו כל קטעי הליבה של היחידה ונרשמו אי-הוודאויות שנותרו.",
+          "atoms": [
+            "n1",
+            "n2",
+            "n3"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, קושיה, תמיכה ועמדה בין האטומים של היחידה.",
+          "atoms": [
+            "u1",
+            "at1",
+            "u2",
+            "c1",
+            "u4",
+            "u5",
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "u6",
+            "u7",
+            "u8",
+            "p1",
+            "p2",
+            "u9",
+            "c6",
+            "c7",
+            "q3",
+            "c8",
+            "at3",
+            "u10",
+            "at4",
+            "at5",
+            "c9"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_012_u07",
+      "source_ids": [
+        "seg_8122bfa1417d46366c1a",
+        "seg_ef31e2ba77a03f57cd4f",
+        "seg_5da37be8fb1255edd53c",
+        "seg_411a18fc17f70aba5670",
+        "seg_703b6791d62b0226643d",
+        "seg_b93bc7ddef738f8920c8"
+      ],
+      "title_he": "צואה כחרס ומי רגלים: פסק רבא ומחלוקת התנאים",
+      "summary_he": "נחלקו אמימר ומר זוטרא בצואה כחרס, ורבא פוסק שאסורה ושמי רגלים אסורים כל זמן שמטפיחין. מקשים מברייתא ונדחית הראיה, ומציעים לתלות במחלוקת ת\"ק ור' יוסי, וגם זה נדחה.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "הסוגיה נמשכת לעמוד ב, שם נאמר במה נחלקו ת\"ק ור' יוסי לאחר הדחייה שבסוף הצ'אנק: טופח על מנת להטפיח.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b93bc7ddef738f8920c8",
+              "quote": "לא דכ\"ע כ\"ז שמטפיחין הוא דאסור"
+            },
+            {
+              "source_id": "seg_898cd4bb31c2c72642cf",
+              "quote": "בטופח על מנת להטפיח איכא בינייהו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "מה נאמר למסקנה בענין זה?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי הוי עלה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "מאי הוי עלה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8122bfa1417d46366c1a",
+              "quote": "מאי הוי עלה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "אמימר: צואה כחרס אסורה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אמימר",
+              "resolution": "אמימר"
+            }
+          ],
+          "conditions": [
+            "צואה כחרס"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_8122bfa1417d46366c1a",
+              "quote": "אתמר צואה כחרס אמימר אמר אסורה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "מר זוטרא: צואה כחרס מותרת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "מר זוטרא",
+              "resolution": "מר זוטרא"
+            }
+          ],
+          "conditions": [
+            "צואה כחרס"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_8122bfa1417d46366c1a",
+              "quote": "ומר זוטרא אמר מותרת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "רבא: הלכה שצואה כחרס אסורה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [
+            "צואה כחרס"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_8122bfa1417d46366c1a",
+              "quote": "אמר רבא הלכתא צואה כחרס אסורה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "q1"
+            },
+            {
+              "type": "supports",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "רבא: ומי רגלים אסורים כל זמן שמטפיחין.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [
+            "מי רגלים כל זמן שמטפיחין"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_8122bfa1417d46366c1a",
+              "quote": "ומי רגלים כל זמן שמטפיחין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "קושיה על שיעורו של רבא מברייתא שלהלן.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מיתיבי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "מיתיבי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ef31e2ba77a03f57cd4f",
+              "quote": "מיתיבי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "הברייתא: מי רגלים אסורים כל זמן שמטפיחין; נבלעו או יבשו, מותרים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "מי רגלים כל זמן שמטפיחין",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ef31e2ba77a03f57cd4f",
+              "quote": "מי רגלים כל זמן שמטפיחין אסורין נבלעו או יבשו מותרים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "דיוק המקשה: נבלעו דומה ליבשו, שאין רשומן ניכר בשניהם.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי לאו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ef31e2ba77a03f57cd4f",
+              "quote": "מאי לאו נבלעו דומיא דיבשו מה יבשו דאין רשומן ניכר אף נבלעו דאין רשומן ניכר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "u3"
+            },
+            {
+              "type": "supports",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "מסקנת המקשה: אם רשומן ניכר אסור אף שאין מטפיחין.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "הא רשומן ניכר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "רשומן ניכר ואין מטפיחין"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_ef31e2ba77a03f57cd4f",
+              "quote": "הא רשומן ניכר אסור אע\"ג דאין מטפיחין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "c1"
+            },
+            {
+              "type": "challenges",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "תשובה: לפי דרך דיוק זו, מן הרישא יוצא ההפך, שרק כשמטפיחין אסור וכשרשומן ניכר מותר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ולטעמיך",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "answerer",
+              "surface": "ולטעמיך",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5da37be8fb1255edd53c",
+              "quote": "ולטעמיך אימא רישא כל זמן שמטפיחין הוא דאסור הא רשומן ניכר שרי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            },
+            {
+              "type": "challenges",
+              "target": "c2"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "לכן אין ללמוד מברייתא זו לכאן או לכאן.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלא מהא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5da37be8fb1255edd53c",
+              "quote": "אלא מהא ליכא למשמע מינה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "האם נאמר שענין זה שנוי במחלוקת תנאים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "לימא כתנאי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "לימא כתנאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_411a18fc17f70aba5670",
+              "quote": "לימא כתנאי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "הדעה הראשונה בברייתא (ת\"ק): כלי שנשפכו ממנו מי רגלים, אסור לקרוא ק\"ש כנגדו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "כלי שנשפכו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "כלי שנשפכו ממנו מי רגלים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_411a18fc17f70aba5670",
+              "quote": "כלי שנשפכו ממנו מי רגלים אסור לקרות ק\"ש כנגדו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p4",
+          "kind": "position",
+          "text": "ת\"ק: מי הרגלים עצמם שנשפכו, נבלעו מותר ולא נבלעו אסור.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ומי רגלים עצמן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "נבלעו לעומת לא נבלעו"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_411a18fc17f70aba5670",
+              "quote": "ומי רגלים עצמן שנשפכו נבלעו מותר לא נבלעו אסור"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p5"
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "position",
+          "text": "ר' יוסי: האיסור כל זמן שמטפיחין.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר' יוסי",
+              "resolution": "רבי יוסי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_411a18fc17f70aba5670",
+              "quote": "ר' יוסי אומר כל זמן שמטפיחין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p4"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "מה פירוש \"נבלעו\" ו\"לא נבלעו\" בדברי ת\"ק?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי נבלעו",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "questioner",
+              "surface": "מאי נבלעו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_703b6791d62b0226643d",
+              "quote": "מאי נבלעו ומאי לא נבלעו דקאמר ת\"ק"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c5",
+          "kind": "claim",
+          "text": "הצעה ראשונה: נבלעו היינו שאין מטפיחין ולא נבלעו היינו שמטפיחין.",
+          "origin": "source_explicit",
+          "status": "proposed_then_rejected",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אילימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_703b6791d62b0226643d",
+              "quote": "אילימא נבלעו דאין מטפיחין לא נבלעו דמטפיחין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "c7"
+            }
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "claim",
+          "text": "דחיית ההצעה: אם כן דברי ר' יוסי (שרשומן ניכר מותר) הם בדיוק דעת ת\"ק ואין מחלוקת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "היינו ת\"ק",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_703b6791d62b0226643d",
+              "quote": "דמטפיחין ואתא ר' יוסי למימר כ\"ז שמטפיחין הוא דאסור הא רשומן ניכר שרי היינו ת\"ק"
+            }
+          ],
+          "relations": [
+            {
+              "type": "refutes",
+              "target": "c5"
+            }
+          ]
+        },
+        {
+          "id": "c7",
+          "kind": "claim",
+          "text": "אלא: נבלעו היינו שאין רשומן ניכר, לא נבלעו היינו שרשומן ניכר, ור' יוסי בא להתיר כשרשומן ניכר ואינן מטפיחין.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_703b6791d62b0226643d",
+              "quote": "אלא נבלעו דאין רשומן ניכר לא נבלעו דרשומן ניכר ואתא ר' יוסי למימר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            },
+            {
+              "type": "supports",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "c8",
+          "kind": "claim",
+          "text": "הגמרא דוחה: לא, לדברי הכל האיסור רק כשמטפיחין, וכשרשומן ניכר מותר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "לא דכ\"ע",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "answerer",
+              "surface": "לא דכ\"ע",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "רשומן ניכר ואין מטפיחין"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_b93bc7ddef738f8920c8",
+              "quote": "לא דכ\"ע כ\"ז שמטפיחין הוא דאסור הא רשומן ניכר שרי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            },
+            {
+              "type": "challenges",
+              "target": "c7"
+            }
+          ]
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "בתוך הצ'אנק לא נאמר במה נחלקו ת\"ק ור' יוסי לאחר הדחייה בקטע 27; התשובה באה רק בקטע ההקשר 25ב:1 ולא נרשמה כאן כטענת ליבה.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b93bc7ddef738f8920c8",
+              "quote": "לא דכ\"ע כ\"ז שמטפיחין הוא דאסור"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "c6",
+            "c7",
+            "c8"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שרשרת מסירה מורכבת או ייחוס מסופק ביחידה; הדוברים נרשמו ישירות באטומים.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3",
+            "q4"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו אטומים מסוג זה ביחידה בהתאם לקטעי הליבה.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נבדקו כל קטעי הליבה של היחידה ונרשמו אי-הוודאויות שנותרו.",
+          "atoms": [
+            "n1"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, קושיה, תמיכה ועמדה בין האטומים של היחידה.",
+          "atoms": [
+            "p1",
+            "p2",
+            "u1",
+            "u2",
+            "q2",
+            "u3",
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "p4",
+            "p5",
+            "c5",
+            "c6",
+            "c7",
+            "c8"
+          ]
+        }
+      }
+    }
+  ]
+}
