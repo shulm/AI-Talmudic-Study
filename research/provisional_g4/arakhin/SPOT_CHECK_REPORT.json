@@ -1,0 +1,201 @@
+{
+  "ticket_id": "G4",
+  "tractate": "Arakhin",
+  "sample_size": 15,
+  "sampling_design": {
+    "spread_count": 10,
+    "marker_difficult_count": 5,
+    "notes": "Blind source-first research subagent (e2339291) read ONLY Bavli-only ak_spot_check_neutral.json (no Steinsaltz, no producer JSONL)."
+  },
+  "artifacts_sha256": {
+    "neutral_packet_outside_git_sha256": "dda902db5131af6ec1457f393a537b61a56db58dad4008fab7cc690552c0e606",
+    "blind_findings_outside_git_sha256": "3e56c444d58f907fe445aa94de18a9682fa066fa0d8af0c68ade67d40356f6b3",
+    "pre_repair_v1_jsonl_sha256": "d496dd5342b1e0ef72ba373a442f13baa596b90f2ea3acfa996cd68df66c9022",
+    "repaired_provisional_jsonl_sha256": "3f74abeb4ab5f6691daf99e651f7f285fdbefc3cf5ec4ccf2759024ced0d2129"
+  },
+  "sampled_coordinates": [
+    {
+      "core_index": 45,
+      "bucket": "spread",
+      "source_id": "seg_a73f02d4e9c3ee54dcb3",
+      "ref": "Arakhin 10b:12"
+    },
+    {
+      "core_index": 136,
+      "bucket": "spread",
+      "source_id": "seg_3dc9aefe63c0615a55dd",
+      "ref": "Arakhin 13b:4"
+    },
+    {
+      "core_index": 228,
+      "bucket": "spread",
+      "source_id": "seg_0878cabb1d313e86710d",
+      "ref": "Arakhin 15b:9"
+    },
+    {
+      "core_index": 319,
+      "bucket": "spread",
+      "source_id": "seg_9a55c6aeb79f79c93f86",
+      "ref": "Arakhin 17b:6"
+    },
+    {
+      "core_index": 410,
+      "bucket": "spread",
+      "source_id": "seg_d3ce9001a950a371d7dd",
+      "ref": "Arakhin 20a:14"
+    },
+    {
+      "core_index": 502,
+      "bucket": "spread",
+      "source_id": "seg_4c7b58174e690a6e40bc",
+      "ref": "Arakhin 22b:5"
+    },
+    {
+      "core_index": 593,
+      "bucket": "spread",
+      "source_id": "seg_8846faf61541d62879d8",
+      "ref": "Arakhin 25b:6"
+    },
+    {
+      "core_index": 684,
+      "bucket": "spread",
+      "source_id": "seg_338be6da5e519d641839",
+      "ref": "Arakhin 27b:21"
+    },
+    {
+      "core_index": 776,
+      "bucket": "spread",
+      "source_id": "seg_bce55cd74e57ce34a65d",
+      "ref": "Arakhin 30b:4"
+    },
+    {
+      "core_index": 867,
+      "bucket": "spread",
+      "source_id": "seg_5df712a7695052bc9bf3",
+      "ref": "Arakhin 33a:9"
+    },
+    {
+      "core_index": 681,
+      "bucket": "marker_difficult",
+      "source_id": "seg_1198cc78da5a77cbf22b",
+      "ref": "Arakhin 27b:18"
+    },
+    {
+      "core_index": 47,
+      "bucket": "marker_difficult",
+      "source_id": "seg_ca27a9dde9ea932415f4",
+      "ref": "Arakhin 10b:14"
+    },
+    {
+      "core_index": 879,
+      "bucket": "marker_difficult",
+      "source_id": "seg_d15e837b31053f4f1cd9",
+      "ref": "Arakhin 33a:21"
+    },
+    {
+      "core_index": 44,
+      "bucket": "marker_difficult",
+      "source_id": "seg_ded9e7f7f50b3b93ec33",
+      "ref": "Arakhin 10b:11"
+    },
+    {
+      "core_index": 284,
+      "bucket": "marker_difficult",
+      "source_id": "seg_12ba754ac46b612b0c52",
+      "ref": "Arakhin 16b:15"
+    }
+  ],
+  "findings_and_dispositions": [
+    {
+      "source_id": "seg_ca27a9dde9ea932415f4",
+      "ref": "Arakhin 10b:14",
+      "unit_id_or_line": "unit #4",
+      "finding": "Order-preserving 'חד אמר... וחד אמר...' positions p1 and p2 had status='asserted' instead of 'uncertain', and 'תני רב יוסף' claim c4 merged transmitter with holder and reporting_speaker.",
+      "severity": "status_and_role_precision",
+      "disposition": "repaired_v2",
+      "action_taken": "Set p1.status and p2.status to 'uncertain', and set c4.holder='ברייתא', c4.transmitter='רב יוסף', c4.reporting_speaker='סתמא דגמרא'."
+    },
+    {
+      "source_id": "seg_3dc9aefe63c0615a55dd",
+      "ref": "Arakhin 13b:4",
+      "unit_id_or_line": "unit #11",
+      "finding": "Claim c4 combined ambiguous Rav Huna / Rav Zevid transmitter in holder without splitting transmitter field, and Mishnah lemma 'משתי חצוצרות ומוסיפין וכו':' lacked an explicit grounded claim.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Normalized c4 to holder='רב הונא', transmitter='רב זבדי (בגרסת ואמרי לה)', reporting_speaker='סתמא דגמרא', and added Mishnah lemma claim c6 + derives_from relation r6 from q2."
+    },
+    {
+      "source_id": "seg_0878cabb1d313e86710d",
+      "ref": "Arakhin 15b:9",
+      "unit_id_or_line": "unit #19",
+      "finding": "Reish Lakish's teaching c2 had reporting_speaker='ריש לקיש' rather than 'סתמא דגמרא' and combined the question ('מאי דכתיב...') with the homiletical answer.",
+      "severity": "role_and_qa_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Normalized c2.reporting_speaker='סתמא דגמרא' with answer-only quote, and added question q5 anchored to 'מאי דכתיב...' with relation r9 (c2 answers q5)."
+    },
+    {
+      "source_id": "seg_12ba754ac46b612b0c52",
+      "ref": "Arakhin 16b:15",
+      "unit_id_or_line": "unit #22",
+      "finding": "Claim c1 combined the לא פליגי boundary and both disputed 'מר סבר... ומר סבר...' rationales under סתמא דגמרא.",
+      "severity": "dispute_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Scoped c1 strictly to 'בהכאה דידיה כולי עלמא לא פליגי...', added claim c5 ('כי פליגי בהכאה דדביתהו'), split 'מר' positions p5 and p6 (status='disputed'), and linked r8/r9."
+    },
+    {
+      "source_id": "seg_9a55c6aeb79f79c93f86",
+      "ref": "Arakhin 17b:6",
+      "unit_id_or_line": "unit #26",
+      "finding": "Contradictory Mishnah positions p1 (תנא קמא) and p2 (רבי יהודה) carried status='asserted' instead of 'disputed'.",
+      "severity": "status_precision",
+      "disposition": "repaired_v2",
+      "action_taken": "Updated p1.status and p2.status to 'disputed'."
+    },
+    {
+      "source_id": "seg_1198cc78da5a77cbf22b, seg_338be6da5e519d641839",
+      "ref": "Arakhin 27b:18, 27b:21",
+      "unit_id_or_line": "unit #46",
+      "finding": "Rav Sheshet claim c5 had reporting_speaker='רב ששת', and the rejected 'איפוך' proposal + objection on 27b:18 were omitted prior to c4 ('אלא לעולם דלא נישום...').",
+      "severity": "role_and_rejected_alternative",
+      "disposition": "repaired_v2",
+      "action_taken": "Set c5.reporting_speaker='סתמא דגמרא', and added rejected 'איפוך' claim c6 (status='rejected'), objection q6, and relations r7/r8."
+    },
+    {
+      "source_id": "seg_d15e837b31053f4f1cd9",
+      "ref": "Arakhin 33a:21",
+      "unit_id_or_line": "unit #57",
+      "finding": "Stam conclusion c4 ('תניא כוותיה דרב הונא ותיובתא דרבי אושעיא') lacked a separate baraita claim quoting the decisive בתי החצרים text on seg_d15e837b31053f4f1cd9.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added baraita claim c5 anchored to 'המקדיש בית בבתי החצרים...' and supports relation r7 to c4."
+    },
+    {
+      "source_id": "remaining_7_coordinates",
+      "ref": "10b:11, 10b:12, 20a:14, 22b:5, 25b:6, 30b:4, 33a:9",
+      "unit_id_or_line": "units #4, #32, #36, #42, #52, #57",
+      "finding": "Blind boundary placements, speakers, Stam/baraita distinctions, and clause decompositions aligned with producer records.",
+      "severity": "ok",
+      "disposition": "verified",
+      "action_taken": "No change needed."
+    }
+  ],
+  "summary": {
+    "total_sampled": 15,
+    "verified_without_change": 7,
+    "coordinates_repaired_in_v2": 8,
+    "units_repaired_in_v2": 7,
+    "unresolved_material_errors": 0,
+    "validation_after_repair": {
+      "check_g1_passed": true,
+      "validate_candidate_passed": true,
+      "evidence_unique": 706,
+      "evidence_ambiguous": 0,
+      "evidence_absent": 0,
+      "commentary_leakage": 0,
+      "unlinked_questions": 0,
+      "bad_holders": 0,
+      "covered": 913,
+      "total": 913
+    }
+  }
+}
