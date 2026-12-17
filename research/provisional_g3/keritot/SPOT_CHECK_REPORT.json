@@ -1,0 +1,188 @@
+{
+  "ticket_id": "G3",
+  "tractate": "Keritot",
+  "sample_size": 15,
+  "sampling_design": {
+    "spread_count": 10,
+    "marker_difficult_count": 5,
+    "notes": "Blind source-first research subagent read ONLY Bavli-only kr_spot_check_neutral.json (no Steinsaltz, no producer JSONL)."
+  },
+  "artifacts_sha256": {
+    "neutral_packet_outside_git_sha256": "539d6d45c42c3d58ebe23c9a10de577de1e71a0c888ba5736a1217106897fbc8",
+    "blind_findings_outside_git_sha256": "5784a8de754388dd9ef31aaefe0a67e313eaa9fbc7df03059248bdebc10a2607",
+    "pre_repair_v1_jsonl_sha256": "4c19c4d5c2d7ab67d453af4e53d02920dcfe00d2e8bed0af44de015c37e10b12",
+    "repaired_provisional_jsonl_sha256": "26b6ec5e2ab850d5d887fe9753f4466d9d021e51e4e5c0c7523530909781af6b"
+  },
+  "sampled_coordinates": [
+    {
+      "core_index": 25,
+      "bucket": "spread",
+      "source_id": "seg_504cfe183da847017ee9",
+      "ref": "Keritot 4a:27"
+    },
+    {
+      "core_index": 135,
+      "bucket": "spread",
+      "source_id": "seg_99907168f85bcbf0d059",
+      "ref": "Keritot 6a:13"
+    },
+    {
+      "core_index": 250,
+      "bucket": "spread",
+      "source_id": "seg_35eb2aeb1a71b88d3596",
+      "ref": "Keritot 8b:4"
+    },
+    {
+      "core_index": 365,
+      "bucket": "spread",
+      "source_id": "seg_b7de4b0c6a53a85519af",
+      "ref": "Keritot 11a:5"
+    },
+    {
+      "core_index": 480,
+      "bucket": "spread",
+      "source_id": "seg_d22f20d331b93637abd1",
+      "ref": "Keritot 13b:17"
+    },
+    {
+      "core_index": 595,
+      "bucket": "spread",
+      "source_id": "seg_a29fd6c0a4f8cab148d4",
+      "ref": "Keritot 16b:2"
+    },
+    {
+      "core_index": 710,
+      "bucket": "spread",
+      "source_id": "seg_c088480c7f57628a7ead",
+      "ref": "Keritot 19a:8"
+    },
+    {
+      "core_index": 825,
+      "bucket": "spread",
+      "source_id": "seg_4bbb5aecfb332b915f46",
+      "ref": "Keritot 22a:20"
+    },
+    {
+      "core_index": 940,
+      "bucket": "spread",
+      "source_id": "seg_9f3e8aac4e8ecdd1ade2",
+      "ref": "Keritot 25a:14"
+    },
+    {
+      "core_index": 1060,
+      "bucket": "spread",
+      "source_id": "seg_0713f6deae6c26c35f4e",
+      "ref": "Keritot 27b:15"
+    },
+    {
+      "core_index": 9,
+      "bucket": "marker_difficult",
+      "source_id": "seg_baf8d65603d353e49c2b",
+      "ref": "Keritot 4a:11"
+    },
+    {
+      "core_index": 451,
+      "bucket": "marker_difficult",
+      "source_id": "seg_a70635d606c02f36eae6",
+      "ref": "Keritot 13a:10"
+    },
+    {
+      "core_index": 644,
+      "bucket": "marker_difficult",
+      "source_id": "seg_4b6097b7c143183e9ed4",
+      "ref": "Keritot 17b:9"
+    },
+    {
+      "core_index": 908,
+      "bucket": "marker_difficult",
+      "source_id": "seg_b66700338a69f32e7d54",
+      "ref": "Keritot 24a:16"
+    },
+    {
+      "core_index": 1092,
+      "bucket": "marker_difficult",
+      "source_id": "seg_91989fdd0098c60d65d6",
+      "ref": "Keritot 28a:23"
+    }
+  ],
+  "findings_and_dispositions": [
+    {
+      "source_id": "seg_504cfe183da847017ee9",
+      "ref": "Keritot 4a:27",
+      "unit_id_or_line": "batch_01 line 2 (kr_u002)",
+      "finding": "c4 bundled R. Chanina's statement with the follow-up 'מ\"ט דלא דמי הדין לאו ללאו דעריות'.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Narrowed c4 quote to R. Chanina's statement and added Stam question kr_u002_q4b ('מ\"ט') and claim kr_u002_c4b ('דלא דמי הדין לאו ללאו דעריות') with answers relation."
+    },
+    {
+      "source_id": "seg_c088480c7f57628a7ead",
+      "ref": "Keritot 19a:8",
+      "unit_id_or_line": "batch_12 line 1 (kr_u063)",
+      "finding": "kr_u063_p3 attributed R. Yochanan's ruling via evidence on seg_c088480c7f57628a7ead (19a:8), which is Stam's scriptural explanation rather than R. Yochanan's own statement (19a:4).",
+      "severity": "material_speaker_attribution",
+      "disposition": "repaired_v2",
+      "action_taken": "Re-anchored kr_u063_p3 (רבי יוחנן) to seg_a1be365617398f8ba3b0 (19a:4) and added Stam explanation kr_u063_c3 on seg_c088480c7f57628a7ead (19a:8) supporting kr_u063_p3 and answering kr_u063_q3."
+    },
+    {
+      "source_id": "seg_b66700338a69f32e7d54",
+      "ref": "Keritot 24a:16",
+      "unit_id_or_line": "batch_15 line 2 (kr_u082)",
+      "finding": "seg_b66700338a69f32e7d54 carried uncertainty kr_u082_unc1 for 'ואמרי לה' transmitter ambiguity, but lacked a direct claim item anchoring Rav Sheshet's dictum on 24a:16 itself.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added kr_u082_c3 (holder='רב ששת') anchored to seg_b66700338a69f32e7d54 while preserving transmitter uncertainty in kr_u082_unc1."
+    },
+    {
+      "source_id": "seg_9f3e8aac4e8ecdd1ade2",
+      "ref": "Keritot 25a:14",
+      "unit_id_or_line": "batch_15 line 6 (kr_u086)",
+      "finding": "Mishnah Sages' ruling ('וחכ\"א אין מביא אשם תלוי...') and Bava ben Buta's oath on 25a:14 lacked direct evidence links to seg_9f3e8aac4e8ecdd1ade2 (Chachamim had only 25b:4 Gemara rationale).",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added kr_u086_p2b (חכמים, reporting='משנה') answering kr_u086_q1 and kr_u086_c3 (בבא בן בוטא, reporting='משנה') anchored directly to seg_9f3e8aac4e8ecdd1ade2."
+    },
+    {
+      "source_id": "seg_91989fdd0098c60d65d6",
+      "ref": "Keritot 28a:23",
+      "unit_id_or_line": "batch_18 line 3 (kr_u099)",
+      "finding": "kr_u099_p4 listed transmitter 'רבי חגא' as holder instead of holder 'רבי אושעיא' + transmitter 'רבי חגא', and 'תיובתא דר' חגא א\"ר אושעיא' lacked a Stam claim.",
+      "severity": "material_speaker_attribution",
+      "disposition": "repaired_v2",
+      "action_taken": "Updated kr_u099_p4 to holder='רבי אושעיא', transmitter='רבי חגא', and added Stam objection kr_u099_c3 on seg_91989fdd0098c60d65d6 with objects_to -> kr_u099_p4."
+    },
+    {
+      "source_id": "seg_4b6097b7c143183e9ed4",
+      "ref": "Keritot 17b:9",
+      "unit_id_or_line": "batch_11 line 2 (kr_u059)",
+      "finding": "'איתיביה רב הונא לרב אסי ואמרי לה חייא בר רב לרב אסי' recorded with holder='סתמא דגמרא' in kr_u059_c1 plus kr_u059_unc1 documenting both alternatives rather than selecting one speaker.",
+      "severity": "ok",
+      "disposition": "accepted_as_designed",
+      "action_taken": "Ambiguity preserved explicitly without forcing a choice."
+    },
+    {
+      "source_id": "remaining_9_coordinates",
+      "ref": "4a:11, 6a:13, 8b:4, 11a:5, 13a:10, 13b:17, 16b:2, 22a:20, 27b:15",
+      "unit_id_or_line": "kr_u001, kr_u015, kr_u025, kr_u032, kr_u039, kr_u042, kr_u055, kr_u076, kr_u097",
+      "finding": "Blind clause boundaries, Rabba/Rava distinction (16b:2 רבה vs 11a:5 רבא), Stam vs named Sages (13a:10 תיובתא, 4a:11 רבנן/סתם), and exact quotes align accurately with producer records.",
+      "severity": "ok",
+      "disposition": "verified",
+      "action_taken": "No change needed."
+    }
+  ],
+  "summary": {
+    "total_sampled": 15,
+    "verified_without_change": 10,
+    "repaired_in_v2": 5,
+    "unresolved_material_errors": 0,
+    "validation_after_repair": {
+      "check_g1_passed": true,
+      "evidence_unique": 805,
+      "evidence_ambiguous": 0,
+      "evidence_absent": 0,
+      "commentary_leakage": 0,
+      "covered": 1111,
+      "total": 1111
+    }
+  }
+}

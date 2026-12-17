@@ -1,0 +1,208 @@
+{
+  "ticket_id": "G3",
+  "tractate": "Gittin",
+  "sample_size": 15,
+  "sampling_design": {
+    "spread_count": 10,
+    "marker_difficult_count": 5,
+    "notes": "Blind source-first research subagent read ONLY Bavli-only gt_spot_check_neutral.json (no Steinsaltz, no producer JSONL)."
+  },
+  "artifacts_sha256": {
+    "neutral_packet_outside_git_sha256": "28b6378e940d5705ee9bafea8c68d04b144bfa900ca6c74da5eac3b4cd3e0a23",
+    "blind_findings_outside_git_sha256": "3f7d0e5e3ea97375f301834ae7f25be351cf2122bb14d963b80e06bf0885373",
+    "pre_repair_v1_jsonl_sha256": "4ee320b68a2afa098f992440d24bafee97be63624b3b04471e3aff175f94a5ae",
+    "repaired_provisional_jsonl_sha256": "d7fcfa9a3ed6c891e4a2aa5f1ea52b7b004424827b6f152ff3dd3b15d6f637d5"
+  },
+  "sampled_coordinates": [
+    {
+      "core_index": 80,
+      "bucket": "spread",
+      "source_id": "seg_0574d7ce3d8e17e23144",
+      "ref": "Gittin 8b:8"
+    },
+    {
+      "core_index": 360,
+      "bucket": "spread",
+      "source_id": "seg_2ed41909d8788aca1d2d",
+      "ref": "Gittin 18b:3"
+    },
+    {
+      "core_index": 640,
+      "bucket": "spread",
+      "source_id": "seg_1b4ef34d873d1f15c995",
+      "ref": "Gittin 28a:3"
+    },
+    {
+      "core_index": 920,
+      "bucket": "spread",
+      "source_id": "seg_57de1fbbd4f6c4ea080b",
+      "ref": "Gittin 37b:13"
+    },
+    {
+      "core_index": 1200,
+      "bucket": "spread",
+      "source_id": "seg_a3c01a7d6528ae61a4be",
+      "ref": "Gittin 46a:2"
+    },
+    {
+      "core_index": 1480,
+      "bucket": "spread",
+      "source_id": "seg_a4d421d3006954ce92c3",
+      "ref": "Gittin 54a:10"
+    },
+    {
+      "core_index": 1760,
+      "bucket": "spread",
+      "source_id": "seg_4624485b2bded605a422",
+      "ref": "Gittin 61b:12"
+    },
+    {
+      "core_index": 2040,
+      "bucket": "spread",
+      "source_id": "seg_de81bb587eda551a5622",
+      "ref": "Gittin 70a:1"
+    },
+    {
+      "core_index": 2360,
+      "bucket": "spread",
+      "source_id": "seg_60a5bff0250708192837",
+      "ref": "Gittin 78a:9"
+    },
+    {
+      "core_index": 2700,
+      "bucket": "spread",
+      "source_id": "seg_f987aa3eed32d5428dfe",
+      "ref": "Gittin 86a:15"
+    },
+    {
+      "core_index": 525,
+      "bucket": "marker_difficult",
+      "source_id": "seg_0e03453d25db38feed6f",
+      "ref": "Gittin 23b:9"
+    },
+    {
+      "core_index": 624,
+      "bucket": "marker_difficult",
+      "source_id": "seg_069c4e5044d34a2d1486",
+      "ref": "Gittin 27a:8"
+    },
+    {
+      "core_index": 1221,
+      "bucket": "marker_difficult",
+      "source_id": "seg_f84f470fbb65c8814eea",
+      "ref": "Gittin 46b:9"
+    },
+    {
+      "core_index": 1212,
+      "bucket": "marker_difficult",
+      "source_id": "seg_22e1a4e1534a28dc05c2",
+      "ref": "Gittin 46a:14"
+    },
+    {
+      "core_index": 1831,
+      "bucket": "marker_difficult",
+      "source_id": "seg_c9fcc957030116731e15",
+      "ref": "Gittin 63b:18"
+    }
+  ],
+  "findings_and_dispositions": [
+    {
+      "source_id": "seg_069c4e5044d34a2d1486",
+      "ref": "Gittin 27a:8",
+      "unit_id_or_line": "unit #45",
+      "finding": "איכא דאמרי uncertainty U1 existed on 27a:8, while Rabbah's practical ruling narrative ('עבד רבה עובדא בההוא גיטא דאישתכח בי כיתנא...') lacked a direct claim anchored to seg_069c4e5044d34a2d1486.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added direct claim C5b (רבה) anchored to seg_069c4e5044d34a2d1486 while preserving U1."
+    },
+    {
+      "source_id": "seg_a3c01a7d6528ae61a4be, seg_22e1a4e1534a28dc05c2",
+      "ref": "Gittin 46a:2, 46a:14",
+      "unit_id_or_line": "unit #88",
+      "finding": "Position p2 (איכא דאמרי Rav Yosef b. Manyumi in the name of Rav Nachman at 46a:2) was marked status='asserted' instead of 'disputed' and its איכא דאמרי marker lacked a direct 46a:2 uncertainty span; 46a:14 ('חסורי מיחסרא והכי קתני') lacked a direct R. Yose b. R. Yehuda Tzidon narrative claim and interpolation uncertainty.",
+      "severity": "status_and_grounding",
+      "disposition": "repaired_v2",
+      "action_taken": "Set p2.status='disputed', added c2b (רבי יוסי ברבי יהודה) on seg_22e1a4e1534a28dc05c2, and added u2 (conflicting_version at 46a:2) and u3 (text_emendation חסורי מיחסרא at 46a:14)."
+    },
+    {
+      "source_id": "seg_f84f470fbb65c8814eea",
+      "ref": "Gittin 46b:9",
+      "unit_id_or_line": "unit #89",
+      "finding": "Shmuel's 'איפוך' proposal (p3) was marked status='asserted' although disputed and rejected by Abaye at 46b:11 (u1 already documented the איפוך).",
+      "severity": "status_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Updated p3.status from 'asserted' to 'disputed'."
+    },
+    {
+      "source_id": "seg_a4d421d3006954ce92c3",
+      "ref": "Gittin 54a:10",
+      "unit_id_or_line": "unit #104",
+      "finding": "Rav Acha b. R. Ika's framing ('הכא בקנסו שוגג אטו מזיד איכא בינייהו') and parenthetical gloss had no direct item anchored to seg_a4d421d3006954ce92c3.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added direct claim c4b (רב אחא בריה דרב איקא, status='disputed') and parenthetical_gloss uncertainty u2 anchored to seg_a4d421d3006954ce92c3."
+    },
+    {
+      "source_id": "seg_c9fcc957030116731e15",
+      "ref": "Gittin 63b:18",
+      "unit_id_or_line": "unit #127",
+      "finding": "Rav's ruling transmitted by R. Yitzchak b. Shmuel b. Marta (p3) correctly separated holder/transmitter, but carried status='asserted' instead of 'disputed' (attacked in 63b:19-20), and the נפאתה/תפאתה narrative lacked a separate claim.",
+      "severity": "status_and_grounding",
+      "disposition": "repaired_v2",
+      "action_taken": "Updated p3.status to 'disputed' and added direct narrative claim c3b anchored to seg_c9fcc957030116731e15."
+    },
+    {
+      "source_id": "seg_de81bb587eda551a5622",
+      "ref": "Gittin 70a:1",
+      "unit_id_or_line": "unit #140",
+      "finding": "Mid-sentence continuation ('ענבי תאלא במים', completing 69b:20 within the medical-remedies sugya) had no direct item anchored on seg_de81bb587eda551a5622.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added direct continuation claim c4b anchored to seg_de81bb587eda551a5622."
+    },
+    {
+      "source_id": "seg_60a5bff0250708192837",
+      "ref": "Gittin 78a:9",
+      "unit_id_or_line": "unit #156",
+      "finding": "Position p7 captured R. Yochanan on seg_60a5bff0250708192837, while Rava's explicit rationale in the second clause of 78a:9 lacked a direct claim.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added claim c3b (רבא) anchored directly to seg_60a5bff0250708192837 with supports -> p7."
+    },
+    {
+      "source_id": "seg_f987aa3eed32d5428dfe",
+      "ref": "Gittin 86a:15",
+      "unit_id_or_line": "unit #176",
+      "finding": "The 'למאן דאמר תצא' challenge and split parenthetical gloss across 86a:15-16 lacked a direct anchor item on seg_f987aa3eed32d5428dfe.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added direct claim c2b and ambiguous_authority_and_gloss uncertainty u1 anchored to seg_f987aa3eed32d5428dfe."
+    },
+    {
+      "source_id": "remaining_6_coordinates",
+      "ref": "8b:8, 18b:3, 28a:3, 37b:13, 61b:12, 23b:9",
+      "unit_id_or_line": "units #7, #28, #45, #64, #122, #40",
+      "finding": "Blind clause decompositions, 'חד אמר... וחד אמר...' order-preservation at 23b:9 (U1 + C3), attribution inversion at 28a:3 (U2), and Stam/Amora boundaries matched producer records.",
+      "severity": "ok",
+      "disposition": "verified",
+      "action_taken": "No change needed."
+    }
+  ],
+  "summary": {
+    "total_sampled": 15,
+    "verified_without_change": 6,
+    "coordinates_repaired_in_v2": 9,
+    "units_repaired_in_v2": 8,
+    "unresolved_material_errors": 0,
+    "validation_after_repair": {
+      "check_g1_passed": true,
+      "validate_candidate_passed": true,
+      "evidence_unique": 1842,
+      "evidence_ambiguous": 0,
+      "evidence_absent": 0,
+      "commentary_leakage": 0,
+      "covered": 2882,
+      "total": 2882
+    }
+  }
+}

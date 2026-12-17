@@ -1,0 +1,208 @@
+{
+  "ticket_id": "G3",
+  "tractate": "Bava Metzia",
+  "sample_size": 15,
+  "sampling_design": {
+    "spread_count": 10,
+    "marker_difficult_count": 5,
+    "notes": "Blind source-first research subagent read ONLY Bavli-only bm_spot_check_neutral.json (no Steinsaltz, no producer JSONL)."
+  },
+  "artifacts_sha256": {
+    "neutral_packet_outside_git_sha256": "be06af391e9550a034a1a00ea41a32177c6b037795f880654b497d59712bba7c",
+    "blind_findings_outside_git_sha256": "081c2093d3f77b02de6aca49299ffa018b5fd9a45fd8ba1a2f96285c0a35f959",
+    "pre_repair_v1_jsonl_sha256": "69bec575f5b9eaaf346de747a1a2cf42c322bd8b931339eaa66e06de3dd39154",
+    "repaired_provisional_jsonl_sha256": "06d755dc8398a6dac091580d88e224d42265b67e696439a6b2f57c6c8a3cc2f2"
+  },
+  "sampled_coordinates": [
+    {
+      "core_index": 80,
+      "bucket": "spread",
+      "source_id": "seg_79880ae2f50d281aad53",
+      "ref": "Bava Metzia 6b:8"
+    },
+    {
+      "core_index": 420,
+      "bucket": "spread",
+      "source_id": "seg_6f1e73abada4c50d165f",
+      "ref": "Bava Metzia 16a:18"
+    },
+    {
+      "core_index": 760,
+      "bucket": "spread",
+      "source_id": "seg_c2807622caada356d3e0",
+      "ref": "Bava Metzia 27a:11"
+    },
+    {
+      "core_index": 1120,
+      "bucket": "spread",
+      "source_id": "seg_f920d0ff5fe07128ecc8",
+      "ref": "Bava Metzia 37a:11"
+    },
+    {
+      "core_index": 1480,
+      "bucket": "spread",
+      "source_id": "seg_d8b283bed9f5d26a1b7e",
+      "ref": "Bava Metzia 50a:5"
+    },
+    {
+      "core_index": 1840,
+      "bucket": "spread",
+      "source_id": "seg_5fe20d3d4e43ce193303",
+      "ref": "Bava Metzia 62b:10"
+    },
+    {
+      "core_index": 2200,
+      "bucket": "spread",
+      "source_id": "seg_cf611db61e8ea7234685",
+      "ref": "Bava Metzia 76a:1"
+    },
+    {
+      "core_index": 2560,
+      "bucket": "spread",
+      "source_id": "seg_0b42a092d36e26439679",
+      "ref": "Bava Metzia 87b:16"
+    },
+    {
+      "core_index": 2940,
+      "bucket": "spread",
+      "source_id": "seg_a57e3eb34aed79d39986",
+      "ref": "Bava Metzia 99a:8"
+    },
+    {
+      "core_index": 3320,
+      "bucket": "spread",
+      "source_id": "seg_1717c3cdc2448e9b1049",
+      "ref": "Bava Metzia 110a:12"
+    },
+    {
+      "core_index": 412,
+      "bucket": "marker_difficult",
+      "source_id": "seg_f9521b288ab785ddcd9b",
+      "ref": "Bava Metzia 16a:10"
+    },
+    {
+      "core_index": 645,
+      "bucket": "marker_difficult",
+      "source_id": "seg_e916fe10798597cb9154",
+      "ref": "Bava Metzia 23a:10"
+    },
+    {
+      "core_index": 1100,
+      "bucket": "marker_difficult",
+      "source_id": "seg_ced16a76de497c763398",
+      "ref": "Bava Metzia 36b:4"
+    },
+    {
+      "core_index": 1602,
+      "bucket": "marker_difficult",
+      "source_id": "seg_bc8e68ca79fbd00ff7e8",
+      "ref": "Bava Metzia 54b:7"
+    },
+    {
+      "core_index": 2404,
+      "bucket": "marker_difficult",
+      "source_id": "seg_b57e83c511e4dde6f32b",
+      "ref": "Bava Metzia 83b:3"
+    }
+  ],
+  "findings_and_dispositions": [
+    {
+      "source_id": "seg_79880ae2f50d281aad53",
+      "ref": "Bava Metzia 6b:8",
+      "unit_id_or_line": "batch_02 line 1 (unit #7)",
+      "finding": "Abaye's explicit retraction ('לאו מילתא היא דאמרי דספיקא לאו בר עשורי היא') appeared in c5 anchored only to 6b:10, without a direct claim on 6b:8 and without marking initial claim c4 as retracted.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Marked c4 status='retracted', added claim c4b (Abaye, status='retracted') anchored directly to seg_79880ae2f50d281aad53 with relation r15 retracts -> c4."
+    },
+    {
+      "source_id": "seg_f9521b288ab785ddcd9b",
+      "ref": "Bava Metzia 16a:10",
+      "unit_id_or_line": "batch_05 line 3 (unit #32)",
+      "finding": "Positions p4 and p5 assigned 'חד אמר... וחד אמר...' between רב אחא and רבינא by order into holder fields (even though status='ambiguous' and u1 existed).",
+      "severity": "material_speaker_attribution",
+      "disposition": "repaired_v2",
+      "action_taken": "Replaced p4.holder and p5.holder with anonymous order-free descriptors ('אחד מן רב אחא או רבינא (שיטת מתנה כירושה)' and 'החולק השני מן רב אחא או רבינא (שיטת מתנה כמכר)') while preserving uncertainty u1."
+    },
+    {
+      "source_id": "seg_6f1e73abada4c50d165f",
+      "ref": "Bava Metzia 16a:18",
+      "unit_id_or_line": "batch_05 line 3 (unit #32)",
+      "finding": "Claim c4 captured R. Abba bar Zavda's assessment on 16a:18, but omitted Rava's explicit counter-ruling ('אמר רבא זו צריכה לפנים ולפני לפנים') anchored directly on 16a:18.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added claim c4b (רבא) anchored directly to seg_6f1e73abada4c50d165f with relation r19 objects_to -> c4."
+    },
+    {
+      "source_id": "seg_ced16a76de497c763398",
+      "ref": "Bava Metzia 36b:4",
+      "unit_id_or_line": "batch_13 line 4 (unit #102)",
+      "finding": "Transmitted positions p1 (אביי משמיה דרבה) and p2 (רבא משמיה דרבה) were anchored only on 36b:5-6 explanations rather than also carrying direct evidence spans on 36b:4.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Appended explicit evidence spans on seg_ced16a76de497c763398 to p1 and p2 while preserving conflicting_transmission uncertainty u1."
+    },
+    {
+      "source_id": "seg_d8b283bed9f5d26a1b7e",
+      "ref": "Bava Metzia 50a:5",
+      "unit_id_or_line": "batch_17 line 5 (unit #130)",
+      "finding": "Preliminary 'סברוה' assumption ('פחות משליש לר' טרפון כפחות משתות לרבנן דמי', rejected at 50b:2) had no explicit rejected claim anchored to 50a:5.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added claim c0 (סתמא דגמרא, status='rejected') anchored directly to seg_d8b283bed9f5d26a1b7e."
+    },
+    {
+      "source_id": "seg_5fe20d3d4e43ce193303",
+      "ref": "Bava Metzia 62b:10",
+      "unit_id_or_line": "batch_22 line 3 (unit #169)",
+      "finding": "Abaye's conditional wine/money ruling on 62b:10 lacked a direct claim anchored to 62b:10 (only Rava's rejection at 62b:11 was anchored in c2).",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added claim c2b (אביי, status='rejected') anchored directly to seg_5fe20d3d4e43ce193303 with answers -> q1."
+    },
+    {
+      "source_id": "seg_cf611db61e8ea7234685",
+      "ref": "Bava Metzia 76a:1",
+      "unit_id_or_line": "batch_28 line 5 (unit #209)",
+      "finding": "Closing Mishnah rules ('כל המשנה ידו על התחתונה וכל החוזר בו ידו על התחתונה') had no direct evidence item on 76a:1.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added claim c0 (משנה, reporting='מתניתין') anchored directly to seg_cf611db61e8ea7234685."
+    },
+    {
+      "source_id": "seg_a57e3eb34aed79d39986",
+      "ref": "Bava Metzia 99a:8",
+      "unit_id_or_line": "batch_37 line 4 (unit #268)",
+      "finding": "Rav Ashi's inner-courtyard ukimta appeared in c2 prose but lacked a direct claim anchored to 99a:8 itself.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added claim c2b (רב אשי) anchored directly to seg_a57e3eb34aed79d39986 supporting p2."
+    },
+    {
+      "source_id": "remaining_8_coordinates",
+      "ref": "27a:11, 37a:11, 87b:16, 110a:12, 23a:10, 54b:7, 83b:3 (plus 16a:10 unc)",
+      "unit_id_or_line": "units #68, #104, #237, #298, #51, #142, #225",
+      "finding": "Blind clause decompositions, transmitter vs. holder chains (רב מרי משום אביי משום רב יהודה at 110a:12; רב טביומי משום אביי at 54b:7), איכא דאמרי/סברוה rejection at 23a:10, and ואמרי לה uncertainty at 83b:3 matched producer records.",
+      "severity": "ok",
+      "disposition": "verified",
+      "action_taken": "No change needed."
+    }
+  ],
+  "summary": {
+    "total_sampled": 15,
+    "verified_without_change": 8,
+    "coordinates_repaired_in_v2": 8,
+    "units_repaired_in_v2": 7,
+    "unresolved_material_errors": 0,
+    "validation_after_repair": {
+      "check_g1_passed": true,
+      "validate_candidate_passed": true,
+      "evidence_unique": 2767,
+      "evidence_ambiguous": 0,
+      "evidence_absent": 0,
+      "commentary_leakage": 0,
+      "covered": 3576,
+      "total": 3576
+    }
+  }
+}
