@@ -1,0 +1,664 @@
+{
+  "seed": 20261217,
+  "total_audited": 30,
+  "promotion_status": "PROVISIONAL_ONLY (audit does NOT grant canonical admission or ml_eligible=true)",
+  "overall_verdicts": {
+    "PASS": 18,
+    "ERROR": 3,
+    "MINOR": 9
+  },
+  "verdicts_by_family": {
+    "jsonl_v1": {
+      "PASS": 3,
+      "ERROR": 2,
+      "MINOR": 5
+    },
+    "c1_chunks": {
+      "PASS": 10
+    },
+    "codex_fv2": {
+      "ERROR": 1,
+      "MINOR": 4,
+      "PASS": 5
+    }
+  },
+  "criteria_pass_counts": {
+    "source_grounding": 28,
+    "speaker_vs_stam": 24,
+    "own_vs_transmitted": 28,
+    "argument_linkage": 21,
+    "no_hallucination": 30
+  },
+  "samples": [
+    {
+      "sample_index": 1,
+      "family": "jsonl_v1",
+      "ticket": "G3",
+      "branch": "provisional/masechtot-g3",
+      "tractate": "Bava Metzia",
+      "ref": "Bava Metzia 69b:5",
+      "source_id": "seg_23d154eb194c801b763e",
+      "batch_id": "G3/bava_metzia",
+      "unit_id": "G3/bava_metzia#L189",
+      "stratum": "marker_hard",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target 69b:5 (רבא on שכר אמירה) and adjacent segments (רב נחמן, רב חמא/סתם, רב פפא) are accurately grounded with correct speaker/Stam separation. Only minor structural compression is that q3 combines 69b:4 and 69b:5 and links to c4 rather than p4."
+    },
+    {
+      "sample_index": 2,
+      "family": "jsonl_v1",
+      "ticket": "G4",
+      "branch": "provisional/masechtot-g4",
+      "tractate": "Yevamot",
+      "ref": "Yevamot 36b:15",
+      "source_id": "seg_c78be30e9d4b171d21ac",
+      "batch_id": "G4/yevamot",
+      "unit_id": "G4/yevamot#L30",
+      "stratum": "marker_hard",
+      "verdict": "ERROR",
+      "criteria": {
+        "source_grounding": false,
+        "speaker_vs_stam": false,
+        "own_vs_transmitted": false,
+        "argument_linkage": false,
+        "no_hallucination": true
+      },
+      "finding": "Target segment 36b:15 (רב משרשיא משמיה דרבא) is omitted from all positions, claims, and evidence. Worse, c4 misattributes Rav Mesharshiya's rebuke in 37a:1 (שריתו... תרבא) to רבא via רבינא and links it (r8) as Rava objecting to p5 rather than Rav Mesharshiya objecting to Ravina's retraction claim (c3)."
+    },
+    {
+      "sample_index": 3,
+      "family": "jsonl_v1",
+      "ticket": "G3",
+      "branch": "provisional/masechtot-g3",
+      "tractate": "Gittin",
+      "ref": "Gittin 74a:12",
+      "source_id": "seg_147ac8b5b87d54163cca",
+      "batch_id": "G3/gittin",
+      "unit_id": "G3/gittin#L148",
+      "stratum": "marker_hard",
+      "verdict": "MINOR",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": false,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target 74a:12 (פשטה ידה וקיבלה קידושין מאחר) and the רבי זירא/רבי אסי/רבי יוחנן transmission chain are accurately represented. Minor speaker-attribution flaws: c2 assigns holder רבן שמעון בן גמליאל to two anonymous/Tanna Kamma beraitot, and p2 folds a later Stam explanation (כח דהיתירא עדיף ליה) into Rav Yehuda's position."
+    },
+    {
+      "sample_index": 4,
+      "family": "jsonl_v1",
+      "ticket": "G5",
+      "branch": "provisional/masechtot-g5",
+      "tractate": "Ketubot",
+      "ref": "Ketubot 44b:7",
+      "source_id": "seg_1f6a7255ddf9ccec7be3",
+      "batch_id": "G5/ketubot",
+      "unit_id": "G5/ketubot#L88",
+      "stratum": "marker_hard",
+      "verdict": "MINOR",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": false,
+        "own_vs_transmitted": true,
+        "argument_linkage": false,
+        "no_hallucination": true
+      },
+      "finding": "Target 44b:7 (רבא citing אמי) is accurately grounded in p2, and u1 captures the attribution variant. However, q1 and c1 assign holder סתמא דגמרא to an objection and self-resolution explicitly attributed to ר' יוסי בר אבין / ר' יוסי בר זבידא (מתיב... הוא מותיב לה והוא מפרק לה), and q1/q2 lack objects_to links to p1/p3."
+    },
+    {
+      "sample_index": 5,
+      "family": "jsonl_v1",
+      "ticket": "G3",
+      "branch": "provisional/masechtot-g3",
+      "tractate": "Bava Metzia",
+      "ref": "Bava Metzia 40a:6",
+      "source_id": "seg_306f2db557c42b19bd6c",
+      "batch_id": "G3/bava_metzia",
+      "unit_id": "G3/bava_metzia#L110",
+      "stratum": "marker_hard",
+      "verdict": "ERROR",
+      "criteria": {
+        "source_grounding": false,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": false,
+        "argument_linkage": false,
+        "no_hallucination": true
+      },
+      "finding": "Target 40a:6 (רבי יוחנן בן נורי and רבי יהודה) is grounded in p2/p3, though r3 wrongly links p3 (מדה מרובה) as answering q1 (one kor vs. per kor). Crucially, c1 in 40a:7 inverts רבה בר בר חנה א\"ר יוחנן into 'רבי יוחנן (בשם רבה בר בר חנה ור' חייא)' and conflates two distinct transmission chains (omitting ר' חייא as holder of א\"ר יוחנן א\"ר חייא)."
+    },
+    {
+      "sample_index": 6,
+      "family": "jsonl_v1",
+      "ticket": "G3",
+      "branch": "provisional/masechtot-g3",
+      "tractate": "Keritot",
+      "ref": "Keritot 6b:18",
+      "source_id": "seg_df8f017ca20963cf362d",
+      "batch_id": "G3/keritot",
+      "unit_id": "G3/keritot#L18",
+      "stratum": "uniform_spread",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target 6b:18 accurately distinguishes the transmitted statement (רב חנא בר בזנא א\"ר שמעון חסידא in c3) from אביי's supporting verse (c4, linked via r4), and 6b:17 (ריש לקיש in p2) is faithfully represented. Attributing 6b:17's Stam dialectic on לבונה זכה to רב הונא in p1 is only a negligible summary compression."
+    },
+    {
+      "sample_index": 7,
+      "family": "jsonl_v1",
+      "ticket": "G4",
+      "branch": "provisional/masechtot-g4",
+      "tractate": "Kiddushin",
+      "ref": "Kiddushin 8b:15",
+      "source_id": "seg_8fce0cfef397fb025fd2",
+      "batch_id": "G4/kiddushin",
+      "unit_id": "G4/kiddushin#L14",
+      "stratum": "uniform_spread",
+      "verdict": "MINOR",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": false,
+        "no_hallucination": true
+      },
+      "finding": "Target 8b:15 (split sentence continued in 9a:1) and the surrounding cases (8b:13–14, 9a:1–2) are accurately grounded without speaker or transmission errors. Minor defects: r2 mislinks c2 (תנהו לעני) as qualifying q1 (זרקתו לים / אבא ואביך), and c3 (holder רב חמא) duplicates רב זביד's ruling already isolated in c4."
+    },
+    {
+      "sample_index": 8,
+      "family": "jsonl_v1",
+      "ticket": "G1",
+      "branch": "provisional/masechtot-g1",
+      "tractate": "Eruvin",
+      "ref": "Eruvin 53a:17",
+      "source_id": "seg_caef16fb84d3cc069acb",
+      "batch_id": "G1/eruvin",
+      "unit_id": "G1/eruvin#L142",
+      "stratum": "uniform_spread",
+      "verdict": "MINOR",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": false,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target 53a:17 (ר' יוחנן on לבן של ראשונים) and the איכא דאמרי variant in 53a:18 (ev_u142_unc1) are accurately grounded. Minor speaker-aggregation flaw: ev_u142_c2 bundles statements by רבי (53a:15) and אביי/רבא/רב אשי (53a:19) into a single claim with holder רבי יוחנן."
+    },
+    {
+      "sample_index": 9,
+      "family": "jsonl_v1",
+      "ticket": "G3",
+      "branch": "provisional/masechtot-g3",
+      "tractate": "Bava Metzia",
+      "ref": "Bava Metzia 15b:5",
+      "source_id": "seg_206515d1a57116047d53",
+      "batch_id": "G3/bava_metzia",
+      "unit_id": "G3/bava_metzia#L30",
+      "stratum": "uniform_spread",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target 15b:5 (אפותיקי resolution in c8) and the preceding Stam dialectic in 15b:3–4 (c7, q5) are faithfully grounded and accurately linked (r12–r14). Named speakers vs. Stam and transmission (רב נחמן reporting רב הונא in c3) are properly preserved."
+    },
+    {
+      "sample_index": 10,
+      "family": "jsonl_v1",
+      "ticket": "G5",
+      "branch": "provisional/masechtot-g5",
+      "tractate": "Ketubot",
+      "ref": "Ketubot 33a:1",
+      "source_id": "seg_a5e29547f95b49039aeb",
+      "batch_id": "G5/ketubot",
+      "unit_id": "G5/ketubot#L63",
+      "stratum": "uniform_spread",
+      "verdict": "MINOR",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": false,
+        "own_vs_transmitted": true,
+        "argument_linkage": false,
+        "no_hallucination": true
+      },
+      "finding": "Target 33a:1 is summarized in q2 and c2 (though not directly cited in evidence). However, c2 aggregates named Amoraim (אמר לך ר' יוחנן, דאמר אביי, ועולא/דאמר רבא in 33a:2–3) under holder סתמא דגמרא and omits the Stam counter-step אחותו בוגרת, obscuring the linkage between 33a:1 and 33a:2."
+    },
+    {
+      "sample_index": 11,
+      "family": "c1_chunks",
+      "ticket": "C1",
+      "branch": "provisional/masechtot-c1",
+      "tractate": "Bava Kamma",
+      "ref": "Bava Kamma 17b:19",
+      "source_id": "seg_191557df582ffcebb06e",
+      "batch_id": "C1/C1-BAVA-KAMMA/c008",
+      "unit_id": "c008_u03",
+      "stratum": "marker_hard",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target segment quotes match verbatim, and Stam (תפשוט ליה, לרבה פשיטא ליה) is accurately separated from quoted רבה and questioner רבא (explicitly contrasted in at19). Proposed resolution (c19), editorial inference (i19), rejection (r19), and Steinsaltz attribution (i21) are cleanly linked and flagged."
+    },
+    {
+      "sample_index": 12,
+      "family": "c1_chunks",
+      "ticket": "C1",
+      "branch": "provisional/masechtot-c1",
+      "tractate": "Bava Kamma",
+      "ref": "Bava Kamma 20a:17",
+      "source_id": "seg_51d3d42bc3010e847d6d",
+      "batch_id": "C1/C1-BAVA-KAMMA/c011",
+      "unit_id": "c011_u06",
+      "stratum": "marker_hard",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Rav Hisda's opening (דאיבעיא לן), Rami bar Hama's prompt (אמר מאי), and Rav Hisda's question (הדר בחצר חבירו) are accurately attributed and grounded in 20a:17, with Stam (היכי דמי) and implied rulings (unc5) separated. Minor omission: c13/c14/a16 leave roles empty and sides s1/s2 lack a direct relation edge back to q15/a16."
+    },
+    {
+      "sample_index": 13,
+      "family": "c1_chunks",
+      "ticket": "C1",
+      "branch": "provisional/masechtot-c1",
+      "tractate": "Bava Kamma",
+      "ref": "Bava Kamma 67b:18",
+      "source_id": "seg_0130a392b6834310f7b7",
+      "batch_id": "C1/C1-BAVA-KAMMA/c066",
+      "unit_id": "c066_u03",
+      "stratum": "marker_hard",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Rav (67b:17), Rav Sheshet's critique citing R. Akiva's baraita (דתניא אמר ר' עקיבא), and Stam's rebuttal citing Rava (אמרי כדאמר רבא) are accurately grounded and linked. Atom a11 explicitly flags the boundary ambiguity between Rav Sheshet's voice and Stam."
+    },
+    {
+      "sample_index": 14,
+      "family": "c1_chunks",
+      "ticket": "C1",
+      "branch": "provisional/masechtot-c1",
+      "tractate": "Beitzah",
+      "ref": "Beitzah 28a:14",
+      "source_id": "seg_92ec40da277b10f8f9a5",
+      "batch_id": "C1/C1-BEITZAH/c016",
+      "unit_id": "c016_u02",
+      "stratum": "marker_hard",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Rav Huna's qualification, the transmission chain (רב יהודה as transmitter, שמואל as quoted_authority), and Stam's מכלל inferences are accurately separated across all four איכא דמתני לה versions. Parallel alternatives and Steinsaltz notes are properly tagged."
+    },
+    {
+      "sample_index": 15,
+      "family": "c1_chunks",
+      "ticket": "C1",
+      "branch": "provisional/masechtot-c1",
+      "tractate": "Bava Kamma",
+      "ref": "Bava Kamma 72a:8",
+      "source_id": "seg_de00f6d73bb5443e40f2",
+      "batch_id": "C1/C1-BAVA-KAMMA/c071",
+      "unit_id": "c071_u02",
+      "stratum": "marker_hard",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "The alternative version (איכא דמתני לה אהא), R. Shimon's statement citing רבי לוי סבא (משום), R. Yohanan, and Rav Havivi's question to Rav Ashi are accurately grounded and linked, with Rav Gamda משמיה דרבא properly marked as transmitter/quoted_authority. Minor detail: a11 labels R. Shimon as holder rather than transmitter alongside quoted_authority R. Levi Sava."
+    },
+    {
+      "sample_index": 16,
+      "family": "c1_chunks",
+      "ticket": "C1",
+      "branch": "provisional/masechtot-c1",
+      "tractate": "Beitzah",
+      "ref": "Beitzah 26b:19",
+      "source_id": "seg_92bb8f78ae310519dbfe",
+      "batch_id": "C1/C1-BEITZAH/c014",
+      "unit_id": "c014_u02",
+      "stratum": "uniform_spread",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Stam's resolution in 26b:19 (לא צריכא דאחזו ולא אחזו) is verbatim-grounded and correctly linked as refuting c18 and answering c15/c19. Surrounding איכא דאמרי reversal, ואיתימא attribution (אביי/רב ספרא), and Rav Kahana citation are accurately represented without unsupported claims."
+    },
+    {
+      "sample_index": 17,
+      "family": "c1_chunks",
+      "ticket": "C1",
+      "branch": "provisional/masechtot-c1",
+      "tractate": "Beitzah",
+      "ref": "Beitzah 33b:11",
+      "source_id": "seg_9f48fbda638ef7eab480",
+      "batch_id": "C1/C1-BEITZAH/c022",
+      "unit_id": "c022_u08",
+      "stratum": "uniform_spread",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "The short Stam question-and-answer (מ\"ט / משום דקא מוליד) is verbatim-grounded and accurately marked anonymous with no named Amoraic attribution. Steinsaltz explanation (a3) and scope uncertainty (a4) are properly flagged."
+    },
+    {
+      "sample_index": 18,
+      "family": "c1_chunks",
+      "ticket": "C1",
+      "branch": "provisional/masechtot-c1",
+      "tractate": "Bava Kamma",
+      "ref": "Bava Kamma 48b:3",
+      "source_id": "seg_fcc61665e03511b376ff",
+      "batch_id": "C1/C1-BAVA-KAMMA/c042",
+      "unit_id": "c042_u04",
+      "stratum": "uniform_spread",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Stam's objection (הניחא לשמואל... אלא לרב... מאי איכא למימר) in 48b:3 is accurately grounded, separating Shmuel's and Rav's positions from Rava's statement and from Stam's אלא אי איתמר הכי איתמר reformulation (u04). No Rav/Rava confusion or unsupported commentary prose occurs."
+    },
+    {
+      "sample_index": 19,
+      "family": "c1_chunks",
+      "ticket": "C1",
+      "branch": "provisional/masechtot-c1",
+      "tractate": "Beitzah",
+      "ref": "Beitzah 26b:6",
+      "source_id": "seg_287a9de66e14c6308244",
+      "batch_id": "C1/C1-BEITZAH/c014",
+      "unit_id": "c014_u01",
+      "stratum": "uniform_spread",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target 26b:6 (ואלא קשיא הך / ההיא אדא בר אוכמי היא) is accurately attributed to Stam, and a15 explicitly flags the ambiguity of ההיא alongside Steinsaltz's view. Named sages (רבה בר רב הונא, רב נחמן, אביי, רב אושעיא, רב נחמן בר יצחק) are cleanly distinguished."
+    },
+    {
+      "sample_index": 20,
+      "family": "c1_chunks",
+      "ticket": "C1",
+      "branch": "provisional/masechtot-c1",
+      "tractate": "Bava Kamma",
+      "ref": "Bava Kamma 43a:11",
+      "source_id": "seg_cb229e7b483f67f587b7",
+      "batch_id": "C1/C1-BAVA-KAMMA/c037",
+      "unit_id": "c037_u02",
+      "stratum": "uniform_spread",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Abaye's objection (איתיביה אביי... מאי לאו כופר) against Rabbah (רבה, not Rava) and the unattributed replies (לא דמים, יכילנא לשנויי) are accurately grounded and linked. Atom a09 explicitly flags the unattributed dialogue and catches Steinsaltz's רבא/רבה error rather than copying it."
+    },
+    {
+      "sample_index": 21,
+      "family": "codex_fv2",
+      "ticket": "C3",
+      "branch": "codex/bavli-provisional-c3",
+      "tractate": "Temurah",
+      "ref": "Temurah 7b:7",
+      "source_id": "seg_7372d7cef7fe8686dd84",
+      "batch_id": "C3/Temurah_005/output",
+      "unit_id": "TM_C3_005_3",
+      "stratum": "marker_hard",
+      "verdict": "ERROR",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": false,
+        "no_hallucination": true
+      },
+      "finding": "Target segment claims (Rava vs. Abaye in a0-a1) are grounded, though a0 omits the subject (המעלה אברי בעלי מומין) from its claim text. Argument linkage fails across the unit: a2 (מיתיבי) does not link to a1, a4 (עוברין מיבעי ליה) lacks a challenges edge to a3 and drops the תיובתא דאביי conclusion, and a5 (אפיק הקטרת מקצתו) is mislinked as answering a4 instead of a2."
+    },
+    {
+      "sample_index": 22,
+      "family": "codex_fv2",
+      "ticket": "C3",
+      "branch": "codex/bavli-provisional-c3",
+      "tractate": "Temurah",
+      "ref": "Temurah 11b:6",
+      "source_id": "seg_7baffe2fdf32533e7efa",
+      "batch_id": "C3/Temurah_009/output",
+      "unit_id": "TM_C3_009_1",
+      "stratum": "marker_hard",
+      "verdict": "MINOR",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": false,
+        "no_hallucination": true
+      },
+      "finding": "The target segment (מאי איכא בין רב חסדא לרבא) is accurately grounded in a9-a10, and Steinsaltz is properly isolated in a5. Minor structural gaps remain in the surrounding unit: Rav Chisda, Rava, and Rav Sheshet (a6-a8) lack alternative_to edges, a13-a14 (מיתיבי... ותיובתא דכולהו) lack challenges edges to a6-a8, and a12 leaves דאמר רבי אלעזר without a role entry."
+    },
+    {
+      "sample_index": 23,
+      "family": "codex_fv2",
+      "ticket": "X2",
+      "branch": "codex/bavli-provisional-x2",
+      "tractate": "Menachot",
+      "ref": "Menachot 25a:9",
+      "source_id": "seg_d86594c038ac28476e05",
+      "batch_id": "X2/Menachot/Menachot_010/output",
+      "unit_id": "MN_X2_024",
+      "stratum": "marker_hard",
+      "verdict": "MINOR",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": false,
+        "no_hallucination": true
+      },
+      "finding": "The target segment (q_blemish) accurately preserves the patronymic variant (רב סימא בריה דרב אידי / רב סימא בריה דרב אשי) and notaccepted properly resolves אמר ליה to Rav Ashi. However, q_blemish folds דאמר מר into the question without a quoted-authority role, and the objections q_out, q_left, and q_blemish lack challenges edges to impure (with passes abstained)."
+    },
+    {
+      "sample_index": 24,
+      "family": "codex_fv2",
+      "ticket": "G2",
+      "branch": "codex/bavli-provisional-g2",
+      "tractate": "Pesachim",
+      "ref": "Pesachim 20a:8",
+      "source_id": "seg_a93045df9a329e16653d",
+      "batch_id": "G2/Pesachim/Pesachim_011/output",
+      "unit_id": "Pesachim_011_u01",
+      "stratum": "marker_hard",
+      "verdict": "MINOR",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": false,
+        "no_hallucination": true
+      },
+      "finding": "The target segment (נמצאת בפרש הכל טהור... רב אדא בר אהבה / רב אשי) is cleanly extracted in a11, q7, a12, and a13, and אמר רב יהודה אמר שמואל (a9) properly separates transmitter from quoted authority. In earlier context, proof-texts cited inside Stam objections (a5 in q2, a7 in q3) are inverted as answers to q2/q3 alongside refutes a3/a6."
+    },
+    {
+      "sample_index": 25,
+      "family": "codex_fv2",
+      "ticket": "X1",
+      "branch": "codex/bavli-provisional-x1",
+      "tractate": "Shevuot",
+      "ref": "Shevuot 7a:10",
+      "source_id": "seg_ce1ca1aff0fe9c82ea94",
+      "batch_id": "X1/Shevuot/Shevuot_002/output",
+      "unit_id": "SH_X1_005",
+      "stratum": "marker_hard",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target segment (אלא אמר רבא שלש כריתות בשלמים למה) is accurately grounded and marked as rejected by R. Avahu's derivation, and אמרי נהרדעי משמי' דרבא properly separates transmitter from authority. Notably, inner_sin explicitly prevents misattributing Stam's ולר\"ש application to R. Shimon, and Steinsaltz is isolated under commentary_attributed."
+    },
+    {
+      "sample_index": 26,
+      "family": "codex_fv2",
+      "ticket": "C2",
+      "branch": "codex/bavli-provisional-c2",
+      "tractate": "Berakhot",
+      "ref": "Berakhot 20a:7",
+      "source_id": "seg_114e77818e26a26307b2",
+      "batch_id": "C2/Berakhot/Berakhot_002/output",
+      "unit_id": "Berakhot_002_u04",
+      "stratum": "uniform_spread",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target segment (ר' יוחנן at the gates of immersion, בן פורת, and ואמר רבי אבהו) is faithfully grounded across u2, c2, q2, p1, c3, and c4, with x1 explicitly flagging the editorial boundary ambiguity of R. Avahu's derashah. Speakers and Stam (ואב\"א) are cleanly separated and Steinsaltz is isolated in c7."
+    },
+    {
+      "sample_index": 27,
+      "family": "codex_fv2",
+      "ticket": "X2",
+      "branch": "codex/bavli-provisional-x2",
+      "tractate": "Menachot",
+      "ref": "Menachot 71a:2",
+      "source_id": "seg_4a71919d144352d06b1d",
+      "batch_id": "X2/Menachot/Menachot_060/output",
+      "unit_id": "Menachot_060_u05",
+      "stratum": "uniform_spread",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target segment (מנלן דכתיב אביב) is accurately captured as a rejected answer (p1) to R. Elazar's question to R. Yoshiyah, with un1 explicitly noting that the text does not specify whether R. Yoshiyah or Stam voiced it. Subsequent Amoraic proposals (Shmuel, R. Yitzchak, Rava), Stam refutations (ולעולם...), and Steinsaltz glosses are cleanly distinguished and linked."
+    },
+    {
+      "sample_index": 28,
+      "family": "codex_fv2",
+      "ticket": "X2",
+      "branch": "codex/bavli-provisional-x2",
+      "tractate": "Menachot",
+      "ref": "Menachot 68b:11",
+      "source_id": "seg_45329eddcfc1519b7e67",
+      "batch_id": "X2/Menachot/Menachot_058/output",
+      "unit_id": "Menachot_058_u01",
+      "stratum": "uniform_spread",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target Mishnah segment (העומר היה מתיר...) is accurately segmented into a02-a04 under anonymous tanna, and the ensuing dialogue (R. Tarfon, Yehudah bar/ben Nechemyah, R. Akiva, R. Yehudah b. R. Ilai) and Rav Nachman bar Yitzchak's inference (לדברי יהודה בן נחמיה) are faithfully linked. Uncertainty atom a22 even catches a Steinsaltz discrepancy (לאחר העומר vs. Bavli קודם לעומר) and adheres to the Bavli text."
+    },
+    {
+      "sample_index": 29,
+      "family": "codex_fv2",
+      "ticket": "X2",
+      "branch": "codex/bavli-provisional-x2",
+      "tractate": "Menachot",
+      "ref": "Menachot 52b:8",
+      "source_id": "seg_f8419878b0bcaf295bfd",
+      "batch_id": "X2/Menachot/Menachot_040/output",
+      "unit_id": "Menachot_040_u04",
+      "stratum": "uniform_spread",
+      "verdict": "PASS",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": true,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target segment (ומדשמן לאבא יוסי בן דוסתאי...) is accurately extracted in a20 as Stam's deduction resolving R. Yochanan's two questions (a08, a11) from a19. Speakers, Stam voices, the אמוראי נינהו ambiguity (a25), and Steinsaltz explanations (a13, a24) are cleanly distinguished and linked."
+    },
+    {
+      "sample_index": 30,
+      "family": "codex_fv2",
+      "ticket": "X2",
+      "branch": "codex/bavli-provisional-x2",
+      "tractate": "Menachot",
+      "ref": "Menachot 51a:17",
+      "source_id": "seg_02e7155c9a1f99b823d1",
+      "batch_id": "X2/Menachot/Menachot_038/output",
+      "unit_id": "Menachot_038_u06",
+      "stratum": "uniform_spread",
+      "verdict": "MINOR",
+      "criteria": {
+        "source_grounding": true,
+        "speaker_vs_stam": false,
+        "own_vs_transmitted": true,
+        "argument_linkage": true,
+        "no_hallucination": true
+      },
+      "finding": "Target segment (והכי קאמר בשמן להוסיף לה שמן...) is accurately grounded in a06-a07, and a08/a10 properly isolate Steinsaltz and the parenthetical textual note. However, a06-a07 assign והכי קאמר and כמנחת מחבת דמיא to Stam in roles while summary_he attributes that explanation to Rav Huna bereih deRav Yehoshua, and the unit cuts off before the continuation in 51a:18-19."
+    }
+  ]
+}
