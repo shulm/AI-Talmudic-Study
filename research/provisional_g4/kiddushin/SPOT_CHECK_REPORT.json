@@ -1,0 +1,192 @@
+{
+  "ticket_id": "G4",
+  "tractate": "Kiddushin",
+  "sample_size": 15,
+  "sampling_design": {
+    "spread_count": 10,
+    "marker_difficult_count": 5,
+    "notes": "Blind source-first research subagent read ONLY Bavli-only kd_spot_check_neutral.json (no Steinsaltz, no producer JSONL)."
+  },
+  "artifacts_sha256": {
+    "neutral_packet_outside_git_sha256": "485dec017636d33703c0db702204c21bbd47a0a37339defa602d04185b44a2d7",
+    "blind_findings_outside_git_sha256": "d20ff724713f13b463d25c9fd4f6d12a0d330a2a9a8f30c06cdcfc640c48110e",
+    "pre_repair_v1_jsonl_sha256": "1b8c1bcc6b94654b0ed1cf97814eca8918445ac5aade3c9503879679ea9fca0e",
+    "repaired_provisional_jsonl_sha256": "a515c5ede91d3eb1d8a88cef903cd3dfc2b851b17ecd488729e9c35d3758ba51"
+  },
+  "sampled_coordinates": [
+    {
+      "core_index": 60,
+      "bucket": "spread",
+      "source_id": "seg_476de7b8f5789091df77",
+      "ref": "Kiddushin 7a:11"
+    },
+    {
+      "core_index": 300,
+      "bucket": "spread",
+      "source_id": "seg_fc18a3445d3ca28b7c8a",
+      "ref": "Kiddushin 15a:8"
+    },
+    {
+      "core_index": 540,
+      "bucket": "spread",
+      "source_id": "seg_c31fdb6c8c48935ebae1",
+      "ref": "Kiddushin 21b:12"
+    },
+    {
+      "core_index": 780,
+      "bucket": "spread",
+      "source_id": "seg_e17917f7f9a6efc2782c",
+      "ref": "Kiddushin 30a:9"
+    },
+    {
+      "core_index": 1020,
+      "bucket": "spread",
+      "source_id": "seg_6e4bc542dd87355274bd",
+      "ref": "Kiddushin 38a:2"
+    },
+    {
+      "core_index": 1260,
+      "bucket": "spread",
+      "source_id": "seg_f5363f0ceab3818dd709",
+      "ref": "Kiddushin 47a:2"
+    },
+    {
+      "core_index": 1500,
+      "bucket": "spread",
+      "source_id": "seg_16359f5476d3955a3698",
+      "ref": "Kiddushin 56a:3"
+    },
+    {
+      "core_index": 1740,
+      "bucket": "spread",
+      "source_id": "seg_e85c8c4b0c6d5fe02ae5",
+      "ref": "Kiddushin 64a:2"
+    },
+    {
+      "core_index": 1980,
+      "bucket": "spread",
+      "source_id": "seg_5d9cca1884fffb3994f4",
+      "ref": "Kiddushin 71b:8"
+    },
+    {
+      "core_index": 2220,
+      "bucket": "spread",
+      "source_id": "seg_e50af06feabf83d6918d",
+      "ref": "Kiddushin 79a:12"
+    },
+    {
+      "core_index": 773,
+      "bucket": "marker_difficult",
+      "source_id": "seg_04eead898ae6870bd8ec",
+      "ref": "Kiddushin 30a:2"
+    },
+    {
+      "core_index": 582,
+      "bucket": "marker_difficult",
+      "source_id": "seg_306002c6d0293ec5adaa",
+      "ref": "Kiddushin 22b:19"
+    },
+    {
+      "core_index": 1174,
+      "bucket": "marker_difficult",
+      "source_id": "seg_ab9e9e4fef6f792b5f41",
+      "ref": "Kiddushin 43a:17"
+    },
+    {
+      "core_index": 1556,
+      "bucket": "marker_difficult",
+      "source_id": "seg_1ee1d89f03f943a181d3",
+      "ref": "Kiddushin 58a:4"
+    },
+    {
+      "core_index": 1644,
+      "bucket": "marker_difficult",
+      "source_id": "seg_60b1d82e29ecc366b927",
+      "ref": "Kiddushin 60b:9"
+    }
+  ],
+  "findings_and_dispositions": [
+    {
+      "source_id": "seg_476de7b8f5789091df77",
+      "ref": "Kiddushin 7a:11",
+      "unit_id_or_line": "unit #10",
+      "finding": "Opening ruling of Rava ('התקדשי לי לחציי מקודשת חצייך מקודשת לי אינה מקודשת') and Abaye's objection ('מאי שנא חצייך...') were combined on q1 under holder='סתמא דגמרא'.",
+      "severity": "attribution_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Assigned q1.holder='אביי' with Abaye's objection quote and added Rava's explicit opening claim c0 with objects_to relation r5."
+    },
+    {
+      "source_id": "seg_c31fdb6c8c48935ebae1",
+      "ref": "Kiddushin 21b:12",
+      "unit_id_or_line": "unit #58",
+      "finding": "Yudan beRabbi position P3 had transmitter='רבי אלעזר' and holder='יודן בריבי', with reporting_speaker='רבי אלעזר' rather than 'סתמא דגמרא'.",
+      "severity": "role_normalization",
+      "disposition": "repaired_v2",
+      "action_taken": "Normalized P3.reporting_speaker to 'סתמא דגמרא' while preserving transmitter='רבי אלעזר' and holder='יודן בריבי'."
+    },
+    {
+      "source_id": "seg_306002c6d0293ec5adaa",
+      "ref": "Kiddushin 22b:19",
+      "unit_id_or_line": "unit #63",
+      "finding": "Uncertainty U1 captured both versions of the Mar Zutra incident, but the first version ('איכא דאמרי גדול הוה' on seg_306002c6d0293ec5adaa) lacked a separate claim paired against C3.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added disputed claim C4 anchored directly to seg_306002c6d0293ec5adaa with alternative_version_of relation R6 to C3."
+    },
+    {
+      "source_id": "seg_04eead898ae6870bd8ec",
+      "ref": "Kiddushin 30a:2",
+      "unit_id_or_line": "unit #78",
+      "finding": "Order-preserving 'חד אמר... וחד אמר...' positions P5 and P6 for R. Yehuda / R. Nechemia carried status='asserted' instead of 'uncertain'.",
+      "severity": "status_precision",
+      "disposition": "repaired_v2",
+      "action_taken": "Updated P5.status and P6.status to 'uncertain'."
+    },
+    {
+      "source_id": "seg_e17917f7f9a6efc2782c",
+      "ref": "Kiddushin 30a:9",
+      "unit_id_or_line": "unit #79",
+      "finding": "Claim C2 ('אמר רב ספרא משום ר' יהושע בן חנניא') had transmitter=null and reporting_speaker='רב ספרא'.",
+      "severity": "role_normalization",
+      "disposition": "repaired_v2",
+      "action_taken": "Set C2.transmitter='רב ספרא' and C2.reporting_speaker='סתמא דגמרא', keeping holder='רבי יהושע בן חנניא'."
+    },
+    {
+      "source_id": "seg_1ee1d89f03f943a181d3",
+      "ref": "Kiddushin 58a:4",
+      "unit_id_or_line": "unit #127",
+      "finding": "Mar Yehuda's contradiction challenge ('ורמינהו ר\"ש אומר חולין שנשחטו בעזרה ישרפו...') and 'אישתיקו' pause before Rabbah's resolution on 58a:5 were summarized in C4 without a dedicated question/claim/uncertainty anchored on seg_1ee1d89f03f943a181d3.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added Mar Yehuda challenge question Q5 (answered by Rabbah C4 via R13), R. Shimon baraita claim C5 (R14 supports Q5), and uncertainty U2 anchored to 'אישתיקו'."
+    },
+    {
+      "source_id": "remaining_9_coordinates",
+      "ref": "15a:8, 38a:2, 43a:17, 47a:2, 56a:3, 60b:9, 64a:2, 71b:8, 79a:12",
+      "unit_id_or_line": "units #35, #95, #107, #113, #126, #133, #140, #150, #163",
+      "finding": "Blind clause decompositions, attributions, variant uncertainties, and Stam/Amora boundaries aligned with producer records.",
+      "severity": "ok",
+      "disposition": "verified",
+      "action_taken": "No change needed."
+    }
+  ],
+  "summary": {
+    "total_sampled": 15,
+    "verified_without_change": 9,
+    "coordinates_repaired_in_v2": 6,
+    "units_repaired_in_v2": 6,
+    "unresolved_material_errors": 0,
+    "validation_after_repair": {
+      "check_g1_passed": true,
+      "validate_candidate_passed": true,
+      "evidence_unique": 1417,
+      "evidence_ambiguous": 0,
+      "evidence_absent": 0,
+      "commentary_leakage": 0,
+      "unlinked_questions": 0,
+      "bad_holders": 0,
+      "covered": 2316,
+      "total": 2316
+    }
+  }
+}

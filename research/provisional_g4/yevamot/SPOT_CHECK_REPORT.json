@@ -1,0 +1,174 @@
+{
+  "ticket_id": "G4",
+  "tractate": "Yevamot",
+  "sample_size": 15,
+  "sampling_design": {
+    "spread_count": 10,
+    "marker_difficult_count": 5,
+    "notes": "Blind source-first research subagent (9981dc64) read ONLY Bavli-only yv_spot_check_neutral.json (no Steinsaltz, no producer JSONL)."
+  },
+  "artifacts_sha256": {
+    "neutral_packet_outside_git_sha256": "cd3930bae0ad3614b2d2424bd137de33a5dd55a28fc2a972266562bd61abd8e4",
+    "blind_findings_outside_git_sha256": "679e16313d8fee6728be34b6213d5495630db0bd034aaa1d2693d9a03a48a594",
+    "pre_repair_v1_jsonl_sha256": "dc1dabcd718ae2dbece2a1d5ac298b7af62ba7fb282dfd9df31e447f27fcc703",
+    "repaired_provisional_jsonl_sha256": "02c0cfcc6ee95c3c279ff52fc4805a3c2f3db572a7561ec40569ddfea68be2c8"
+  },
+  "sampled_coordinates": [
+    {
+      "core_index": 179,
+      "bucket": "spread",
+      "source_id": "seg_45de14f91d30e0f836ed",
+      "ref": "Yevamot 17a:8"
+    },
+    {
+      "core_index": 538,
+      "bucket": "spread",
+      "source_id": "seg_e4d7cfd3a6145697a12a",
+      "ref": "Yevamot 28a:16"
+    },
+    {
+      "core_index": 897,
+      "bucket": "spread",
+      "source_id": "seg_63bd5e773f1655f7a412",
+      "ref": "Yevamot 39b:6"
+    },
+    {
+      "core_index": 1256,
+      "bucket": "spread",
+      "source_id": "seg_86b1b6d6cd9d7c1fda53",
+      "ref": "Yevamot 48b:11"
+    },
+    {
+      "core_index": 1615,
+      "bucket": "spread",
+      "source_id": "seg_1bace0dbcb5d44f84af6",
+      "ref": "Yevamot 60b:17"
+    },
+    {
+      "core_index": 1975,
+      "bucket": "spread",
+      "source_id": "seg_33e7fd332861464c94c7",
+      "ref": "Yevamot 72a:3"
+    },
+    {
+      "core_index": 2334,
+      "bucket": "spread",
+      "source_id": "seg_8a6a01bae335a87eac66",
+      "ref": "Yevamot 83a:9"
+    },
+    {
+      "core_index": 2693,
+      "bucket": "spread",
+      "source_id": "seg_844a6b1ebe2273d32262",
+      "ref": "Yevamot 95b:8"
+    },
+    {
+      "core_index": 3052,
+      "bucket": "spread",
+      "source_id": "seg_19ccebddbc34577b80a0",
+      "ref": "Yevamot 106a:9"
+    },
+    {
+      "core_index": 3411,
+      "bucket": "spread",
+      "source_id": "seg_f9f44614d5d6c2513bf9",
+      "ref": "Yevamot 117a:12"
+    },
+    {
+      "core_index": 873,
+      "bucket": "marker_difficult",
+      "source_id": "seg_6d9498c9c884177b3c6f",
+      "ref": "Yevamot 39a:7"
+    },
+    {
+      "core_index": 164,
+      "bucket": "marker_difficult",
+      "source_id": "seg_c4539137c531163aa72a",
+      "ref": "Yevamot 16b:3"
+    },
+    {
+      "core_index": 85,
+      "bucket": "marker_difficult",
+      "source_id": "seg_9143efc14a89844f0f01",
+      "ref": "Yevamot 14a:10"
+    },
+    {
+      "core_index": 880,
+      "bucket": "marker_difficult",
+      "source_id": "seg_806f2193681ff7b36169",
+      "ref": "Yevamot 39a:14"
+    },
+    {
+      "core_index": 785,
+      "bucket": "marker_difficult",
+      "source_id": "seg_5708a0883a98686d6155",
+      "ref": "Yevamot 37a:1"
+    }
+  ],
+  "findings_and_dispositions": [
+    {
+      "source_id": "seg_c4539137c531163aa72a",
+      "ref": "Yevamot 16b:3",
+      "unit_id_or_line": "unit #6",
+      "finding": "Question q3 evidence spanned the entire segment, overlapping with the ambiguous 'חד אמר... וחד אמר...' dispute clauses (p4, p5 already marked status='uncertain').",
+      "severity": "evidence_scoping",
+      "disposition": "repaired_v2",
+      "action_taken": "Narrowed q3.evidence to 'מתרמוד מאי טעמא לא' so q3 no longer overlaps disputed p4/p5 clauses."
+    },
+    {
+      "source_id": "seg_5708a0883a98686d6155",
+      "ref": "Yevamot 37a:1",
+      "unit_id_or_line": "unit #30",
+      "finding": "Rava's retracted evening ruling ('באורתא אמר רבא הכי'), Ravina's retraction report ('ובצפרא הדר ביה'), and Rava's rebuke ('שריתו יהא רעוא דתשתרו אף תרבא') were noted in uncertainty u1 but lacked explicit position/claim nodes.",
+      "severity": "clause_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added retracted position p5 (holder='רבא', transmitter='רבינא', status='retracted'), claims c3 (Ravina) and c4 (Rava rebuke), and retracts/objects_to relations r7/r8."
+    },
+    {
+      "source_id": "seg_6d9498c9c884177b3c6f",
+      "ref": "Yevamot 39a:7",
+      "unit_id_or_line": "unit #33",
+      "finding": "Claim c2 merged 'איפוך', the alternative 'ואי בעית אימא לעולם לא תיפוך', and Rabbi Elazar's distinguishing explanation under 'סתמא דגמרא' with status='asserted'.",
+      "severity": "role_and_alternative_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Scoped c2 to 'איפוך' (status='uncertain'), added Stam alternative claim c4 (status='uncertain') and Rabbi Elazar claim c5 (holder='רבי אלעזר', reporting_speaker='סתמא דגמרא', status='uncertain'), linked by r10 (alternative_version_of) and r11 (supports)."
+    },
+    {
+      "source_id": "seg_33e7fd332861464c94c7",
+      "ref": "Yevamot 72a:3",
+      "unit_id_or_line": "unit #63",
+      "finding": "Rav Pappa claim c3 had reporting_speaker='רב פפא' instead of 'סתמא דגמרא', and the qualification 'והאידנא דדשו בה רבים (תהלים קטז, ו) שומר פתאים ה':' lacked a separate claim node.",
+      "severity": "role_and_qualification_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Set c3.reporting_speaker='סתמא דגמרא', added qualification claim c4 (holder='רב פפא', reporting_speaker='סתמא דגמרא'), and linked r7 (c4 qualifies c3)."
+    },
+    {
+      "source_id": "remaining_11_coordinates",
+      "ref": "14a:10, 17a:8, 28a:16, 39a:14, 39b:6, 48b:11, 60b:17, 83a:9, 95b:8, 106a:9, 117a:12",
+      "unit_id_or_line": "units #5, #7, #20, #33, #34, #44, #51, #77, #89, #103, #118",
+      "finding": "Blind boundary placements, speakers, Stam/baraita distinctions, and clause decompositions aligned with producer records.",
+      "severity": "ok",
+      "disposition": "verified",
+      "action_taken": "No change needed."
+    }
+  ],
+  "summary": {
+    "total_sampled": 15,
+    "verified_without_change": 11,
+    "coordinates_repaired_in_v2": 4,
+    "units_repaired_in_v2": 4,
+    "unresolved_material_errors": 0,
+    "validation_after_repair": {
+      "check_g1_passed": true,
+      "validate_candidate_passed": true,
+      "evidence_unique": 1476,
+      "evidence_ambiguous": 0,
+      "evidence_absent": 0,
+      "commentary_leakage": 0,
+      "unlinked_questions": 0,
+      "bad_holders": 0,
+      "covered": 3591,
+      "total": 3591
+    }
+  }
+}
