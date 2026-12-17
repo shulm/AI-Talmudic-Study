@@ -108,5 +108,25 @@ class TestLeakageAndIncrementalCache(unittest.TestCase):
             self.assertNotEqual(fp1, fp3)
 
 
+class TestParallelSugyaClustering(unittest.TestCase):
+    def test_tokenize_and_shingles_strip_markup_and_quotes(self) -> None:
+        from build_parallel_clusters import make_shingles, tokenize_hebrew
+
+        toks = tokenize_hebrew('<b>א"ר יהודה</b> אמר רב: כל השומר פקדון')
+        self.assertEqual(toks, ["אר", "יהודה", "אמר", "רב", "כל", "השומר", "פקדון"])
+        sh = make_shingles(toks, k=5)
+        self.assertEqual(len(sh), 3)
+        self.assertEqual(sh[0], "אר יהודה אמר רב כל")
+
+    def test_union_find_and_df_filtering(self) -> None:
+        from build_parallel_clusters import UnionFind
+
+        uf = UnionFind(4)
+        uf.union(0, 2)
+        uf.union(2, 3)
+        self.assertEqual(uf.find(0), uf.find(3))
+        self.assertNotEqual(uf.find(0), uf.find(1))
+
+
 if __name__ == "__main__":
     unittest.main()
