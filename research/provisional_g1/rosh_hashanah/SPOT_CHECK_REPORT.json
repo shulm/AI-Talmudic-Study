@@ -1,0 +1,201 @@
+{
+  "ticket_id": "G1",
+  "tractate": "Rosh Hashanah",
+  "sample_size": 15,
+  "sampling_design": {
+    "spread_count": 10,
+    "marker_difficult_count": 5,
+    "notes": "Blind source-first research subagent read ONLY Bavli-only rh_spot_check_neutral.json (no Steinsaltz, no producer JSONL)."
+  },
+  "artifacts_sha256": {
+    "neutral_packet_outside_git_sha256": "3fcc9667003856c3e40917b9167836e581ea38799436951d2de5cbba35235b1a",
+    "blind_findings_outside_git_sha256": "a726056c85b118b9acb3b3914418c3c782c4758fae07f04f23fb37d773ee9630",
+    "pre_repair_v1_jsonl_sha256": "88c50bbf7f691de8e10996eb26a1b4225c8d47a1b1f252a4cb5f6baca0afe15f",
+    "repaired_provisional_jsonl_sha256": "981c10d8797288b49dee1b7c4bef49d075b493bf3a53c15663fdb8dfce76f198"
+  },
+  "sampled_coordinates": [
+    {
+      "core_index": 15,
+      "bucket": "spread",
+      "source_id": "seg_894d17d9c5a4bd1b906d",
+      "ref": "Rosh Hashanah 15a:13"
+    },
+    {
+      "core_index": 72,
+      "bucket": "spread",
+      "source_id": "seg_de284593ca40b0079e1b",
+      "ref": "Rosh Hashanah 17a:12"
+    },
+    {
+      "core_index": 130,
+      "bucket": "spread",
+      "source_id": "seg_32fb8ccb9a7c06389b4a",
+      "ref": "Rosh Hashanah 19a:1"
+    },
+    {
+      "core_index": 190,
+      "bucket": "spread",
+      "source_id": "seg_23f7b25d6b028de1174b",
+      "ref": "Rosh Hashanah 21a:3"
+    },
+    {
+      "core_index": 250,
+      "bucket": "spread",
+      "source_id": "seg_ee20a5851a3abe71e65a",
+      "ref": "Rosh Hashanah 23a:10"
+    },
+    {
+      "core_index": 320,
+      "bucket": "spread",
+      "source_id": "seg_1c4ec777d74dcb123f6e",
+      "ref": "Rosh Hashanah 25b:2"
+    },
+    {
+      "core_index": 385,
+      "bucket": "spread",
+      "source_id": "seg_6eeae707b78d25b1543a",
+      "ref": "Rosh Hashanah 27a:15"
+    },
+    {
+      "core_index": 475,
+      "bucket": "spread",
+      "source_id": "seg_7c2cc95decd3acc7459c",
+      "ref": "Rosh Hashanah 29b:9"
+    },
+    {
+      "core_index": 550,
+      "bucket": "spread",
+      "source_id": "seg_996ccb68b41919a6ad82",
+      "ref": "Rosh Hashanah 31b:10"
+    },
+    {
+      "core_index": 642,
+      "bucket": "spread",
+      "source_id": "seg_aec02805e621f2029af3",
+      "ref": "Rosh Hashanah 34a:13"
+    },
+    {
+      "core_index": 96,
+      "bucket": "marker_difficult",
+      "source_id": "seg_f194b43df25db0bf828b",
+      "ref": "Rosh Hashanah 18a:1"
+    },
+    {
+      "core_index": 102,
+      "bucket": "marker_difficult",
+      "source_id": "seg_7d484e5584ddfd017aef",
+      "ref": "Rosh Hashanah 18a:7"
+    },
+    {
+      "core_index": 427,
+      "bucket": "marker_difficult",
+      "source_id": "seg_7b7c440e9e6768de2cf9",
+      "ref": "Rosh Hashanah 28b:4"
+    },
+    {
+      "core_index": 668,
+      "bucket": "marker_difficult",
+      "source_id": "seg_41c57ba9e02c768b9633",
+      "ref": "Rosh Hashanah 34b:15"
+    },
+    {
+      "core_index": 675,
+      "bucket": "marker_difficult",
+      "source_id": "seg_a220ea769dd4f409446a",
+      "ref": "Rosh Hashanah 35a:6"
+    }
+  ],
+  "findings_and_dispositions": [
+    {
+      "source_id": "seg_894d17d9c5a4bd1b906d",
+      "ref": "Rosh Hashanah 15a:13",
+      "unit_id_or_line": "batch_01 line 4 (rh_u004)",
+      "finding": "rh4_c3 merged חמשה זקנים and רבותינו באושא and folded Stam 'תנאי היא' together.",
+      "severity": "material_speaker_attribution",
+      "disposition": "repaired_v2",
+      "action_taken": "Set rh4_c3 to anonymous Stam claim 'תנאי היא' (holder=None) and split rh4_p4 (חמשה זקנים, transmitter רבי יוסי / אבטולמוס) and rh4_p5 (רבותינו באושא) with explicit relations rh4_r9, rh4_r10."
+    },
+    {
+      "source_id": "seg_f194b43df25db0bf828b",
+      "ref": "Rosh Hashanah 18a:1",
+      "unit_id_or_line": "batch_03 line 1 (rh16_p5)",
+      "finding": "rh16_p5 merged R. Akiva's dictum ('כאן קודם גזר דין...') with the anonymous Stam delimitation ('הכא נמי ביחיד').",
+      "severity": "material_speaker_attribution",
+      "disposition": "repaired_v2",
+      "action_taken": "Restricted rh16_p5 to R. Akiva ('ברייתא בגמרא') and extracted rh16_c5 ('סתמא דגמרא', holder=None) for 'הכא נמי ביחיד', linked via rh16_r13b."
+    },
+    {
+      "source_id": "seg_7d484e5584ddfd017aef",
+      "ref": "Rosh Hashanah 18a:7",
+      "unit_id_or_line": "batch_03 line 2 (rh17_c1)",
+      "finding": "Transmission variant 'ואמרי לה אמר רב שמואל בר נחמני אמר רב יונתן' had transmitter=None on rh17_c1.",
+      "severity": "minor_transmitter_refinement",
+      "disposition": "repaired_v2",
+      "action_taken": "Set explicit transmitter on rh17_c1 distinguishing Rav Shmuel bar Ami from the 'ואמרי לה' Rav Shmuel bar Nachmani quoting R. Yonatan chain."
+    },
+    {
+      "source_id": "seg_7c2cc95decd3acc7459c",
+      "ref": "Rosh Hashanah 29b:9",
+      "unit_id_or_line": "batch_09 line 3 (rh58)",
+      "finding": "Tanna d'vei Shmuel citation supporting Rava's objection was summarized inside rh58_q2 without its own grounded claim item referencing 29b:9.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added rh58_c3 ('תנא דבי שמואל') anchored to seg_7c2cc95decd3acc7459c supporting rh58_q2."
+    },
+    {
+      "source_id": "seg_996ccb68b41919a6ad82",
+      "ref": "Rosh Hashanah 31b:10",
+      "unit_id_or_line": "batch_10 line 4 (rh65)",
+      "finding": "Ulla / Rabbah bar Ulla quoting R. Yochanan ('כדי לעטר שוקי ירושלים בפירות') was summarized in rh65_c2 without explicit grounded claim or transmission uncertainty on 31b:10.",
+      "severity": "grounding_granularity",
+      "disposition": "repaired_v2",
+      "action_taken": "Added rh65_c5 (holder='רבי יוחנן', transmitter='עולא (או רבה בר עולא)') and rh65_u1 ('transmission_ambiguity') anchored to seg_996ccb68b41919a6ad82."
+    },
+    {
+      "source_id": "seg_aec02805e621f2029af3",
+      "ref": "Rosh Hashanah 34a:13",
+      "unit_id_or_line": "batch_12 rh_u075 (rh75_q2, rh75_q3)",
+      "finding": "rh75_q2/rh75_q3 swapped/misnamed 'ואידך' referent (identifying 'ואידך' with R. Yonatan rather than the disputant baraita in 33b:11-34a:10).",
+      "severity": "material_referent_error",
+      "disposition": "repaired_v2",
+      "action_taken": "Corrected rh75_q2 to refer cleanly to the position reading 'יום תרועה' לתלמודו, and rh75_q3 to identify 'ואידך' as the disputing baraita of R. Yonatan."
+    },
+    {
+      "source_id": "seg_a220ea769dd4f409446a",
+      "ref": "Rosh Hashanah 35a:6",
+      "unit_id_or_line": "batch_12 rh_u079 (rh79_p6)",
+      "finding": "rh79_p6 merged Rav's dictum (transmitted by Rav Chananel) with the anonymous Stammaitic delimitation 'סבור מינה הני מילי ביחיד אבל בצבור לא'.",
+      "severity": "material_speaker_attribution",
+      "disposition": "repaired_v2",
+      "action_taken": "Split rh79_p6 (Rav via Rav Chananel only) and added rh79_c8 (סתמא דגמרא, holder=None) for 'סבור מינה', with rh79_p7 (R. Yehoshua b. Levi) qualifying rh79_c8."
+    },
+    {
+      "source_id": "seg_41c57ba9e02c768b9633",
+      "ref": "Rosh Hashanah 34b:15",
+      "unit_id_or_line": "batch_12 rh_u079 (rh79_p1, rh79_p2, rh79_p2b)",
+      "finding": "Speakers already split across R. Yochanan / Rav / Reish Lakish; cleaned parenthetical '(ותלמידו ר\"ל חלק)' out of rh79_p1 text.",
+      "severity": "minor_cleanup",
+      "disposition": "repaired_v2",
+      "action_taken": "Cleaned rh79_p1 text while keeping rh79_p1, rh79_p2, rh79_p2b distinct."
+    },
+    {
+      "source_id": "other_8_sampled_coords",
+      "ref": "17a:12, 19a:1, 21a:3, 23a:10, 25b:2, 27a:15, 28b:4",
+      "unit_id_or_line": "batches 02, 03, 04, 05, 06, 07, 08",
+      "finding": "Blind source-first clauses match producer speaker/transmitter/holder and exact Bavli grounding without material discrepancy.",
+      "severity": "none",
+      "disposition": "verified_clean",
+      "action_taken": "No change needed."
+    }
+  ],
+  "post_repair_validation": {
+    "check_g1_passed": true,
+    "lines_parsed": 79,
+    "unique_evidence_quotes": 823,
+    "ambiguous_evidence_quotes": 0,
+    "absent_evidence_quotes": 0,
+    "covered_coords": 683,
+    "tractate_core_total": 683,
+    "validate_candidate_passed": true
+  }
+}
