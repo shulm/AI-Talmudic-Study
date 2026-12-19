@@ -1,0 +1,91 @@
+{
+  "commit": "51e58e886eac3df5a9cd7cec51712769f34413b1",
+  "input_git_blob_sha256": "908e094f90a0fbe8f1603a568d433997e2ab275ec28404c7469d8c776c613a8d",
+  "frozen_reading_sha256": "bffd952c08b5a9639829c35685dc63182410bfec5ec31bf2e03027d08fe334b0",
+  "source_sha256": "daf594dcc08ac2763187d84655f905d14fe94be566b723bff6bb95e6c33f138f",
+  "commentary_sha256": "bd4cb146b934dbf563b8d8af7500f69d31ebdf07c09bfe3dae70a353734a679b",
+  "unit_index": 0,
+  "path": "research/provisional_g4/kiddushin/kiddushin_provisional.jsonl",
+  "operations": [
+    {
+      "category": "questions",
+      "index": 0,
+      "before": {
+        "id": "q1",
+        "text": "אם מדין תורה ארוסה בת ישראל אוכלת בתרומה (כדרשת עולא ב-5a:17), מדוע אמרו שאינה אוכלת — וכיצד מתנסח הקל וחומר של רב הונא בקנין חופה?",
+        "reporting_speaker": "סתמא דגמרא",
+        "transmitter": null,
+        "holder": "סתמא דגמרא",
+        "conditions": [],
+        "status": "disputed",
+        "origin": "source_explicit",
+        "evidence": [
+          {
+            "source_id": "seg_c06281553c44b2e17379",
+            "quote": "ומה טעם אמרו אינה אוכלת גזירה שמא ימזגו לה כוס בבית אביה ותשקנו לאחיה ולאחותיה"
+          }
+        ]
+      },
+      "after": {
+        "id": "q1",
+        "text": "מדוע ארוסה בת ישראל אינה אוכלת בתרומה אף שמן התורה היא קנין כספו?",
+        "reporting_speaker": "סתמא דגמרא",
+        "transmitter": null,
+        "holder": "סתמא דגמרא",
+        "conditions": [],
+        "status": "answered",
+        "origin": "source_explicit",
+        "evidence": [
+          {
+            "source_id": "seg_c06281553c44b2e17379",
+            "quote": "ומה טעם אמרו אינה אוכלת"
+          }
+        ]
+      }
+    },
+    {
+      "category": "questions",
+      "index": 3,
+      "before": null,
+      "after": {
+        "id": "sr_q_huppah",
+        "text": "כיצד מתנסח הקל וחומר מכסף לחופה?",
+        "reporting_speaker": "סתמא דגמרא",
+        "transmitter": null,
+        "holder": "סתמא דגמרא",
+        "conditions": [],
+        "status": "answered",
+        "origin": "source_explicit",
+        "evidence": [
+          {
+            "source_id": "seg_1ed4aa512a22bdb8a8bd",
+            "quote": "אלא פריך הכי ומה כסף שאינו גומר קונה"
+          }
+        ]
+      }
+    },
+    {
+      "category": "relations",
+      "index": 1,
+      "before": {
+        "id": "r2",
+        "from": "p1",
+        "to": "q1",
+        "type": "answers"
+      },
+      "after": {
+        "id": "r2",
+        "from": "p1",
+        "to": "sr_q_huppah",
+        "type": "answers"
+      }
+    }
+  ],
+  "reason": "Separate the restriction on teruma from the reformulated inference about huppah. Keep the original identifiers and route p1 to the second question. The second question summarizes the argument. Prior context at 5a:17 remains excluded.",
+  "replay": "Apply exact zero-based list replacements in order. Append for null before at end. Hash sorted compact UTF-8 JSON without newline.",
+  "result_sha256": "a785eeca691133cac6b4f027c711cd7672dc098d608e8498458cc613bf1a12d0",
+  "blind_credit": false,
+  "admitted": false,
+  "ml_eligible": false,
+  "limitations": "Provisional partial review. Preserve commentary exposure exception at 6a:11–14."
+}
