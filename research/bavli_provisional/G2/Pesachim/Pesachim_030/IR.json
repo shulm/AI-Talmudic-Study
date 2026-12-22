@@ -1,0 +1,1239 @@
+{
+  "source_sha256": "991fdf80c9e63aa181875439631c2a08b49a8b9fb2b0118ccb44754d96da073e",
+  "units": [
+    {
+      "id": "Pesachim_030_u01",
+      "source_ids": [
+        "seg_54e87f0512578302386b",
+        "seg_b68aaec1c54988148963",
+        "seg_861f5eb860dfa2a81d47",
+        "seg_9453702eac20fdd85b83",
+        "seg_b768fe440d131f9a5aa7",
+        "seg_88b55402de6b13d73319"
+      ],
+      "title_he": "ר' עקיבא חוזר בו: בכורים אינם כשרים למצה",
+      "summary_he": "ההיקש למרור אינו מוציא חטים ושעורים שיש במינם בכורים, ו\"מצות\" מרבה אף בכורים, ולכן ר' עקיבא חוזר בו ולומד מ\"בכל מושבותיכם\". מעשר שני נכלל לפי שניתן להיתר בכל מושב כדברי ר' אליעזר.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "המשך ישיר להיקש מצה ומרור מסוף 36a.",
+          "origin": "editorial_inference",
+          "status": "continues_from_previous",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_54e87f0512578302386b",
+              "quote": "אוציא חיטין ושעורין"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "האם אוציא גם חטים ושעורים? \"מצות מצות\" ריבה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ת\"ל",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_54e87f0512578302386b",
+              "quote": "אוציא חיטין ושעורין שיש במינן ביכורים ת\"ל מצות מצות ריבה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "אם כן אף בכורים יתרבו.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אי מצות",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_54e87f0512578302386b",
+              "quote": "אי מצות מצות ריבה אפילו ביכורים נמי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "ר' עקיבא חזר בו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "הדר ביה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רע\"ק",
+              "resolution": "רבי עקיבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_54e87f0512578302386b",
+              "quote": "הדר ביה רע\"ק"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "ברייתא: \"בכל מושבותיכם\" — יצאו בכורים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "דתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b68aaec1c54988148963",
+              "quote": "דתניא יכול יצא אדם ידי חובתו בביכורים ת\"ל (שמות יב, כ) בכל מושבותיכם תאכלו מצות מצה הנאכלת בכל מושבות יצאו ביכורים שאינן נאכלין בכל מושבות אלא בירושלים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t2"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "kind": "utterance",
+          "text": "ו\"מצות מצות\" ריבה מעשר שני.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "יכול שאני",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b68aaec1c54988148963",
+              "quote": "יכול שאני מוציא אף מעשר שני תלמוד לומר מצות מצות ריבה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t3"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "ולמה לרבות מעשר שני ולהוציא בכורים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ומה ראית",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_861f5eb860dfa2a81d47",
+              "quote": "ומה ראית לרבות מעשר שני ולהוציא ביכורים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "t4"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "kind": "utterance",
+          "text": "מעשר שני יש לו היתר בכל מושבות, ובכורים אין להם.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "מרבה אני",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "אליעזר",
+              "resolution": "רבי אליעזר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_861f5eb860dfa2a81d47",
+              "quote": "מרבה אני מעשר שני שיש לו היתר בכל מושבות כדר' (אליעזר) ומוציא אני ביכורים שאין להן היתר בכל מושבות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "kind": "utterance",
+          "text": "ר' אליעזר: מעשר שני שנטמא פודים אף בירושלים, מ\"לא תוכל שאתו\".",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "דא\"ר (אליעזר)",
+              "resolution": "רבי אליעזר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9453702eac20fdd85b83",
+              "quote": "דא\"ר (אליעזר) מנין למעשר שני שנטמא שפודין אותו אפי' בירושלים ת\"ל (דברים יד, כד) כי לא תוכל שאתו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t5"
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "kind": "utterance",
+          "text": "ו\"שאת\" היינו אכילה, מ\"וישא משאת\".",
+          "origin": "editorial_inference",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ואין שאת",
+              "resolution": "רבי אליעזר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b768fe440d131f9a5aa7",
+              "quote": "ואין שאת אלא אכילה שנאמר (בראשית מג, לד) וישא משאת מאת פניו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t6"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "מי סובר שיוצאים במעשר שני? ר' עקיבא, והוא ממעט בכורים מ\"בכל מושבותיכם\".",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאן שמעת",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבי עקיבא",
+              "resolution": "רבי עקיבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_88b55402de6b13d73319",
+              "quote": "מאן שמעת ליה דאמר במעשר שני נפיק ביה רבי עקיבא וקממעיט להו לביכורים מבכל מושבותיכם"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t8",
+          "kind": "utterance",
+          "text": "מכאן שחזר בו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "שמע מינה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_88b55402de6b13d73319",
+              "quote": "שמע מינה הדר ביה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            },
+            {
+              "type": "supports",
+              "target": "t2"
+            }
+          ]
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "הנוסח \"(אליעזר)\" בסוגריים, ושם החכם נשען על המהדורה.",
+          "origin": "editorial_inference",
+          "status": "open_unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_861f5eb860dfa2a81d47",
+              "quote": "כדר' (אליעזר)"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "at1",
+          "kind": "attribution",
+          "text": "הדין במעשר שני שנטמא מובא בשם ר' אליעזר.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "אליעזר",
+              "resolution": "רבי אליעזר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9453702eac20fdd85b83",
+              "quote": "דא\"ר (אליעזר)"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t6"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7",
+            "t8"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן הראיות שנרשמו כאמירות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשרות המסירה והייחוסים המפורשים.",
+          "atoms": [
+            "at1"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שתי עמדות מתחרות; זהו בירור של שיטת ר' עקיבא וחזרתו.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "q1",
+            "t2",
+            "t3",
+            "t4",
+            "q2",
+            "t5",
+            "t6",
+            "t7",
+            "t8",
+            "at1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו שוב 36b:1–6; הקושיה, החזרה, הברייתא, הריבוי והמעוט והמסקנה נרשמו.",
+          "atoms": [
+            "x1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Pesachim_030_u02",
+      "source_ids": [
+        "seg_80af0a0d1f2c27cfcecc",
+        "seg_3e839dcd4cc310dfb2f2",
+        "seg_4440cfa365a5c7504d87",
+        "seg_398c7c0e26f21f34aea2",
+        "seg_0880cf657c4dec46deab",
+        "seg_b4da59f8947123182215"
+      ],
+      "title_he": "ר' יוסי הגלילי, ר' שמעון ובכורים לאונן",
+      "summary_he": "ר' יוסי הגלילי אינו לומד בכורים מ\"לחם עוני\" כי סובר כר' שמעון שמותרים לאונן. מבררים את מקור המחלוקת בין חכמים לר' שמעון ואת שמחת הבכורים.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "מהלך חדש על טעמו של ר' יוסי הגלילי.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_80af0a0d1f2c27cfcecc",
+              "quote": "ור' יוסי הגלילי תיפוק לי' מלחם עוני"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "מדוע לא ילמד ר' יוסי הגלילי מ\"לחם עוני\"?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "תיפוק לי'",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ור' יוסי הגלילי",
+              "resolution": "רבי יוסי הגלילי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_80af0a0d1f2c27cfcecc",
+              "quote": "ור' יוסי הגלילי תיפוק לי' מלחם עוני מי שנאכל באוני יצא זה שאין נאכל אלא בשמחה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "סובר כר' שמעון.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "סבר ליה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "כרבי שמעון",
+              "resolution": "רבי שמעון"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3e839dcd4cc310dfb2f2",
+              "quote": "סבר ליה כרבי שמעון"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "תנא קמא: בכורים אסורים לאונן.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "דתניא",
+              "resolution": "תנא קמא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3e839dcd4cc310dfb2f2",
+              "quote": "דתניא ביכורים אסורין לאונן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ר' שמעון: מתיר.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ור' שמעון",
+              "resolution": "רבי שמעון"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3e839dcd4cc310dfb2f2",
+              "quote": "ור' שמעון מתיר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            },
+            {
+              "type": "supports",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "מה טעם חכמים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי טעמא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "דרבנן",
+              "resolution": "חכמים"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4440cfa365a5c7504d87",
+              "quote": "מאי טעמא דרבנן"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "\"ותרומת ידך\" אלו בכורים, הוקשו למעשר האסור לאונן.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "דכתיב",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "מר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4440cfa365a5c7504d87",
+              "quote": "דכתיב (דברים יב, יז) לא תוכל לאכול בשעריך ואמר מר תרומת ידך אלו ביכורים דאיתקש ביכורים למעשר מה מעשר אסור לאונן אף ביכורים אסור לאונן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            },
+            {
+              "type": "supports",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "ר' שמעון: הכתוב קראם תרומה, ותרומה מותרת לאונן.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "ורבי שמעון",
+              "resolution": "רבי שמעון"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_398c7c0e26f21f34aea2",
+              "quote": "ורבי שמעון תרומה קרינהו רחמנא כתרומה מה תרומה מותרת לאונן אף ביכורים מותר לאונן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "ואף לר' שמעון נאמרה בהם שמחה: \"ושמחת בכל הטוב\".",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ורבי שמעון נהי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ורבי שמעון",
+              "resolution": "רבי שמעון"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0880cf657c4dec46deab",
+              "quote": "ורבי שמעון נהי דהיקיש לית ליה שמחה מיהא מיכתב כתיבא בהו דכתי' (דברים כו, יא) ושמחת בכל הטוב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "kind": "utterance",
+          "text": "הפסוק מלמד על זמן השמחה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "ההוא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b4da59f8947123182215",
+              "quote": "ההוא לזמן שמחה הוא דאתא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "kind": "utterance",
+          "text": "משנה: מעצרת עד החג מביא וקורא; מהחג עד חנוכה מביא ואינו קורא.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "דתנן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b4da59f8947123182215",
+              "quote": "דתנן מעצרת ועד החג מביא וקורא מהחג ועד חנוכה מביא ואינו קורא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t4"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק נפרד; הדרשות נרשמו כאמירות ועמדות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שרשרת מסירה; ר' שמעון ור' יוסי הגלילי נזכרים כבעלי שיטות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "t1",
+            "p1",
+            "p2",
+            "t2",
+            "t3",
+            "q3",
+            "t4",
+            "t5"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 36b:7–12; הקושיה, התשובה, שתי הדרשות והמשנה נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_030_u03",
+      "source_ids": [
+        "seg_18252ce646e82754a57a",
+        "seg_ed5814d740d51b7c7891",
+        "seg_ab4cad3bbeb322e9678a"
+      ],
+      "title_he": "לחם עוני: להוציא חלוט ואשישה",
+      "summary_he": "ברייתא מוציאה חלוט ואשישה מ\"לחם עוני\" ומרבה מצה כשל שלמה. מבארים מה אשישה, ומביאים את מחלוקת הפירוש עם שמואל.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "ברייתא חדשה.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_18252ce646e82754a57a",
+              "quote": "תנו רבנן לחם עוני פרט לחלוט"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "ברייתא: \"לחם עוני\" פרט לחלוט ולאשישה, ו\"מצות מצות\" ריבה אף כמצות שלמה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "תנו רבנן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_18252ce646e82754a57a",
+              "quote": "תנו רבנן לחם עוני פרט לחלוט ולאשישה יכול לא יצא אדם ידי חובתו אלא בפת הדראה ת\"ל מצות מצות ריבה ואפילו כמצות של שלמה א\"כ מה ת\"ל לחם עוני פרט לחלוט ולאשישה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "מנין ש\"אשישה\" היא לשון חשיבות?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ומאי משמע",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ed5814d740d51b7c7891",
+              "quote": "ומאי משמע דהאי אשישה לישנא דחשיבותא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "מחלוקת דוד לעם: חלה, אשפר ואשישה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "דכתיב",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ed5814d740d51b7c7891",
+              "quote": "דכתיב (שמואל ב ו, יט) ויחלק לכל העם לכל המון ישראל למאיש ועד אשה לאיש חלת לחם אחת ואשפר אחד ואשישה אחת וגו'"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "רב חנן בר אבא: אשפר — שישית פר; אשישה — שישית האיפה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ואמר רב חנן בר אבא",
+              "resolution": "רב חנן בר אבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ab4cad3bbeb322e9678a",
+              "quote": "ואמר רב חנן בר אבא אשפר אחד מששה בפר אשישה אחד מששה באיפה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t2"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "רב חנן בר אבא: אשישה היא עוגה בשיעור שישית איפה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רב חנן בר אבא",
+              "resolution": "רב חנן בר אבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ab4cad3bbeb322e9678a",
+              "quote": "ואמר רב חנן בר אבא אשפר אחד מששה בפר אשישה אחד מששה באיפה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "שמואל: אשישה היא כד יין, מ\"אשישי ענבים\".",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "שמואל",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ab4cad3bbeb322e9678a",
+              "quote": "דאמר שמואל אשישה גרבא דחמרא דכתיב (הושע ג, א) ואהבי אשישי ענבים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "הדיוק: פירוש זה חלוק על שמואל.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ab4cad3bbeb322e9678a",
+              "quote": "ופליגא דשמואל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הדיוקים והטענות העולים מן הנוסח.",
+          "atoms": [
+            "c1"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שרשרת מסירה; רב חנן בר אבא ושמואל אומרים בשמם.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "t2",
+            "t3",
+            "p1",
+            "p2",
+            "c1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 36b:13–15; הברייתא, הראיה והפירוש החולק נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_030_u04",
+      "source_ids": [
+        "seg_08910d3fbf0767793a3e"
+      ],
+      "title_he": "אפיית פת עבה בפסח: בית שמאי",
+      "summary_he": "פתיחת ברייתא במחלוקת בית שמאי ובית הלל על אפיית פת עבה; הגמרא ממשיכה בעמוד הבא.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "ברייתא חדשה; דברי בית הלל והשיעור ב-37a:1.",
+          "origin": "editorial_inference",
+          "status": "continues_to_next",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_08910d3fbf0767793a3e",
+              "quote": "ת\"ר אין אופין פת עבה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "בית שמאי: אין אופים פת עבה בפסח.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "בית שמאי",
+              "resolution": "בית שמאי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_08910d3fbf0767793a3e",
+              "quote": "ת\"ר אין אופין פת עבה (ביום טוב) בפסח דברי בית שמאי"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "הקטע כולו פסק בית שמאי בברייתא, שנרשם כעמדה בקול בעליה.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק; יש בו פסק אחד של בית שמאי בלבד.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "הברייתא מיוחסת לבית שמאי בלבד, ואין שרשרת מסירה.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שאלה; הוא רק פותח את הברייתא.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "דעת בית הלל המנוגדת מופיעה רק בהמשך, מחוץ ליחידה.",
+          "atoms": []
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקרא שוב 36b:16; דעת בית הלל והשיעור מצויים בהמשך ב-37a.",
+          "atoms": []
+        }
+      }
+    }
+  ]
+}
