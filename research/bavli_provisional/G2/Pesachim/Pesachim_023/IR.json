@@ -1,0 +1,1848 @@
+{
+  "source_sha256": "991fdf80c9e63aa181875439631c2a08b49a8b9fb2b0118ccb44754d96da073e",
+  "units": [
+    {
+      "id": "Pesachim_023_u01",
+      "source_ids": [
+        "seg_7b84abdae93f55ff2700",
+        "seg_4867d3922860981e90e2",
+        "seg_0511b5bcb92496494537",
+        "seg_0541468ce5cd71883315"
+      ],
+      "title_he": "תיובתא על רבא בר אהילאי ושבירת קדרות",
+      "summary_he": "הברייתא על תנור שטחו באליה, שלפיה היסק מתיר, מפריכה את רבא בר אהילאי. רבינא מקשה מכאן על רב, ורב אשי מחלק בין תנור לקדרה ובין היסק מבפנים להיסק מבחוץ.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "המשך הברייתא שהובאה כקושיה ב-30a.",
+          "origin": "editorial_inference",
+          "status": "continues_from_previous",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7b84abdae93f55ff2700",
+              "quote": "אין טשין את התנור באליה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "ברייתא: אין טשים תנור באליה; ואם טש, כל הפת אסורה עד שיסיק את התנור.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "אין טשין",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7b84abdae93f55ff2700",
+              "quote": "אין טשין את התנור באליה ואם טש כל הפת כולה אסורה עד שיסיק את התנור"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "מכאן שאם הוסק התנור מותר, ותיובתא על רבא בר אהילאי.",
+          "origin": "editorial_inference",
+          "status": "open_teyuvta_stands",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "הא הוסק",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "דרבא בר אהילאי",
+              "resolution": "רבא בר אהילאי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7b84abdae93f55ff2700",
+              "quote": "הא הוסק התנור מיהא שרי תיובתא דרבא בר אהילאי תיובתא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "מסקנה: דברי רבא בר אהילאי נדחו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7b84abdae93f55ff2700",
+              "quote": "תיובתא דרבא בר אהילאי תיובתא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "רבינא: אם היסק מועיל, מדוע אמר רב שקדרות בפסח ישברו?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "אמר ליה רבינא",
+              "resolution": "רבינא"
+            },
+            {
+              "role": "addressee",
+              "surface": "לרב אשי",
+              "resolution": "רב אשי"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "קאמר רב",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4867d3922860981e90e2",
+              "quote": "אמר ליה רבינא לרב אשי וכי מאחר דאיתותב רבא בר אהילאי אמאי קאמר רב קדירות בפסח ישברו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "רב אשי: שם תנור של מתכת, וכאן קדרה של חרס.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אמר ליה",
+              "resolution": "רב אשי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4867d3922860981e90e2",
+              "quote": "אמר ליה התם תנור של מתכת הכא בקדיר' של חרס"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "ואיבעית אימא: שניהם של חרס; התנור מוסק מבפנים והקדרה מבחוץ.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "ואיבעית אימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0511b5bcb92496494537",
+              "quote": "ואיבעית אימא הא והא בשל חרס זה הסיקן מבפנים וזה הסיקן מבחוץ"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            },
+            {
+              "type": "alternative_to",
+              "target": "t2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "ואם תאמר: יסיק גם את הקדרה מבפנים.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וכי תימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0511b5bcb92496494537",
+              "quote": "וכי תימא ה\"נ ליעבד ליה הסקה מבפנים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "t3"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "kind": "utterance",
+          "text": "חס עליה שמא תפקע, ולא יסיקנה כראוי.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "חייס עליה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0511b5bcb92496494537",
+              "quote": "חייס עליה משום דפקעה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "kind": "utterance",
+          "text": "לכן בוכיא שהוסקה מבחוץ אסורה, ואם מילאה גחלים — מותרת.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "הלכך",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "ההיתר במילוי גחלים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_0541468ce5cd71883315",
+              "quote": "הלכך האי בוכיא הסיקו מבחוץ הוא ואסור ואי מלייה גומרי שפיר דמי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "t3"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הדיוקים והטענות העולים מן הנוסח.",
+          "atoms": [
+            "c1"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שרשרת מסירה; רבינא ורב אשי נושאים ונותנים בשמם ודברי רב מצוטטים בקושיה.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שתי עמדות מתחרות; יש קושיה ושני תירוצים חלופיים.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "q1",
+            "c1",
+            "t2",
+            "t3",
+            "q3",
+            "t4",
+            "t5"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 30b:1–4; התיובתא, הקושיה ושני התירוצים והמסקנה לגבי בוכיא נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_023_u02",
+      "source_ids": [
+        "seg_df59440c099caf456348",
+        "seg_ddb1c3304b5a26313c64",
+        "seg_430779b2feb7cda2fec5",
+        "seg_3d5ab5b9376c03d232ed",
+        "seg_24eb51401b93ad940cbc",
+        "seg_8cb6a5062b03ea5608e2",
+        "seg_40bc601e0d492c049703"
+      ],
+      "title_he": "הכשרת כלים לפסח",
+      "summary_he": "כיצד מכשירים סכינים ועץ פרור, אם מותר להשתמש בכלי חרס מצופים, במה הם שונים מיין נסך, ודין כלים שנשתמשו בחמץ בצונן ובבית שאור, בית חרוסת ואגני דמחוזא.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "רצף שאלות בהכשרת כלים, עד המשנה שב-30b:12.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_df59440c099caf456348",
+              "quote": "א\"ל רבינא לרב אשי הני סכיני בפסחא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "כיצד מכשירים סכינים לפסח?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "א\"ל רבינא",
+              "resolution": "רבינא"
+            },
+            {
+              "role": "addressee",
+              "surface": "לרב אשי",
+              "resolution": "רב אשי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_df59440c099caf456348",
+              "quote": "א\"ל רבינא לרב אשי הני סכיני בפסחא היכי עבדינן להו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "רב אשי: לי עושים חדשות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אמר ליה",
+              "resolution": "רב אשי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_df59440c099caf456348",
+              "quote": "אמר ליה לדידי חדתא קא עבדינן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "רבינא: זה למי שיכול; מי שאינו יכול, מה יעשה?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "אמר ליה",
+              "resolution": "רבינא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_df59440c099caf456348",
+              "quote": "אמר ליה תינח מר דאפשר ליה דלא אפשר ליה מאי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "רב אשי: כוונתי כעין חדשות: הקתות בטיט והברזל באש, ואחר כך הקתות ברותחין.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אנא כעין חדתא קאמינא",
+              "resolution": "רב אשי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_df59440c099caf456348",
+              "quote": "אמר ליה אנא כעין חדתא קאמינא קתייהו בטינא ופרזלייהו בנורא והדר מעיילנא לקתייהו ברותחין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            },
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "והלכה: שניהם ברותחים ובכלי ראשון.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "והלכתא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_df59440c099caf456348",
+              "quote": "והלכתא אידי ואידי ברותחין ובכלי ראשון"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "t2"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "kind": "utterance",
+          "text": "רב הונא בריה דרב יהושע: כף עץ של קדרה מגעילה ברותחים ובכלי ראשון.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רב הונא בריה דרב יהושע",
+              "resolution": "רב הונא בריה דרב יהושע"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ddb1c3304b5a26313c64",
+              "quote": "אמר רב הונא בריה דרב יהושע עץ פרור מגעילו ברותחין ובכלי ראשון"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "טעמו: כדרך שבולע כך פולט.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ddb1c3304b5a26313c64",
+              "quote": "קסבר כבולעו כך פולטו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t4"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "שאלו את אמימר: האם מותר להשתמש בכלי חרס מצופים בפסח?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "בעו מיניה",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "addressee",
+              "surface": "מאמימר",
+              "resolution": "אמימר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_430779b2feb7cda2fec5",
+              "quote": "בעו מיניה מאמימר הני מאני דקוניא מהו לאישתמושי בהו בפסחא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t5",
+          "kind": "utterance",
+          "text": "הירוקים ומי שיש בהם סדקים ודאי אסורים; הספק בשחורים ובלבנים ובחלקים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "תיבעי לך",
+              "resolution": "השואלים"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_430779b2feb7cda2fec5",
+              "quote": "ירוקא לא תיבעי לך דודאי אסירי כי תיבעי לך אוכמי וחיורי מאי והיכא דאית בהו קרטופני לא תיבעי לך דודאי אסירי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "ומה דין החלקים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "כי תיבעי לך",
+              "resolution": "השואלים"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_430779b2feb7cda2fec5",
+              "quote": "כי תיבעי לך דשיעי מאי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "kind": "utterance",
+          "text": "אמימר: רואים שהם פולטים, משמע שבולעים ואסורים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "א\"ל",
+              "resolution": "אמימר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3d5ab5b9376c03d232ed",
+              "quote": "א\"ל חזינא להו דמידייתי אלמא בלעי ואסירי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            },
+            {
+              "type": "answers",
+              "target": "q4"
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "kind": "utterance",
+          "text": "והתורה העידה שכלי חרס אינו יוצא מידי דופיו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "והתורה העידה",
+              "resolution": "אמימר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3d5ab5b9376c03d232ed",
+              "quote": "והתורה העידה על כלי חרס שאינו יוצא מידי דופיו לעולם"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t6"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "question",
+          "text": "ומה שונה מיין נסך, שמרימר התיר בו את כל הצבעים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "ומאי שנא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "מרימר",
+              "resolution": "מרימר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_24eb51401b93ad940cbc",
+              "quote": "ומאי שנא לענין יין נסך דדריש מרימר מאני דקוניא בין אוכמא בין חיורי ובין ירוקי שרי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "t6"
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "question",
+          "text": "ואין לחלק בין דרבנן לדאורייתא, שכל שתקנו חכמים כעין דאורייתא תקנו.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "וכי תימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_24eb51401b93ad940cbc",
+              "quote": "וכי תימא יין נסך דרבנן חמץ דאורייתא כל דתקון רבנן כעין דאורייתא תקון"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q5"
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "kind": "utterance",
+          "text": "השיב: חמץ תשמישו בחמין ויין בצונן.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אמר ליה",
+              "resolution": "המשיב (אמימר לפי הרצף)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_24eb51401b93ad940cbc",
+              "quote": "אמר ליה זה תשמישו על ידי חמין וזה תשמישו על ידי צונן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q5"
+            },
+            {
+              "type": "answers",
+              "target": "q6"
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "kind": "utterance",
+          "text": "שמואל: כלים שנשתמשו בהם בחמץ בצונן משתמשים בהם במצה, חוץ מבית שאור שחימוצו קשה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רבא בר אבא",
+              "resolution": "רבא בר אבא"
+            },
+            {
+              "role": "transmitter",
+              "surface": "רב חייא בר אשי",
+              "resolution": "רב חייא בר אשי"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "שמואל",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [
+            "תשמיש בצונן"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_8cb6a5062b03ea5608e2",
+              "quote": "אמר רבא בר אבא אמר רב חייא בר אשי אמר שמואל כל הכלים שנשתמשו בהן חמץ בצונן משתמש בהן מצה חוץ מן בית שאור הואיל שחימוצו קשה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t10",
+          "kind": "utterance",
+          "text": "רב אשי: אף בית חרוסת כבית שאור.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רב אשי",
+              "resolution": "רב אשי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8cb6a5062b03ea5608e2",
+              "quote": "אמר רב אשי ובית חרוסת כבית שאור שחימוצו קשה דמי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "t9"
+            }
+          ]
+        },
+        {
+          "id": "at1",
+          "kind": "attribution",
+          "text": "שרשרת מסירה: רבא בר אבא, רב חייא בר אשי, שמואל.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רבא בר אבא",
+              "resolution": "רבא בר אבא"
+            },
+            {
+              "role": "transmitter",
+              "surface": "רב חייא בר אשי",
+              "resolution": "רב חייא בר אשי"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "שמואל",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8cb6a5062b03ea5608e2",
+              "quote": "אמר רבא בר אבא אמר רב חייא בר אשי אמר שמואל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t9"
+            }
+          ]
+        },
+        {
+          "id": "t11",
+          "kind": "utterance",
+          "text": "רבא: אגני מחוזא, שתדיר לשים ומשהים בהם חמץ, דינם כבית שאור.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_40bc601e0d492c049703",
+              "quote": "אמר רבא הני אגני דמחוזא הואיל ותדירי למילש בהו חמירא ומשהו בהו חמירא כבית שאור שחימוצו קשה דמי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q7",
+          "kind": "question",
+          "text": "הדבר פשוט, מה החידוש?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "פשיטא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_40bc601e0d492c049703",
+              "quote": "פשיטא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "t11"
+            }
+          ]
+        },
+        {
+          "id": "t12",
+          "kind": "utterance",
+          "text": "שלא תאמר שמפני רוחבם האוויר שולט בהם ואינם בולעים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מהו דתימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_40bc601e0d492c049703",
+              "quote": "מהו דתימא כיון דרויחא שליט בהו אוירא ולא בלעי קמ\"ל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q7"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7",
+            "t8",
+            "t9",
+            "t10",
+            "t11",
+            "t12"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הדיוקים והטענות העולים מן הנוסח.",
+          "atoms": [
+            "c1"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשרות המסירה והייחוסים המפורשים.",
+          "atoms": [
+            "at1"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3",
+            "q4",
+            "q5",
+            "q6",
+            "q7"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע מחלוקת בשתי עמדות; יש שאלות, תשובות והוראות.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "t1",
+            "q2",
+            "t2",
+            "t3",
+            "c1",
+            "t5",
+            "q4",
+            "t6",
+            "t7",
+            "q5",
+            "q6",
+            "t8",
+            "t10",
+            "at1",
+            "q7",
+            "t12"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 30b:5–11; כל השאלות, ההלכות והנימוקים נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_023_u03",
+      "source_ids": [
+        "seg_0293383d6b3a3c6f5483",
+        "seg_e55a1f5610d4fd7366d0",
+        "seg_b188eaae491d3d788ef9",
+        "seg_69deb99938fa59b46745",
+        "seg_d713fbba4f06260b8a32",
+        "seg_ed39c9b6e12a44b508f4",
+        "seg_9792f5498453135eb1d9",
+        "seg_3f4da8636861220626b8",
+        "seg_4a8404c900006d4c99bf",
+        "seg_6ba564e1597bf777eb68",
+        "seg_a06192a0777a72d1f500",
+        "seg_32983f047384d0e46dcb",
+        "seg_22986d23de35d13b42a3"
+      ],
+      "title_he": "בעל חוב למפרע או מכאן ולהבא, והמשכון על חמץ",
+      "summary_he": "המשנה מבחינה בין נכרי שהלוה את ישראל על חמצו לבין להפך. אביי ורבא חולקים אם בעל חוב גובה למפרע; מקשים על רבא ממכר שדה באחריות ודוחים לפי ר' נתן, ודנים אם המשנה והברייתא תלויות במחלוקת.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "משנה חדשה; הסוגיה נמשכת אחרי 31a:11.",
+          "origin": "editorial_inference",
+          "status": "continues_to_next",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0293383d6b3a3c6f5483",
+              "quote": "מתני׳"
+            },
+            {
+              "source_id": "seg_22986d23de35d13b42a3",
+              "quote": "ותסברא אימא סיפא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "המשנה: נכרי שהלוה לישראל על חמצו — לאחר הפסח מותר בהנאה; ישראל שהלוה לנכרי — אסור.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "נכרי שהלוה",
+              "resolution": "תנא דמתניתין"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0293383d6b3a3c6f5483",
+              "quote": "נכרי שהלוה את ישראל על חמצו אחר הפסח מותר בהנאה וישראל שהלוה את נכרי על חמצו אחר הפסח אסור בהנאה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "אביי: בעל חוב גובה למפרע.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אביי",
+              "resolution": "אביי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e55a1f5610d4fd7366d0",
+              "quote": "איתמר בעל חוב אביי אמר למפרע הוא גובה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "רבא: מכאן ולהבא הוא גובה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e55a1f5610d4fd7366d0",
+              "quote": "ורבא אמר מכאן ולהבא הוא גובה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "כשהלוה הקדיש או מכר, הכל מודים שהמלוה טורף.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "כולי עלמא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e55a1f5610d4fd7366d0",
+              "quote": "כל היכא דאקדיש לוה וזבין לוה כולי עלמא לא פליגי דאתי מלוה וטריף"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "p2"
+            },
+            {
+              "type": "qualifies",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "ובהקדש המלוה בא ופודה, כמשנה \"מוסיף עוד דינר\".",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואתי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "מוסיף עוד דינר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b188eaae491d3d788ef9",
+              "quote": "ואתי מלוה ופריק דתנן מוסיף עוד דינר ופודה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "המחלוקת כשהמלוה מכר או הקדיש.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "כי פליגי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b188eaae491d3d788ef9",
+              "quote": "כי פליגי דזבין מלוה וקדיש מלוה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "p2"
+            },
+            {
+              "type": "qualifies",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "kind": "utterance",
+          "text": "טעם אביי: משהגיע הזמן ולא פרע, הוברר למפרע שהנכס ברשות המלוה, והקדשו ומכרו קיימים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אביי אמר",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "אביי",
+              "resolution": "אביי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_69deb99938fa59b46745",
+              "quote": "אביי אמר למפרע הוא גובה כיון דמטא זמניה ולא פרעיה איגלאי מילתא למפרע דמעיקרא ברשותיה הוה קאי ושפיר אקדיש ושפיר זבין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "kind": "utterance",
+          "text": "טעם רבא: כיון שאילו היו לו מעות היה מסלקו, נמצא שרק עכשיו הוא קונה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ורבא אמר",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_69deb99938fa59b46745",
+              "quote": "ורבא אמר מכאן ולהבא הוא גובה כיון דאילו הוו ליה זוזי הוה מסליק להו בזוזי אישתכח דהשתא קא קני"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "ומי אמר רבא כך? מדין ראובן שמכר שדה לשמעון באחריות ובעל חוב של ראובן טרפה ושמעון פייסו.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ומי אמר",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבא",
+              "resolution": "רבא"
+            },
+            {
+              "role": "transmitter",
+              "surface": "רמי בר חמא",
+              "resolution": "רמי בר חמא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d713fbba4f06260b8a32",
+              "quote": "ומי אמר רבא הכי והאמר רמי בר חמא ראובן שמכר שדה לשמעון באחריות וזקפן עליו במלוה ומת ראובן ואתא בעל חוב דראובן וטריף ליה משמעון ואתא שמעון ופייסיה בזוזי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "kind": "utterance",
+          "text": "בדין יכולים בני ראובן לתבוע משמעון את חובו, שמטלטלי יתומים אינם משועבדים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "דינא הוא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ed39c9b6e12a44b508f4",
+              "quote": "דינא הוא דאתו בני ראובן ואמרי ליה לשמעון אנן מטלטלי שבק אבון גבך ומטלטלי דיתמי לבעל חוב לא משתעבדי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "kind": "utterance",
+          "text": "רבא: אם שמעון פיקח, ישלם להם בקרקע ויחזור ויגבה אותה מהם.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ואמר רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9792f5498453135eb1d9",
+              "quote": "ואמר רבא אי פיקח שמעון מגבי להו ארעא והדר גבי לה מינייהו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "derives_from",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "kind": "utterance",
+          "text": "שאמר רב נחמן: יתומים שגבו קרקע בחוב אביהם, בעל חוב חוזר וגובה אותה מהם.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "דאמר רב נחמן",
+              "resolution": "רב נחמן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9792f5498453135eb1d9",
+              "quote": "דאמר רב נחמן יתומים שגבו קרקע בחובת אביהם בעל חוב חוזר וגובה אותה מהן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t7"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "זה מובן אם למפרע; אבל אם מכאן ולהבא, הרי זה כנכסים שקנו היתומים, ואינם משועבדים.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אי אמרת",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3f4da8636861220626b8",
+              "quote": "אי אמרת בשלמא למפרע הוא גובה אמטו להכי חוזר וגובה אותה מהן דכמאן דגבו מחיים דאבוהון דמי אלא אי אמרת מכאן ולהבא הוא גובה אמאי חוזר וגובה אותה מהן הא הוי כמאן דזבין יתמי נכסי דמי ואילו קני יתמי נכסי מי קא משתעבדי לבעל חוב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p3"
+            },
+            {
+              "type": "supports",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "kind": "utterance",
+          "text": "דחייה: שם שמעון אומר להם: כשם שאני משועבד לאביכם, כך לבעל חובו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "שאני התם",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4a8404c900006d4c99bf",
+              "quote": "שאני התם דאמר להו כי היכי דמשתעבדנא ליה לאבוכון משתעבדנא נמי לבעל חוב דאבוכון"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "t10",
+          "kind": "utterance",
+          "text": "זאת לפי ר' נתן: מוציאים מהלוה השני ונותנים למלוה הראשון, מ\"ונתן לאשר אשם לו\".",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מדר' נתן",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "דתניא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבי נתן",
+              "resolution": "רבי נתן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4a8404c900006d4c99bf",
+              "quote": "מדר' נתן דתניא רבי נתן אומר מנין לנושה בחבירו מנה וחבירו בחבירו שמוציאין מזה ונותנין לזה ת\"ל (במדבר ה, ז) ונתן לאשר אשם לו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t9"
+            }
+          ]
+        },
+        {
+          "id": "t11",
+          "kind": "utterance",
+          "text": "ראיה מן המשנה: אם למפרע, מובן שהחמץ מותר.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אי אמרת בשלמא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "נכרי שהלוה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6ba564e1597bf777eb68",
+              "quote": "תנן נכרי שהלוה את ישראל על חמצו אחר הפסח מותר בהנאה אי אמרת בשלמא למפרע הוא גובה אמטו להכי מותר בהנאה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "אם מכאן ולהבא, מדוע מותר? והרי ברשות ישראל היה.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלא אי אמרת",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a06192a0777a72d1f500",
+              "quote": "אלא אי אמרת מכאן ולהבא הוא גובה אמאי מותר בהנאה ברשותא דישראל הוה קאי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "t12",
+          "kind": "utterance",
+          "text": "תשובה: כשהניח את החמץ אצלו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "הכא במאי עסקינן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a06192a0777a72d1f500",
+              "quote": "הכא במאי עסקינן כשהרהינו אצלו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "האם כתנאים, בברייתא על ישראל שהלוה לנכרי על חמצו, שבה ר' מאיר (לפי \"אמרו\") מחייב?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "לימא כתנאי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "ישראל שהלוה לנכרי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבי מאיר",
+              "resolution": "רבי מאיר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_32983f047384d0e46dcb",
+              "quote": "לימא כתנאי ישראל שהלוה לנכרי על חמצו לאחר הפסח אינו עובר משום רבי מאיר אמרו עובר מאי לאו בהא קמיפלגי דמר סבר למפרע הוא גובה ומר סבר מכאן ולהבא הוא גובה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t13",
+          "kind": "utterance",
+          "text": "דחייה: מהסיפא, שבה לדברי הכל עובר, קשה הסדר להפך.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ותסברא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_22986d23de35d13b42a3",
+              "quote": "ותסברא אימא סיפא אבל נכרי שהלוה לישראל על חמצו לאחר הפסח דברי הכל עובר והא איפכא מיבעי ליה למאן דאמר התם אינו עובר הכא עובר למאן דאמר התם עובר הכא אינו עובר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "refutes",
+              "target": "q4"
+            }
+          ]
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "הלשון \"משום רבי מאיר אמרו\" תלויה בקריאה: הדעה השנייה מיוחסת לר' מאיר בידי אומרים.",
+          "origin": "editorial_inference",
+          "status": "open_unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_32983f047384d0e46dcb",
+              "quote": "משום רבי מאיר אמרו עובר"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "at1",
+          "kind": "attribution",
+          "text": "הדין בראובן ושמעון מובא בשם רמי בר חמא, ובו נשנים דברי רבא ודברי רב נחמן.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רמי בר חמא",
+              "resolution": "רמי בר חמא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d713fbba4f06260b8a32",
+              "quote": "והאמר רמי בר חמא ראובן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "q1"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7",
+            "t8",
+            "t9",
+            "t10",
+            "t11",
+            "t12",
+            "t13"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד; הראיות והדחיות נרשמו כאמירות ושאלות עם יחסיהן.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשרות המסירה והייחוסים המפורשים.",
+          "atoms": [
+            "at1"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3",
+            "q4"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "p2",
+            "p3",
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "q1",
+            "t6",
+            "t7",
+            "t8",
+            "q2",
+            "t9",
+            "t10",
+            "t11",
+            "q3",
+            "t12",
+            "t13",
+            "at1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו שוב 30b:12–31a:11; הגבלות המחלוקת, הראיות, הדחיות והקושיה הפתוחה מן הסיפא נרשמו; ההמשך מעבר לקטע.",
+          "atoms": [
+            "x1"
+          ]
+        }
+      }
+    }
+  ]
+}
