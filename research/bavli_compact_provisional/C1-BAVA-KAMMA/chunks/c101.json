@@ -1,0 +1,810 @@
+{
+ "source_sha256": "a5d8d42dbfddb121a824a9b996a4d51360457559e7a5da3750d3b7351e40a63a",
+ "units": [
+  {
+   "id": "c101_u01",
+   "title_he": "גזילה קיימת ותקנת השבים",
+   "summary_he": "מחלקים בין גזילה קיימת לשאינה; מקשים ממריש שבבירה.",
+   "source_read": true,
+   "source_ids": [
+    "seg_f4a07325087f9c2b360f",
+    "seg_22acb7786fd73c1751a7"
+   ],
+   "atoms": [
+    {
+     "id": "b1",
+     "kind": "boundary",
+     "text": "המשך היישוב מהעמוד הקודם.",
+     "origin": "editorial_inference",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_efc655d6322e5a900823",
+       "quote": "בשאין גזילה קיימת"
+      },
+      {
+       "source_id": "seg_f4a07325087f9c2b360f",
+       "quote": "כאן בגזילה קיימת"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c1",
+     "kind": "claim",
+     "text": "חוזרים כשהגזילה קיימת; אין מקבלים כשאינה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "כאן",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_f4a07325087f9c2b360f",
+       "quote": "כאן בגזילה קיימת כאן בשאין גזילה קיימת"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "q1",
+     "kind": "question",
+     "text": "והאבנט קיים!",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "והא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_f4a07325087f9c2b360f",
+       "quote": "והא אבנט דגזילה קיימת היא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "c1"
+      }
+     ]
+    },
+    {
+     "id": "u1",
+     "kind": "utterance",
+     "text": "\"אבנט\" = דמיו.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "מאי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_f4a07325087f9c2b360f",
+       "quote": "מאי אבנט דמי אבנט"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q1"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "kind": "question",
+     "text": "והרי מריש קיים ותיקנו לו דמים.",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "וכל",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_22acb7786fd73c1751a7",
+       "quote": "וכל היכא דגזילה קיימת לא עבוד רבנן תקנתא והרי מריש דגזילה קיימת היא ותנן על המריש הגזול שבנאו בבירה שיטול דמיו מפני תקנת השבים"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "c1"
+      }
+     ]
+    },
+    {
+     "id": "u2",
+     "kind": "utterance",
+     "text": "שם יש הפסד הבירה, ועשאוה כאילו אינה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "שאני",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_22acb7786fd73c1751a7",
+       "quote": "שאני התם דכיון דאיכא פסידא דבירה שויוה רבנן כדליתא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q2"
+      }
+     ]
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "b1"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "u1",
+      "u2"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "c1"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין ביחידה שרשרת מסירה או ייחוס שנוי במחלוקת; הדוברים מסומנים בתפקידים.",
+     "atoms": []
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "q1",
+      "q2"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין ביחידה מחלוקת או עמדה שנדחתה; הדברים מובאים כקול אחד.",
+     "atoms": []
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "q1",
+      "u1",
+      "q2",
+      "u2"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "שני הקטעים 95a:1-2 נבדקו.",
+     "atoms": []
+    }
+   }
+  },
+  {
+   "id": "c101_u02",
+   "title_he": "ר' מאיר: שינוי קונה וקנס",
+   "summary_he": "ברייתא בפרה ורחל; הספק אם ר' מאיר סובר שינוי במקומו עומד או קנס; הוכחות ודחיה; ולפי נוסח אחר – האם קנס גם בשוגג.",
+   "source_read": true,
+   "source_ids": [
+    "seg_2eb58d8b2d483c7ea09c",
+    "seg_9cc48c76f6ad1ad7fec9",
+    "seg_aee10c7dc705e158d968",
+    "seg_dfee88d6cf427496a8da",
+    "seg_108e5f69d8a098495ccd",
+    "seg_ea099c380aa97ef919d3",
+    "seg_0c7d5b6a980773df66b8",
+    "seg_69733fcf5ea5848c7b7d",
+    "seg_4bbd83788501a35de3c8",
+    "seg_d1216559dd916ab341c1"
+   ],
+   "atoms": [
+    {
+     "id": "b1",
+     "kind": "boundary",
+     "text": "ציטוט המשנה.",
+     "origin": "editorial_inference",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_2eb58d8b2d483c7ea09c",
+       "quote": "גזל פרה מעוברת וילדה וכו'"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a1",
+     "kind": "attribution",
+     "text": "ר' מאיר: משלם אותה וגיזותיה וולדותיה; ר' יהודה: חוזרת בעיניה; ר' שמעון: שומה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "תנו רבנן",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_2eb58d8b2d483c7ea09c",
+       "quote": "הגוזל רחל וגזזה פרה וילדה משלם אותה ואת גיזותיה ואת ולדותיה דברי רבי מאיר ר' יהודה אומר גזילה חוזרת בעיניה רבי שמעון אומר רואין אותה כאילו היא שומא אצלו בכסף"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "q1",
+     "kind": "question",
+     "text": "טעמו: שינוי במקומו עומד, או קנס?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "איבעיא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_9cc48c76f6ad1ad7fec9",
+       "quote": "מאי טעמיה דרבי מאיר משום דקסבר שינוי במקומו עומד או דילמא בעלמא שינוי קונה והכא קנסא הוא דקא קניס"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c9",
+     "kind": "claim",
+     "text": "נפקא מינה: כשכחשה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "למאי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_aee10c7dc705e158d968",
+       "quote": "למאי נפקא מינה להיכא דכחשא מכחש"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c1",
+     "kind": "claim",
+     "text": "במשנה ר' מאיר חולק רק בעבדים.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "תא שמע",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "quoted_authority",
+       "surface": "רבי מאיר",
+       "resolution": "רבי מאיר"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_dfee88d6cf427496a8da",
+       "quote": "תא שמע גזל בהמה והזקינה עבדים והזקינו משלם כשעת הגזילה"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c2",
+     "kind": "claim",
+     "text": "מכאן: ר' מאיר סובר שינוי קונה, וקנס.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ואי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_108e5f69d8a098495ccd",
+       "quote": "ואי סלקא דעתך סבר רבי מאיר שינוי במקומו עומד אפי' בהמה נמי אלא לאו ש\"מ קסבר ר' מאיר שינוי קונה והכא קנסא הוא דקא קניס"
+      }
+     ],
+     "relations": [
+      {
+       "type": "derives_from",
+       "target": "c1"
+      }
+     ]
+    },
+    {
+     "id": "u1",
+     "kind": "utterance",
+     "text": "לדבריהם אמר: לדידי שינוי אינו קונה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אמרי",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "quoted_authority",
+       "surface": "רבי מאיר",
+       "resolution": "רבי מאיר"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ea099c380aa97ef919d3",
+       "quote": "רבי מאיר לדבריהם דרבנן קאמר להו לדידי שינוי אין קונה ואפילו בהמה נמי אלא לדידכו דאמריתו שינוי קונה אודו לי מיהת בעבדא דכמקרקעי דמי וקרקע אינה נגזלת ואמרי ליה רבנן לא עבדא כמטלטלי דמי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "refutes",
+       "target": "c2"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "kind": "claim",
+     "text": "הצובע צבע אחר נותן דמי צמרו ולא שבח.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ת\"ש",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "quoted_authority",
+       "surface": "ר' מאיר",
+       "resolution": "רבי מאיר"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_0c7d5b6a980773df66b8",
+       "quote": "ת\"ש לצבוע לו אדום וצבעו שחור שחור וצבעו אדום ר' מאיר אומר נותן לו דמי צמרו דמי צמרו אין דמי צמרו ושבחו לא ואי סלקא דעתך סבר רבי מאיר שינוי אין קונה דמי צמרו ושבחו בעי למיתב ליה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "c2"
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "kind": "claim",
+     "text": "מסקנה: ר' מאיר – שינוי קונה, והכא קנסו.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ש\"מ",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_69733fcf5ea5848c7b7d",
+       "quote": "אלא לאו ש\"מ קסבר ר\"מ שינוי קונה והכא קנסא הוא דקא קניס שמע מינה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "derives_from",
+       "target": "c3"
+      },
+      {
+       "type": "answers",
+       "target": "q1"
+      }
+     ]
+    },
+    {
+     "id": "u2",
+     "kind": "utterance",
+     "text": "נוסח אחר: מהפיכת רב ברור שקנס.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "איכא דאמרי",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "quoted_authority",
+       "surface": "רב",
+       "resolution": "רב"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_4bbd83788501a35de3c8",
+       "quote": "איכא דאמרי הא לא איבעי לן מדאפיך רב ותני גזל פרה והזקינה עבדים והזקינו משלם כשעת הגזילה דברי רבי מאיר וחכמים אומרים בעבדים אומר לו הרי שלך לפניך ודאי לרבי מאיר שינוי קונה והכא קנסא הוא דקא קניס ליה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "c4"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "kind": "question",
+     "text": "אלא הספק: קנס גם בשוגג? הראיה ביחידה הבאה והמסקנה ב-95b.",
+     "origin": "source_explicit",
+     "status": "open_unanswered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "כי קא איבעי לן",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_d1216559dd916ab341c1",
+       "quote": "כי קא קניס במזיד אבל בשוגג לא קניס או דילמא אפי' בשוגג נמי קניס"
+      }
+     ],
+     "relations": []
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "b1"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "u1",
+      "u2"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "c9",
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "a1",
+      "c1",
+      "u1",
+      "c3",
+      "u2"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "q1",
+      "q3"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין ביחידה מחלוקת או עמדה שנדחתה; הדברים מובאים כקול אחד.",
+     "atoms": []
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "c2",
+      "u1",
+      "c3",
+      "c4",
+      "u2"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "עשרה קטעים 95a:3-12 נבדקו.",
+     "atoms": []
+    }
+   }
+  },
+  {
+   "id": "c101_u03",
+   "title_he": "ראיה מ\"חמשה גובין מן המחוררין\"",
+   "summary_he": "ברייתא; ר' מאיר סובר אחריות לאו טעות סופר; פירות ושבח פירות.",
+   "source_read": true,
+   "source_ids": [
+    "seg_0916b38f211f23fe60d1",
+    "seg_ab6e6abe345fde9a0016",
+    "seg_e723901713bcf928adcb",
+    "seg_da4b1630fccdbb2494e4"
+   ],
+   "atoms": [
+    {
+     "id": "b1",
+     "kind": "boundary",
+     "text": "הצגת ראיה.",
+     "origin": "editorial_inference",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_0916b38f211f23fe60d1",
+       "quote": "תא שמע חמשה גובין מן המחוררין"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a1",
+     "kind": "attribution",
+     "text": "ברייתא: חמשה גובים מנכסים בני חורין.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "תא שמע",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_0916b38f211f23fe60d1",
+       "quote": "חמשה גובין מן המחוררין"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c1",
+     "kind": "claim",
+     "text": "פירות, שבח פירות, מזון בנות אשה, שטר חוב וכתובה בלא אחריות.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "ואלו",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ab6e6abe345fde9a0016",
+       "quote": "ואלו הן פירות ושבח פירות והמקבל עליו לזון בן אשתו ובת אשתו וגט חוב שאין בו אחריות וכתובת אשה שאין בה אחריות"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "kind": "claim",
+     "text": "התנא – ר' מאיר, ושונה פירות ושבח פירות.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "מאן",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "quoted_authority",
+       "surface": "רבי מאיר",
+       "resolution": "רבי מאיר"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_e723901713bcf928adcb",
+       "quote": "מאן שמעת ליה דאמר אחריות לאו טעות סופר הוא רבי מאיר"
+      }
+     ],
+     "relations": [
+      {
+       "type": "derives_from",
+       "target": "c1"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "kind": "claim",
+     "text": "כגון שגזל שדה ומכרה והשביחה הלוקח.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "שבח",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "גזל שדה ומכרה והשביחה הקונה"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_da4b1630fccdbb2494e4",
+       "quote": "שבח פירות היכי דמי כגון שגזל שדה מחבירו ומכרה לאחר והשביחה"
+      }
+     ],
+     "relations": []
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "b1"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין ביחידה אמירות נפרדות מעבר לטענות ולעמדות שנרשמו.",
+     "atoms": []
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "c1",
+      "c2",
+      "c3"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "a1",
+      "c2"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין ביחידה שאלה, קושיה או בעיה; נבדקו כל הקטעים.",
+     "atoms": []
+    },
+    "positions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין ביחידה מחלוקת או עמדה שנדחתה; הדברים מובאים כקול אחד.",
+     "atoms": []
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נסרקו קטעי היחידה ונרשמו הרשומות.",
+     "atoms": [
+      "c1",
+      "c2"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "ארבעה קטעים 95a:13-16 נבדקו; המסקנה ב-95b.",
+     "atoms": []
+    }
+   }
+  }
+ ]
+}
