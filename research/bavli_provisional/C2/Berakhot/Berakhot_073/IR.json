@@ -1,0 +1,2258 @@
+{
+  "source_sha256": "dd24d48aef18159564471380f7ba200302cc9889b22380aef724d2fb086a9d38",
+  "units": [
+    {
+      "id": "Berakhot_073_u01",
+      "source_ids": [
+        "seg_9cd2938fe11cc3a26823"
+      ],
+      "title_he": "ברכות על בתי ישראל ובתי עובדי כוכבים",
+      "summary_he": "ברייתא קובעת ברכה ופסוק לפי מצב הבתים: בתי ישראל ביישובם ובחורבנם בברכות, ובתי עובדי כוכבים בפסוקים.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "הגמרא חוזרת מדרשת רבי שילא ורבי עקיבא לסדרת ברכות הראייה, ופותחת ברייתא חדשה על בתים.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d669232cd2a16ec6e071",
+              "quote": "והנצח זו ירושלים"
+            },
+            {
+              "source_id": "seg_9cd2938fe11cc3a26823",
+              "quote": "ת\"ר הרואה בתי ישראל בישובן"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "הרואה בתי ישראל ביישובם מברך ״ברוך מציב גבול אלמנה״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ת\"ר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "בתי ישראל ביישובם"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_9cd2938fe11cc3a26823",
+              "quote": "ת\"ר הרואה בתי ישראל בישובן אומר ברוך מציב גבול אלמנה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "הרואה בתי ישראל בחורבנם מברך ״ברוך דיין האמת״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ת\"ר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "בתי ישראל בחורבנם"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_9cd2938fe11cc3a26823",
+              "quote": "בחורבנן אומר ברוך דיין האמת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "הרואה בתי עובדי כוכבים ביישובם אומר ״בית גאים יסח ה׳״ (משלי טו, כה).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ת\"ר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "בתי עובדי כוכבים ביישובם"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_9cd2938fe11cc3a26823",
+              "quote": "בתי עובדי כוכבים בישובן אומר (משלי טו, כה) בית גאים יסח ה'"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "הרואה בתי עובדי כוכבים בחורבנם אומר ״אל נקמות ה׳ אל נקמות הופיע״ (תהלים צד, א).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ת\"ר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "בתי עובדי כוכבים בחורבנם"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_9cd2938fe11cc3a26823",
+              "quote": "בחורבנן אומר (תהלים צד, א) אל נקמות ה' אל נקמות הופיע"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "c3"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנה תחילת הברייתא ושובה של הגמרא לברכות הראייה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "הקטע כולו דינים של ברייתא אחת, ונרשמו כטענות ולא כאמירות נפרדות.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ארבעת המקרים של הברייתא.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "הברייתא מובאת בלשון ת״ר בלי שם תנא.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שאלה על הברייתא בקטע זה.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "בדקתי את ארבעת המקרים: הברייתא מוסרת אותם בלא דעה חולקת.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "יישוב מול חורבן נקשרו כחלופות.",
+          "atoms": [
+            "c2",
+            "c4"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "עברתי על ארבעת המקרים מול הנוסח ולא חסרה בהם פסוקית.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Berakhot_073_u02",
+      "source_ids": [
+        "seg_c4a897fbd06c82863732",
+        "seg_0b34e6cd8a9813c00169",
+        "seg_09dc4eb7608c6278bfdc"
+      ],
+      "title_he": "אנחת רב חסדא על בית רב חנא בר חנילאי",
+      "summary_he": "רב חסדא נאנח על חורבן בית הצדקה של רב חנא בר חנילאי, ועולא מזכיר לו את נזקי האנחה ואת הגזירה על בתי הצדיקים והבטחת תקומתם, ולבסוף אומר שדי לעבד להיות כרבו.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "מעשה: עולא ורב חסדא הלכו בדרך, ובהגיעם לפתח ביתו של רב חנא בר חנילאי נאנק רב חסדא ונאנח.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "narrator",
+              "surface": "עולא ורב חסדא הוו קא אזלי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c4a897fbd06c82863732",
+              "quote": "עולא ורב חסדא הוו קא אזלי באורחא כי מטו אפתחא דבי רב חנא בר חנילאי נגד רב חסדא ואתנח"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "עולא שואל את רב חסדא: מדוע אתה נאנח?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "אמר ליה עולא",
+              "resolution": "עולא"
+            },
+            {
+              "role": "addressee",
+              "surface": "ליה",
+              "resolution": "רב חסדא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c4a897fbd06c82863732",
+              "quote": "אמר ליה עולא אמאי קא מתנחת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "עולא מקשה: והרי אמר רב שאנחה שוברת חצי גופו של אדם, שנאמר ״ואתה בן אדם האנח בשברון מתנים״ (יחזקאל כא, יא).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר ליה עולא",
+              "resolution": "עולא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רב",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c4a897fbd06c82863732",
+              "quote": "והאמר רב אנחה שוברת חצי גופו של אדם שנאמר (יחזקאל כא, יא) ואתה בן אדם האנח בשברון מתנים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "לדעת רב האנחה שוברת חצי מגופו של אדם (עד המתניים).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רב",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c4a897fbd06c82863732",
+              "quote": "והאמר רב אנחה שוברת חצי גופו של אדם"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ורבי יוחנן אמר שהאנחה שוברת אף את כל גופו של אדם, שנאמר ״והיה כי יאמרו אליך... ונמס כל לב״ (יחזקאל כא, יב).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר' יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c4a897fbd06c82863732",
+              "quote": "ור' יוחנן אמר אף כל גופו של אדם שנאמר (יחזקאל כא, יב) והיה כי יאמרו אליך על מה אתה נאנח ואמרת אל שמועה [כי באה] ונמס כל לב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "attribution",
+          "text": "עולא מביא את המחלוקת בשם רב ובשם רבי יוחנן.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "אמר ליה עולא",
+              "resolution": "עולא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רב",
+              "resolution": "רב"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר' יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c4a897fbd06c82863732",
+              "quote": "והאמר רב אנחה"
+            },
+            {
+              "source_id": "seg_c4a897fbd06c82863732",
+              "quote": "ור' יוחנן אמר"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "רב חסדא עונה: איך לא איאנח? בית שהיו בו שישים אופות ביום ושישים בלילה, ואפו לכל מי שהיה צריך.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "א\"ל",
+              "resolution": "רב חסדא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0b34e6cd8a9813c00169",
+              "quote": "א\"ל היכי לא אתנח ביתא דהוו בה שיתין אפייתא ביממא ושיתין אפייתא בליליא ואפיין לכל מאן דצריך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "ובעל הבית לא הוציא ידו מן הכיס, מתוך מחשבה שאם יבוא עני בן טובים, עד שיושיט ידו אל הכיס יתבייש העני – ולכן היה מוכן ליתן מיד.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "א\"ל",
+              "resolution": "רב חסדא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0b34e6cd8a9813c00169",
+              "quote": "ולא שקל ידא מן כיסא דסבר דילמא אתי עני בר טובים ואדמטו ליה לכיסא קא מכסיף"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "u4",
+          "kind": "utterance",
+          "text": "ועוד: ארבעה פתחים היו פתוחים בו לארבע רוחות העולם, וכל מי שנכנס רעב יצא שבע.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "א\"ל",
+              "resolution": "רב חסדא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0b34e6cd8a9813c00169",
+              "quote": "ותו הוו פתיחין ליה ארבע בבי לארבע רוחתא דעלמא וכל דהוה עייל כפין נפיק כי שבע"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "u5",
+          "kind": "utterance",
+          "text": "ובשנות בצורת היו שמים חיטים ושעורים בחוץ, כדי שמי שבוש לקחת ביום יבוא וייטול בלילה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "א\"ל",
+              "resolution": "רב חסדא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0b34e6cd8a9813c00169",
+              "quote": "והוו שדו ליה חטי ושערי בשני בצורת אבראי דכל מאן דכסיפא מילתא למשקל ביממא אתי ושקיל בליליא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "u6",
+          "kind": "utterance",
+          "text": "ועכשיו שהבית נפל והיה לתל, האם לא איאנח?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "א\"ל",
+              "resolution": "רב חסדא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0b34e6cd8a9813c00169",
+              "quote": "השתא נפל בתלא ולא אתנח"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "u7",
+          "kind": "utterance",
+          "text": "עולא משיב בשם רבי יוחנן: מיום שחרב בית המקדש נגזרה גזירה על בתי הצדיקים שיחרבו, שנאמר ״אם לא בתים רבים לשמה יהיו״ (ישעיהו ה, ט).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר ליה",
+              "resolution": "עולא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר' יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_09dc4eb7608c6278bfdc",
+              "quote": "אמר ליה הכי אמר ר' יוחנן מיום שחרב בית המקדש נגזרה גזירה על בתיהן של צדיקים שיחרבו שנאמר (ישעיהו ה, ט) באזני ה' צבאות אם לא בתים רבים לשמה יהיו גדולים וטובים מאין יושב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "u6"
+            }
+          ]
+        },
+        {
+          "id": "u8",
+          "kind": "utterance",
+          "text": "ועוד אמר רבי יוחנן: עתיד הקדוש ברוך הוא להשיב את בתי הצדיקים ליישובם, ולומדים זאת מ״הבוטחים בה׳ כהר ציון״: כשם שהר ציון עתיד לשוב ליישובו, כך בתיהם.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ואמר",
+              "resolution": "רבי יוחנן"
+            },
+            {
+              "role": "transmitter",
+              "surface": "אמר ליה",
+              "resolution": "עולא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_09dc4eb7608c6278bfdc",
+              "quote": "ואמר ר' יוחנן עתיד הקדוש ברוך הוא להחזירן לישובן שנאמר (תהלים קכה, א) שיר המעלות לדוד הבוטחים ביי' כהר ציון מה הר ציון עתיד הקדוש ברוך הוא להחזירו לישובו אף בתיהן של צדיקים עתיד הקב\"ה להחזירן לישובן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u7"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "עולא ראה שדעתו של רב חסדא עדיין לא נתיישבה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "narrator",
+              "surface": "חזייה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_09dc4eb7608c6278bfdc",
+              "quote": "חזייה דלא מיישב דעתיה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u9",
+          "kind": "utterance",
+          "text": "עולא אמר לו: דיו לעבד שיהיה כרבו – אם ביתו של הקדוש ברוך הוא חרב, אין לתמוה על חורבן בתי עבדיו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "א\"ל",
+              "resolution": "עולא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_09dc4eb7608c6278bfdc",
+              "quote": "א\"ל דיו לעבד שיהא כרבו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u7"
+            }
+          ]
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "ההשלמה ״אם ביתו של הרב חרב״ שבמשל ״דיו לעבד״ אינה נאמרת בלשון הגמרא אלא נסמכת על ההקשר של חורבן המקדש.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_09dc4eb7608c6278bfdc",
+              "quote": "דיו לעבד שיהא כרבו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "n2",
+          "kind": "uncertainty",
+          "text": "הפסוק מתהלים מובא כאן בלשון ״שיר המעלות לדוד״, ונוסח הפסוק המוכר שונה; נשמר הציטוט כפי שהוא בקטע.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_09dc4eb7608c6278bfdc",
+              "quote": "שיר המעלות לדוד הבוטחים ביי'"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "מעשה אחד רצוף בשלושה קטעים; אין צורך באטום גבול.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל דבריהם של עולא ורב חסדא לפי סדרם.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3",
+            "u4",
+            "u5",
+            "u6",
+            "u7",
+            "u8",
+            "u9"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מסגרת המעשה: ההליכה והאנחה, והתבוננותו של עולא.",
+          "atoms": [
+            "c1",
+            "c2"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מאמרי רב ורבי יוחנן שעולא מוסר.",
+          "atoms": [
+            "t1",
+            "u7",
+            "u8"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שאלת עולא על האנחה; קושייתו מדברי רב נרשמה כאמירה מאתגרת.",
+          "atoms": [
+            "q1"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מחלוקת רב ורבי יוחנן בשיעור נזק האנחה.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי קושיה, תשובה, תמיכה וחלופה.",
+          "atoms": [
+            "u1",
+            "p1",
+            "u2",
+            "u3",
+            "u4",
+            "u5",
+            "u6",
+            "u7",
+            "u8",
+            "u9"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "בדקתי את שלושת הקטעים פסוקית פסוקית ונרשמו שני ספקות.",
+          "atoms": [
+            "n1",
+            "n2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_073_u03",
+      "source_ids": [
+        "seg_e7f6f82cba806a27dbd0"
+      ],
+      "title_he": "ברכת הרואה קברים",
+      "summary_he": "ברייתא מביאה נוסח ברכה לרואה קברי ישראל המדגיש את הדין בכל שלבי החיים ואת התחייה, ומר בריה דרבינא מוסיף בשם רב נחמן; על קברי עובדי כוכבים אומרים פסוק.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "הרואה קברי ישראל אומר: ברוך אשר יצר אתכם בדין, זן וכלכל אתכם בדין, אסף אתכם בדין ועתיד להקימכם בדין.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ת\"ר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "קברי ישראל"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_e7f6f82cba806a27dbd0",
+              "quote": "ת\"ר הרואה קברי ישראל אומר ברוך אשר יצר אתכם בדין וזן אתכם בדין וכלכל אתכם בדין ואסף אתכם בדין ועתיד להקימכם בדין"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "מר בריה דרבינא מסיים בברכה משמו של רב נחמן: ויודע מספר כולכם והוא עתיד להחיותכם ולקיים אתכם, ברוך מחיה המתים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "מר בריה דרבינא",
+              "resolution": "מר בריה דרבינא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רב נחמן",
+              "resolution": "רב נחמן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e7f6f82cba806a27dbd0",
+              "quote": "מר בריה דרבינא מסיים בה משמיה דרב נחמן ויודע מספר כולכם והוא עתיד להחיותכם ולקיים אתכם ברוך מחיה המתים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "attribution",
+          "text": "התוספת לנוסח נמסרת: מר בריה דרבינא משמיה דרב נחמן.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "מר בריה דרבינא",
+              "resolution": "מר בריה דרבינא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רב נחמן",
+              "resolution": "רב נחמן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e7f6f82cba806a27dbd0",
+              "quote": "מר בריה דרבינא מסיים בה משמיה דרב נחמן"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "הרואה קברי עובדי כוכבים אומר ״בושה אמכם״ וגו׳ (ירמיהו נ, יב).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ת\"ר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "קברי עובדי כוכבים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_e7f6f82cba806a27dbd0",
+              "quote": "קברי עובדי כוכבים אומר (ירמיהו נ, יב) בושה אמכם"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "c1"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "קטע אחד המהווה פסקה עצמאית בסדרת הברכות.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דברי מר בריה דרבינא; דיני הברייתא נרשמו כטענות.",
+          "atoms": [
+            "u1"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שני המקרים של הברייתא.",
+          "atoms": [
+            "c1",
+            "c2"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שרשרת המסירה של התוספת.",
+          "atoms": [
+            "t1"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "בקטע יש ברייתא ותוספת נוסח בלבד, בלי שאלה או קושיה.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "התוספת משלימה את הנוסח ואינה חולקת עליו.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "התוספת מסייגת את הנוסח; הדין לגויים חלופה לדין לישראל.",
+          "atoms": [
+            "u1",
+            "c2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "בדקתי את נוסח הברכה, את התוספת ואת הפסוק ולא נמצאה השמטה.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Berakhot_073_u04",
+      "source_ids": [
+        "seg_8f8f3a5528f3cf13281d",
+        "seg_cd81626d46faf3763122"
+      ],
+      "title_he": "ברכות על ראיית חבר לאחר זמן",
+      "summary_he": "רבי יהושע בן לוי קובע ברכת שהחיינו לאחר שלושים יום ומחיה המתים לאחר שנים עשר חודש, על סמך שכחת המת; ומעשה רב פפא ורב הונא ברב חנינא שמוסיף אף חכם הרזים, ונענש.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "רבי יהושע בן לוי: הרואה את חברו לאחר שלושים יום מברך ״ברוך שהחיינו וקיימנו והגיענו לזמן הזה״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ריב\"ל",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8f8f3a5528f3cf13281d",
+              "quote": "אמר ריב\"ל הרואה את חבירו לאחר שלשים יום אומר ברוך שהחיינו וקיימנו והגיענו לזמן הזה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "ולאחר שנים עשר חודש מברך ״ברוך מחיה המתים״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר ריב\"ל",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8f8f3a5528f3cf13281d",
+              "quote": "לאחר י\"ב חדש אומר ברוך מחיה המתים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "רב אמר: אין המת נשכח מן הלב אלא לאחר שנים עשר חודש, שנאמר ״נשכחתי כמת מלב הייתי ככלי אובד״ (תהלים לא, יג).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רב",
+              "resolution": "רב"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8f8f3a5528f3cf13281d",
+              "quote": "אמר רב אין המת משתכח מן הלב אלא לאחר שנים עשר חדש שנאמר (תהלים לא, יג) נשכחתי כמת מלב הייתי ככלי אובד"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "מעשה: רב פפא ורב הונא בריה דרב יהושע הלכו בדרך ופגשו את רב חנינא בריה דרב איקא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "narrator",
+              "surface": "פגעו ביה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cd81626d46faf3763122",
+              "quote": "רב פפא ורב הונא בריה דרב יהושע הוו קאזלי באורחא פגעו ביה ברב חנינא בריה דרב איקא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u4",
+          "kind": "utterance",
+          "text": "השניים אמרו לו: משראינוך ברכנו עליך שתי ברכות – ״אשר חלק מחכמתו ליראיו״ ו״שהחיינו״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמרו ליה",
+              "resolution": "רב פפא ורב הונא בריה דרב יהושע"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cd81626d46faf3763122",
+              "quote": "אמרו ליה בהדי דחזינך בריכינן עלך תרתי ברוך אשר חלק מחכמתו ליראיו ושהחיינו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "parallels",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u5",
+          "kind": "utterance",
+          "text": "רב חנינא השיב: אף אני, כשראיתי אתכם, נחשבתם בעיניי כשישים ריבוא מישראל, ובירכתי עליכם שלוש: אותן שתיים ועוד ״ברוך חכם הרזים״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר להו",
+              "resolution": "רב חנינא בריה דרב איקא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cd81626d46faf3763122",
+              "quote": "אמר להו אנא נמי כיון דחזתינכו חשבתינכו עלואי כשיתין רבוון בית ישראל וברכינא עלייכו תלתא הנך תרתי וברוך חכם הרזים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "parallels",
+              "target": "u4"
+            }
+          ]
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "אמרו לו (בתמיהה): וכי כל כך חכמת?",
+          "origin": "source_explicit",
+          "status": "open_unanswered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "אמרו ליה",
+              "resolution": "רב פפא ורב הונא בריה דרב יהושע"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cd81626d46faf3763122",
+              "quote": "אמרו ליה חכימת כולי האי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u5"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "נתנו בו את עיניהם ושכב (מת).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "narrator",
+              "surface": "יהבי ביה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cd81626d46faf3763122",
+              "quote": "יהבי ביה עינייהו ושכיב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "הלשון ״חכימת כולי האי״ אפשר שתהיה תמיהה על חנופה או על הגזמה בברכה, ולא מפורש למה נענש; הגמרא אינה מנמקת.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cd81626d46faf3763122",
+              "quote": "חכימת כולי האי"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "שני קטעים בעניין אחד, ברכה בראיית חבר, והמעשה שלאחריה.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דברי ריב״ל, רב, השניים ורב חנינא.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3",
+            "u4",
+            "u5"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מסגרת המעשה וסופו.",
+          "atoms": [
+            "c1",
+            "c2"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "המאמרים מיוחסים לרבי יהושע בן לוי ולרב.",
+          "atoms": [
+            "u1",
+            "u3"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "תמיהת רב פפא ורב הונא, שלא נענתה.",
+          "atoms": [
+            "q1"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין מחלוקת בין רבי יהושע בן לוי לרב; דברי רב משמשים טעם.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "תמיכה מדברי רב, הקבלות וקושיה.",
+          "atoms": [
+            "u2",
+            "u3",
+            "u4",
+            "u5",
+            "q1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "בדקתי את שני הקטעים; הטעם לעונש אינו כתוב.",
+          "atoms": [
+            "n1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_073_u05",
+      "source_ids": [
+        "seg_38357c9dcf66c296753a",
+        "seg_863fabfa7fb2eefb4d31",
+        "seg_c2c320631e08bf6c7b66"
+      ],
+      "title_he": "ברכת משנה הבריות, דיין האמת וברכה על בריות נאות",
+      "summary_he": "ריב״ל אומר לברך משנה הבריות על בהקנים, ומקשים מברייתא שברך עליהם דיין אמת; ומתרצים לפי זמן המום. ברייתא נוספת מביאה ברכות על פיל, קוף וקפוף ועל בריות ואילנות טובים.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "רבי יהושע בן לוי: הרואה את הבהקנים אומר ״ברוך משנה הבריות״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ריב\"ל",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_38357c9dcf66c296753a",
+              "quote": "אמר ריב\"ל הרואה את הבהקנים אומר ברוך משנה הבריות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "מקשים מברייתא: על הבהקנים שנינו שמברכים ״דיין אמת״, ולא ״משנה הבריות״.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מיתיבי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_38357c9dcf66c296753a",
+              "quote": "מיתיבי ראה את הכושי"
+            },
+            {
+              "source_id": "seg_38357c9dcf66c296753a",
+              "quote": "ואת הבהקנים אומר ברוך דיין אמת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "בברייתא: הרואה את הכושי, הגיחור (אדמוני מאוד), הלווקן (לבן מאוד), הקפח, הננס והדרניקוס – אומר ״ברוך משנה את הבריות״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "מיתיבי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_38357c9dcf66c296753a",
+              "quote": "ראה את הכושי ואת הגיחור ואת הלווקן ואת הקפח ואת הננס ואת הדרניקוס אומר ברוך משנה את הבריות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "ואת הקיטע, הסומא, פתוי הראש, החיגר, המוכה שחין והבהקנים – אומר ״ברוך דיין אמת״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "מיתיבי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_38357c9dcf66c296753a",
+              "quote": "את הקטע ואת הסומא ואת פתויי הראש ואת החגר ואת המוכה שחין ואת הבהקנים אומר ברוך דיין אמת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "תירוץ: אין קושיה – זה (משנה הבריות) בבהקן שנולד כך ממעי אמו, וזה (דיין אמת) בבהקן שנעשה כן לאחר שנולד.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ל\"ק",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "ממעי אמו: משנה הבריות",
+            "לאחר הלידה: דיין אמת"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_863fabfa7fb2eefb4d31",
+              "quote": "ל\"ק הא ממעי אמו הא בתר דאיתיליד"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "ומדוקדק כך מן הברייתא, שהבהקן שנוי בדומה לקיטע, שהוא מום שבא לאחר לידה; נלמד מכאן.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "דיקא נמי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_863fabfa7fb2eefb4d31",
+              "quote": "דיקא נמי דקתני דומיא דקטע שמע מינה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "ברייתא: הרואה פיל, קוף וקפוף אומר ״ברוך משנה את הבריות״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ת\"ר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c2c320631e08bf6c7b66",
+              "quote": "ת\"ר הרואה פיל קוף וקפוף אומר ברוך משנה את הבריות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c5",
+          "kind": "claim",
+          "text": "הרואה בריות נאות ואילנות נאים אומר ״ברוך שככה לו בעולמו״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ת\"ר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c2c320631e08bf6c7b66",
+              "quote": "ראה בריות טובות ואילנות טובות אומר ברוך שככה לו בעולמו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "משמעות ״טובות״ (יופי, מעלה או שבח) וזיהוי ״קפוף״ (לפי הפירוש קוף קטן או עוף) אינם מוכרעים מלשון הקטע.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c2c320631e08bf6c7b66",
+              "quote": "פיל קוף וקפוף"
+            },
+            {
+              "source_id": "seg_c2c320631e08bf6c7b66",
+              "quote": "ראה בריות טובות"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "הסוגיה פותחת במאמר ריב״ל ומסתיימת בברייתא נוספת, בלי צורך בסימון גבול.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מאמר ריב״ל והתירוץ.",
+          "atoms": [
+            "u1",
+            "u2"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דיני שתי הברייתות והדיוק.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "המאמר הראשון מיוחס לריב״ל; השאר סתם.",
+          "atoms": [
+            "u1"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "קושיית מיתיבי.",
+          "atoms": [
+            "q1"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "הסתירה מתיישבת בהפרש מקרים ואינה נשארת כמחלוקת.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "קושיה, תירוץ ודיוק תומך.",
+          "atoms": [
+            "q1",
+            "c2",
+            "u2",
+            "c3"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "בדקתי את שלושת הקטעים; נרשמו כל סוגי האנשים ברשימות.",
+          "atoms": [
+            "n1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_073_u06",
+      "source_ids": [
+        "seg_e662b4dbb44f5ca4b37d",
+        "seg_70ffb2113f3ddb0cd87c",
+        "seg_b4f678bbfb5534913fd8",
+        "seg_1e5dd6793c009b06a140",
+        "seg_ae30c0972e41027b36e2"
+      ],
+      "title_he": "זיקין וכוכבים: כוכב שביט, כסיל, כימה ועש",
+      "summary_he": "הגמרא מבארת מהם זיקין, דנה בקביעה ששביט אינו עובר את כסיל, ומביאה מאמרי שמואל ואמוראים על כסיל, כימה, עקרב ועש. הדיון נמשך לדף הבא.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "היחידה פותחת בציטוט המשנה ״על הזיקין״, והדיון על עש נמשך לדף נט ע״א (טריפת בנות עיש ושני כוכבים).",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e662b4dbb44f5ca4b37d",
+              "quote": "על הזיקין"
+            },
+            {
+              "source_id": "seg_04c59b8b98ddcda0b389",
+              "quote": "כטרפא דטריף והאי דאזלא בתרה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "מה הם ״זיקין״ שבמשנה?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e662b4dbb44f5ca4b37d",
+              "quote": "מאי זיקין"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "שמואל אומר: כוכב שביט.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "שמואל",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e662b4dbb44f5ca4b37d",
+              "quote": "אמר שמואל כוכבא דשביט"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "שמואל: נהירים לי שבילי השמים כשבילי נהרדעא עירי, חוץ מכוכב שביט שאיני יודע מה טיבו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ואמר שמואל",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e662b4dbb44f5ca4b37d",
+              "quote": "ואמר שמואל נהירין לי שבילי דשמיא כשבילי דנהרדעא לבר מכוכבא דשביט דלא ידענא מאי ניהו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "ומסורת בידינו שאינו עובר את כסיל, ואם יעבור את כסיל – ייחרב העולם.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וגמירי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "אם יעבור את כסיל"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_e662b4dbb44f5ca4b37d",
+              "quote": "וגמירי דלא עבר כסלא ואי עבר כסלא חרב עלמא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "והרי אנו רואים שהוא עובר את כסיל!",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "והא קא חזינן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e662b4dbb44f5ca4b37d",
+              "quote": "והא קא חזינן דעבר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "תשובה ראשונה: זיוו הוא שעובר, ונראה כאילו הוא עצמו עובר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "זיויה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e662b4dbb44f5ca4b37d",
+              "quote": "זיויה הוא דעבר ומתחזי כדעבר איהו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "u4",
+          "kind": "utterance",
+          "text": "רב הונא בריה דרב יהושע אמר: וילון (רקיע) הוא שנקרע ומתגלגל ומראה את אור הרקיע, ואין כאן מעבר ממש.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב הונא ברי' דרב יהושע",
+              "resolution": "רב הונא בריה דרב יהושע"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e662b4dbb44f5ca4b37d",
+              "quote": "רב הונא ברי' דרב יהושע אמר וילון הוא דמקרע דמגלגל ומחזי נהורא דרקיעא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "u5",
+          "kind": "utterance",
+          "text": "רב אשי אמר: כוכב אחר נעקר מצד זה של כסיל, וחברו שמן הצד האחר רואה אותו, נבהל, ונראה כמי שעובר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב אשי",
+              "resolution": "רב אשי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e662b4dbb44f5ca4b37d",
+              "quote": "רב אשי אמר כוכבא הוא דעקר מהאי גיסא דכסלא וחזי ליה חבריה מהך גיסא ומיבעית ומחזי כמאן דעבר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "שמואל מקשה סתירה: באיוב (ט, ט) נאמר ״עושה עש כסיל וכימה״, ובעמוס (ה, ח) ״עושה כימה וכסיל״ – כסיל קודם או כימה?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "שמואל רמי",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_70ffb2113f3ddb0cd87c",
+              "quote": "שמואל רמי כתיב (איוב ט, ט) עושה עש כסיל וכימה וכתיב (עמוס ה, ח) עושה כימה וכסיל הא כיצד"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u6",
+          "kind": "utterance",
+          "text": "תירוצו: שניהם נחוצים זה לזה – לולא חומו של כסיל לא היה העולם מתקיים מפני צינת כימה, ולולא צינת כימה לא היה מתקיים מפני חום כסיל.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "שמואל",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_70ffb2113f3ddb0cd87c",
+              "quote": "אלמלא חמה של כסיל לא נתקיים עולם מפני צינה של כימה ואלמלא צינה של כימה לא נתקיים עולם מפני חמה של כסיל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "ומסורת: אלמלא עוקצו של מזל עקרב המונח בנהר דינור, כל מי שעקרב עוקצו לא היה חי.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וגמירי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b4f678bbfb5534913fd8",
+              "quote": "וגמירי אי לאו עוקצא דעקרבא דמנח בנהר דינור כל מאן דהוה טריקא ליה עקרבא לא הוה חיי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "וזהו שאמר הקדוש ברוך הוא לאיוב: ״התקשר מעדנות כימה או מושכות כסיל תפתח״ (איוב לח, לא), רמז לשליטה בכוכבים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "והיינו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b4f678bbfb5534913fd8",
+              "quote": "והיינו דקאמר ליה רחמנא לאיוב (איוב לח, לא) התקשר מעדנות כימה או מושכות כסיל תפתח"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c2"
+            }
+          ]
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "הקשר בין הפסוק מאיוב לבין מסורת עוקץ העקרב אינו מבואר בגמרא; הוא אפשר שמתייחס לצינה ולחום שבכוכבים.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b4f678bbfb5534913fd8",
+              "quote": "והיינו דקאמר ליה רחמנא לאיוב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "מהי ״כימה״?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1e5dd6793c009b06a140",
+              "quote": "מאי כימה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u7",
+          "kind": "utterance",
+          "text": "שמואל: כימה היא כמו ״כמאה״ כוכבים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "שמואל",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1e5dd6793c009b06a140",
+              "quote": "אמר שמואל כמאה ככבי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "יש אומרים שמאה הכוכבים הללו מכונסים יחד.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אמרי לה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1e5dd6793c009b06a140",
+              "quote": "אמרי לה דמכנפי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u7"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ויש אומרים שהם מפוזרים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ואמרי לה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1e5dd6793c009b06a140",
+              "quote": "ואמרי לה דמבדרן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u7"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "question",
+          "text": "מהו ״עש״?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ae30c0972e41027b36e2",
+              "quote": "מאי עש"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u8",
+          "kind": "utterance",
+          "text": "רב יהודה: יותא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב יהודה",
+              "resolution": "רב יהודה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ae30c0972e41027b36e2",
+              "quote": "אמר רב יהודה יותא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q5"
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "question",
+          "text": "ומהי ״יותא״?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ae30c0972e41027b36e2",
+              "quote": "מאי יותא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "יש אומרים: זנב טלה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אמרי לה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ae30c0972e41027b36e2",
+              "quote": "אמרי לה זנב טלה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q6"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p4"
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "position",
+          "text": "ויש אומרים: ראש עגל (ראש מזל שור).",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ואמרי לה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ae30c0972e41027b36e2",
+              "quote": "ואמרי לה רישא דעגלא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q6"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "ומסתבר כדעה שזה זנב טלה, שנאמר ״ועיש על בניה תנחם״ (איוב לח, לב): משמע שעש חסרה ונראית כחסרה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ומסתברא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ae30c0972e41027b36e2",
+              "quote": "ומסתברא כמאן דאמר זנב טלה דכתיב (איוב לח, לב) ועיש על בניה תנחם אלמא חסרה ומתחזיא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p3"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנו פתיחת הציטוט מן המשנה וההמשך לדף נט.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דברי שמואל, רב הונא, רב אשי, רב יהודה והתירוץ הסתמי.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3",
+            "u4",
+            "u5",
+            "u6",
+            "u7",
+            "u8"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "המסורות על כסיל ועקרב, הפסוק והראיה מן הפסוק על עש.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "המאמרים מיוחסים לחכמים בשמם; אין שרשרות מסירה.",
+          "atoms": [
+            "u2",
+            "u4",
+            "u5",
+            "u8"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל השאלות והקושיות ביחידה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3",
+            "q4",
+            "q5",
+            "q6"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מחלוקות בלשון אמרי לה על כימה ועל יותא.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "תשובות, סיוגים, חלופות ותמיכה.",
+          "atoms": [
+            "u1",
+            "u2",
+            "q2",
+            "u3",
+            "u4",
+            "u5",
+            "u6",
+            "c3",
+            "u7",
+            "p1",
+            "p2",
+            "u8",
+            "p3",
+            "p4",
+            "c4"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "עברתי על חמשת הקטעים ווידאתי שכל שאלה וכל תשובה נרשמו.",
+          "atoms": [
+            "n1"
+          ]
+        }
+      }
+    }
+  ]
+}
