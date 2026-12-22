@@ -1,0 +1,1424 @@
+{
+  "source_sha256": "991fdf80c9e63aa181875439631c2a08b49a8b9fb2b0118ccb44754d96da073e",
+  "units": [
+    {
+      "id": "Pesachim_045_u01",
+      "source_ids": [
+        "seg_595b94f41d00fa3ba24d",
+        "seg_b57f3550abe88bd63a19"
+      ],
+      "title_he": "סיום: שיעור החזרה כאיסורו",
+      "summary_he": "ר' יהודה: כשם שאיסורו בכזית כך חזרתו בכזית. ר' נתן: שניהם בכשתי ביצים, ולא הודו לו.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "המשך נימוק ר' יהודה מהקטע הקודם.",
+          "origin": "editorial_inference",
+          "status": "continues_from_previous",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_595b94f41d00fa3ba24d",
+              "quote": "כאיסורו מה איסורו בכזית"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "ר' יהודה: חזרתו כאיסורו, בכזית.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "כאיסורו",
+              "resolution": "רבי יהודה (מהקטע הקודם)"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_595b94f41d00fa3ba24d",
+              "quote": "כאיסורו מה איסורו בכזית אף חזרתו בכזית"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ר' נתן: זה וזה כשתי ביצים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר' נתן",
+              "resolution": "רבי נתן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b57f3550abe88bd63a19",
+              "quote": "תניא ר' נתן אומר זה וזה כשתי ביצים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "חכמים לא הודו לו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ולא הודו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b57f3550abe88bd63a19",
+              "quote": "ולא הודו לו חכמים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "p2"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן הדעות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; ר' נתן נקוב ישירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שאלה מפורשת; דעות בלבד.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "p1",
+            "p2",
+            "t1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 50a:1–2; סיום הנימוק ודעת ר' נתן נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_045_u02",
+      "source_ids": [
+        "seg_736a9c14ef4465bf37c3",
+        "seg_87ad3fd43e70b5db1b76",
+        "seg_00ce750369491e254db3",
+        "seg_b383d3b82975d854c65b",
+        "seg_10d3c8a0fc270cc194b9",
+        "seg_5b9b9fe88f7890488d0c"
+      ],
+      "title_he": "\"אור יקרות וקפאון\" ומעשה רב יוסף בר' יהושע בן לוי",
+      "summary_he": "ר' אלעזר, ר' יוחנן ור' יהושע בן לוי מפרשים את הפסוק. רב יוסף בריה דריב\"ל ראה \"עולם הפוך\", ושאלה מי הם הרוגי מלכות.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "פתיחת רצף אגדי על נבואת זכריה.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_736a9c14ef4465bf37c3",
+              "quote": "(זכריה יד, ו) והיה ביום ההוא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "מה פירוש \"יקרות וקפאון\"?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי יקרות",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_736a9c14ef4465bf37c3",
+              "quote": "מאי יקרות וקפאון"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "ר' אלעזר: אור יקר בעולם הזה וקפוי בעולם הבא.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "א\"ר אלעזר",
+              "resolution": "רבי אלעזר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_87ad3fd43e70b5db1b76",
+              "quote": "א\"ר אלעזר זה אור שיקר בעולם הזה וקפוי לעולם הבא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ר' יוחנן: נגעים ואהלות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר' יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_00ce750369491e254db3",
+              "quote": "ר' יוחנן אמר אלו נגעים ואהלות שיקרין הן בעוה\"ז וקפויין הן לעולם הבא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "ריב\"ל: בני אדם יקרים כאן וקפויים שם.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ור' יהושע בן לוי",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b383d3b82975d854c65b",
+              "quote": "ור' יהושע בן לוי אמר אלו בני אדם שיקרין הן בעולם הזה וקפויין הן לעוה\"ב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "מעשה: רב יוסף בר ריב\"ל גסס וראה עולם הפוך; אביו: עולם ברור ראית; שאל: ואנו היאך? — כמו כאן כן שם.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "כי הא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "answerer",
+              "surface": "אמר לו",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b383d3b82975d854c65b",
+              "quote": "כי הא דרב יוסף בריה דר' יהושע בן לוי חלש ואיתנגיד כי הדר אמר ליה אבוה מאי חזית אמר ליה עולם הפוך ראיתי עליונים למטה ותחתונים למעלה אמר לו בני עולם ברור ראית ואנן היכי התם כי היכי דאיתו אנן הכא הכי איתינן התם"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "ועוד שמע: אשרי הבא ותלמודו בידו, והרוגי מלכות אין אדם יכול לעמוד במחיצתם.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ושמעתי",
+              "resolution": "רב יוסף בריה דרבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_10d3c8a0fc270cc194b9",
+              "quote": "ושמעתי שהיו אומרים אשרי מי שבא לכאן ותלמודו בידו ושמעתי שהיו אומרים הרוגי מלכות אין אדם יכול לעמוד במחיצתן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "מי הם? אם ר' עקיבא וחביריו — רק בגלל הרוגי מלכות?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ומאן",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר\"ע",
+              "resolution": "רבי עקיבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5b9b9fe88f7890488d0c",
+              "quote": "(ומאן) נינהו אילימא ר\"ע וחביריו משום הרוגי מלכות ותו לא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "אלא הרוגי לוד.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אלא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5b9b9fe88f7890488d0c",
+              "quote": "אלא הרוגי לוד"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "הנוסח \"(ומאן)\" בסוגריים.",
+          "origin": "editorial_inference",
+          "status": "open_unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5b9b9fe88f7890488d0c",
+              "quote": "(ומאן) נינהו"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן הדרשות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; החכמים מובאים בשמם.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3",
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו שוב 50a:3–8; שלושת הפירושים, המעשה והשאלה האחרונה נרשמו.",
+          "atoms": [
+            "x1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Pesachim_045_u03",
+      "source_ids": [
+        "seg_f1632ab7479e0c450feb",
+        "seg_5f45e313240c72494550",
+        "seg_f95fc1275409c95321be",
+        "seg_1a0e45fdea7de0e83eb6",
+        "seg_0fbfe8cf39a6051a9028",
+        "seg_fb2928cb76932fdee3cd",
+        "seg_3febf8a7cf934c3615bc"
+      ],
+      "title_he": "\"מצלות הסוס\" ו\"כנעני\"",
+      "summary_he": "ריב\"ל, ר' אלעזר ור' יוחנן מפרשים \"מצלות הסוס\", ודנים בהמשך הכתוב. ר' ירמיה וריש לקיש מפרשים \"כנעני\" כעני וכתגר.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "פסוק נוסף מאותה נבואה.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f1632ab7479e0c450feb",
+              "quote": "(זכריה יד, כ) ביום ההוא יהיה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "מה \"מצלות הסוס\"?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f1632ab7479e0c450feb",
+              "quote": "מאי מצלות הסוס"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "ריב\"ל: ירושלים תורחב עד כדי ריצת הסוס וצלו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "א\"ר יהושע בן לוי",
+              "resolution": "רבי יהושע בן לוי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5f45e313240c72494550",
+              "quote": "א\"ר יהושע בן לוי עתיד הקב\"ה להוסיף על ירושלים עד שהסוס רץ ומציל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ר' אלעזר: פעמונים בין עיניו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר' אלעזר",
+              "resolution": "רבי אלעזר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f95fc1275409c95321be",
+              "quote": "ר' אלעזר אמר כל מצילות שתולין לסוס בין עיניו יהיה קדש לה'"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "ר' יוחנן: כל ביזה עד חצות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ור' יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1a0e45fdea7de0e83eb6",
+              "quote": "ור' יוחנן אמר כל ביזה שבוזזין ישראל עד שעה שהסוס רץ ומציל יהיה קדש לה'"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "לשאר, מה \"והיה הסירות בבית ה'\"?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "בשלמא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0fbfe8cf39a6051a9028",
+              "quote": "בשלמא למאן דאמר כל ביזה שבזזו ישראל היינו דכתיב (זכריה יד, כ) והיה הסירות בבית ה'"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p1"
+            },
+            {
+              "type": "challenges",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "דבר אחר: ישראל יתעשרו ויתנדבו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "מילתא אחריתי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0fbfe8cf39a6051a9028",
+              "quote": "מילתא אחריתי קאמר דמתעתרי ישראל ומתנדבי ומייתי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "ולשאר, מה \"ולא יהיה כנעני\"?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "בשלמא למ\"ד",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_fb2928cb76932fdee3cd",
+              "quote": "בשלמא למ\"ד ביזה היינו דכתיב (זכריה יד, כא) ולא יהיה כנעני"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p1"
+            },
+            {
+              "type": "challenges",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "ר' ירמיה: אין כאן עני.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "א\"ר ירמיה",
+              "resolution": "רבי ירמיה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_fb2928cb76932fdee3cd",
+              "quote": "א\"ר ירמיה אין כאן עני"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "ומנין שכנעני הוא תגר?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וכנעני",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3febf8a7cf934c3615bc",
+              "quote": "וכנעני מנלן דאיקרי תגר"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "הוכחה שאינו כנעני ממש.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "דכתיב (בראשית",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3febf8a7cf934c3615bc",
+              "quote": "דכתיב (בראשית לח, ב) וירא שם יהודה בת איש כנעני מאי כנעני אילימא כנעני ממש אפשר בא אברהם והזהיר את יצחק בא יצחק והזהיר את יעקב ויהודה אזיל ונסיב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t4"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "kind": "utterance",
+          "text": "ריש לקיש: בת תגר, מ\"כנען בידו מאזני מרמה\".",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רבי שמעון בן לקיש",
+              "resolution": "ריש לקיש"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3febf8a7cf934c3615bc",
+              "quote": "אלא אמר רבי שמעון בן לקיש בת גברא תגרא דכתיב (הושע יב, ח) כנען בידו מאזני מרמה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "kind": "utterance",
+          "text": "או מכאן: \"כנעניה נכבדי ארץ\".",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואיבעית",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3febf8a7cf934c3615bc",
+              "quote": "ואיבעית אימא מהכא (ישעיהו כג, ח) אשר סוחריה שרים כנעניה נכבדי ארץ"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            },
+            {
+              "type": "alternative_to",
+              "target": "t4"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן הפירושים.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; החכמים נקובים ישירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3",
+            "q4"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3",
+            "q2",
+            "t1",
+            "q3",
+            "t2",
+            "t3",
+            "t4",
+            "t5"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 50a:9–15; שלושת הפירושים, הקושיות, התירוצים והראיות נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_045_u04",
+      "source_ids": [
+        "seg_42510d66267da20f39ae",
+        "seg_bb7bd16c3b9812bf97cb",
+        "seg_a807dc1165c057c11723",
+        "seg_30daecbe12d6def873d0",
+        "seg_78b9c906332fccb63614",
+        "seg_c29ebe47048e5c54bdf0"
+      ],
+      "title_he": "\"ה' אחד ושמו אחד\"",
+      "summary_he": "מבררים מה חידושו של \"אחד\": ברכות על שמועות וקריאת השם. נחמן בר יצחק מפרש, וזקן מונע מרבא לדרוש \"לעלם\".",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "פסוק נוסף.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_42510d66267da20f39ae",
+              "quote": "(זכריה יד, ט) והיה ה' למלך"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "וכי עכשיו אינו אחד?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אטו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_42510d66267da20f39ae",
+              "quote": "אטו האידנא לאו אחד הוא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "ר' אחא בר חנינא: בעולם הבא כולו \"הטוב והמטיב\".",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רבי אחא בר חנינא",
+              "resolution": "רבי אחא בר חנינא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bb7bd16c3b9812bf97cb",
+              "quote": "אמר רבי אחא בר חנינא לא כעולם הזה העולם הבא העולם הזה על בשורות טובות אומר ברוך הטוב והמטיב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "ומהו \"שמו אחד\"?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי אחד",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a807dc1165c057c11723",
+              "quote": "מאי אחד אטו האידנא לאו שמו אחד הוא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "רב נחמן בר יצחק: בעולם הבא נכתב ונקרא ביו\"ד ה\"י.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "א\"ר נחמן בר יצחק",
+              "resolution": "רב נחמן בר יצחק"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_30daecbe12d6def873d0",
+              "quote": "א\"ר נחמן בר יצחק לא כעולם הזה העולם הבא העולם הזה נכתב ביו\"ד ה\"י ונקרא באל\"ף דל\"ת אבל לעולם הבא כולו אחד נקרא ביו\"ד ה\"י ונכתב ביו\"ד ה\"י"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "רבא סבר לדרשו בדרשה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "סבר רבא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_78b9c906332fccb63614",
+              "quote": "סבר רבא למדרשה בפירקא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t4",
+          "kind": "utterance",
+          "text": "זקן אמר לו: \"לעלם\" כתוב.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "א\"ל ההוא סבא",
+              "resolution": "ההוא סבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_78b9c906332fccb63614",
+              "quote": "א\"ל ההוא סבא לעלם כתיב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "refutes",
+              "target": "t3"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "kind": "utterance",
+          "text": "ר' אבינא: לא כשאני נכתב אני נקרא.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ר' אבינא רמי",
+              "resolution": "רבי אבינא"
+            },
+            {
+              "role": "tanna",
+              "surface": "אמר הקב\"ה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c29ebe47048e5c54bdf0",
+              "quote": "ר' אבינא רמי כתיב (שמות ג, טו) זה שמי לעלם וזה זכרי לדור דור אמר הקב\"ה לא כשאני נכתב אני נקרא נכתב אני ביו\"ד ה\"א ונקרא אני באל\"ף דל\"ת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t4"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן הדרשות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; החכמים נקובים ישירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע עמדות מתחרות; דרשות ושאלות.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t4",
+            "t5"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 50a:16–21; השאלות, הדרשות, מעשה רבא והדרשה של ר' אבינא נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_045_u05",
+      "source_ids": [
+        "seg_46c12ce2810388336bac",
+        "seg_c8590d6e1a4eacc64264"
+      ],
+      "title_he": "הדרן; משנה: מקום שנהגו",
+      "summary_he": "סיום פרק אלו עוברין. המשנה: מנהג מלאכה בערבי פסחים, והעובר ממקום למקום נוהג בחומרי שני המקומות.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "סיום הפרק.",
+          "origin": "source_explicit",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_46c12ce2810388336bac",
+              "quote": "הדרן עלך אלו עוברין"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "b2",
+          "kind": "boundary",
+          "text": "משנה חדשה.",
+          "origin": "source_explicit",
+          "status": "continues_to_next",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c8590d6e1a4eacc64264",
+              "quote": "מקום</strong></big> שנהגו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "מקום שנהגו לעשות עד חצות עושים, ושלא נהגו אין עושים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "שנהגו לעשות",
+              "resolution": "תנא דמתניתין"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c8590d6e1a4eacc64264",
+              "quote": "שנהגו לעשות מלאכה בערבי פסחים עד חצות עושין"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ההולך ממקום למקום: חומרי שני המקומות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ההולך",
+              "resolution": "תנא דמתניתין"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c8590d6e1a4eacc64264",
+              "quote": "ההולך ממקום שעושין למקום שאין עושין או ממקום שאין עושין למקום שעושין נותנין עליו חומרי מקום שיצא משם וחומרי מקום שהלך לשם"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "p1"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1",
+            "b2"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין אמירה נפרדת מן ההלכות במשנה.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן ההלכות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע מסירה של חכם; המשנה בסתם.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שאלה מפורשת; משנה בלבד.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "p2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 50a:22–23; ההדרן והמשנה נרשמו; המשנה נמשכת לדף הבא.",
+          "atoms": []
+        }
+      }
+    }
+  ]
+}
