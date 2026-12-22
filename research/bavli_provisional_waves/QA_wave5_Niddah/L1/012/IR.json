@@ -1,0 +1,668 @@
+{
+  "source_sha256": "2ef431a223773c5920cd51f03d6555e45c81ad98373c98beae9b466cf962e265",
+  "units": [
+    {
+      "id": "ND_X2_L1_012_00",
+      "source_ids": [
+        "seg_1c1d899be9ea7f3f19a2",
+        "seg_4081bedf41847254b8dd",
+        "seg_c799ae3ecadedbacc74c",
+        "seg_4d6e9998a39e39f7b326"
+      ],
+      "title_he": "חישוב ימי וסת",
+      "summary_he": "רבי יוחנן מתיר לבעל לחשב ימי וסת; רבי אבא מגביל לספק ראתה.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "a0",
+          "kind": "position",
+          "text": "בעלה מחשב ימי וסתה ובא עליה.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רב שמואל",
+              "scope": "בעלה מחשב ימי וסתה ובא עליה."
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבי יוחנן",
+              "scope": "בעלה מחשב ימי וסתה ובא עליה."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1c1d899be9ea7f3f19a2",
+              "quote": "אמר רב שמואל משמיה דרבי יוחנן אשה שיש לה וסת בעלה מחשב ימי וסתה ובא עליה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a1",
+          "kind": "question",
+          "text": "אף ילדה שבזיזא למטבל?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רב שמואל בר ייבא",
+              "scope": "אף ילדה שבזיזא למטבל?"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4081bedf41847254b8dd",
+              "quote": "אמר ליה רב שמואל בר ייבא לרבי אבא אמר רבי יוחנן אפילו ילדה דבזיזא למטבל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a2",
+          "kind": "claim",
+          "text": "ספק ראתה ספק לא ראתה, ואם ראתה שמא טבלה; ודאי ראתה אין ספק טבלה מוציא מידי ודאי.",
+          "origin": "commentary_attributed",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רבי אבא",
+              "scope": "ספק ראתה ספק לא ראתה, ואם ראתה שמא טבלה; ודאי ראתה אין ספק טבלה מוציא מידי ודאי."
+            }
+          ],
+          "conditions": [
+            "ספק ראתה",
+            "אם ראתה שמא טבלה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_c799ae3ecadedbacc74c",
+              "quote": "אמר ליה אטו ודאי ראתה מי אמר רבי יוחנן אימר דאמר רבי יוחנן ספק ראתה ספק לא ראתה ואם תמצא לומר ראתה אימא טבלה"
+            },
+            {
+              "source_id": "seg_4d6e9998a39e39f7b326",
+              "quote": "אבל ודאי ראתה מי יימר דטבלה הוה ליה ספק וודאי ואין ספק מוציא מידי ודאי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a1"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Niddah 15b:6, William Davidson Edition - Hebrew"
+        },
+        {
+          "id": "boundary",
+          "kind": "boundary",
+          "text": "בעלת וסת שוודאי ראתה אינה מותרת על ספק טבילה.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1c1d899be9ea7f3f19a2",
+              "quote": "אמר רב שמואל משמיה דרבי יוחנן אשה שיש לה וסת בעלה מחשב ימי וסתה ובא עליה"
+            },
+            {
+              "source_id": "seg_4d6e9998a39e39f7b326",
+              "quote": "אבל ודאי ראתה מי יימר דטבלה הוה ליה ספק וודאי ואין ספק מוציא מידי ודאי"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "גבולות והמשך — בעלת וסת שוודאי ראתה אינה מותרת על ספק טבילה.",
+          "atoms": [
+            "boundary"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דיבור ומסירה — בעלה מחשב ימי וסתה ובא עליה. / אף ילדה שבזיזא למטבל? / ספק ראתה ספק לא ראתה, ואם ראתה שמא טבלה; ודאי ראתה אין ספק טבלה מוציא מידי ודאי.",
+          "atoms": [
+            "a0",
+            "a1",
+            "a2"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דינים וטענות — ספק ראתה ספק לא ראתה, ואם ראתה שמא טבלה; ודאי ראתה אין ספק טבלה מוציא מידי ודאי.",
+          "atoms": [
+            "a2"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ייחוס הדוברים — בעלה מחשב ימי וסתה ובא עליה. / אף ילדה שבזיזא למטבל? / ספק ראתה ספק לא ראתה, ואם ראתה שמא טבלה; ודאי ראתה אין ספק טבלה מוציא מידי ודאי.",
+          "atoms": [
+            "a0",
+            "a1",
+            "a2"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שאלות — אף ילדה שבזיזא למטבל?",
+          "atoms": [
+            "a1"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "עמדות — בעלה מחשב ימי וסתה ובא עליה.",
+          "atoms": [
+            "a0"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "קשרי טענות — בעלת וסת שוודאי ראתה אינה מותרת על ספק טבילה.",
+          "atoms": [
+            "a2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "בדיקת הרצף והחלופות — בעלת וסת שוודאי ראתה אינה מותרת על ספק טבילה.",
+          "atoms": [
+            "boundary"
+          ]
+        }
+      },
+      "continuations": [
+        {
+          "direction": "incoming",
+          "kind": "related",
+          "target": {
+            "unit_id": "ND_X2_L1_011_04",
+            "first_id": "seg_ae9878db8f50a100201d",
+            "last_id": "seg_0bd1dc099ca2edfb50bd"
+          },
+          "note": "חישוב ימי וסת לבעל"
+        },
+        {
+          "direction": "outgoing",
+          "kind": "continuation",
+          "target": {
+            "unit_id": "ND_X2_L1_012_01",
+            "first_id": "seg_066d2b9e2a8aaa5db6c4",
+            "last_id": "seg_5544764c3f5d8ff8713f"
+          },
+          "note": "ספק וודאי אינם מוציאים זה את זה"
+        }
+      ]
+    },
+    {
+      "id": "ND_X2_L1_012_01",
+      "source_ids": [
+        "seg_066d2b9e2a8aaa5db6c4",
+        "seg_4a63115147219a75f062",
+        "seg_5544764c3f5d8ff8713f"
+      ],
+      "title_he": "חזקת חבר",
+      "summary_he": "ראיית פירות חבר מקשה על הכלל שאין ספק מוציא מידי ודאי.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "a0",
+          "kind": "question",
+          "text": "והרי פירות חבר שמת בחזקת מתוקנים אף שהיו טבל ודאי?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_066d2b9e2a8aaa5db6c4",
+              "quote": "ולא והתניא חבר שמת והניח מגורה מלאה פירות אפילו הן בני יומן הרי הן בחזקת מתוקנין והא הכא ודאי טבל ספק מעושר ספק אינו מעושר וקאתי ספק ומוציא מידי ודאי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a1",
+          "kind": "claim",
+          "text": "חזקה על חבר שאינו מוציא מתחת ידו דבר שאינו מתוקן; ודאי עישר.",
+          "origin": "commentary_attributed",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רב חנינא חוזאה",
+              "scope": "חזקה על חבר שאינו מוציא מתחת ידו דבר שאינו מתוקן; ודאי עישר."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4a63115147219a75f062",
+              "quote": "התם ודאי וודאי הוא כדרב חנינא חוזאה דאמר רב חנינא חוזאה חזקה על חבר שאינו מוציא מתחת ידו דבר שאינו מתוקן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a0"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Niddah 15b:9, William Davidson Edition - Hebrew"
+        },
+        {
+          "id": "a2",
+          "kind": "claim",
+          "text": "ואיבעית אימא ספק וספק: מכניסה במוץ כדי שתהא בהמתו אוכלת ופטורה מן המעשר.",
+          "origin": "commentary_attributed",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רבי אושעיא",
+              "scope": "ואיבעית אימא ספק וספק: מכניסה במוץ כדי שתהא בהמתו אוכלת ופטורה מן המעשר."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5544764c3f5d8ff8713f",
+              "quote": "ואיבעית אימא ספק וספק הוא וכדרבי אושעיא דא\"ר אושעיא מערים אדם על תבואתו ומכניסה במוץ שלה כדי שתהא בהמתו אוכלת ופטורה מן המעשר"
+            }
+          ],
+          "relations": [],
+          "commentary_ref": "Steinsaltz on Niddah 15b:10, William Davidson Edition - Hebrew"
+        },
+        {
+          "id": "boundary",
+          "kind": "boundary",
+          "text": "חזקת חבר עושה ודאי וודאי; לחלופין ספק וספק משום הכנסת תבואה במוץ.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_066d2b9e2a8aaa5db6c4",
+              "quote": "ולא והתניא חבר שמת והניח מגורה מלאה פירות אפילו הן בני יומן הרי הן בחזקת מתוקנין והא הכא ודאי טבל ספק מעושר ספק אינו מעושר וקאתי ספק ומוציא מידי ודאי"
+            },
+            {
+              "source_id": "seg_5544764c3f5d8ff8713f",
+              "quote": "ואיבעית אימא ספק וספק הוא וכדרבי אושעיא דא\"ר אושעיא מערים אדם על תבואתו ומכניסה במוץ שלה כדי שתהא בהמתו אוכלת ופטורה מן המעשר"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "גבולות והמשך — חזקת חבר עושה ודאי וודאי; לחלופין ספק וספק משום הכנסת תבואה במוץ.",
+          "atoms": [
+            "boundary"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דיבור ומסירה — חזקה על חבר שאינו מוציא מתחת ידו דבר שאינו מתוקן; ודאי עישר. / ואיבעית אימא ספק וספק: מכניסה במוץ כדי שתהא בהמתו אוכלת ופטורה מן המעשר.",
+          "atoms": [
+            "a1",
+            "a2"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דינים וטענות — חזקה על חבר שאינו מוציא מתחת ידו דבר שאינו מתוקן; ודאי עישר. / ואיבעית אימא ספק וספק: מכניסה במוץ כדי שתהא בהמתו אוכלת ופטורה מן המעשר.",
+          "atoms": [
+            "a1",
+            "a2"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ייחוס הדוברים — חזקה על חבר שאינו מוציא מתחת ידו דבר שאינו מתוקן; ודאי עישר. / ואיבעית אימא ספק וספק: מכניסה במוץ כדי שתהא בהמתו אוכלת ופטורה מן המעשר.",
+          "atoms": [
+            "a1",
+            "a2"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שאלות — והרי פירות חבר שמת בחזקת מתוקנים אף שהיו טבל ודאי?",
+          "atoms": [
+            "a0"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "עמדות — לא סווגה רשומה נפרדת בשכבה זו. חזקת חבר עושה ודאי וודאי; לחלופין ספק וספק משום הכנסת תבואה במוץ.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "קשרי טענות — חזקת חבר עושה ודאי וודאי; לחלופין ספק וספק משום הכנסת תבואה במוץ.",
+          "atoms": [
+            "a1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "בדיקת הרצף והחלופות — חזקת חבר עושה ודאי וודאי; לחלופין ספק וספק משום הכנסת תבואה במוץ.",
+          "atoms": [
+            "boundary"
+          ]
+        }
+      },
+      "continuations": [
+        {
+          "direction": "incoming",
+          "kind": "continuation",
+          "target": {
+            "unit_id": "ND_X2_L1_012_00",
+            "first_id": "seg_1c1d899be9ea7f3f19a2",
+            "last_id": "seg_4d6e9998a39e39f7b326"
+          },
+          "note": "ספק וודאי אינם מוציאים זה את זה"
+        },
+        {
+          "direction": "outgoing",
+          "kind": "continuation",
+          "target": {
+            "unit_id": "ND_X2_L1_012_02",
+            "first_id": "seg_56691026fbd47e441c6c",
+            "last_id": "seg_47230ffd00103eff714b"
+          },
+          "note": "ראיה ממעשה נפל בבור"
+        }
+      ]
+    },
+    {
+      "id": "ND_X2_L1_012_02",
+      "source_ids": [
+        "seg_56691026fbd47e441c6c",
+        "seg_8f61cc2b6941793e57a4",
+        "seg_72456b06334a3a3f834e",
+        "seg_383bf8566b313b737d8d",
+        "seg_fa7797f4ef97413857be",
+        "seg_91a34d301f6bfea1befe",
+        "seg_a3c3253faeba7709b3bd",
+        "seg_47230ffd00103eff714b"
+      ],
+      "title_he": "נפל בבור וספק",
+      "summary_he": "מעשה הנפל שבבור מקשה על הכלל; מוצעות שתי דרכים להעמיד את הטהרה.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "a0",
+          "kind": "utterance",
+          "text": "שפחת מסיק ברימון הפילה לבור; כהן הציץ, וחכמים טיהרוהו מפני שחולדה וברדלס מצויים שם.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "ברייתא",
+              "scope": "שפחת מסיק ברימון הפילה לבור; כהן הציץ, וחכמים טיהרוהו מפני שחולדה וברדלס מצויים שם."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_56691026fbd47e441c6c",
+              "quote": "ואכתי אין ספק מוציא מידי ודאי והתניא מעשה בשפחתו של מסיק אחד ברימון שהטילה נפל לבור ובא כהן והציץ בו לידע אם זכר אם נקבה"
+            },
+            {
+              "source_id": "seg_8f61cc2b6941793e57a4",
+              "quote": "ובא מעשה לפני חכמים וטהרוהו מפני שחולדה וברדלס מצויים שם"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a1",
+          "kind": "question",
+          "text": "והרי ודאי הפילה וספק גררוהו?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_72456b06334a3a3f834e",
+              "quote": "והא הכא דודאי הטילה נפל ספק גררוהו ספק לא גררוהו וקאתי ספק ומוציא מידי ודאי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a2",
+          "kind": "claim",
+          "text": "לא תימא נפל אלא כמין נפל.",
+          "origin": "commentary_attributed",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "סתם",
+              "scope": "לא תימא נפל אלא כמין נפל."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_383bf8566b313b737d8d",
+              "quote": "לא תימא הטילה נפל לבור אלא אימא"
+            },
+            {
+              "source_id": "seg_fa7797f4ef97413857be",
+              "quote": "כמין נפל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a1"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Niddah 15b:14, William Davidson Edition - Hebrew"
+        },
+        {
+          "id": "a3",
+          "kind": "question",
+          "text": "והרי לידע אם זכר אם נקבה קתני?",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_91a34d301f6bfea1befe",
+              "quote": "והא לידע אם זכר אם נקבה קתני"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a4",
+          "kind": "claim",
+          "text": "תחילה לידע אם נפל או רוח, ואם נפל — זכר או נקבה.",
+          "origin": "commentary_attributed",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "סתם",
+              "scope": "תחילה לידע אם נפל או רוח, ואם נפל — זכר או נקבה."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a3c3253faeba7709b3bd",
+              "quote": "ה\"ק ובא כהן והציץ בו לידע אם נפל הפילה אם רוח הפילה ואת\"ל נפל הפילה לידע אם זכר אם נקבה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "a3"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Niddah 16a:3, William Davidson Edition - Hebrew"
+        },
+        {
+          "id": "a5",
+          "kind": "claim",
+          "text": "ואיבעית אימא כיון שחולדה וברדלס מצויים שם ודאי גררוהו.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "סתם",
+              "scope": "ואיבעית אימא כיון שחולדה וברדלס מצויים שם ודאי גררוהו."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_47230ffd00103eff714b",
+              "quote": "ואיבעית אימא כיון דחולדה וברדלס מצויים שם ודאי גררוהו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "boundary",
+          "kind": "boundary",
+          "text": "לשון כמין נפל מאפשרת ספק אם רוח הפילה; לחלופין הימצאות חיות שם ודאית וגרירתן ודאית.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_56691026fbd47e441c6c",
+              "quote": "ואכתי אין ספק מוציא מידי ודאי והתניא מעשה בשפחתו של מסיק אחד ברימון שהטילה נפל לבור ובא כהן והציץ בו לידע אם זכר אם נקבה"
+            },
+            {
+              "source_id": "seg_47230ffd00103eff714b",
+              "quote": "ואיבעית אימא כיון דחולדה וברדלס מצויים שם ודאי גררוהו"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "גבולות והמשך — לשון כמין נפל מאפשרת ספק אם רוח הפילה; לחלופין הימצאות חיות שם ודאית וגרירתן ודאית.",
+          "atoms": [
+            "boundary"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דיבור ומסירה — שפחת מסיק ברימון הפילה לבור; כהן הציץ, וחכמים טיהרוהו מפני שחולדה וברדלס מצויים שם. / לא תימא נפל אלא כמין נפל. / תחילה לידע אם נפל או רוח, ואם נפל — זכר או נקבה. / ואיבעית אימא כיון שחולדה וברדלס מצויים שם ודאי גררוהו.",
+          "atoms": [
+            "a0",
+            "a2",
+            "a4",
+            "a5"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דינים וטענות — לא תימא נפל אלא כמין נפל. / תחילה לידע אם נפל או רוח, ואם נפל — זכר או נקבה. / ואיבעית אימא כיון שחולדה וברדלס מצויים שם ודאי גררוהו.",
+          "atoms": [
+            "a2",
+            "a4",
+            "a5"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ייחוס הדוברים — שפחת מסיק ברימון הפילה לבור; כהן הציץ, וחכמים טיהרוהו מפני שחולדה וברדלס מצויים שם. / לא תימא נפל אלא כמין נפל. / תחילה לידע אם נפל או רוח, ואם נפל — זכר או נקבה. / ואיבעית אימא כיון שחולדה וברדלס מצויים שם ודאי גררוהו.",
+          "atoms": [
+            "a0",
+            "a2",
+            "a4",
+            "a5"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שאלות — והרי ודאי הפילה וספק גררוהו? / והרי לידע אם זכר אם נקבה קתני?",
+          "atoms": [
+            "a1",
+            "a3"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "עמדות — לא סווגה רשומה נפרדת בשכבה זו. לשון כמין נפל מאפשרת ספק אם רוח הפילה; לחלופין הימצאות חיות שם ודאית וגרירתן ודאית.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "קשרי טענות — לשון כמין נפל מאפשרת ספק אם רוח הפילה; לחלופין הימצאות חיות שם ודאית וגרירתן ודאית.",
+          "atoms": [
+            "a2",
+            "a4"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "בדיקת הרצף והחלופות — לשון כמין נפל מאפשרת ספק אם רוח הפילה; לחלופין הימצאות חיות שם ודאית וגרירתן ודאית.",
+          "atoms": [
+            "boundary"
+          ]
+        }
+      },
+      "continuations": [
+        {
+          "direction": "incoming",
+          "kind": "continuation",
+          "target": {
+            "unit_id": "ND_X2_L1_012_01",
+            "first_id": "seg_066d2b9e2a8aaa5db6c4",
+            "last_id": "seg_5544764c3f5d8ff8713f"
+          },
+          "note": "ראיה ממעשה נפל בבור"
+        }
+      ]
+    }
+  ]
+}

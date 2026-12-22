@@ -1,0 +1,693 @@
+{
+  "status": "PASS_PROVISIONAL",
+  "validated_at": "2026-12-22T07:14:33.049769+00:00",
+  "scope_sha256": "d736565877ccc872461c437932ff7edccda569de7539bbcb150bbfa9eee4278d",
+  "source_sha256": "7fcfa68ee6f55ecf8535b90b2d56d7f3a3c209db54a78eeb9792bbe4f172186a",
+  "commentary_sha256": "4e72d3adccebb425365bdc46f98b4d7bd7436862ce2cd9a9890ae44d61823954",
+  "snapshot_sha256": "f3f996ba5d94a21670f3807773711087ef1639c87c37fedad2085e4fa532afe2",
+  "source_version": "Wikisource Talmud Bavli",
+  "coordinates": 504,
+  "exact_evidence_coverage": 504,
+  "units": 93,
+  "batches": 26,
+  "atoms": 594,
+  "atom_kinds": {
+    "claim": 379,
+    "position": 42,
+    "question": 161,
+    "utterance": 8,
+    "boundary": 3,
+    "uncertainty": 1
+  },
+  "origins": {
+    "source_explicit": 553,
+    "commentary_attributed": 41
+  },
+  "statuses": {
+    "provisional": 432,
+    "answered_in_unit": 147,
+    "answered_cross_unit": 12,
+    "open_objection": 1,
+    "open": 1,
+    "superseded": 1
+  },
+  "gaps": [],
+  "blocked_coordinates": [],
+  "existing_records": [],
+  "existing_completed_coverage": [],
+  "noncanonical_ids_verified": true,
+  "deterministic_replay": "PASS; source authoring and refinement hashes matched final IR and checkpoint",
+  "schema": "compact.py validate",
+  "qualification": false,
+  "admission": false,
+  "ml_eligible": false,
+  "independent_qualification": false,
+  "exceptions": [
+    {
+      "ref": "Zevachim 57b:12",
+      "issue": "Chapter ending without a corresponding Hebrew Steinsaltz segment; Bavli read directly."
+    },
+    {
+      "ref": "Zevachim 66a:6",
+      "issue": "Chapter ending without a corresponding Hebrew Steinsaltz segment; Bavli read directly."
+    },
+    {
+      "ref": "Zevachim 70b:14",
+      "issue": "Chapter ending without a corresponding Hebrew Steinsaltz segment; Bavli read directly."
+    }
+  ],
+  "open_items": [
+    {
+      "unit_id": "ZV_C2_L3_008_02",
+      "atom_id": "alt",
+      "status": "open_objection",
+      "text": "שמא המזבח נדרש רק למצווה מן המובחר; הראיה נדחית.",
+      "refs": [
+        "Zevachim 60a:12"
+      ],
+      "note": null
+    },
+    {
+      "unit_id": "ZV_C2_L3_023_02",
+      "atom_id": "q",
+      "status": "open",
+      "text": "רבי ירמיה שואל על עריפת עז.",
+      "refs": [
+        "Zevachim 70b:5"
+      ],
+      "note": "הספק בעז ערופה נותר ללא הכרעה מפורשת כאן."
+    },
+    {
+      "unit_id": "ZV_C2_L3_025_03",
+      "atom_id": "r",
+      "status": "superseded",
+      "text": "רבא מציע גזירת עשרה כהנים שיקריבו כאחת.",
+      "refs": [
+        "Zevachim 73b:2"
+      ],
+      "note": "הצעת עשרת הכהנים נדחית ב-73b:3–4; המסקנה משום קבוע."
+    }
+  ],
+  "continuations": [
+    {
+      "from_ref": "Zevachim 56a:5",
+      "to_ref": "Zevachim 56a:6",
+      "note": "תשובת רבא לראיית האכילה",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 56a:5",
+      "to_ref": "Zevachim 56a:6",
+      "note": "רבא מבחין ריבוי לאכילה.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_001_03",
+      "from_atom_id": "obj",
+      "to_unit_id": "ZV_C2_L3_002_01",
+      "to_atom_id": "r"
+    },
+    {
+      "from_ref": "Zevachim 56b:2",
+      "to_ref": "Zevachim 56b:3",
+      "note": "המשך מחלוקת במחשבה",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 57a:18",
+      "to_ref": "Zevachim 57a:19",
+      "note": "היקש וכן יעשה נידון בשתי דרכים ב-57a:19–57b:1.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_003_03",
+      "from_atom_id": "open",
+      "to_unit_id": "ZV_C2_L3_004_01",
+      "to_atom_id": "ex"
+    },
+    {
+      "from_ref": "Zevachim 57a:18",
+      "to_ref": "Zevachim 57a:19",
+      "note": "המשך בירור ההיקש בהיכל",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 57a:21",
+      "to_ref": "Zevachim 57b:1",
+      "note": "תירוץ נוסף",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 58a:12",
+      "to_ref": "Zevachim 58a:13",
+      "note": "המשנה והחשבון מבססים את העמדת המזבח בצפון; רב אדא דוחה את הראיה בהמשך.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_005_02",
+      "from_atom_id": "z",
+      "to_unit_id": "ZV_C2_L3_006_01",
+      "to_atom_id": "d"
+    },
+    {
+      "from_ref": "Zevachim 59a:10",
+      "to_ref": "Zevachim 59a:11",
+      "note": "המשך דרשת המזבח השלם",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 59b:10",
+      "to_ref": "Zevachim 60a:2",
+      "note": "המשך חשבון גובה המזבח",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 60b:6",
+      "to_ref": "Zevachim 60b:7",
+      "note": "בירור קדושה ראשונה",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 61b:9",
+      "to_ref": "Zevachim 61b:10",
+      "note": "טעם נוסף להרחבת המזבח",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 62b:4",
+      "to_ref": "Zevachim 62b:5",
+      "note": "דיון בכיוון הכבש",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 63a:8",
+      "to_ref": "Zevachim 63a:9",
+      "note": "המשך דחיות לימוד צפון",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 64b:7",
+      "to_ref": "Zevachim 64b:8",
+      "note": "דרשת השיריים ליסוד",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 64b:7",
+      "to_ref": "Zevachim 64b:8",
+      "note": "השיריים מתמצים ליסוד מן הקיר התחתון.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_013_03",
+      "from_atom_id": "q2",
+      "to_unit_id": "ZV_C2_L3_014_01",
+      "to_atom_id": "d"
+    },
+    {
+      "from_ref": "Zevachim 65a:8",
+      "to_ref": "Zevachim 65a:9",
+      "note": "כהן ומלק מלמד מליקה בעצמו של כהן.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_014_04",
+      "from_atom_id": "q2",
+      "to_unit_id": "ZV_C2_L3_015_01",
+      "to_atom_id": "ak"
+    },
+    {
+      "from_ref": "Zevachim 65b:7",
+      "to_ref": "Zevachim 65b:8",
+      "note": "מסורות במחלוקת שהייה ורוב בשר",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 66b:7",
+      "to_ref": "Zevachim 66b:8",
+      "note": "המשך בירור שינוי בעולה",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 66b:6",
+      "to_ref": "Zevachim 66b:8",
+      "note": "שינוי במיצוי אפשרי לפי העמדת האמצע.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_016_04",
+      "from_atom_id": "q",
+      "to_unit_id": "ZV_C2_L3_017_01",
+      "to_atom_id": "a"
+    },
+    {
+      "from_ref": "Zevachim 67a:11",
+      "to_ref": "Zevachim 67a:12",
+      "note": "המשך חילוק רב אשי",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 67a:12",
+      "to_ref": "Zevachim 67a:13",
+      "note": "בירור דברי רב אדא",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 67b:8",
+      "to_ref": "Zevachim 67b:9",
+      "note": "ראיה ממשנת קינים לשיטת רבי יהושע",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 68a:3",
+      "to_ref": "Zevachim 68a:4",
+      "note": "השלמת חשבון הפרידות",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 67b:7",
+      "to_ref": "Zevachim 68a:6",
+      "note": "המשכה נאמרה להפקיע מעילה ולא לעלות לחובה.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_018_03",
+      "from_atom_id": "q",
+      "to_unit_id": "ZV_C2_L3_019_01",
+      "to_atom_id": "a"
+    },
+    {
+      "from_ref": "Zevachim 67b:8",
+      "to_ref": "Zevachim 68a:6",
+      "note": "משנת קינים אינה מחייבת עלייה לחובה.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_018_03",
+      "from_atom_id": "ob",
+      "to_unit_id": "ZV_C2_L3_019_01",
+      "to_atom_id": "a"
+    },
+    {
+      "from_ref": "Zevachim 68b:15",
+      "to_ref": "Zevachim 68b:16",
+      "note": "בירור הכלל פסולו בקודש",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 69a:19",
+      "to_ref": "Zevachim 69a:20",
+      "note": "חילוק היכשרו ושלא בהיכשרו",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 69a:19",
+      "to_ref": "Zevachim 69a:20",
+      "note": "דנים שלא בהכשרו משלא בהכשרו ולא ממליקה שבהכשרה.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_020_04",
+      "from_atom_id": "ob2",
+      "to_unit_id": "ZV_C2_L3_021_01",
+      "to_atom_id": "r"
+    },
+    {
+      "from_ref": "Zevachim 69b:16",
+      "to_ref": "Zevachim 69b:17",
+      "note": "דרשת נבילה בעוף טמא",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 70a:19",
+      "to_ref": "Zevachim 70a:20",
+      "note": "בירור טהורה וטמאה",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 70a:4",
+      "to_ref": "Zevachim 70a:5",
+      "note": "אביי מציע צורך לגופו, ורבא מחליף את הדרשה.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_022_01",
+      "from_atom_id": "ob",
+      "to_unit_id": "ZV_C2_L3_022_02",
+      "to_atom_id": "ab"
+    },
+    {
+      "from_ref": "Zevachim 70a:19",
+      "to_ref": "Zevachim 70a:20",
+      "note": "השוואת טיהר מכלל שחוטה וטיהר מכלל נבילה מתחלפת בהכרעת טריפה.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_022_04",
+      "from_atom_id": "q",
+      "to_unit_id": "ZV_C2_L3_023_01",
+      "to_atom_id": "a"
+    },
+    {
+      "from_ref": "Zevachim 70b:13",
+      "to_ref": "Zevachim 70b:14",
+      "note": "סיום פרק",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 71b:1",
+      "to_ref": "Zevachim 71b:2",
+      "note": "המשך דיני תערובות",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 72b:3",
+      "to_ref": "Zevachim 72b:4",
+      "note": "נוסח מחלוקת הנמנים",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 72a:4",
+      "to_ref": "Zevachim 72b:4",
+      "note": "רבי יוחנן גורס את שדרכו למנות, ורב פפא מעמיד כתנא דליטרא; רב אשי מחלק בבעלי חיים.",
+      "scope": "assigned_scope",
+      "from_unit_id": "ZV_C2_L3_024_03",
+      "from_atom_id": "ob",
+      "to_unit_id": "ZV_C2_L3_025_01",
+      "to_atom_id": "y"
+    },
+    {
+      "from_ref": "Zevachim 73b:4",
+      "to_ref": "Zevachim 73b:5",
+      "note": "בירור ריצוי בדיעבד",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 73b:9",
+      "to_ref": "Zevachim 74a:1",
+      "note": "קושיה ממשנת הראשים ותשובת חנן",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 74a:9",
+      "to_ref": "Zevachim 74a:10",
+      "note": "קושיית ספק ספקה בהמשך",
+      "scope": "read_only_context"
+    },
+    {
+      "from_ref": "Zevachim 74a:10",
+      "to_ref": "Zevachim 74a:15",
+      "note": "קושיית ספק ספקה נידונה במחלוקת תנאים; שמואל כרבי יהודה בעבודה זרה וחולק בשאר איסורים.",
+      "scope": "read_only_context"
+    },
+    {
+      "from_ref": "Zevachim 74a:16",
+      "to_ref": "Zevachim 74b:1",
+      "note": "שלשה פירושו שניים של היתר והאיסור המצטרף אליהם.",
+      "scope": "read_only_context"
+    },
+    {
+      "from_ref": "Zevachim 74a:14",
+      "to_ref": "Zevachim 74b:2",
+      "note": "חלופה לשמואל כשיטת רבי אליעזר.",
+      "scope": "read_only_context"
+    }
+  ],
+  "batch_results": [
+    {
+      "batch": 1,
+      "first": "Zevachim 55a:18",
+      "last": "Zevachim 56a:5",
+      "coordinates": 20,
+      "units": 3,
+      "atoms": 31,
+      "sha256": "e72c475ed1db0ffa008880abc2807c21339db129cccef619da390caafceb38bf",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 2,
+      "first": "Zevachim 56a:6",
+      "last": "Zevachim 56b:11",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 23,
+      "sha256": "db0660de5ff9cfa8cbaa92af8afe3da20e8db695b925c67c0601f5aa2b29bc4d",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 3,
+      "first": "Zevachim 56b:12",
+      "last": "Zevachim 57a:18",
+      "coordinates": 20,
+      "units": 3,
+      "atoms": 26,
+      "sha256": "065c5afdb438b14147da4e98535056e05b3dd569694496a7f50795499e7f8cb6",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 4,
+      "first": "Zevachim 57a:19",
+      "last": "Zevachim 57b:12",
+      "coordinates": 15,
+      "units": 3,
+      "atoms": 18,
+      "sha256": "017227d1e53e7a66e08310ef2f868e8665327b27ca2c416128875af77aaff418",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 5,
+      "first": "Zevachim 58a:1",
+      "last": "Zevachim 58b:6",
+      "coordinates": 20,
+      "units": 3,
+      "atoms": 21,
+      "sha256": "7b17306b193b7bdf99512fda6031c01ac212b1b420f50ede1711afa555027f4d",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 6,
+      "first": "Zevachim 58b:7",
+      "last": "Zevachim 59a:10",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 22,
+      "sha256": "913b1e3f327eeb11173f44f3a0f1debabb1217656c322ba34bae29a178b0e85d",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 7,
+      "first": "Zevachim 59a:11",
+      "last": "Zevachim 60a:1",
+      "coordinates": 20,
+      "units": 3,
+      "atoms": 21,
+      "sha256": "c55d52a9bb429b36e9ebac8b469ebfa2f114fc7c701660072b979e9ce2417e55",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 8,
+      "first": "Zevachim 60a:2",
+      "last": "Zevachim 60b:6",
+      "coordinates": 20,
+      "units": 3,
+      "atoms": 27,
+      "sha256": "efd391741f1c2ab8b336a84564992db2d7aa0b7a126c04790e25e41c8c251740",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 9,
+      "first": "Zevachim 60b:7",
+      "last": "Zevachim 61b:9",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 23,
+      "sha256": "1151c8d407967b09bedaa18a63bb1c1d18d8dcbb6523828b50071245e215ba91",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 10,
+      "first": "Zevachim 61b:10",
+      "last": "Zevachim 62b:4",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 25,
+      "sha256": "555479f8f85b10b74f6214f659aa5707ef752525cfa9aed695f00c145fa06fd5",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 11,
+      "first": "Zevachim 62b:5",
+      "last": "Zevachim 63a:8",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 28,
+      "sha256": "61a091f0a1b2554f2734919562a3f0e67f731ae089a36c5928bb30b26e6445ef",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 12,
+      "first": "Zevachim 63a:9",
+      "last": "Zevachim 63b:8",
+      "coordinates": 20,
+      "units": 3,
+      "atoms": 22,
+      "sha256": "73e352ff87a53ed018f5e3fe9e372459617f80658e331fcfeb08473b183c964d",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 13,
+      "first": "Zevachim 63b:9",
+      "last": "Zevachim 64b:7",
+      "coordinates": 20,
+      "units": 3,
+      "atoms": 24,
+      "sha256": "37573658abe12f302142369a0eb8ebec0af0d4c72053db35f5a8a5b4b88962b6",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 14,
+      "first": "Zevachim 64b:8",
+      "last": "Zevachim 65a:8",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 24,
+      "sha256": "fb0801db717e26e76a0446f835d703e96f242c05bb59a8385a2e4b8ede3e030f",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 15,
+      "first": "Zevachim 65a:9",
+      "last": "Zevachim 65b:7",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 24,
+      "sha256": "3be84012a057cb9cccf75a7bad73208ee3b29330ef38e94b542623a8c433ebae",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 16,
+      "first": "Zevachim 65b:8",
+      "last": "Zevachim 66b:7",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 23,
+      "sha256": "aee1a0f259d115b8e318e89d2802f1aa47511bceaec685c58e4b05ce8ec3ac4d",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 17,
+      "first": "Zevachim 66b:8",
+      "last": "Zevachim 67a:11",
+      "coordinates": 20,
+      "units": 3,
+      "atoms": 20,
+      "sha256": "a9ff60ce85c4e2618b15df0cb6f8989576a27dcc53a96f12135442c85413c918",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 18,
+      "first": "Zevachim 67a:12",
+      "last": "Zevachim 68a:3",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 21,
+      "sha256": "b13366fbb391d0dd98d1571ffdcc009f878343ba766f5b3c8c239dcb996a12cf",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 19,
+      "first": "Zevachim 68a:4",
+      "last": "Zevachim 68b:15",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 23,
+      "sha256": "81ac7282aa0a0531730c4a8686545f5727ec0030a0dc30e496f5639d2784f51e",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 20,
+      "first": "Zevachim 68b:16",
+      "last": "Zevachim 69a:19",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 24,
+      "sha256": "fb69047a20df05dfd28956d7ad71f37227092179066967b4b30880386ee157ec",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 21,
+      "first": "Zevachim 69a:20",
+      "last": "Zevachim 69b:16",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 20,
+      "sha256": "c05f07a828ad3110c17204be6e4e06d2c48a1e39044fbd699fb32695e99c0189",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 22,
+      "first": "Zevachim 69b:17",
+      "last": "Zevachim 70a:19",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 22,
+      "sha256": "dc1eaa8c443b44f8b014934d14c8a6f3cd0c6210bd81e9d9fe9bde5ab9125915",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 23,
+      "first": "Zevachim 70a:20",
+      "last": "Zevachim 71b:1",
+      "coordinates": 20,
+      "units": 4,
+      "atoms": 24,
+      "sha256": "686e0a65154e3706c2aaf729263c7cbde52711c172c4d1d127cae51bffd32acb",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 24,
+      "first": "Zevachim 71b:2",
+      "last": "Zevachim 72b:3",
+      "coordinates": 20,
+      "units": 3,
+      "atoms": 23,
+      "sha256": "db0538bc830049bd43d94687ed9e8e27715c746ffce225876ad10384692510a3",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 25,
+      "first": "Zevachim 72b:4",
+      "last": "Zevachim 73b:4",
+      "coordinates": 15,
+      "units": 3,
+      "atoms": 18,
+      "sha256": "5ede9b155a05e4b840bcf4c11bdcabb7b9895679142f21c251933ca2115c5624",
+      "integrity": "PASS"
+    },
+    {
+      "batch": 26,
+      "first": "Zevachim 73b:5",
+      "last": "Zevachim 74a:9",
+      "coordinates": 14,
+      "units": 4,
+      "atoms": 17,
+      "sha256": "b74e297384e3b85f1b4be88b2f955d3cfea06691a0a130a585b92099991981f7",
+      "integrity": "PASS"
+    }
+  ],
+  "exposure": "Pinned Wikisource Bavli and Hebrew Steinsaltz consulted by page and wording before and during authorship. Commentary-dependent interpretations marked where identified. No blind qualification claimed.",
+  "restrictions": "Provisional proposals only. C2 sole writer. No Git, canonical, source or other worker writes.",
+  "authoring_file_sha256": {
+    "adjust.py": "b3df5de105e9fd6248d2cdb1c66c4b0fabf05836f7e5d9706320d13da7e81302",
+    "author.py": "78a7b120b4a21f680320235f454f74b184ebed58d9fe269a8e009eceb7a4c3d7",
+    "b001.py": "f2ebfa57bc5e89f3c71c6e824d5098397ecc9904d7040bfae20b42b64106e73d",
+    "b002.py": "78188b47559083d1ca7d884c228ca99017bc7eda261d1028a11981c6d0be6267",
+    "b003.py": "1f421148964669dd5492146e7da826645794c9dea87bb2d5c64f4dbfc14480e9",
+    "b004.py": "6ed7da223272fe022b124c809be087a319192957cbaf90cff48bf2f4260c510f",
+    "b005.py": "daeaa67e3eb55f6db772d4124632944fcb6a5e39075f9560df96c9cf53633613",
+    "b006.py": "c644c3a36831a01f4c3c7f747453d4ebf6ae21daaa5aa4d4f5a7799234b817be",
+    "b007.py": "ae9ec98a9fb015e264c40bd1ef947f8e2ef09af90c50b7a6fc006541a4d1cafb",
+    "b008.py": "acd6ba1bd3f0366ff1a33022bef3d31095ca1c1beac097019bac093197c49c6b",
+    "b009.py": "7de0200df7100426288df9bd046b7fbb1849a7b5ca30f6ab664644123c9cca1b",
+    "b010.py": "f56d3d2e6651ae4203cab90db8550f3489a25a033e0f291925c16792a5bb31f8",
+    "b011.py": "85455ebaabfb4d7e7a49236f954cdefc542b3d644c4294afd3e467fa063fec4b",
+    "b012.py": "6b4ad5a649d572fa622c4e86fbb8e5405678de6e4869e7b5e6cb1e095587502b",
+    "b013.py": "78d2741978f38a650c4aabc6fa17603b07dac4ae8f038114ec13101eb82a7767",
+    "b014.py": "4a18b3f076167c160a262d6fb352378c124015cf83d84cb17dfd607b2808a831",
+    "b015.py": "e9a1b88621a0c3fb304f9836b174462d8689e07a789c7d74bf5a7285430cfc2d",
+    "b016.py": "f3025b2456f902a20f4510193be2249f089b8a1de358bf6dc15b398f1facd451",
+    "b017.py": "b12ed540d6b55a6a38fc3d185a3a00dc5a8da3381492b908e0c04327e427b150",
+    "b018.py": "8817ac4e6106c02052b1f8a4f591178b665f708539c55214a6bc33b6e02afdff",
+    "b019.py": "2cd0441509661593527e0c1d114058b1c80d8722376ace7a141d6747bea8189e",
+    "b020.py": "feda960b43fdb95d823c2ae230dd0933aea5ae52438242accd20848397484566",
+    "b021.py": "c46de5072b70b6002207d4ff61c802b9aff61af43f0a28df471e8f244ad0e05d",
+    "b022.py": "183798678d3564e998b7228898d4bcb01b2e745d3ce8ee6dd270946bd414462a",
+    "b023.py": "05848c26ac63536078bbe12ceec6c893417c23f886092caa5953ddaedc5e6d24",
+    "b024.py": "3bda3d666ac9b17d001687462088f6c4cc94d6acaf89bea574312ba782fa7d68",
+    "b025.py": "d6df747cf1bc196b4c2c1d257f1add9ab7f15158c7b96ceaace1ac942ed7eab7",
+    "b026.py": "d0ec8f16ffd29c0e078e93f438a102462896846be55036279c43ad49e8c60363",
+    "common.py": "143a1fbbdcc3cd71093645bfa9528b8eec5bf55b1f0a6d376db4a06d548f3b3c",
+    "rebuild.py": "403ebac8465d5fe14a0fe04d409d9edb8a2eb852bf67a9f8aaeddea268e42b65",
+    "refine.py": "ceab5c31733498571dc0def998a6467ea9d7219d7a7b1e9b1c4342ca3db73b19",
+    "replay.py": "a5fad3defe8ffcce7177298396d31692a2b5bb6bfdc4d858fd6ec640cfb44a65",
+    "source.py": "a886d4deae130f513aa9f8c130571364b1290b09a0018851bf8ab9d8eec72d60",
+    "validate.py": "f8b877a17c9e1107a7b4944b87a556d6dee6a4e41adf028434cdf657c7e82aab"
+  }
+}

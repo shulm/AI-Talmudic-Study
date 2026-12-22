@@ -1,0 +1,84 @@
+{
+  "batch": 4,
+  "reason": "Reverse the previously inverted Rabbi Nathan / Rabbi Yishmael chain.",
+  "base_file_sha256": "5b43fcf0d54e14fa9cfc1a04072ca14d35898bbf5b67f0fac22b2e2894348237",
+  "changes": [
+    {
+      "unit_id": "ND_X2_C3_004_03",
+      "atom_id": "a16b",
+      "before": {
+        "id": "a16b",
+        "kind": "claim",
+        "text": "שמואל כרבי ישמעאל ששיעורו כחתימת פי האמה ולא הודו לו חכמים",
+        "origin": "source_explicit",
+        "status": "provisional",
+        "roles": [
+          {
+            "role": "holder_or_speaker",
+            "surface": "רבי נתן",
+            "scope": "שמואל כרבי ישמעאל ששיעורו כחתימת פי האמה ולא הודו לו חכמים"
+          },
+          {
+            "role": "transmitter",
+            "surface": "רבי ישמעאל",
+            "scope": "שמואל כרבי ישמעאל ששיעורו כחתימת פי האמה ולא הודו לו חכמים"
+          }
+        ],
+        "conditions": [],
+        "evidence": [
+          {
+            "source_id": "seg_28cd7ac312dc862099d8",
+            "quote": "והאנן תנן מטמאין בכל שהן הוא דאמר כרבי"
+          }
+        ],
+        "relations": [
+          {
+            "type": "answers",
+            "target": "a16"
+          }
+        ]
+      },
+      "after": {
+        "id": "a16b",
+        "kind": "claim",
+        "text": "שמואל סבר כרבי נתן שאמר משום רבי ישמעאל ששיעורו כחתימת פי האמה ולא הודו לו",
+        "origin": "source_explicit",
+        "status": "provisional",
+        "roles": [
+          {
+            "role": "holder_or_speaker",
+            "surface": "רבי ישמעאל",
+            "scope": "שמואל סבר כרבי נתן שאמר משום רבי ישמעאל ששיעורו כחתימת פי האמה ולא הודו לו"
+          },
+          {
+            "role": "transmitter",
+            "surface": "רבי נתן",
+            "scope": "שמואל סבר כרבי נתן שאמר משום רבי ישמעאל ששיעורו כחתימת פי האמה ולא הודו לו"
+          },
+          {
+            "role": "holder_or_speaker",
+            "surface": "שמואל",
+            "scope": "שמואל סבר כרבי נתן שאמר משום רבי ישמעאל ששיעורו כחתימת פי האמה ולא הודו לו"
+          }
+        ],
+        "conditions": [],
+        "evidence": [
+          {
+            "source_id": "seg_28cd7ac312dc862099d8",
+            "quote": "רבי נתן אומר משום רבי ישמעאל זב צריך כחתימת פי האמה ולא הודו לו"
+          }
+        ],
+        "relations": [
+          {
+            "type": "answers",
+            "target": "a16"
+          }
+        ]
+      },
+      "before_sha256": "80545350ad40e15529dcfba3c2dcc61650a4b8052e255d3f76fe1b70fdb1e040",
+      "after_sha256": "2dd09a2e13a26d2b9927a709284f41057b97ef80e16c94fe81fed471648dce38"
+    }
+  ],
+  "result_sha256": "52794893b191108003860b5942cfc2e84abff184b90744a858bc4ad7e7523fda",
+  "replay_sha256": "20bd330c7aea05f0c70d50be2fcd719de9bebdd90804152a232c67c9f7b82d62"
+}
