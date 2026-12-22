@@ -1,0 +1,811 @@
+{
+  "source_sha256": "7fcfa68ee6f55ecf8535b90b2d56d7f3a3c209db54a78eeb9792bbe4f172186a",
+  "units": [
+    {
+      "id": "ZV_C2_L3_023_01",
+      "source_ids": [
+        "seg_e91c9f68a005c98e7f37",
+        "seg_29ffdc78e96023d44f2b",
+        "seg_6cf2e46dbe9bc4e7654a",
+        "seg_e8a07c80a006b75eb819",
+        "seg_3f6c57a45dce1128962b",
+        "seg_9ad3d88fe8bc941dd6e3"
+      ],
+      "title_he": "הכרעת הכתוב בחלב",
+      "summary_he": "שתי דרכי השוואה מניבות טהורה או טמאה, ולכן נדרש כתוב.",
+      "source_read": true,
+      "atoms": [
+        {
+          "kind": "claim",
+          "text": "דרך אחת: שחיטה מטהרת בטהורה, אף חלב טהורה.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e91c9f68a005c98e7f37",
+              "quote": "מה כשטיהר מכלל שחוטה בטהורה ולא בטמאה אף כשטיהר מכלל חלב בטהורה ולא בטמאה"
+            },
+            {
+              "source_id": "seg_6cf2e46dbe9bc4e7654a",
+              "quote": "אמרת"
+            }
+          ],
+          "relations": [],
+          "id": "a"
+        },
+        {
+          "kind": "claim",
+          "text": "דרך אחרת: נבלת טמאה אינה מטמאה, ואף חלב טמאה. ",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_29ffdc78e96023d44f2b",
+              "quote": "מה כשטיהר מכלל נבילה בטמאה ולא בטהורה, אף כשטיהר מכלל חלב בטמאה ולא בטהורה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "a"
+            }
+          ],
+          "id": "b"
+        },
+        {
+          "kind": "claim",
+          "text": "טריפה מכריע במי שיש במינו טריפה.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e8a07c80a006b75eb819",
+              "quote": "ת\"ל טריפה מי שיש במינה טריפה"
+            }
+          ],
+          "relations": [],
+          "id": "t"
+        },
+        {
+          "kind": "question",
+          "text": "מדוע לא לרבות חיה טהורה?",
+          "origin": "source_explicit",
+          "status": "answered_in_unit",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3f6c57a45dce1128962b",
+              "quote": "אוציא את הטמאה שאין במינה טריפה ולא אוציא את החיה שיש במינה טריפה"
+            }
+          ],
+          "relations": [],
+          "id": "q"
+        },
+        {
+          "kind": "claim",
+          "text": "ואכל לא תאכלוהו ממעט חיה טהורה, שחלבה מותר. ",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3f6c57a45dce1128962b",
+              "quote": "מי שחלבה אסור ובשרה מותר יצא חיה שחלבה ובשרה מותר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q"
+            }
+          ],
+          "id": "ans"
+        },
+        {
+          "kind": "utterance",
+          "text": "רב יעקב בר אבא מקשה לרבא על נבלת בהמה טמאה; רבא מתקן שסיפא בעוף טמא.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רבא",
+              "scope": "רב יעקב בר אבא מקשה לרבא על נבלת בהמה טמאה; רבא מתקן שסיפא בעוף טמא."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9ad3d88fe8bc941dd6e3",
+              "quote": "אמר ליה כמה סבי שבישתו בה סיפא אתאן לנבלת עוף טמא"
+            }
+          ],
+          "relations": [],
+          "id": "j"
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "Provisional source reading with adjacent context; independent review pending.",
+          "atoms": [
+            "j"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "Provisional source reading with adjacent context; independent review pending.",
+          "atoms": [
+            "a",
+            "b",
+            "t",
+            "ans"
+          ]
+        },
+        "attributions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "Provisional source reading with adjacent context; independent review pending.",
+          "atoms": [
+            "q"
+          ]
+        },
+        "positions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "reconciliation": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "ZV_C2_L3_023_02",
+      "source_ids": [
+        "seg_1802f7770701a5591f24",
+        "seg_6f17fb5c0e5d0ae06a9f",
+        "seg_1aee5792f4066eff0d8f",
+        "seg_f144c7b046142edbc817"
+      ],
+      "title_he": "תמימים ובעלי מומים",
+      "summary_he": "רבי יוחנן ורבי אלעזר נחלקו בהיקף טהרת מליקה לשיטת רבי מאיר.",
+      "source_read": true,
+      "atoms": [
+        {
+          "kind": "position",
+          "text": "רבי יוחנן מגביל לתמימים.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רבי יוחנן",
+              "scope": "רבי יוחנן מגביל לתמימים."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1802f7770701a5591f24",
+              "quote": "אמר רבי יוחנן לא טיהר רבי מאיר אלא בתמימין אבל בבעלי מומין לא"
+            }
+          ],
+          "relations": [],
+          "id": "y"
+        },
+        {
+          "kind": "position",
+          "text": "רבי אלעזר מרבה בעלי מומים, ואף אווזים ותרנגולים במסורת רב ביבי.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רבי אלעזר",
+              "scope": "רבי אלעזר מרבה בעלי מומים, ואף אווזים ותרנגולים במסורת רב ביבי."
+            },
+            {
+              "role": "transmitter",
+              "surface": "רב ביבי",
+              "scope": "רבי אלעזר מרבה בעלי מומים, ואף אווזים ותרנגולים במסורת רב ביבי."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1802f7770701a5591f24",
+              "quote": "ורבי אלעזר אמר אפילו בבעלי מומין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "y"
+            }
+          ],
+          "id": "el"
+        },
+        {
+          "kind": "question",
+          "text": "רבי ירמיה שואל על עריפת עז.",
+          "origin": "source_explicit",
+          "status": "open",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רבי ירמיה",
+              "scope": "רבי ירמיה שואל על עריפת עז."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6f17fb5c0e5d0ae06a9f",
+              "quote": "בעי רבי ירמיה ערף עז מהו"
+            }
+          ],
+          "relations": [],
+          "id": "q",
+          "resolution_note": "הספק בעז ערופה נותר ללא הכרעה מפורשת כאן."
+        },
+        {
+          "kind": "claim",
+          "text": "הספק אם די במין בהמה או צריך מין עגלה.",
+          "origin": "commentary_attributed",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1aee5792f4066eff0d8f",
+              "quote": "אבל עז לאו מינא דעגלה נינהו או דילמא מינא דבהמה הוא"
+            }
+          ],
+          "relations": [],
+          "id": "s",
+          "commentary_ref": "Steinsaltz on Zevachim 70b:6, Hebrew"
+        },
+        {
+          "kind": "question",
+          "text": "אביי שואל אם עגלה ערופה עצמה טהורה.",
+          "origin": "source_explicit",
+          "status": "answered_in_unit",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "אביי",
+              "scope": "אביי שואל אם עגלה ערופה עצמה טהורה."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f144c7b046142edbc817",
+              "quote": "אמר ליה אביי מכלל דעגלה ערופה טהורה היא"
+            }
+          ],
+          "relations": [],
+          "id": "ob"
+        },
+        {
+          "kind": "claim",
+          "text": "רב דימי משיב בשם דבי רבי ינאי: כפרה כקדשים. ",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רב דימי",
+              "scope": "רב דימי משיב בשם דבי רבי ינאי: כפרה כקדשים. "
+            },
+            {
+              "role": "transmitter",
+              "surface": "דבי רבי ינאי",
+              "scope": "רב דימי משיב בשם דבי רבי ינאי: כפרה כקדשים. "
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f144c7b046142edbc817",
+              "quote": "אמרי דבי רבי ינאי כפרה כתיב בה כקדשים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "ob"
+            }
+          ],
+          "id": "a"
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "Provisional source reading with adjacent context; independent review pending.",
+          "atoms": [
+            "s",
+            "a"
+          ]
+        },
+        "attributions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "Provisional source reading with adjacent context; independent review pending.",
+          "atoms": [
+            "q",
+            "ob"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "Provisional source reading with adjacent context; independent review pending.",
+          "atoms": [
+            "y",
+            "el"
+          ]
+        },
+        "edges": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "reconciliation": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "ZV_C2_L3_023_03",
+      "source_ids": [
+        "seg_f49b485c28686c11ad6b",
+        "seg_e5a687fe4e70d77639cf",
+        "seg_6e28eb40ec426c2f62c8",
+        "seg_59a1a4c2437c7625e298",
+        "seg_468abea4609f6b0dab65",
+        "seg_e35d4629137572d73b96",
+        "seg_7aa534daf761d58aa922"
+      ],
+      "title_he": "חלב שור הנסקל ועגלה",
+      "summary_he": "קושיית רב נתן והעמדת הדרשה במיתה קודם עריפה.",
+      "source_read": true,
+      "atoms": [
+        {
+          "kind": "question",
+          "text": "רב נתן מקשה מניין לחלב האסורים בהנאה.",
+          "origin": "source_explicit",
+          "status": "answered_in_unit",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רב נתן אבוה דרב הונא",
+              "scope": "רב נתן מקשה מניין לחלב האסורים בהנאה."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f49b485c28686c11ad6b",
+              "quote": "חלב של שור הנסקל ועגלה ערופה מנין"
+            }
+          ],
+          "relations": [],
+          "id": "q"
+        },
+        {
+          "kind": "claim",
+          "text": "כל חלב מרבה גם אלו. ",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e5a687fe4e70d77639cf",
+              "quote": "כל חלב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q"
+            }
+          ],
+          "id": "a"
+        },
+        {
+          "kind": "question",
+          "text": "אם עגלה ערופה טהורה, למה צריך לטהר חלבה?",
+          "origin": "source_explicit",
+          "status": "answered_in_unit",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6e28eb40ec426c2f62c8",
+              "quote": "היא טהורה וחלבה טמא"
+            }
+          ],
+          "relations": [],
+          "id": "ob"
+        },
+        {
+          "kind": "claim",
+          "text": "תחילה הועמד בשחיטה ולא עריפה. ",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_59a1a4c2437c7625e298",
+              "quote": "כי איצטריכא היכא דשחטה מישחט"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "ob"
+            }
+          ],
+          "id": "b"
+        },
+        {
+          "kind": "question",
+          "text": "הרי שחיטה תטהר מנבלה?",
+          "origin": "source_explicit",
+          "status": "answered_in_unit",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_468abea4609f6b0dab65",
+              "quote": "ותיהני ליה שחיטה לטהרה מידי נבלה"
+            }
+          ],
+          "relations": [],
+          "id": "q2"
+        },
+        {
+          "kind": "claim",
+          "text": "לבסוף מדובר במתה קודם עריפה, שבשרה טמא וחלבה טהור. ",
+          "origin": "commentary_attributed",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [
+            "מתה קודם עריפה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_468abea4609f6b0dab65",
+              "quote": "לא צריכא שמתה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ],
+          "id": "c",
+          "commentary_ref": "Steinsaltz on Zevachim 70b:12, Hebrew"
+        },
+        {
+          "kind": "question",
+          "text": "האם נאסרה מחיים?",
+          "origin": "source_explicit",
+          "status": "answered_in_unit",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e35d4629137572d73b96",
+              "quote": "מכלל דמחיים אסורה"
+            }
+          ],
+          "relations": [],
+          "id": "q3"
+        },
+        {
+          "kind": "claim",
+          "text": "רבי ינאי זוכר גבול ושכח; החברים אומרים ירידה לנחל איתן. ",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רבי ינאי",
+              "scope": "רבי ינאי זוכר גבול ושכח; החברים אומרים ירידה לנחל איתן. "
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e35d4629137572d73b96",
+              "quote": "אמר רבי ינאי גבול שמעתי ושכחתי ונסבין חברייא למימר ירידתה לנחל איתן היא אוסרתה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ],
+          "id": "y"
+        },
+        {
+          "kind": "boundary",
+          "text": "סיום הפרק.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7aa534daf761d58aa922",
+              "quote": "הדרן עלך חטאת העוף"
+            }
+          ],
+          "relations": [],
+          "id": "end"
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "Provisional source reading with adjacent context; independent review pending.",
+          "atoms": [
+            "end"
+          ]
+        },
+        "utterances": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "Provisional source reading with adjacent context; independent review pending.",
+          "atoms": [
+            "a",
+            "b",
+            "c",
+            "y"
+          ]
+        },
+        "attributions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "Provisional source reading with adjacent context; independent review pending.",
+          "atoms": [
+            "q",
+            "ob",
+            "q2",
+            "q3"
+          ]
+        },
+        "positions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "reconciliation": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "ZV_C2_L3_023_04",
+      "source_ids": [
+        "seg_4a6d24d197021b6a117c",
+        "seg_73fa905f096e6926d4e4",
+        "seg_c37ef79084a7e4c198f7"
+      ],
+      "title_he": "זבחים שנתערבו באסורים",
+      "summary_he": "המשנה מבחינה בין איסור הנאה לפסול הקרבה בלבד.",
+      "source_read": true,
+      "atoms": [
+        {
+          "kind": "position",
+          "text": "בתערובת חטאות מתות או שור הנסקל כולם ימותו.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "משנה",
+              "scope": "בתערובת חטאות מתות או שור הנסקל כולם ימותו."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4a6d24d197021b6a117c",
+              "quote": "הזבחים שנתערבו בחטאות המתות או בשור הנסקל אפילו אחת בריבוא ימותו כולן"
+            }
+          ],
+          "relations": [],
+          "id": "m"
+        },
+        {
+          "kind": "claim",
+          "text": "נמנו שור שהמית בעד אחד או בעלים, רובע ונרבע, מוקצה ונעבד ואתנן ומחיר.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_73fa905f096e6926d4e4",
+              "quote": "שהמית את האדם ע\"פ עד א' או ע\"פ הבעלי' ברובע ונרבע במוקצה ונעבד באתנן ומחיר"
+            }
+          ],
+          "relations": [],
+          "id": "list"
+        },
+        {
+          "kind": "claim",
+          "text": "בתערובות הפסולים המנויים ירעו עד מום, יימכרו ויביא מאותו מין בדמי היפה.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c37ef79084a7e4c198f7",
+              "quote": "בכלאים ובטריפה ביוצא דופן ירעו עד שיסתאבו וימכרו ויביא בדמי היפה שבהן מאותו המין"
+            }
+          ],
+          "relations": [],
+          "id": "d"
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "Provisional source reading with adjacent context; independent review pending.",
+          "atoms": [
+            "list",
+            "d"
+          ]
+        },
+        "attributions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "Provisional source reading with adjacent context; independent review pending.",
+          "atoms": [
+            "m"
+          ]
+        },
+        "edges": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        },
+        "reconciliation": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "No separate pass result asserted.",
+          "atoms": []
+        }
+      }
+    }
+  ],
+  "continuations": [
+    {
+      "from_ref": "Zevachim 70b:13",
+      "to_ref": "Zevachim 70b:14",
+      "note": "סיום פרק",
+      "scope": "assigned_scope"
+    },
+    {
+      "from_ref": "Zevachim 71b:1",
+      "to_ref": "Zevachim 71b:2",
+      "note": "המשך דיני תערובות",
+      "scope": "assigned_scope"
+    }
+  ]
+}
