@@ -1,0 +1,3274 @@
+{
+ "source_sha256": "dfac792819786eb3092e1bc182b62f31dd30874ce58369497d097ecca5264a53",
+ "units": [
+  {
+   "id": "c022_u01",
+   "title_he": "סדר מדורה מלמעלה למטה: ביצה, קדרה, מיטה וחבית",
+   "summary_he": "המשך דברי רב יהודה (32b:15) שמדורה מותר לסדר מלמעלה למטה ואסור מלמטה למעלה: וכן הדין בביצה, בקדרה, במיטה ובחבית.",
+   "source_read": true,
+   "source_ids": [
+    "seg_89124931e864439a7701"
+   ],
+   "atoms": [
+    {
+     "id": "b1",
+     "kind": "boundary",
+     "text": "הכלל \"מלמעלה למטה שרי, מלמטה למעלה אסור\" נאמר בשם רב יהודה ב-32b:15 שלפני הנתח; 33a:1 הוא סיומו ברשימת דברים נוספים, ואחריו (33a:2) חוזרת הגמרא לסעיף הבא במשנה.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_c0097cfa5a0253534434",
+       "quote": "האי מדורתא מלמעלה למטה שרי מלמטה למעלה אסור"
+      },
+      {
+       "source_id": "seg_89124931e864439a7701",
+       "quote": "וכן ביעתא וכן קדרה"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a1",
+     "kind": "claim",
+     "text": "אותו דין של סדר הנחה (מלמעלה למטה מותר, מלמטה למעלה אסור) חל גם על ביצה, קדרה, מיטה וחבית.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "רב יהודה",
+       "resolution": "רב יהודה"
+      }
+     ],
+     "conditions": [
+      "סדר ההנחה מלמעלה למטה"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_89124931e864439a7701",
+       "quote": "וכן ביעתא וכן קדרה וכן פוריא וכן חביתא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "derives_from",
+       "target": "a0"
+      }
+     ]
+    },
+    {
+     "id": "a0",
+     "kind": "utterance",
+     "text": "רב יהודה: מדורה - מותר לסדרה מלמעלה למטה, ואסור לסדרה מלמטה למעלה.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "רב יהודה",
+       "resolution": "רב יהודה"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_c0097cfa5a0253534434",
+       "quote": "אמר רב יהודה האי מדורתא"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a2",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ: בביצים מניחים אותן תחילה על הכלי ורק אחר כך מעמידים את הכלי על הגחלים; בקדרה מחזיקים אותה באוויר ואחר כך מכניסים את החביות תחתיה; \"פוריא\" היא מיטה מתפרקת, ו\"חביתא\" - חביות המסודרות זו על גבי זו.",
+     "origin": "commentary_attributed",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_89124931e864439a7701",
+       "quote": "וכן פוריא וכן חביתא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a1"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Beitzah 33a:1"
+    },
+    {
+     "id": "a3",
+     "kind": "uncertainty",
+     "text": "הבבלי מונה את ארבעת הפריטים בלבד ואינו מפרש כיצד חל הכלל על כל אחד מהם; פירוט אופן ההנחה תלוי בפרשנות. גם ייחוס הרשימה לרב יהודה הוא הסקה מן הרצף (\"וכן\") ולא ציון מפורש.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_89124931e864439a7701",
+       "quote": "וכן ביעתא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a1"
+      }
+     ]
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "גבול: תחילת המימרה ב-32b:15 (הקשר).",
+     "atoms": [
+      "b1"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "מימרת רב יהודה (בהקשר) שעליה נסמכת הרשימה.",
+     "atoms": [
+      "a0"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרחבת הדין לארבעה דברים וביאורם.",
+     "atoms": [
+      "a1",
+      "a2"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הייחוס לרב יהודה מפורש ב-32b:15 ומוסק לגבי 33a:1.",
+     "atoms": [
+      "a0",
+      "a1"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין שאלה: המקטע הוא רשימת השוואה בלבד ללא קושיה או תשובה.",
+     "atoms": []
+    },
+    "positions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין מחלוקת במקטע; מימרה אחת של אמורא אחד.",
+     "atoms": []
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "יחסי נגזרות והגבלה בין המימרה, הרשימה והביאור.",
+     "atoms": [
+      "a1",
+      "a2",
+      "a3"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדקו ארבעת הפריטים; פירושם אינו כתוב בבבלי ונרשם כאי-ודאות.",
+     "atoms": [
+      "a3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c022_u02",
+   "title_he": "סמיכת קדרה ודלת בבקעת והנהגת בהמה במקל",
+   "summary_he": "הגמרא מתקנת את לשון המשנה \"וכן בדלת\" ל\"וכן הדלת\", ומביאה ברייתא שאוסרת לסמוך בבקעת משום שעצים ניתנו רק להסקה, ור' שמעון מתיר. בהנהגת בהמה במקל מתיר ר' אלעזר בר' שמעון, והגמרא דוחה שהוא סובר כאביו שאין מוקצה, כי כאן אף ר' שמעון מודה משום שנראה כהולך לשוק.",
+   "source_read": true,
+   "source_ids": [
+    "seg_e8cbd57379263e8ec287",
+    "seg_ce808725cf38952147be"
+   ],
+   "atoms": [
+    {
+     "id": "b1",
+     "kind": "boundary",
+     "text": "הגמרא כאן ממשיכה לפרש את סעיפי המשנה (שהחלה לפני הנתח, ראה 32b:13 \"ואין מקיפין שתי חביות\"); 33a:2-3 עוסקים בשני הסעיפים האחרונים של המשנה, ו-33a:4 פותח ענין סמוך (חזרא).",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_abc9f5afd0480454b4fb",
+       "quote": "ואין מקיפין שתי חביות:"
+      },
+      {
+       "source_id": "seg_e8cbd57379263e8ec287",
+       "quote": "ואין סומכין את הקדרה בבקעת וכן בדלת"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a1",
+     "kind": "question",
+     "text": "הגמרא תמהה על לשון המשנה \"וכן בדלת\": וכי עולה על הדעת לסמוך קדרה בדלת?",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ס\"ד",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_e8cbd57379263e8ec287",
+       "quote": "בדלת ס\"ד"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a2",
+     "kind": "claim",
+     "text": "תיקון הנוסח: יש לגרוס \"וכן הדלת\", כלומר גם הדלת עצמה אין סומכין אותה בבקעת.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אלא אימא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_e8cbd57379263e8ec287",
+       "quote": "אלא אימא וכן הדלת:"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "kind": "position",
+     "text": "תנא קמא בברייתא: אין סומכין קדרה בבקעת וכן את הדלת, כי עצים לא ניתנו אלא להסקה.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "תנו רבנן",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "holder",
+       "surface": "תנו רבנן",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "השימוש בעץ שלא לצורך הסקה"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_e8cbd57379263e8ec287",
+       "quote": "לפי שלא נתנו עצים אלא להסקה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "derives_from",
+       "target": "a2"
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "kind": "position",
+     "text": "ר' שמעון מתיר לסמוך בבקעת.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ורבי שמעון",
+       "resolution": "ר' שמעון"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_e8cbd57379263e8ec287",
+       "quote": "ורבי שמעון מתיר"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "a3"
+      }
+     ]
+    },
+    {
+     "id": "a5",
+     "kind": "claim",
+     "text": "שיטת ר' שמעון המתיר נובעת מכך שאין הוא סובר דין מוקצה; כך עולה מלשון הגמרא בהמשך \"כאבוה ... דלית ליה מוקצה\".",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ce808725cf38952147be",
+       "quote": "כאבוה סבירא ליה דלית ליה מוקצה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "a4"
+      }
+     ]
+    },
+    {
+     "id": "a6",
+     "kind": "position",
+     "text": "המשנה: אין מנהיגין את הבהמה במקל ביום טוב.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "ואין מנהיגין",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "holder",
+       "surface": "ואין מנהיגין",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ce808725cf38952147be",
+       "quote": "ואין מנהיגין את הבהמה במקל ביו\"ט"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a7",
+     "kind": "position",
+     "text": "ר' אלעזר בר' שמעון מתיר להנהיג בהמה במקל ביום טוב.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ור' אלעזר בר' שמעון",
+       "resolution": "ר' אלעזר בר' שמעון"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ce808725cf38952147be",
+       "quote": "ור' אלעזר בר' שמעון מתיר"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "a6"
+      }
+     ]
+    },
+    {
+     "id": "a8",
+     "kind": "question",
+     "text": "הגמרא מציעה: האם ר' אלעזר בר' שמעון סובר כאביו ר' שמעון שאין דין מוקצה, ולכן מתיר?",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "לימא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ce808725cf38952147be",
+       "quote": "לימא ר' אלעזר בר' שמעון כאבוה סבירא ליה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a7"
+      }
+     ]
+    },
+    {
+     "id": "a9",
+     "kind": "claim",
+     "text": "דחייה: לא; בענין זה אף ר' שמעון מודה (לאסור), משום שנראה כמי שהולך לשוק (\"לחנגא\").",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "לא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "הנהגת בהמה במקל ביום טוב"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_ce808725cf38952147be",
+       "quote": "לא בהא אפילו ר' שמעון מודה משום דמחזי כמאן דאזיל לחנגא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a8"
+      },
+      {
+       "type": "refutes",
+       "target": "a8"
+      }
+     ]
+    },
+    {
+     "id": "a10",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ \"חנגא\" פירושו שוק, וההנהגה במקל היא מעשה של חול; לדבריו היתר ר' אלעזר בר' שמעון אינו נוגע לדין מוקצה כלל.",
+     "origin": "commentary_attributed",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ce808725cf38952147be",
+       "quote": "דמחזי כמאן דאזיל לחנגא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a9"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Beitzah 33a:3"
+    },
+    {
+     "id": "a11",
+     "kind": "uncertainty",
+     "text": "לאחר הדחייה אין הבבלי מפרש על מה נסמך היתרו של ר' אלעזר בר' שמעון, ומשמעות \"אפילו ר' שמעון מודה\" (מודה לאסור) היא הסקה מן ההקשר; גם אם ר' שמעון בברייתא (33a:2) הוא ר' שמעון בר יוחאי, אביו של ר' אלעזר, הדבר מוסק מ\"כאבוה\" ואינו נאמר במפורש.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ce808725cf38952147be",
+       "quote": "לא בהא אפילו ר' שמעון מודה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a9"
+      }
+     ]
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "גבול: המשנה ופירוש סעיפיה החלו לפני הנתח.",
+     "atoms": [
+      "b1"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין מימרה של אמורא בשם במקטעים אלה; כל הדיבור הוא סתם הגמרא וברייתא/משנה, ונרשם כטענות וכשאלות.",
+     "atoms": []
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "תיקון הנוסח, טעם ר' שמעון, הדחייה וביאורה.",
+     "atoms": [
+      "a2",
+      "a5",
+      "a9",
+      "a10"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "ייחוס ההיתר לר' שמעון ולר' אלעזר בר' שמעון, והקשר \"כאבוה\".",
+     "atoms": [
+      "a4",
+      "a7",
+      "a8"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "\"בדלת ס\"ד\" ו\"לימא ... כאבוה\", שתיהן מקושרות לתשובה.",
+     "atoms": [
+      "a1",
+      "a8"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "ת\"ק מול ר' שמעון בסמיכה; משנה מול ר' אלעזר בר' שמעון בהנהגה.",
+     "atoms": [
+      "a3",
+      "a4",
+      "a6",
+      "a7"
+     ]
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "יחסי תשובה, חלופה, דחייה והגבלה.",
+     "atoms": [
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a7",
+      "a8",
+      "a9",
+      "a10",
+      "a11"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדקו 33a:2-3 סעיף אחר סעיף; טעם ההיתר הנותר נרשם כאי-ודאות.",
+     "atoms": [
+      "a11"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c022_u03",
+   "title_he": "חזרא: רב נחמן ורב ששת, רטיבא ויבשתא",
+   "summary_he": "רב נחמן אוסר ורב ששת מתיר בחזרא. לפי לשון אחת המחלוקת ביבש (מתיר: מה לי לצלות בו מה לי לצלות בגחלתו), ולפי לשון שנייה ברטוב (מתיר: ראוי להיסק גדול); ההלכה: יבש מותר, רטוב אסור.",
+   "source_read": true,
+   "source_ids": [
+    "seg_0c88fd002fbdd23e3155",
+    "seg_7b5cc679f6cc1193cbdc"
+   ],
+   "atoms": [
+    {
+     "id": "a1",
+     "kind": "position",
+     "text": "רב נחמן אוסר (בחזרא).",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "רב נחמן",
+       "resolution": "רב נחמן"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_0c88fd002fbdd23e3155",
+       "quote": "חזרא רב נחמן אסר"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a2",
+     "kind": "position",
+     "text": "רב ששת מתיר (בחזרא).",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "רב ששת",
+       "resolution": "רב ששת"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_0c88fd002fbdd23e3155",
+       "quote": "ורב ששת שרי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ \"חזרא\" הוא ענף דק מעץ החיזרא שנוטלים לשמש כשפוד לצלייה, ואיסור רב נחמן הוא משום מוקצה כיון שלא הוכן ככלי מבעוד יום.",
+     "origin": "commentary_attributed",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_0c88fd002fbdd23e3155",
+       "quote": "חזרא רב נחמן אסר"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a1"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Beitzah 33a:4"
+    },
+    {
+     "id": "a4",
+     "kind": "claim",
+     "text": "לשון ראשונה: ברטוב הכל מודים שאסור; המחלוקת היא ביבש.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "כולי עלמא לא פליגי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "הענף רטוב - אסור לכל הדעות"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_0c88fd002fbdd23e3155",
+       "quote": "ברטיבא כולי עלמא לא פליגי דאסור כי פליגי ביבשתא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a1"
+      },
+      {
+       "type": "qualifies",
+       "target": "a2"
+      }
+     ]
+    },
+    {
+     "id": "a5",
+     "kind": "claim",
+     "text": "לפי הלשון הראשונה, טעם האוסר: עצים לא ניתנו אלא להסקה.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "מאן דאסר אמר לך",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "holder",
+       "surface": "מאן דאסר",
+       "resolution": "רב נחמן"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_0c88fd002fbdd23e3155",
+       "quote": "מאן דאסר אמר לך לא נתנו עצים אלא להסקה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "a6",
+     "kind": "claim",
+     "text": "לפי הלשון הראשונה, טעם המתיר: אין הבדל בין צלייה בעץ עצמו לצלייה בגחלתו.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ומאן דשרי אמר לך",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "holder",
+       "surface": "ומאן דשרי",
+       "resolution": "רב ששת"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_0c88fd002fbdd23e3155",
+       "quote": "מה לי לצלות בו מה לי לצלות בגחלתו"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "a2"
+      },
+      {
+       "type": "alternative_to",
+       "target": "a5"
+      }
+     ]
+    },
+    {
+     "id": "a7",
+     "kind": "attribution",
+     "text": "\"איכא דאמרי\": לשון שנייה במחלוקת, החולקת על הראשונה במקום המחלוקת.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "איכא דאמרי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_7b5cc679f6cc1193cbdc",
+       "quote": "איכא דאמרי ביבשתא כולי עלמא לא פליגי דשרי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "a4"
+      }
+     ]
+    },
+    {
+     "id": "a8",
+     "kind": "claim",
+     "text": "לשון שנייה: ביבש הכל מודים שמותר; המחלוקת היא ברטוב.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "איכא דאמרי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "הענף יבש - מותר לכל הדעות"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_7b5cc679f6cc1193cbdc",
+       "quote": "ביבשתא כולי עלמא לא פליגי דשרי כי פליגי ברטיבתא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "a4"
+      }
+     ]
+    },
+    {
+     "id": "a9",
+     "kind": "claim",
+     "text": "לפי הלשון השנייה, טעם האוסר: הרטוב אינו ראוי להסקה.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "מאן דאסר",
+       "resolution": "רב נחמן"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_7b5cc679f6cc1193cbdc",
+       "quote": "מאן דאסר דלא חזי להסקה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "a10",
+     "kind": "claim",
+     "text": "לפי הלשון השנייה, טעם המתיר: הרטוב ראוי על כל פנים להיסק גדול.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ומאן דשרי",
+       "resolution": "רב ששת"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_7b5cc679f6cc1193cbdc",
+       "quote": "הא חזי להיסק גדול"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "a2"
+      },
+      {
+       "type": "alternative_to",
+       "target": "a9"
+      }
+     ]
+    },
+    {
+     "id": "a11",
+     "kind": "claim",
+     "text": "פסק ההלכה בגמרא: ענף יבש מותר, ענף רטוב אסור.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "והלכתא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "יבש - מותר",
+      "רטוב - אסור"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_7b5cc679f6cc1193cbdc",
+       "quote": "והלכתא יבשתא שרי רטיבתא אסור"
+      }
+     ],
+     "relations": [
+      {
+       "type": "resolves",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "a12",
+     "kind": "claim",
+     "text": "הסקה: לפי הלשון הראשונה הפסק נוטה כרב ששת (ביבש), ולפי הלשון השנייה כרב נחמן (ברטוב); בשתי הלשונות התוצאה המעשית זהה.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_7b5cc679f6cc1193cbdc",
+       "quote": "והלכתא יבשתא שרי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a11"
+      }
+     ]
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "היחידה פותחת ומסיימת בתוך הנתח: מחלוקת חזרא ב-33a:4 ופסק ההלכה ב-33a:5; 33a:6 פותח דרשת רבא.",
+     "atoms": []
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "הדעות מובאות כ\"אסר/שרי\" וכהסברי סתם הגמרא, לא כמימרה מצוטטת; נרשמו כעמדות וטענות.",
+     "atoms": []
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שתי הלשונות, טעמי שני הצדדים בכל לשון, ופסק ההלכה.",
+     "atoms": [
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a8",
+      "a9",
+      "a10",
+      "a11",
+      "a12"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "\"איכא דאמרי\"; ושיוך \"מאן דאסר/מאן דשרי\" לרב נחמן ולרב ששת לפי הפתיחה המפורשת.",
+     "atoms": [
+      "a7",
+      "a5",
+      "a6",
+      "a9",
+      "a10"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין שאלה מפורשת; הסתם מסביר את המחלוקת ללא \"מאי טעמא\".",
+     "atoms": []
+    },
+    "positions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "רב נחמן מול רב ששת.",
+     "atoms": [
+      "a1",
+      "a2"
+     ]
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "חלופות בין הלשונות, תמיכות טעמים ופסק.",
+     "atoms": [
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9",
+      "a10",
+      "a11",
+      "a12"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "נבדקו כל חלקי 33a:4-5 (מחלוקת, שתי לשונות, טעמים, הלכתא) וכולם מיוצגים.",
+     "atoms": []
+    }
+   }
+  },
+  {
+   "id": "c022_u04",
+   "title_he": "דרשת רבא: אוד ושברי כלים, ובר אווזא לשונרא",
+   "summary_he": "רבא דרש שאשה לא תיכנס לדיר העצים ליטול אוד, ואוד שנשבר אסור להסיקו כי אין מסיקין בשברי כלים. הגמרא מקשה שמשמע שרבא סובר מוקצה כר' יהודה, והרי התיר לתת בני מעיים לחתול, ומתרצת שבני מעיים המסריחים - דעתו עליהם מאתמול.",
+   "source_read": true,
+   "source_ids": [
+    "seg_34848665432d40587377",
+    "seg_9827b1b2a9cc2bdbb064"
+   ],
+   "atoms": [
+    {
+     "id": "a1",
+     "kind": "utterance",
+     "text": "רבא דרש: אשה לא תיכנס לדיר העצים כדי ליטול מהם אוד.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "רבא",
+       "resolution": "רבא"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_34848665432d40587377",
+       "quote": "אשה לא תכנס לדיר העצים ליטול מהן אוד"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a2",
+     "kind": "utterance",
+     "text": "רבא: אוד שנשבר אסור להסיקו ביום טוב, כי מסיקין בכלים ואין מסיקין בשברי כלים.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "רבא",
+       "resolution": "רבא"
+      }
+     ],
+     "conditions": [
+      "האוד נשבר ביום טוב"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_34848665432d40587377",
+       "quote": "ואוד שנשבר אסור להסיקו ביו\"ט"
+      },
+      {
+       "source_id": "seg_34848665432d40587377",
+       "quote": "לפי שמסיקין בכלים ואין מסיקין בשברי כלים"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a3",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ \"אוד\" הוא חתיכת עץ להפך בה את עצי המדורה; האיסור ליטלו מן הדיר משום מוקצה, ואוד דינו ככלי ולכן שברו כשברי כלים.",
+     "origin": "commentary_attributed",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_34848665432d40587377",
+       "quote": "ליטול מהן אוד"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a1"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Beitzah 33a:6"
+    },
+    {
+     "id": "a4",
+     "kind": "question",
+     "text": "הגמרא מקשה: האם רבא סובר כר' יהודה שיש מוקצה? והרי רבא אמר לשמשו לצלות ברווז ולהשליך את בני מעיו לחתול.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "למימרא",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "quoted_authority",
+       "surface": "ר' יהודה",
+       "resolution": "ר' יהודה"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_9827b1b2a9cc2bdbb064",
+       "quote": "למימרא דרבא כר' יהודה סבירא ליה דאית ליה מוקצה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "a1"
+      },
+      {
+       "type": "challenges",
+       "target": "a2"
+      },
+      {
+       "type": "cites",
+       "target": "a5"
+      }
+     ]
+    },
+    {
+     "id": "a5",
+     "kind": "utterance",
+     "text": "רבא לשמשו: צלה לי ברווז והשלך את בני מעיו לחתול.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "רבא",
+       "resolution": "רבא"
+      },
+      {
+       "role": "addressee",
+       "surface": "לשמעיה",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_9827b1b2a9cc2bdbb064",
+       "quote": "והא אמר ליה רבא לשמעיה טוי לי בר אווזא ושדי מעיה לשונרא"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a6",
+     "kind": "claim",
+     "text": "תירוץ: שם, כיון שבני המעיים מסריחים, דעתו עליהם מאתמול (ולכן אינם מוקצה).",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "התם",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "דבר העומד להסריח"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_9827b1b2a9cc2bdbb064",
+       "quote": "התם כיון דמסרחי מאתמול דעתיה עלויה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a4"
+      }
+     ]
+    },
+    {
+     "id": "a7",
+     "kind": "claim",
+     "text": "התירוץ אינו שולל שרבא סובר מוקצה כר' יהודה; הוא רק מבאר שבני המעיים לא היו מוקצים, ובכך מתיישבת דרשתו עם מעשה השונרא.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_9827b1b2a9cc2bdbb064",
+       "quote": "מאתמול דעתיה עלויה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a6"
+      }
+     ]
+    },
+    {
+     "id": "a8",
+     "kind": "claim",
+     "text": "הוראת רבא לשמשו כאן מקבילה להוראתו \"טוי לי בר אווזא\" בענין גריפת תנור (32b:11), אך כאן החלק המצוטט הוא השלכת בני המעיים לחתול.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_e1bb95b90ac42da49849",
+       "quote": "א\"ל רבא לשמעיה טוי לי בר אווזא ואזדהר מחרוכא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "parallels",
+       "target": "a5"
+      }
+     ]
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "הדרשה והקושיה ותירוצה פותחות ונחתמות ב-33a:6-7; 33a:8 פותח משנה חדשה.",
+     "atoms": []
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "דרשת רבא בשני חלקיה ודבריו לשמשו.",
+     "atoms": [
+      "a1",
+      "a2",
+      "a5"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "ביאור האוד, התירוץ, הקבלה וההסקה.",
+     "atoms": [
+      "a3",
+      "a6",
+      "a7",
+      "a8"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "ייחוס הדרשה לרבא; הייחוס לשיטת ר' יהודה במוקצה.",
+     "atoms": [
+      "a1",
+      "a2",
+      "a4",
+      "a5"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "\"למימרא ... והא\" - מקושרת לתירוץ \"התם\".",
+     "atoms": [
+      "a4"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין מחלוקת בין חכמים; השוואת רבא לר' יהודה היא קושיה ונרשמה כשאלה.",
+     "atoms": []
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "קושיה ותשובה, ציטוט והקבלה.",
+     "atoms": [
+      "a3",
+      "a4",
+      "a6",
+      "a7",
+      "a8"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "נבדקו שני חלקי הדרשה, הקושיה, הציטוט והתירוץ; כולם מיוצגים.",
+     "atoms": []
+    }
+   }
+  },
+  {
+   "id": "c022_u05",
+   "title_he": "משנה: קיסם, גיבוב מן החצר, הוצאת אור וליבון רעפים",
+   "summary_he": "ר' אליעזר מתיר ליטול קיסם משלפניו לחצוץ שיניו ולגבב מן החצר ולהדליק, שכל מה שבחצר מוכן; חכמים מתירים לגבב רק משלפניו. אין מוציאין אור מעצים, אבנים, עפר, רעפים ומים, ואין מלבנין רעפים לצלות בהן.",
+   "source_read": true,
+   "source_ids": [
+    "seg_ac4ab8f8e5361ff74e6d",
+    "seg_40607a39dfc175ee4a51"
+   ],
+   "atoms": [
+    {
+     "id": "b1",
+     "kind": "boundary",
+     "text": "משנה חדשה פותחת ב-33a:8; הגמרא עליה מתחילה ב-33a:10 ונמשכת מעבר לנתח (34a:1), ונרשמה ביחידות נפרדות לפי סעיפי המשנה.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ac4ab8f8e5361ff74e6d",
+       "quote": "<big><strong>מתני׳</strong></big> ר' אליעזר אומר"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a1",
+     "kind": "position",
+     "text": "ר' אליעזר: אדם נוטל קיסם ממה שלפניו כדי לחצוץ בו שיניו.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ר' אליעזר",
+       "resolution": "ר' אליעזר"
+      },
+      {
+       "role": "tanna",
+       "surface": "מתני׳",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ac4ab8f8e5361ff74e6d",
+       "quote": "נוטל אדם קיסם משלפניו לחצוץ בו שיניו"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a2",
+     "kind": "position",
+     "text": "ר' אליעזר: מגבב מן החצר ומדליק, שכל מה שבחצר מוכן.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ר' אליעזר",
+       "resolution": "ר' אליעזר"
+      }
+     ],
+     "conditions": [
+      "הדברים מונחים בחצר"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_ac4ab8f8e5361ff74e6d",
+       "quote": "ומגבב מן החצר ומדליק שכל מה שבחצר מוכן הוא"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a3",
+     "kind": "position",
+     "text": "חכמים: מגבב רק משלפניו ומדליק (ולא מן החצר).",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "וחכמים",
+       "resolution": "חכמים"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ac4ab8f8e5361ff74e6d",
+       "quote": "וחכמים אומרים מגבב משלפניו ומדליק"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "a2"
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "kind": "uncertainty",
+     "text": "המשנה אינה מציינת אם חכמים חולקים גם על נטילת הקיסם; בברייתא שבגמרא (33b:7) חכמים מגבילים את נטילת הקיסם לאבוס של בהמה, אך במשנה עצמה תשובתם נוגעת לגיבוב בלבד.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_81eff65a67480c3d9517",
+       "quote": "וחכ\"א לא יטול אלא מאבוס של בהמה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "a5",
+     "kind": "claim",
+     "text": "אין מוציאין אש ביום טוב לא מעצים, לא מאבנים, לא מעפר, לא מרעפים ולא ממים.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "אין מוציאין",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_40607a39dfc175ee4a51",
+       "quote": "אין מוציאין את האור לא מן העצים ולא מן האבנים"
+      },
+      {
+       "source_id": "seg_40607a39dfc175ee4a51",
+       "quote": "ולא מן העפר ולא מן הרעפים ולא מן המים"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a6",
+     "kind": "claim",
+     "text": "אין מלבנין רעפים (מחממים עד ליבון) כדי לצלות בהם.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "ואין מלבנין",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_40607a39dfc175ee4a51",
+       "quote": "ואין מלבנין את הרעפים לצלות בהן"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a7",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ הוצאת האור היא בשפשוף עצים, בהקשת אבנים או רעפים זה בזה, בעפר חם, ובמים בתוך כלי זכוכית המרכזים את קרני השמש.",
+     "origin": "commentary_attributed",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_40607a39dfc175ee4a51",
+       "quote": "ולא מן המים"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a5"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Beitzah 33a:9"
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "גבול תחילת משנה והמשך הגמרא ביחידות הבאות.",
+     "atoms": [
+      "b1"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "המקטעים הם משנה; אין מימרת אמורא.",
+     "atoms": []
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שני האיסורים של הוצאת אור וליבון רעפים, וביאור אופני ההוצאה.",
+     "atoms": [
+      "a5",
+      "a6",
+      "a7"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "ייחוס שתי ההלכות הראשונות לר' אליעזר והחולקים לחכמים.",
+     "atoms": [
+      "a1",
+      "a2",
+      "a3"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין שאלה במשנה; השאלות עליה בגמרא (33b:10-12) נרשמו ביחידות הבאות.",
+     "atoms": []
+    },
+    "positions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "ר' אליעזר מול חכמים.",
+     "atoms": [
+      "a1",
+      "a2",
+      "a3"
+     ]
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "חלופה בין ר' אליעזר וחכמים והגבלות.",
+     "atoms": [
+      "a3",
+      "a4",
+      "a7"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדקו כל סעיפי המשנה; היקף מחלוקת חכמים בקיסם נרשם כאי-ודאות.",
+     "atoms": [
+      "a4"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c022_u06",
+   "title_he": "אוכלי בהמה אין בהם משום תיקון כלי: קטימת עצי בשמים וקיסם",
+   "summary_he": "רב יהודה: אוכלי בהמה אין בהם משום תיקון כלי. רב כהנא מקשה מברייתת עצי בשמים, ורב יהודה מעמידה בקשין, והגמרא מפרשת שהברייתא חסרה ומחלקת בין רכין לקשין; כך גם מיישב רב חסדא סתירת ברייתות. רב אחא בר יעקב מקשה מן השובר חבית ומן מעשה רב יהודה, ומתרצים שהברייתא כר' אליעזר והשאר כרבנן, לפי מחלוקתם בקוטם קיסם; ורב אשי מעמיד את משנת החבית במוסתקי כדי שתתאים גם לר' אליעזר.",
+   "source_read": true,
+   "source_ids": [
+    "seg_2aa3d3d1edb9e5545638",
+    "seg_5b78823d359d832cea2e",
+    "seg_1b22392560069d25a43e",
+    "seg_a2cf11cf71b45a7421d8",
+    "seg_1bbad109a873d39cc112",
+    "seg_f087e2128832019d302f",
+    "seg_d3fdad27abef1f5286f0",
+    "seg_81eff65a67480c3d9517",
+    "seg_1e5af0c86caa737ee251",
+    "seg_d69a06a686abba7b0ad4"
+   ],
+   "atoms": [
+    {
+     "id": "b1",
+     "kind": "boundary",
+     "text": "הגמרא על המשנה פותחת ב-33a:10 (\"גמ' אמר רב יהודה\") ונמשכת ב-33b:1; הדיון על קטימה ותיקון כלי נחתם ב-33b:9, ו-33b:10 חוזר לסעיף \"ומגבב מן החצר\".",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_2aa3d3d1edb9e5545638",
+       "quote": "<big><strong>גמ׳</strong></big> אמר רב יהודה"
+      },
+      {
+       "source_id": "seg_d69a06a686abba7b0ad4",
+       "quote": "אמר רב אשי כי תניא ההיא במוסתקי:"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a1",
+     "kind": "utterance",
+     "text": "רב יהודה: מאכלי בהמה - אין בהם משום תיקון כלי.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "רב יהודה",
+       "resolution": "רב יהודה"
+      }
+     ],
+     "conditions": [
+      "החפץ ראוי למאכל בהמה"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_2aa3d3d1edb9e5545638",
+       "quote": "אמר רב יהודה"
+      },
+      {
+       "source_id": "seg_5b78823d359d832cea2e",
+       "quote": "אוכלי בהמה אין בהן משום תקון כלי"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a2",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ: דברים כמו קש ועלי קנים הראויים לבהמה מותר לקטום ולעשות בהם כל צורך, שאין בהם תיקון כלי.",
+     "origin": "commentary_attributed",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_5b78823d359d832cea2e",
+       "quote": "אוכלי בהמה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a1"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Beitzah 33b:1"
+    },
+    {
+     "id": "a3",
+     "kind": "question",
+     "text": "רב כהנא מקשה על רב יהודה מברייתא בענין עצי בשמים.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "questioner",
+       "surface": "רב כהנא",
+       "resolution": "רב כהנא"
+      },
+      {
+       "role": "addressee",
+       "surface": "לרב יהודה",
+       "resolution": "רב יהודה"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1b22392560069d25a43e",
+       "quote": "איתיביה רב כהנא לרב יהודה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "a1"
+      },
+      {
+       "type": "cites",
+       "target": "a4"
+      },
+      {
+       "type": "cites",
+       "target": "a5"
+      },
+      {
+       "type": "cites",
+       "target": "a6"
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "kind": "claim",
+     "text": "הברייתא: מטלטלין עצי בשמים להריח בהם ולהניף בהם לחולה, ומוללו ומריח בו.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "איתיביה",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1b22392560069d25a43e",
+       "quote": "מטלטלין עצי בשמים להריח בהן ולהניף בהן לחולה ומוללו ומריח בו"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a5",
+     "kind": "claim",
+     "text": "הברייתא: לא יקטמנו להריח בו, ואם קטמו - פטור אבל אסור.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "איתיביה",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "קטימה לצורך הרחה"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_1b22392560069d25a43e",
+       "quote": "ולא יקטמנו להריח בו ואם קטמו פטור אבל אסור"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a6",
+     "kind": "claim",
+     "text": "הברייתא: לחצוץ בו שיניו לא יקטמנו, ואם קטמו - חייב חטאת.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "איתיביה",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "קטימה לצורך חציצת שיניים"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_1b22392560069d25a43e",
+       "quote": "לחצוץ בו שיניו לא יקטמנו ואם קטמו חייב חטאת"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a7",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ כוח הקושיה הוא שחלק מעצי הבשמים ראויים למאכל בהמה, ובכל זאת הברייתא אוסרת קטימה ואף מחייבת חטאת, בניגוד לרב יהודה.",
+     "origin": "commentary_attributed",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1b22392560069d25a43e",
+       "quote": "ואם קטמו חייב חטאת"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "a3"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Beitzah 33b:2"
+    },
+    {
+     "id": "a8",
+     "kind": "utterance",
+     "text": "רב יהודה משיב: כבר \"פטור אבל אסור\" קשה בעיניי, וכל שכן \"חייב חטאת\"; ולכן מעמיד את הברייתא בעצים קשים.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "א\"ל",
+       "resolution": "רב יהודה"
+      },
+      {
+       "role": "addressee",
+       "surface": "א\"ל",
+       "resolution": "רב כהנא"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_a2cf11cf71b45a7421d8",
+       "quote": "השתא פטור אבל אסור קא קשיא לי חייב חטאת מבעיא"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a9",
+     "kind": "claim",
+     "text": "העמדה: הברייתא עוסקת בעצים קשין.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "א\"ל",
+       "resolution": "רב יהודה"
+      }
+     ],
+     "conditions": [
+      "עצים קשין"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_a2cf11cf71b45a7421d8",
+       "quote": "אלא כי תניא ההיא בקשין"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a3"
+      }
+     ]
+    },
+    {
+     "id": "a10",
+     "kind": "question",
+     "text": "קושיה על ההעמדה: וכי עצים קשים ראויים למלילה (והרי הברייתא אומרת \"מוללו\")?",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "קשין בני מלילה",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_a2cf11cf71b45a7421d8",
+       "quote": "קשין בני מלילה נינהו"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "a9"
+      }
+     ]
+    },
+    {
+     "id": "a11",
+     "kind": "claim",
+     "text": "תירוץ: הברייתא חסרה וכך יש לשנותה: מוללו ומריח בו, קוטמו ומריח בו - ברכים; אבל בקשים לא יקטמנו, ואם קטמו פטור אבל אסור; לחצוץ שיניו לא יקטמנו, ואם קטמו חייב חטאת.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "חסורי מחסרא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "רכין - מותר לקטום להריח",
+      "קשין - פטור אבל אסור"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_1bbad109a873d39cc112",
+       "quote": "חסורי מחסרא והכי קתני מוללו ומריח בו קוטמו ומריח בו"
+      },
+      {
+       "source_id": "seg_1bbad109a873d39cc112",
+       "quote": "בד\"א ברכין אבל בקשין לא יקטמנו"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a10"
+      }
+     ]
+    },
+    {
+     "id": "a12",
+     "kind": "uncertainty",
+     "text": "הבבלי אינו מציין מי אומר \"קשין בני מלילה נינהו\" ו\"חסורי מחסרא\" - סתם הגמרא או המשך הדו-שיח בין רב כהנא לרב יהודה; נרשם כסתם. גם בנוסח המתוקן אין פירוש אם סעיף החציצה מתייחס לרכים או לקשים.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1bbad109a873d39cc112",
+       "quote": "לחצוץ בו שיניו לא יקטמנו ואם קטמו חייב חטאת"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a11"
+      }
+     ]
+    },
+    {
+     "id": "a13",
+     "kind": "question",
+     "text": "סתירת ברייתות: אחת שונה \"קוטמו ומריח בו\" ואחרת \"לא יקטמנו להריח בו\".",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "תני חדא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_f087e2128832019d302f",
+       "quote": "תני חדא קוטמו ומריח בו ותניא אידך לא יקטמנו להריח בו"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a14",
+     "kind": "utterance",
+     "text": "ר' זירא בשם רב חסדא: אין סתירה - זו ברכים וזו בקשים.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "transmitter",
+       "surface": "רבי זירא",
+       "resolution": "ר' זירא"
+      },
+      {
+       "role": "quoted_authority",
+       "surface": "רב חסדא",
+       "resolution": "רב חסדא"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_f087e2128832019d302f",
+       "quote": "אמר רבי זירא אמר רב חסדא לא קשיא הא ברכין הא בקשין"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a13"
+      },
+      {
+       "type": "parallels",
+       "target": "a11"
+      }
+     ]
+    },
+    {
+     "id": "a15",
+     "kind": "question",
+     "text": "רב אחא בר יעקב מקשה: בקשים מדוע לא (יקטום)? מה שונה מן המשנה ששובר אדם את החבית לאכול ממנה גרוגרות, ובלבד שלא יתכוון לעשות כלי.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "questioner",
+       "surface": "רב אחא בר יעקב",
+       "resolution": "רב אחא בר יעקב"
+      }
+     ],
+     "conditions": [
+      "עצים קשין"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_d3fdad27abef1f5286f0",
+       "quote": "מתקיף לה רב אחא בר יעקב בקשין אמאי לא"
+      },
+      {
+       "source_id": "seg_d3fdad27abef1f5286f0",
+       "quote": "שובר אדם את החבית לאכול ממנה גרוגרות ובלבד שלא יתכוין לעשות כלי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "a14"
+      },
+      {
+       "type": "challenges",
+       "target": "a11"
+      }
+     ]
+    },
+    {
+     "id": "a16",
+     "kind": "utterance",
+     "text": "רבא בר רב אדא ורבין בר רב אדא אמרו שניהם: כשהיינו אצל רב יהודה היה שובר ונותן לנו מקלות מקלות (של עצי בשמים), אף שהיו ראויים לקתות של קרדומות וגרזנים.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "רבא בר רב אדא",
+       "resolution": "רבא בר רב אדא"
+      },
+      {
+       "role": "speaker",
+       "surface": "ורבין בר רב אדא",
+       "resolution": "רבין בר רב אדא"
+      },
+      {
+       "role": "narrator",
+       "surface": "דאמרי תרוייהו",
+       "resolution": "רבא בר רב אדא ורבין בר רב אדא"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_d3fdad27abef1f5286f0",
+       "quote": "הא רבא בר רב אדא ורבין בר רב אדא דאמרי תרוייהו"
+      },
+      {
+       "source_id": "seg_d3fdad27abef1f5286f0",
+       "quote": "הוה מפשח ויהיב לן אלותא אלותא"
+      },
+      {
+       "source_id": "seg_d3fdad27abef1f5286f0",
+       "quote": "אע\"ג דחזיא לקתתא דנרגי וחציני"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "a15"
+      }
+     ]
+    },
+    {
+     "id": "a17",
+     "kind": "question",
+     "text": "קושיה נוספת (\"ועוד\"): מעשה רב יהודה, ששבר עצים קשים הראויים לקתות, סותר את האיסור לקטום קשים.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "questioner",
+       "surface": "ועוד",
+       "resolution": "רב אחא בר יעקב"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_d3fdad27abef1f5286f0",
+       "quote": "ועוד הא רבא בר רב אדא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "cites",
+       "target": "a16"
+      },
+      {
+       "type": "challenges",
+       "target": "a11"
+      }
+     ]
+    },
+    {
+     "id": "a18",
+     "kind": "uncertainty",
+     "text": "הבבלי אינו מציין במפורש מי אומר \"ועוד\"; הייחוס לרב אחא בר יעקב (כהמשך קושייתו) הוא הסקה מן הרצף. כן אין הבבלי מפרש במפורש ש\"אלותא\" הם עצי בשמים - זו הבנה מן ההקשר ומשטיינזלץ.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_d3fdad27abef1f5286f0",
+       "quote": "ועוד הא רבא בר רב אדא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a17"
+      }
+     ]
+    },
+    {
+     "id": "a19",
+     "kind": "claim",
+     "text": "תירוץ: לא קשיא - זו כר' אליעזר וזו כרבנן.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "לא קשיא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_81eff65a67480c3d9517",
+       "quote": "לא קשיא הא ר\"א הא רבנן"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a15"
+      },
+      {
+       "type": "answers",
+       "target": "a17"
+      }
+     ]
+    },
+    {
+     "id": "a20",
+     "kind": "position",
+     "text": "בברייתא, ר' אליעזר: נוטל אדם קיסם משלפניו לחצוץ בו שיניו.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ר\"א",
+       "resolution": "ר' אליעזר"
+      },
+      {
+       "role": "tanna",
+       "surface": "דתניא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_81eff65a67480c3d9517",
+       "quote": "דתניא ר\"א אומר נוטל אדם קיסם משלפניו לחצוץ בו שיניו"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "a19"
+      }
+     ]
+    },
+    {
+     "id": "a21",
+     "kind": "position",
+     "text": "בברייתא, חכמים: לא יטול קיסם אלא מאבוס של בהמה.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "וחכ\"א",
+       "resolution": "חכמים"
+      }
+     ],
+     "conditions": [
+      "נטילת קיסם לחציצת שיניים"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_81eff65a67480c3d9517",
+       "quote": "וחכ\"א לא יטול אלא מאבוס של בהמה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "a20"
+      }
+     ]
+    },
+    {
+     "id": "a22",
+     "kind": "claim",
+     "text": "ושווים (ר' אליעזר וחכמים) שלא יקטמנו.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "ושוין",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_81eff65a67480c3d9517",
+       "quote": "ושוין שלא יקטמנו"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a20"
+      },
+      {
+       "type": "qualifies",
+       "target": "a21"
+      }
+     ]
+    },
+    {
+     "id": "a23",
+     "kind": "position",
+     "text": "ר' אליעזר: אם קטמו לחצוץ בו שיניו או לפתוח בו דלת - בשוגג בשבת חייב חטאת, במזיד ביום טוב סופג ארבעים.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "דברי ר\"א",
+       "resolution": "ר' אליעזר"
+      }
+     ],
+     "conditions": [
+      "שוגג בשבת - חטאת",
+      "מזיד ביום טוב - מלקות ארבעים"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_81eff65a67480c3d9517",
+       "quote": "ואם קטמו לחצוץ בו שיניו ולפתוח בו הדלת"
+      },
+      {
+       "source_id": "seg_81eff65a67480c3d9517",
+       "quote": "בשוגג בשבת חייב חטאת במזיד ביו\"ט סופג את הארבעים דברי ר\"א"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a24",
+     "kind": "position",
+     "text": "חכמים: בין בשבת ובין ביום טוב אין בקטימה אלא איסור שבות.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "וחכ\"א",
+       "resolution": "חכמים"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1e5af0c86caa737ee251",
+       "quote": "וחכ\"א אחד זה ואחד זה אינו אלא משום שבות"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "a23"
+      }
+     ]
+    },
+    {
+     "id": "a25",
+     "kind": "claim",
+     "text": "יישום: ר' אליעזר, שמחייב שם חטאת, סובר כאן (בקטימה להריח) פטור אבל אסור; רבנן, שאומרים שם פטור אבל אסור, סוברים כאן מותר לכתחילה.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ר\"א דקאמר התם",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1e5af0c86caa737ee251",
+       "quote": "ר\"א דקאמר התם חייב חטאת הכא פטור אבל אסור"
+      },
+      {
+       "source_id": "seg_1e5af0c86caa737ee251",
+       "quote": "רבנן דקא אמרי התם פטור אבל אסור הכא מותר לכתחלה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "a19"
+      }
+     ]
+    },
+    {
+     "id": "a26",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ \"התם\" הוא קטימה לעשות כלי (כמפתח או קיסם), ו\"הכא\" הוא קטימה להריח; הברייתא האוסרת קשים היא כר' אליעזר, ומשנת שבירת החבית ומעשה רב יהודה הם כרבנן.",
+     "origin": "commentary_attributed",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_1e5af0c86caa737ee251",
+       "quote": "הכא מותר לכתחלה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a25"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Beitzah 33b:8"
+    },
+    {
+     "id": "a27",
+     "kind": "question",
+     "text": "וכי ר' אליעזר אינו מקבל את המשנה \"שובר אדם את החבית לאכול ממנה גרוגרות ובלבד שלא יתכוין לעשות כלי\"?",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ולית ליה",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "holder",
+       "surface": "לרבי אליעזר",
+       "resolution": "ר' אליעזר"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_d69a06a686abba7b0ad4",
+       "quote": "ולית ליה לרבי אליעזר הא דתנן"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "a19"
+      }
+     ]
+    },
+    {
+     "id": "a28",
+     "kind": "utterance",
+     "text": "רב אשי: משנה זו שנויה במוסתקי.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "speaker",
+       "surface": "רב אשי",
+       "resolution": "רב אשי"
+      }
+     ],
+     "conditions": [
+      "חבית מסוג מוסתקי"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_d69a06a686abba7b0ad4",
+       "quote": "אמר רב אשי כי תניא ההיא במוסתקי:"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a27"
+      }
+     ]
+    },
+    {
+     "id": "a29",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ \"מוסתקי\" היא חבית שכבר נשברה וחלקיה מודבקים, ולכן שבירתה אינה שבירת כלי שלם.",
+     "origin": "commentary_attributed",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_d69a06a686abba7b0ad4",
+       "quote": "במוסתקי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a28"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Beitzah 33b:9"
+    },
+    {
+     "id": "a30",
+     "kind": "uncertainty",
+     "text": "הבבלי אינו מכריע במפורש אם רב יהודה סובר כרבנן; מן התירוץ \"הא ר\"א הא רבנן\" משתמע שמעשהו ומימרתו כרבנן, אך הקשר בין \"אוכלי בהמה\" (אבוס של בהמה בשיטת חכמים) לבין מימרתו אינו מפורש. גם לא נאמר על איזה סעיף במשנה מוסבת מימרת רב יהודה, אף שהיא סמוכה לנטילת הקיסם.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_81eff65a67480c3d9517",
+       "quote": "לא יטול אלא מאבוס של בהמה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a19"
+      }
+     ]
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "גבולות הגמרא על הקיסם מ-33a:10 עד 33b:9.",
+     "atoms": [
+      "b1"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "רב יהודה (מימרה ותשובה), ר' זירא בשם רב חסדא, רבא בר רב אדא ורבין בר רב אדא, רב אשי.",
+     "atoms": [
+      "a1",
+      "a8",
+      "a14",
+      "a16",
+      "a28"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "סעיפי הברייתות, העמדות, הגרסה המתוקנת ותירוצי הסתם.",
+     "atoms": [
+      "a2",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a9",
+      "a11",
+      "a19",
+      "a22",
+      "a25",
+      "a26",
+      "a29"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שרשרת ר' זירא-רב חסדא, \"דאמרי תרוייהו\", ייחוס \"ועוד\" לרב אחא בר יעקב, ייחוס דברי ר\"א/חכמים בברייתא.",
+     "atoms": [
+      "a14",
+      "a16",
+      "a17",
+      "a18",
+      "a23",
+      "a24"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "איתיביה רב כהנא, \"קשין בני מלילה\", \"תני חדא... ותניא אידך\", מתקיף רב אחא בר יעקב, \"ועוד\", \"ולית ליה לר\"א\" - כולן מקושרות לתשובה.",
+     "atoms": [
+      "a3",
+      "a10",
+      "a13",
+      "a15",
+      "a17",
+      "a27"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "ר' אליעזר מול חכמים בנטילת קיסם ובדין הקוטם.",
+     "atoms": [
+      "a20",
+      "a21",
+      "a23",
+      "a24"
+     ]
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "רשת קושיות, תירוצים, ציטוטים וחלופות.",
+     "atoms": [
+      "a2",
+      "a3",
+      "a7",
+      "a9",
+      "a10",
+      "a11",
+      "a12",
+      "a14",
+      "a15",
+      "a16",
+      "a17",
+      "a18",
+      "a19",
+      "a20",
+      "a21",
+      "a22",
+      "a24",
+      "a25",
+      "a26",
+      "a27",
+      "a28",
+      "a29",
+      "a30"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדקו 33a:10-33b:9 סעיף אחר סעיף; זהות הדוברים בסתם ובקשר בין רב יהודה לרבנן נרשמו כאי-ודאות.",
+     "atoms": [
+      "a12",
+      "a18",
+      "a30"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c022_u07",
+   "title_he": "גיבוב מן החצר: צבורין צבורין ור' שמעון",
+   "summary_he": "ברייתא: מגבב מן החצר ומדליק שכל מה שבחצר מוכן, ובלבד שלא יעשה ערימות, ור' שמעון מתיר; מחלוקתם אם נראה כאוסף לימים אחרים או שקדרתו מוכיחה עליו.",
+   "source_read": true,
+   "source_ids": [
+    "seg_a08f5591e4a5f30ba9dc"
+   ],
+   "atoms": [
+    {
+     "id": "a1",
+     "kind": "position",
+     "text": "תנא קמא: מגבב מן החצר ומדליק, שכל מה שבחצר מוכן, ובלבד שלא יעשה ערימות ערימות.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "ת\"ר",
+       "resolution": "anonymous"
+      },
+      {
+       "role": "holder",
+       "surface": "ת\"ר",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "אינו עושה ערימות"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_a08f5591e4a5f30ba9dc",
+       "quote": "ת\"ר מגבב מן החצר ומדליק שכל מה שבחצר מוכן הוא"
+      },
+      {
+       "source_id": "seg_a08f5591e4a5f30ba9dc",
+       "quote": "ובלבד שלא יעשה צבורין צבורין"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a2",
+     "kind": "position",
+     "text": "ר' שמעון מתיר (אף לעשות ערימות).",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "ורבי שמעון",
+       "resolution": "ר' שמעון"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_a08f5591e4a5f30ba9dc",
+       "quote": "ורבי שמעון מתיר"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "kind": "question",
+     "text": "במה נחלקו?",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "במאי קא מפלגי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_a08f5591e4a5f30ba9dc",
+       "quote": "במאי קא מפלגי"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a4",
+     "kind": "claim",
+     "text": "חכם אחד סובר: נראה כאוסף למחר וליום אחר (ולכן אוסר ערימות).",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "מר סבר",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_a08f5591e4a5f30ba9dc",
+       "quote": "מר סבר מחזי דקא מכניף למחר וליומא אחרינא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a3"
+      },
+      {
+       "type": "supports",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "a5",
+     "kind": "claim",
+     "text": "חכם אחר סובר: קדרתו מוכיחה עליו (שהוא אוסף לצורך היום).",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ומ\"ס",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_a08f5591e4a5f30ba9dc",
+       "quote": "ומ\"ס קדרתו מוכחת עליו:"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a3"
+      },
+      {
+       "type": "supports",
+       "target": "a2"
+      },
+      {
+       "type": "alternative_to",
+       "target": "a4"
+      }
+     ]
+    },
+    {
+     "id": "a6",
+     "kind": "uncertainty",
+     "text": "הבבלי אומר \"מר סבר ... ומר סבר\" ללא שמות; שיוך החשש \"מכניף\" לתנא קמא ו\"קדרתו מוכחת\" לר' שמעון הוא הסקה מתוכן הדברים ומסדר האסור והמתיר.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_a08f5591e4a5f30ba9dc",
+       "quote": "מר סבר מחזי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a4"
+      },
+      {
+       "type": "qualifies",
+       "target": "a5"
+      }
+     ]
+    },
+    {
+     "id": "a7",
+     "kind": "claim",
+     "text": "תנא קמא בברייתא חוזר על לשון ר' אליעזר במשנה (\"שכל מה שבחצר מוכן הוא\"), ומוסיף את הסייג של ערימות.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_ac4ab8f8e5361ff74e6d",
+       "quote": "שכל מה שבחצר מוכן הוא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "parallels",
+       "target": "a1"
+      }
+     ]
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "היחידה כולה ב-33b:10: דיבור המתחיל, ברייתא ומחלוקת; 33b:11 עובר לסעיף הוצאת האור.",
+     "atoms": []
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "אין מימרת אמורא בשם; הכל ברייתא וסתם.",
+     "atoms": []
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שני הטעמים והקבלה למשנה.",
+     "atoms": [
+      "a4",
+      "a5",
+      "a7"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "ר' שמעון מפורש; שיוך \"מר/מר\" אינו מפורש ונרשם כאי-ודאות.",
+     "atoms": [
+      "a2",
+      "a6"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "\"במאי קא מפלגי\" - מקושרת לשני הטעמים.",
+     "atoms": [
+      "a3"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "תנא קמא מול ר' שמעון.",
+     "atoms": [
+      "a1",
+      "a2"
+     ]
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "תשובות, תמיכות, חלופות והקבלה.",
+     "atoms": [
+      "a2",
+      "a4",
+      "a5",
+      "a6",
+      "a7"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדקו כל חלקי 33b:10; שיוך הטעמים נרשם כאי-ודאות.",
+     "atoms": [
+      "a6"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c022_u08",
+   "title_he": "הוצאת האור: משום מוליד",
+   "summary_he": "הגמרא שואלת מה טעם האיסור להוציא אור ביום טוב, ומשיבה: משום שהוא מוליד דבר חדש ביום טוב.",
+   "source_read": true,
+   "source_ids": [
+    "seg_9f48fbda638ef7eab480"
+   ],
+   "atoms": [
+    {
+     "id": "a1",
+     "kind": "question",
+     "text": "מה טעם האיסור להוציא אש ביום טוב?",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "מ\"ט",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_9f48fbda638ef7eab480",
+       "quote": "אין מוציאין את האור וכו': מ\"ט"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a2",
+     "kind": "claim",
+     "text": "תשובה: משום שהוא מוליד (דבר חדש) ביום טוב.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "משום",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_9f48fbda638ef7eab480",
+       "quote": "משום דקא מוליד ביום טוב"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ \"מוליד\" פירושו יצירת דבר חדש, כמעשה יצירה, ולכן אסור.",
+     "origin": "commentary_attributed",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_9f48fbda638ef7eab480",
+       "quote": "דקא מוליד"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a2"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Beitzah 33b:11"
+    },
+    {
+     "id": "a4",
+     "kind": "uncertainty",
+     "text": "הבבלי אינו מפרש אם איסור \"מוליד\" הוא מן התורה או מדרבנן, ואינו מבחין בין חמשת אופני ההוצאה שבמשנה.",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_9f48fbda638ef7eab480",
+       "quote": "משום דקא מוליד ביום טוב"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a2"
+      }
+     ]
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "שאלה ותשובה קצרה בתוך 33b:11; 33b:12 עובר לסעיף ליבון רעפים.",
+     "atoms": []
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "סתם הגמרא בלבד, ללא אמורא בשם.",
+     "atoms": []
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הטעם \"מוליד\" וביאורו.",
+     "atoms": [
+      "a2",
+      "a3"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "השאלה \"מ\"ט\" והתשובה \"משום דקא מוליד\" נאמרות בסתם הגמרא בלי שם אמורא, בלי \"איתימא\" או \"איכא דאמרי\", ולכן אין שרשרת ייחוס לרשום ב-33b:11.",
+     "atoms": []
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "\"מ\"ט\" - מקושרת לתשובה.",
+     "atoms": [
+      "a1"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "ב-33b:11 מובא טעם אחד בלבד לאיסור הוצאת האור, ואין חולק או לשון חלופית; המשנה עצמה (33a:9) סתמית ללא מחלוקת.",
+     "atoms": []
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "תשובה והגבלה.",
+     "atoms": [
+      "a2",
+      "a3",
+      "a4"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדק המקטע; היקף הטעם נרשם כאי-ודאות.",
+     "atoms": [
+      "a4"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c022_u09",
+   "title_he": "ליבון רעפים: רעפים חדשים",
+   "summary_he": "הגמרא שואלת מה איסור יש בליבון רעפים לצלייה, ורבה בר בר חנה בשם ר' יוחנן מעמיד ברעפים חדשים; הטעם נמשך מעבר לנתח (34a:1): משום שצריך לבדקן, ואמרי לה משום שצריך לחסמן.",
+   "source_read": true,
+   "source_ids": [
+    "seg_3565969425fe2592fe04"
+   ],
+   "atoms": [
+    {
+     "id": "b1",
+     "kind": "boundary",
+     "text": "המקטע 33b:12 נקטע באמצע המשפט (\"מפני\"); השלמת הטעם והלשון החלופית נמצאות ב-34a:1 שאחרי הנתח, והדברים חוזרים בשאלת ר' ירמיה (34a:4-5).",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_3565969425fe2592fe04",
+       "quote": "הכא ברעפים חדשים עסקינן מפני"
+      },
+      {
+       "source_id": "seg_01065f5f289e83e86b7b",
+       "quote": "שצריך לבדקן ואמרי לה מפני שצריך לחסמן"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a1",
+     "kind": "question",
+     "text": "מה הוא עושה (מה האיסור) בליבון רעפים לצלות בהם?",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "מאי קא עביד",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_3565969425fe2592fe04",
+       "quote": "ואין מלבנין את הרעפים: מאי קא עביד"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "a2",
+     "kind": "utterance",
+     "text": "רבה בר בר חנה בשם ר' יוחנן: כאן מדובר ברעפים חדשים, מפני (שצריך לבדקן - 34a:1).",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "transmitter",
+       "surface": "רבה בר בר חנה",
+       "resolution": "רבה בר בר חנה"
+      },
+      {
+       "role": "quoted_authority",
+       "surface": "א\"ר יוחנן",
+       "resolution": "ר' יוחנן"
+      }
+     ],
+     "conditions": [
+      "רעפים חדשים"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_3565969425fe2592fe04",
+       "quote": "אמר רבה בר בר חנה א\"ר יוחנן הכא ברעפים חדשים עסקינן"
+      },
+      {
+       "source_id": "seg_01065f5f289e83e86b7b",
+       "quote": "שצריך לבדקן"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "kind": "attribution",
+     "text": "\"ואמרי לה\": לשון חלופית בטעם - מפני שצריך לחסמן.",
+     "origin": "source_explicit",
+     "status": "provisional",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ואמרי לה",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_01065f5f289e83e86b7b",
+       "quote": "ואמרי לה מפני שצריך לחסמן"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "a2"
+      },
+      {
+       "type": "answers",
+       "target": "a1"
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "kind": "claim",
+     "text": "לפי ביאור שטיינזלץ \"לבדקן\" הוא לבדוק אם אינם מתפוצצים בחימום, ונמצא טורח שלא לצורך; \"לחסמן\" הוא לחזקם בחימום ראשון, שיש בו משום עשיית כלי.",
+     "origin": "commentary_attributed",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_01065f5f289e83e86b7b",
+       "quote": "שצריך לבדקן"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a2"
+      },
+      {
+       "type": "qualifies",
+       "target": "a3"
+      }
+     ],
+     "commentary_ref": "Steinsaltz on Beitzah 34a:1"
+    },
+    {
+     "id": "a5",
+     "kind": "uncertainty",
+     "text": "בנתח עצמו הטעם חסר (\"מפני\" בלבד); תוכן הטעם וזהות בעל הלשון \"ואמרי לה\" (34a:1, 34a:5) נמצאים מחוץ לנתח, ושם ר' זירא אומר \"אנן מפני שצריך לחסמן מתנינן לה\".",
+     "origin": "editorial_inference",
+     "status": "provisional",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_878694b9db9ce1b6abbd",
+       "quote": "אמר ליה אנן מפני שצריך לחסמן מתנינן לה:"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "a3"
+      }
+     ]
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הטעם ממשיך אל 34a:1 (הקשר).",
+     "atoms": [
+      "b1"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "רבה בר בר חנה בשם ר' יוחנן.",
+     "atoms": [
+      "a2"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "ביאור שני הטעמים.",
+     "atoms": [
+      "a4"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שרשרת רבה בר בר חנה - ר' יוחנן; \"ואמרי לה\".",
+     "atoms": [
+      "a2",
+      "a3"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "\"מאי קא עביד\" - מקושרת לתשובה ולחלופה.",
+     "atoms": [
+      "a1"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "שני הטעמים מוצגים כלשונות (\"ואמרי לה\") ונרשמו כייחוס חלופי, לא כעמדות של בעלי מחלוקת בשם.",
+     "atoms": []
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "תשובה, חלופה והגבלה.",
+     "atoms": [
+      "a2",
+      "a3",
+      "a4",
+      "a5"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "נבדק 33b:12 והמשכו; חסרון הטעם בנתח נרשם כאי-ודאות.",
+     "atoms": [
+      "a5"
+     ]
+    }
+   }
+  }
+ ]
+}

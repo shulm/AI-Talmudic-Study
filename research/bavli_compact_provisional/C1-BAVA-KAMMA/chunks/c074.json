@@ -1,0 +1,1164 @@
+{
+ "source_sha256": "a5d8d42dbfddb121a824a9b996a4d51360457559e7a5da3750d3b7351e40a63a",
+ "units": [
+  {
+   "id": "c074_u01",
+   "title_he": "דיוק המשנה והברייתא לדברי רב המנונא ודחייתו",
+   "summary_he": "המשך ראיית רב אשי: מן המשנה ומן הברייתא \"גנבתי אבל לא טבחתי ולא מכרתי\" מדייקים שהודאה הפוטרת את עצמו מכלום אינה הודאה. הדיוק מן הברייתא נדחה: היא עצמה חידוש, שפטור כי אין תשלומי ארבעה או שלשה.",
+   "source_read": true,
+   "source_ids": [
+    "seg_4c8c1be435fd14d1c053",
+    "seg_7bdaa656765796cf21a2",
+    "seg_04d4b92c5262e9d7f1b8",
+    "seg_db3bbaf7b18c72467182",
+    "seg_3a1c2a9c143341e83c80",
+    "seg_3510723cb92912012286",
+    "seg_665085441e5975cf941b"
+   ],
+   "atoms": [
+    {
+     "id": "b1",
+     "kind": "boundary",
+     "text": "המשך ראיית רב אשי מן המשנה שהחלה בסוף העמוד הקודם.",
+     "origin": "editorial_inference",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_4c8c1be435fd14d1c053",
+       "quote": "אלא לאו הא קמ\"ל"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c1",
+     "kind": "claim",
+     "text": "המשנה באה ללמד שדווקא כשגנב בשנים וטבח בעד אחד או בהודאה, ואינו מחייב עצמו בקרן בהודאתו, הדין כפי שיבואר.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אלא לאו",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_4c8c1be435fd14d1c053",
+       "quote": "אלא לאו הא קמ\"ל גנב על פי שנים וטבח על פי עד אחד או על פי עצמו הוא דלא מחייב עצמו בקרן"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c2",
+     "kind": "claim",
+     "text": "רק אז משווים את הודאתו לעד אחד: כשם שעד נוסף מצטרף ומחייב, כך עדים שיבואו אחרי ההודאה מחייבים.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "הוא דאמרינן",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "ההודאה אינה מחייבת אותו בקרן"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_7bdaa656765796cf21a2",
+       "quote": "הוא דאמרינן ע\"פ עצמו דומיא דע\"פ עד אחד מה ע\"פ עד אחד כי אתי עד אחד מצטרף בהדיה מחייב על פי עצמו נמי כי אתו עדים מחייב"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "c1"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "kind": "claim",
+     "text": "כשההודאה מחייבת אותו בקרן אין משווים אותה לעד אחד.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אבל",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "הודאתו מחייבת אותו בקרן"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_04d4b92c5262e9d7f1b8",
+       "quote": "אבל גנב וטבח ומכר ע\"פ עד אחד או ע\"פ עצמו דחייב עצמו בקרן לא אמרינן על פי עצמו דומיא דעל פי עד אחד"
+      }
+     ],
+     "relations": [
+      {
+       "type": "qualifies",
+       "target": "c2"
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "kind": "claim",
+     "text": "ברייתא: הודה בגניבה וכפר בטביחה ומכירה כשעדים באים – משלם קרן בלבד.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "דתניא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "ראה עדים באים והודה בגניבה בלבד"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_db3bbaf7b18c72467182",
+       "quote": "ברייתא דתניא ראה עדים שממשמשין ובאין ואמר גנבתי אבל לא טבחתי ולא מכרתי אינו משלם אלא קרן"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "q1",
+     "kind": "question",
+     "text": "מדוע נקטה הברייתא \"גנבתי אבל לא טבחתי ולא מכרתי\" ולא \"גנבתי\" או \"טבחתי ומכרתי\"?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "למה לי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_db3bbaf7b18c72467182",
+       "quote": "למה לי למיתנא ואמר גנבתי אבל לא טבחתי ולא מכרתי ניתני או גנבתי או טבחתי ומכרתי"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c5",
+     "kind": "claim",
+     "text": "מוצע: ללמד שרק הודאה בגניבה, המחייבת בקרן, פוטרת; הכופר בגניבה והמודה אחר כך בטביחה – חייב, ומכאן שהודאת טביחה כזו אינה הודאה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "הא קמ\"ל",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "כפר בגניבה, נתחייב בעדים, ואז הודה בטביחה"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_3a1c2a9c143341e83c80",
+       "quote": "אלא הא קמ\"ל טעמא דאמר גנבתי הוא דחייב עצמו בקרן דפטור אבל אמר לא גנבתי ובאו עדים שגנב וחזר ואמר טבחתי ומכרתי ובאו עדים שטבח ומכר דלא חייב עצמו בקרן חייב אלמא הודאה דטביחה לאו הודאה היא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q1"
+      },
+      {
+       "type": "supports",
+       "target": "c2"
+      }
+     ]
+    },
+    {
+     "id": "u1",
+     "kind": "utterance",
+     "text": "דחייה: הברייתא עצמה היא החידוש.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אמרי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_3510723cb92912012286",
+       "quote": "אמרי לא היא גופה קמ\"ל"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q1"
+      },
+      {
+       "type": "refutes",
+       "target": "c5"
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "kind": "claim",
+     "text": "כיון שהודה בגניבה, אף שכפר בטביחה ובאו עדים – פטור מארבעה וחמשה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "דכיון",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "הודה בגניבה וכפר בטביחה ובמכירה, ועדים העידו עליהן"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_3510723cb92912012286",
+       "quote": "דכיון דאמר גנבתי אע\"ג דאמר לא טבחתי ולא מכרתי ובאו עדים שטבח ומכר פטור"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "u1"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "kind": "question",
+     "text": "מה טעם הפטור?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "מאי טעמא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_3510723cb92912012286",
+       "quote": "פטור מאי טעמא"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c7",
+     "kind": "claim",
+     "text": "התורה חייבה חמשה (או ארבעה), ולא ארבעה ושלשה; ומשאין כפל – אין תשלום חלקי.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אמר רחמנא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_665085441e5975cf941b",
+       "quote": "תשלומי (ארבע) חמשה אמר רחמנא ולא תשלומי ארבעה ולא תשלומי שלשה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q2"
+      },
+      {
+       "type": "supports",
+       "target": "c6"
+      }
+     ]
+    },
+    {
+     "id": "x1",
+     "kind": "uncertainty",
+     "text": "הנוסח \"(ארבע) חמשה\" מסומן בסוגריים; התוכן אינו תלוי בכך.",
+     "origin": "editorial_inference",
+     "status": "unresolved",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_665085441e5975cf941b",
+       "quote": "תשלומי (ארבע) חמשה"
+      }
+     ],
+     "relations": []
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "b1"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "u1"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "c7"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "לא נרשמו ביחידה רשומות במעבר זה; ייתכן שהתוכן מיוצג ברשומות מסוג אחר.",
+     "atoms": []
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "q1",
+      "q2"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "לא נרשמו ביחידה רשומות במעבר זה; ייתכן שהתוכן מיוצג ברשומות מסוג אחר.",
+     "atoms": []
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "c2",
+      "c3",
+      "c5",
+      "u1",
+      "c6",
+      "c7"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "שבעת הקטעים נבדקו; השאלה \"מאי טעמא\" בסוף 75b:6 ותשובתה ב-75b:7 קושרו; פיצול הדברים בין רב אשי לסתמא אינו מסומן.",
+     "atoms": [
+      "x1"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c074_u02",
+   "title_he": "לימא כתנאי: מחלוקת רבנן וסומכוס בעדי טביחה שהוזמו",
+   "summary_he": "מוצע שדברי רב המנונא תלויים במחלוקת רבנן וסומכוס. מבררים על מה נחלק סומכוס ומעמידים בגנב שהודה מחמת עדים; רב אחא בריה דרב איקא דוחה ומעמיד את המחלוקת בעדות שאי אתה יכול להזימה. הדיון בנוסח דברי סומכוס נמשך.",
+   "source_read": true,
+   "source_ids": [
+    "seg_a15c3da8504c87d56e3c",
+    "seg_e22c40a4863d646a42eb",
+    "seg_10dbdcec6ddce52b60b1",
+    "seg_7e82897f7d494a4b3175",
+    "seg_2c1bf90587be6cf0f56f",
+    "seg_2c87179428d74b1123a3",
+    "seg_929c7e7ae9013f5a09f0",
+    "seg_b3a97d914150560b8a7d",
+    "seg_c94d182e7f335e2738c1",
+    "seg_a6df430c24da51f9f66c",
+    "seg_6018bcbe0cd2c912c580",
+    "seg_d0b8ccbd20f773921f93",
+    "seg_cc12fbb8e2ba4ab1443d",
+    "seg_5e16723952b06a0736f3",
+    "seg_666bf3bac4dbfc3fcb6b"
+   ],
+   "atoms": [
+    {
+     "id": "b1",
+     "kind": "boundary",
+     "text": "מכאן בדיקה אם שאלת רב המנונא שנויה בין תנאים.",
+     "origin": "editorial_inference",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_a15c3da8504c87d56e3c",
+       "quote": "לימא כתנאי"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "q1",
+     "kind": "question",
+     "text": "האם דין רב המנונא תלוי במחלוקת תנאים?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "לימא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_a15c3da8504c87d56e3c",
+       "quote": "לימא כתנאי"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "c1",
+     "kind": "claim",
+     "text": "ברייתא: עדי גניבה ועדי טביחה; הוזמו עדי הגניבה – העדות כולה בטלה, כי עדות שבטלה מקצתה בטלה כולה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "tanna",
+       "surface": "היו שנים",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "עדי גניבה הוזמו"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_a15c3da8504c87d56e3c",
+       "quote": "היו שנים מעידין שגנב והיו שנים מעידים אותו שטבח ומכר הוזמו עדי גניבה עדות שבטלה מקצתה בטלה כולה"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "p1",
+     "kind": "position",
+     "text": "תנא קמא: הגנב משלם כפל, ועדי הטביחה משלמים תשלומי שלשה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "הוא משלם",
+       "resolution": "תנא קמא (רבנן)"
+      }
+     ],
+     "conditions": [
+      "הוזמו עדי הטביחה בלבד"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_e22c40a4863d646a42eb",
+       "quote": "הוזמו עדי טביחה הוא משלם תשלומי כפל והן משלמין תשלומי שלשה"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "p2",
+     "kind": "position",
+     "text": "משום סומכוס: העדים משלמים כפל, והגנב משלם שלשה לשור ושנים לאיל.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "סומכוס",
+       "resolution": "סומכוס"
+      },
+      {
+       "role": "transmitter",
+       "surface": "אמרו",
+       "resolution": "אמרו"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_e22c40a4863d646a42eb",
+       "quote": "משום סומכוס אמרו הן משלמין תשלומי כפל והוא משלם תשלומי שלשה לפר ושנים לאיל"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "p1"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "kind": "question",
+     "text": "על איזה חלק בברייתא נחלק סומכוס?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אהייא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_10dbdcec6ddce52b60b1",
+       "quote": "אהייא קאי סומכוס"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "q3",
+     "kind": "question",
+     "text": "אם על הרישא: האם אינו סובר שעדות שבטלה מקצתה בטלה כולה?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אילימא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_10dbdcec6ddce52b60b1",
+       "quote": "אילימא ארישא לית ליה לסומכוס עדות שבטלה מקצתה בטלה כולה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q2"
+      },
+      {
+       "type": "challenges",
+       "target": "p2"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "kind": "question",
+     "text": "ואם על הסיפא: הרי רבנן צודקים.",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "ואלא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_7e82897f7d494a4b3175",
+       "quote": "ואלא אסיפא שפיר קאמרי רבנן הוא משלם תשלומי כפל והם משלמין תשלומי שלשה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q2"
+      },
+      {
+       "type": "challenges",
+       "target": "p2"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "kind": "claim",
+     "text": "אלא יש ביניהם עניין אחר, שלא פורש בברייתא.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אלא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_2c1bf90587be6cf0f56f",
+       "quote": "אלא מילתא אחריתי איכא בינייהו"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q3"
+      },
+      {
+       "type": "answers",
+       "target": "q4"
+      },
+      {
+       "type": "answers",
+       "target": "q2"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "kind": "claim",
+     "text": "האוקימתא: הגנב הודה אך אמר שלא בפני אותם עדים; הם הוזמו, ובעל הבית הביא עדים אחרים.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "כגון",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "הגנב הודה בגניבה, טביחה ומכירה אך לא בפני העדים, והזימם",
+      " בעל הבית הביא עדים אחרים"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_2c1bf90587be6cf0f56f",
+       "quote": "כגון דאתו בי תרי אמרי ליה גנבת אמר להו אין גנבתי וטבחתי ומכרתי מיהו לא בפניכם גנבתי ואייתי סהדי ואזמינהו דלא באפייהו גנב ואייתי בעל הבית סהדי ואסהידו ביה דגנב וטבח ומכר"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "c2"
+      }
+     ]
+    },
+    {
+     "id": "u1",
+     "kind": "utterance",
+     "text": "המחלוקת היא אם הודאתו בטביחה נחשבת הודאה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "קמיפלגי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_2c87179428d74b1123a3",
+       "quote": "ובהודאת טביחה קמיפלגי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "c2"
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "kind": "position",
+     "text": "רבנן: אף שהודה בגניבה מחמת עדים, ההודאה בטביחה הודאה היא ופוטרת.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "רבנן",
+       "resolution": "רבנן"
+      }
+     ],
+     "conditions": [
+      "ההודאה בגניבה מחמת עדים"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_929c7e7ae9013f5a09f0",
+       "quote": "דרבנן סברי אע\"ג דהודאה דגניבה מחמת עדים הוא דקא מודה הודאה דטביחה הודאה היא ופטור"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "p4",
+     "kind": "position",
+     "text": "סומכוס: כיון שההודאה בגניבה מחמת עדים, גם הודאת הטביחה אינה הודאה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "וסומכוס",
+       "resolution": "סומכוס"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_b3a97d914150560b8a7d",
+       "quote": "וסומכוס סבר כיון דהודאה דגניבה מחמת עדים הוא דקא מודה דטביחה לאו הודאה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "p3"
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "kind": "claim",
+     "text": "לפי זה העדים הראשונים שהוזמו משלמים כפל, והגנב משלם שלשה לשור ושנים לאיל.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "והנך",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_c94d182e7f335e2738c1",
+       "quote": "והנך עדים קמאי דאזמינהו משלמין תשלומי כפל והוא משלם שלשה לפר ושנים לאיל"
+      }
+     ],
+     "relations": [
+      {
+       "type": "derives_from",
+       "target": "p4"
+      }
+     ]
+    },
+    {
+     "id": "u2",
+     "kind": "utterance",
+     "text": "רב אחא בריה דרב איקא: לדברי הכל הודאת טביחה כזו אינה הודאה, ואין בזה מחלוקת תנאים.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "answerer",
+       "surface": "רב אחא בריה דרב איקא",
+       "resolution": "רב אחא בריה דרב איקא"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_a6df430c24da51f9f66c",
+       "quote": "אמר רב אחא בריה דרב איקא לא דכולי עלמא הודאה דטביחה לאו הודאה היא"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q1"
+      },
+      {
+       "type": "refutes",
+       "target": "c4"
+      }
+     ]
+    },
+    {
+     "id": "u3",
+     "kind": "utterance",
+     "text": "המחלוקת היא בעדות שאי אתה יכול להזימה.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "answerer",
+       "surface": "קמיפלגי",
+       "resolution": "רב אחא בריה דרב איקא"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_6018bcbe0cd2c912c580",
+       "quote": "אלא בעדות שאי אתה יכול להזימה קמיפלגי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q1"
+      }
+     ]
+    },
+    {
+     "id": "c5",
+     "kind": "claim",
+     "text": "האוקימתא: הגנב הודה ונקב בשמות עדים, והזים את הראשונים; פלוני ופלוני באו והעידו.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "כגון",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [
+      "הגנב אמר שעשה בפני פלוני ופלוני, והם העידו"
+     ],
+     "evidence": [
+      {
+       "source_id": "seg_6018bcbe0cd2c912c580",
+       "quote": "כגון דאתו סהדי ואמרי ליה גנבת ואמר להו גנבתי וטבחתי ומכרתי מיהו לא בפניכם גנבתי אלא בפני פלוני ופלוני ואייתי סהדי ואזמינהו דלא באפייהו גנב ואתו פלוני ופלוני ואסהידו ביה דגנב וטבח ומכר"
+      }
+     ],
+     "relations": [
+      {
+       "type": "supports",
+       "target": "u3"
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "kind": "position",
+     "text": "רבנן: עדות שבאה על פי הגנב היא עדות שאי אתה יכול להזימה, ואינה עדות.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "דרבנן",
+       "resolution": "רבנן"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_d0b8ccbd20f773921f93",
+       "quote": "ובהא קמיפלגי דרבנן סברי הויא לה עדות שאי אתה יכול להזימה וכל עדות שאי אתה יכול להזימה לא הויא עדות"
+      }
+     ],
+     "relations": []
+    },
+    {
+     "id": "p6",
+     "kind": "position",
+     "text": "סומכוס: עדות שאי אתה יכול להזימה היא עדות.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "holder",
+       "surface": "וסומכוס",
+       "resolution": "סומכוס"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_cc12fbb8e2ba4ab1443d",
+       "quote": "וסומכוס סבר עדות שאי אתה יכול להזימה הויא עדות"
+      }
+     ],
+     "relations": [
+      {
+       "type": "alternative_to",
+       "target": "p5"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "kind": "question",
+     "text": "והרי קיבלנו שעדות שאי אתה יכול להזימה אינה עדות!",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "והא",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_5e16723952b06a0736f3",
+       "quote": "והא קיימא לן דעדות שאי אתה יכול להזימה לא הויא עדות"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "p6"
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "kind": "claim",
+     "text": "הכלל אמור כשאינם יודעים יום ושעה ואין כאן עדות כלל; כאן הם מסייעים לו.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "הני מילי",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_5e16723952b06a0736f3",
+       "quote": "הני מילי היכא דלא ידעי באיזה יום באיזה שעה דליכא לעדות כלל אבל הכא סיועי הוא דקא מסייעי ליה"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q5"
+      },
+      {
+       "type": "qualifies",
+       "target": "p6"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "kind": "question",
+     "text": "בדברי סומכוס העדים משלמים כפל, והרי הגנב מודה שגנב וחייב בקרן – מדוע כפל שלם?",
+     "origin": "source_explicit",
+     "status": "answered",
+     "roles": [
+      {
+       "role": "stam",
+       "surface": "אמר מר",
+       "resolution": "anonymous"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_666bf3bac4dbfc3fcb6b",
+       "quote": "אמר מר הן משלמין תשלומי כפל מדקא מודה דגנב קרן בעי שלומי"
+      }
+     ],
+     "relations": [
+      {
+       "type": "challenges",
+       "target": "p2"
+      }
+     ]
+    },
+    {
+     "id": "a1",
+     "kind": "attribution",
+     "text": "ר' אלעזר משמו של רב: שנה בנוסח אחר; הנוסח המתוקן מופיע בעמוד הבא.",
+     "origin": "source_explicit",
+     "status": "asserted",
+     "roles": [
+      {
+       "role": "quoted_authority",
+       "surface": "רב",
+       "resolution": "רב"
+      },
+      {
+       "role": "transmitter",
+       "surface": "רבי אלעזר",
+       "resolution": "רבי אלעזר"
+      }
+     ],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_666bf3bac4dbfc3fcb6b",
+       "quote": "אמר רבי אלעזר משמיה דרב תני"
+      }
+     ],
+     "relations": [
+      {
+       "type": "answers",
+       "target": "q6"
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "kind": "boundary",
+     "text": "התיקון נמשך ב-76a:1.",
+     "origin": "editorial_inference",
+     "status": "asserted",
+     "roles": [],
+     "conditions": [],
+     "evidence": [
+      {
+       "source_id": "seg_666bf3bac4dbfc3fcb6b",
+       "quote": "משמיה דרב תני"
+      }
+     ],
+     "relations": []
+    }
+   ],
+   "passes": {
+    "structure": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "b1",
+      "b2"
+     ]
+    },
+    "utterances": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "u1",
+      "u2",
+      "u3"
+     ]
+    },
+    "claims": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6"
+     ]
+    },
+    "attributions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "p2",
+      "a1"
+     ]
+    },
+    "questions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "q1",
+      "q2",
+      "q3",
+      "q4",
+      "q5",
+      "q6"
+     ]
+    },
+    "positions": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    "edges": {
+     "state": "completed",
+     "result": "records_found",
+     "rationale": "הרשומות של מעבר זה ביחידה מפורטות ברשימת האטומים.",
+     "atoms": [
+      "p2",
+      "q3",
+      "q4",
+      "c2",
+      "c3",
+      "u1",
+      "p4",
+      "c4",
+      "u2",
+      "u3",
+      "c5",
+      "p6",
+      "q5",
+      "c6",
+      "q6",
+      "a1"
+     ]
+    },
+    "reconciliation": {
+     "state": "completed",
+     "result": "none_found_after_pass",
+     "rationale": "15 קטעים נבדקו; בהצגות האוקימתות שם הדובר סתמי חוץ מרב אחא; המשך התירוץ ל-75b:22 מחוץ לקטע.",
+     "atoms": []
+    }
+   }
+  }
+ ]
+}
