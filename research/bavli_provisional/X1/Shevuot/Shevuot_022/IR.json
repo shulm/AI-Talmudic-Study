@@ -1,0 +1,1230 @@
+{
+  "source_sha256": "a3b0bb25746aa3683e9dd9da551b66670ab1fb57e1ac9c2bd1583d4aa984edd9",
+  "units": [
+    {
+      "id": "SH_X1_082",
+      "source_ids": [
+        "seg_9f22bf481d85366c3bd2",
+        "seg_74f137b5ec09ea6e995f",
+        "seg_2fc855528442b5dc8ca8",
+        "seg_13b8bc9116df5186076b",
+        "seg_bff850c0057c94f279eb",
+        "seg_5d3a528c14b90cb73c6e",
+        "seg_5ff9089576156a160aaa",
+        "seg_451c63c99b3d392cfcf1"
+      ],
+      "title_he": "השלמת פירוט הפת ופירוט משקים",
+      "summary_he": "קושיית תערובת משלימה את הדיון הקודם. בפירוט משקים מוצעים מצב של מונחים לפניו או הפצרת חבר.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b",
+          "kind": "boundary",
+          "text": "המשך ישיר ליחידהSH_X1_081: ההצעה שם עדיין נתונה לקושיית תערובת.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9f22bf481d85366c3bd2",
+              "quote": "ודלמא ע\"י תערובת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q_mix",
+          "kind": "question",
+          "text": "אולי הניסוח הקצר משמעו פת של תערובת?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9f22bf481d85366c3bd2",
+              "quote": "ודלמא ע\"י תערובת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "likewise",
+          "kind": "claim",
+          "text": "יכול היה לומר וכן של שעורים וכן של כוסמין; פת פת מלמד לחלק.",
+          "origin": "source_explicit",
+          "status": "confirmed_inference",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_74f137b5ec09ea6e995f",
+              "quote": "אימא וכן של שעורים וכן של כוסמין פת פת למה לי שמע מיניה לחלק:"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q_mix"
+            }
+          ]
+        },
+        {
+          "id": "q_drinks",
+          "kind": "question",
+          "text": "במשקים אולי פירוט יין שמן ודבש רק מוציא משקים אחרים?",
+          "origin": "source_explicit",
+          "status": "two_resolutions",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_2fc855528442b5dc8ca8",
+              "quote": "שבועה שלא אשתה ושתה משקין הרבה אינו חייב אלא אחת כו': בשלמא התם דאמרת מייתרא ליה פת פת לחיובא אלא הכא מאי הוה למימר דלמא למיפטר נפשיה ממשקין אחריני קאתי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "before_him",
+          "kind": "claim",
+          "text": "מונחים לפניו; יכול לומר שלא אשתה אלו.",
+          "origin": "source_explicit",
+          "status": "first_resolution_refined",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רב פפא",
+              "scope": "מונחים לפניו; יכול לומר שלא אשתה אלו."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_13b8bc9116df5186076b",
+              "quote": "אמר רב פפא הכא במונחין לפניו עסקינן שהיה לו לומר שבועה שלא אשתה אלו ודלמא אלו הוא דלא שתינא אחריני שתינא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q_these",
+          "kind": "question",
+          "text": "אולי אלו בלבד, ואחרים מאותו מין מותרים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_13b8bc9116df5186076b",
+              "quote": "אמר רב פפא הכא במונחין לפניו עסקינן שהיה לו לומר שבועה שלא אשתה אלו ודלמא אלו הוא דלא שתינא אחריני שתינא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "like",
+          "kind": "claim",
+          "text": "יכול לומר כגון אלו.",
+          "origin": "source_explicit",
+          "status": "intermediate_formulation",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bff850c0057c94f279eb",
+              "quote": "אלא דאמר שבועה דלא שתינא כגון אלו דלמא כגון אלו דלא שתינא בציר מהכי וטפי מהכי שתינא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers_initially",
+              "target": "q_these"
+            }
+          ]
+        },
+        {
+          "id": "q_amount",
+          "kind": "question",
+          "text": "אולי כגון אלו בכמות, ופחות או יותר מותרים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bff850c0057c94f279eb",
+              "quote": "אלא דאמר שבועה דלא שתינא כגון אלו דלמא כגון אלו דלא שתינא בציר מהכי וטפי מהכי שתינא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "kind",
+          "kind": "claim",
+          "text": "יכול לומר ממין אלו.",
+          "origin": "source_explicit",
+          "status": "intermediate_formulation",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5d3a528c14b90cb73c6e",
+              "quote": "אלא כגון דאמר שבועה שלא אשתה ממין אלו ודלמא מין אלו הוא דלא שתינא הא אינהו גופייהו שתינא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers_initially",
+              "target": "q_amount"
+            }
+          ]
+        },
+        {
+          "id": "q_objects",
+          "kind": "question",
+          "text": "אולי המין אסור ואלו עצמם מותרים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5d3a528c14b90cb73c6e",
+              "quote": "אלא כגון דאמר שבועה שלא אשתה ממין אלו ודלמא מין אלו הוא דלא שתינא הא אינהו גופייהו שתינא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "both",
+          "kind": "claim",
+          "text": "יכול לומר אלו ומיניהם.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5ff9089576156a160aaa",
+              "quote": "אימא שלא אשתה אלו ומינייהו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q_objects"
+            },
+            {
+              "type": "answers",
+              "target": "q_amount"
+            },
+            {
+              "type": "answers",
+              "target": "q_these"
+            },
+            {
+              "type": "answers",
+              "target": "q_drinks"
+            }
+          ]
+        },
+        {
+          "id": "invitation",
+          "kind": "claim",
+          "text": "חברו הפציר לשתות יין שמן ודבש; יכול להשיב שלא אשתה עמך, ולכן פירוטו מחלק.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רב אחא בריה דרב איקא",
+              "scope": "חברו הפציר לשתות יין שמן ודבש; יכול להשיב שלא אשתה עמך, ולכן פירוטו מחלק."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_451c63c99b3d392cfcf1",
+              "quote": "רב אחא בריה דרב איקא אמר במסרהב בו חבירו עסקינן דאמר לו בוא ושתה עמי יין ושמן ודבש דהיה לו לומר שבועה שלא אשתה עמך יין ושמן ודבש למה לי לחייב על כל אחת ואחת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q_drinks"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "b"
+          ]
+        },
+        "utterances": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "likewise",
+            "before_him",
+            "like",
+            "kind",
+            "both",
+            "invitation"
+          ]
+        },
+        "attributions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "before_him",
+            "invitation"
+          ]
+        },
+        "questions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "q_mix",
+            "q_drinks",
+            "q_these",
+            "q_amount",
+            "q_objects"
+          ]
+        },
+        "positions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        },
+        "reconciliation": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "SH_X1_083",
+      "source_ids": [
+        "seg_2d7bff4335b385738ce0",
+        "seg_319ec47506cc552286b6",
+        "seg_bf88a2ff0847f31472f2",
+        "seg_a48fc96e440ee04b052a",
+        "seg_2a1325305e517e102cc9"
+      ],
+      "title_he": "כלל ופרט בפקדון ובביטוי",
+      "summary_he": "מחלוקת אנונימית בין רב אחא ורבינא בפקדון אינה מועתקת לביטוי, משום מושבע ועומד.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b",
+          "kind": "boundary",
+          "text": "השוואה למשנת שבועת הפקדון.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_2d7bff4335b385738ce0",
+              "quote": "תנן התם תן לי חטין ושעורין וכוסמין שיש לי בידך שבועה שאין לך בידי כלום אינו חייב אלא אחת שבועה שאין לך בידי חטין ושעורין וכוסמין חייב על כל אחת ואחת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "deposit",
+          "kind": "position",
+          "text": "בתביעת חיטים שעורים וכוסמין: אין לך בידי כלום חייב אחת; פירוט המינים חייב על כל אחת.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "משנה מצוטטת",
+              "scope": "בתביעת חיטים שעורים וכוסמין: אין לך בידי כלום חייב אחת; פירוט המינים חייב על כל אחת."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_2d7bff4335b385738ce0",
+              "quote": "תנן התם תן לי חטין ושעורין וכוסמין שיש לי בידך שבועה שאין לך בידי כלום אינו חייב אלא אחת שבועה שאין לך בידי חטין ושעורין וכוסמין חייב על כל אחת ואחת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "perutah",
+          "kind": "position",
+          "text": "אפילו פרוטה מכולם מצטרפת.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רבי יוחנן",
+              "scope": "אפילו פרוטה מכולם מצטרפת."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_319ec47506cc552286b6",
+              "quote": "וא\"ר יוחנן אפי' פרוטה מכולם מצטרפת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "only_details",
+          "kind": "position",
+          "text": "חייב על הפרטים ולא על הכלל.",
+          "origin": "source_explicit",
+          "status": "unassigned_chad_amar",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "אחד מרב אחא ורבינא",
+              "scope": "חייב על הפרטים ולא על הכלל."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bf88a2ff0847f31472f2",
+              "quote": "פליגי בה רב אחא ורבינא חד אמר אפרטי מיחייב אכללי לא מיחייב וחד אמר אכללי נמי מיחייב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "also_general",
+          "kind": "position",
+          "text": "חייב גם על הכלל.",
+          "origin": "source_explicit",
+          "status": "unassigned_chad_amar",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "האחר מרב אחא ורבינא",
+              "scope": "חייב גם על הכלל."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bf88a2ff0847f31472f2",
+              "quote": "פליגי בה רב אחא ורבינא חד אמר אפרטי מיחייב אכללי לא מיחייב וחד אמר אכללי נמי מיחייב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q_here",
+          "kind": "question",
+          "text": "כאן בשבועת ביטוי מהו?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a48fc96e440ee04b052a",
+              "quote": "הכא מאי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "rava",
+          "kind": "claim",
+          "text": "בפקדון נשבע וחזר ונשבע חייב שתיים. כאן אם הכלל כבר מחייב, הפרטים הם שבועה על מושבע ועומד.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רבא",
+              "scope": "בפקדון נשבע וחזר ונשבע חייב שתיים. כאן אם הכלל כבר מחייב, הפרטים הם שבועה על מושבע ועומד."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_2a1325305e517e102cc9",
+              "quote": "אמר רבא הכי השתא התם מיחייב אכללא ומיחייב אפרטא דהא אי משתבע והדר משתבע מיחייב תרתי הכא אי סלקא דעתך איתא בכללא אפרטי אמאי מיחייב מושבע ועומד הוא:"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q_here"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "b"
+          ]
+        },
+        "utterances": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "rava"
+          ]
+        },
+        "attributions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "deposit",
+            "perutah",
+            "only_details",
+            "also_general",
+            "rava"
+          ]
+        },
+        "questions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "q_here"
+          ]
+        },
+        "positions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "deposit",
+            "perutah",
+            "only_details",
+            "also_general"
+          ]
+        },
+        "edges": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        },
+        "reconciliation": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "SH_X1_084",
+      "source_ids": [
+        "seg_a7abf24f772b5a6f2a63",
+        "seg_030625c09bfb9c63087a",
+        "seg_ea29749e2fc2adfbea53",
+        "seg_bbbe503461f286d20f5d",
+        "seg_f3d8dbe355c427a6bb30",
+        "seg_04a6afb563b78f700958",
+        "seg_663dee1103ad7363cd06",
+        "seg_4013a47e5619fd63d69a",
+        "seg_c08a839b35fac909a818",
+        "seg_1988e030aa83b51cca97",
+        "seg_51826262a9266075c95f",
+        "seg_c528b55b0e5f3ce30912",
+        "seg_9ff4586c8724db76688d",
+        "seg_284496d27b5bf576c329",
+        "seg_c1633095685216e68720"
+      ],
+      "title_he": "מאכל אסור וכולל",
+      "summary_he": "הסבר סתם ומפרש נבחן ונסוג בהמשך; נשמרות מסגרות ריש לקיש ורבי יוחנן וטעמי רבי שמעון.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b",
+          "kind": "boundary",
+          "text": "המשנה נבחנת מחדש מול אוכל שאינו ראוי.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a7abf24f772b5a6f2a63",
+              "quote": "שבועה שלא אוכל וכו': הא גופא קשיא אמרת שבועה שלא אוכל ואכל אוכלין שאין ראוין לאכילה ושתה משקין שאין ראוין לשתיה פטור והדר תני שבועה שלא אוכל ואכל נבילות וטריפות שקצים ורמשים חייב מאי שנא רישא דפטור ומאי שנא סיפא דחייב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q_conflict",
+          "kind": "question",
+          "text": "מדוע באינו ראוי פטור ובנבלות וכו׳ חייב?",
+          "origin": "source_explicit",
+          "status": "answer_revised_in_continuation",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a7abf24f772b5a6f2a63",
+              "quote": "שבועה שלא אוכל וכו': הא גופא קשיא אמרת שבועה שלא אוכל ואכל אוכלין שאין ראוין לאכילה ושתה משקין שאין ראוין לשתיה פטור והדר תני שבועה שלא אוכל ואכל נבילות וטריפות שקצים ורמשים חייב מאי שנא רישא דפטור ומאי שנא סיפא דחייב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "plain_explicit",
+          "kind": "claim",
+          "text": "רישא בסתם וסיפא במפרש.",
+          "origin": "source_explicit",
+          "status": "initial_resolution_revised_below",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_030625c09bfb9c63087a",
+              "quote": "הא לא קשיא רישא בסתם וסיפא במפרש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers_initially",
+              "target": "q_conflict"
+            }
+          ]
+        },
+        {
+          "id": "q_sinai",
+          "kind": "question",
+          "text": "גם במפרש, הרי מושבע מהר סיני!",
+          "origin": "source_explicit",
+          "status": "alternative_answers",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ea29749e2fc2adfbea53",
+              "quote": "מפרש נמי גופיה תיקשי אמאי מושבע מהר סיני הוא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "includes",
+          "kind": "claim",
+          "text": "כולל מותרים עם אסורים.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רב ושמואל ורבי יוחנן",
+              "scope": "כולל מותרים עם אסורים."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bbbe503461f286d20f5d",
+              "quote": "רב ושמואל ורבי יוחנן דאמרי בכולל דברים המותרין עם דברים האסורין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q_sinai"
+            }
+          ]
+        },
+        {
+          "id": "small",
+          "kind": "claim",
+          "text": "מפרש חצי שיעור לחכמים או סתם לרבי עקיבא.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "ריש לקיש",
+              "scope": "מפרש חצי שיעור לחכמים או סתם לרבי עקיבא."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f3d8dbe355c427a6bb30",
+              "quote": "וריש לקיש אמר אי אתה מוצא אלא אי במפרש חצי שיעור ואליבא דרבנן אי בסתם אליבא דרבי עקיבא דאמר אדם אוסר עצמו בכל שהוא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q_sinai"
+            }
+          ]
+        },
+        {
+          "id": "q_lakish",
+          "kind": "question",
+          "text": "רבי יוחנן מעמיד כדברי הכול; מדוע ריש לקיש אינו מעמיד כמותו?",
+          "origin": "source_explicit",
+          "status": "answered_across_amud",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_04a6afb563b78f700958",
+              "quote": "בשלמא רבי יוחנן לא אמר כריש לקיש דמוקים לה למתניתין כדברי הכל אלא ר\"ל מאי טעמא לא אמר כר' יוחנן"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "start",
+          "kind": "utterance",
+          "text": "כי אמרינן איסור כולל — פתיחת התשובה הנמשכת.",
+          "origin": "source_explicit",
+          "status": "cross_amud_continuation",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_663dee1103ad7363cd06",
+              "quote": "אמר לך כי אמרינן איסור כולל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "automatic",
+          "kind": "claim",
+          "text": "כולל נאמר באיסור הבא מאליו ולא באיסור הבא על ידי עצמו.",
+          "origin": "source_explicit",
+          "status": "dialectical_reply_for_resh_lakish",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4013a47e5619fd63d69a",
+              "quote": "באיסור הבא מאליו באיסור הבא על ידי עצמו לא אמרינן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q_lakish"
+            }
+          ]
+        },
+        {
+          "id": "q_shimon",
+          "kind": "question",
+          "text": "לריש לקיש רבי שמעון פוטר כי גם כלשהו אסור; לרבי יוחנן מדוע פוטר?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c08a839b35fac909a818",
+              "quote": "בשלמא לריש לקיש משום הכי קא פטר רבי שמעון דתניא רבי שמעון אומר כל שהוא למכות ולא אמרו כזית אלא לקרבן אלא לרבי יוחנן מאי טעמא דרבי שמעון דפטר"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "no_inclusive",
+          "kind": "claim",
+          "text": "רבי שמעון אינו מקבל איסור כולל; כדבריו שאוכל נבלה ביום הכיפורים פטור.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1988e030aa83b51cca97",
+              "quote": "מידי הוא טעמא אלא משום איסור כולל רבי שמעון לטעמיה דלית ליה איסור כולל דתניא רבי שמעון אומר האוכל נבילה ביוה\"כ פטור"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q_shimon"
+            }
+          ]
+        },
+        {
+          "id": "q_yes",
+          "kind": "question",
+          "text": "לרבי יוחנן כיצד השבועה אפשרית בהן, שיאכל דבר אסור?",
+          "origin": "source_explicit",
+          "status": "answered_by_reframing",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_51826262a9266075c95f",
+              "quote": "בשלמא לריש לקיש משכחת לה בלאו והן אלא לר' יוחנן בשלמא לאו משכחת לה אלא הן היכי משכחת לה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "dust",
+          "kind": "claim",
+          "text": "אלא כדרבא: שלא אוכל ואכל עפר פטור.",
+          "origin": "source_explicit",
+          "status": "reframing_of_initial_comparison",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c528b55b0e5f3ce30912",
+              "quote": "אלא כדרבא דאמר רבא שבועה שלא אוכל ואכל עפר פטור"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q_yes"
+            },
+            {
+              "type": "revises",
+              "target": "plain_explicit"
+            }
+          ]
+        },
+        {
+          "id": "explanation",
+          "kind": "claim",
+          "text": "שטיינזלץ מפרש שחוזרים לסתם בשני המקרים: עפר אינו אוכל; נבלה ראויה מצד עצמה, ולכן סתם כולל גם היתר ואיסור.",
+          "origin": "commentary_attributed",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "שטיינזלץ",
+              "scope": "שטיינזלץ מפרש שחוזרים לסתם בשני המקרים: עפר אינו אוכל; נבלה ראויה מצד עצמה, ולכן סתם כולל גם היתר ואיסור."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c528b55b0e5f3ce30912",
+              "quote": "אלא כדרבא דאמר רבא שבועה שלא אוכל ואכל עפר פטור"
+            }
+          ],
+          "relations": [
+            {
+              "type": "explains",
+              "target": "dust"
+            }
+          ],
+          "commentary_ref": "Steinsaltz on Shevuot 24a:5; William Davidson Edition - Hebrew; sha256 5fadda6058909cdebce5bde33b4bf010fc3ff3b7f09c78429d98a61130e53533"
+        },
+        {
+          "id": "mari",
+          "kind": "claim",
+          "text": "קונם אשתו אם אכל ואכל נבלות אוסר אותה — ראיה שאכילת איסור אכילה.",
+          "origin": "source_explicit",
+          "status": "proof_challenged",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רב מרי",
+              "scope": "קונם אשתו אם אכל ואכל נבלות אוסר אותה — ראיה שאכילת איסור אכילה."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9ff4586c8724db76688d",
+              "quote": "אמר רב מרי אף אנן נמי תנינא קונם אשתי נהנית לי אם אכלתי היום ואכל נבילות וטריפות שקצים ורמשים הרי אשתו אסורה לו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "before",
+          "kind": "claim",
+          "text": "שם אכל תחילה ואחר כך נשבע.",
+          "origin": "source_explicit",
+          "status": "beginning_of_distinction",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_284496d27b5bf576c329",
+              "quote": "הכי השתא התם כיון דמעיקרא אכל והדר אשתבע ליה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "valued",
+          "kind": "claim",
+          "text": "שם החשיב את האכילה; כאן לא החשיבה.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c1633095685216e68720",
+              "quote": "חשובי אחשביה אלא הכא מי אחשביה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "limits_proof",
+              "target": "mari"
+            },
+            {
+              "type": "completes",
+              "target": "before"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "b"
+          ]
+        },
+        "utterances": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "start"
+          ]
+        },
+        "claims": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "plain_explicit",
+            "includes",
+            "small",
+            "automatic",
+            "no_inclusive",
+            "dust",
+            "explanation",
+            "mari",
+            "before",
+            "valued"
+          ]
+        },
+        "attributions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "includes",
+            "small",
+            "explanation",
+            "mari"
+          ]
+        },
+        "questions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "q_conflict",
+            "q_sinai",
+            "q_lakish",
+            "q_shimon",
+            "q_yes"
+          ]
+        },
+        "positions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        },
+        "reconciliation": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "SH_X1_085",
+      "source_ids": [
+        "seg_a6415676b80bd7a62050",
+        "seg_ee31f780decd5810211d",
+        "seg_38dfb066ae05f3d9925c",
+        "seg_83839ac8d2b69efa22a3",
+        "seg_a0ca38ce084e10103ebd",
+        "seg_ec4c683aba478fd0a48b"
+      ],
+      "title_he": "כולל ומוסיף בשבועה שנייה",
+      "summary_he": "הסבר מחלוקת כולל, והחלת שבועה על תאנים מכוח ענבים לפי המקבל כולל.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b",
+          "kind": "boundary",
+          "text": "הכללה עיונית ודוגמה בשתי שבועות.",
+          "origin": "editorial_inference",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a6415676b80bd7a62050",
+              "quote": "אמר רבא מאי טעמא דמאן דאית ליה איסור כולל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q_reason",
+          "kind": "question",
+          "text": "מה טעם המקבל איסור כולל?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רבא",
+              "scope": "מה טעם המקבל איסור כולל?"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a6415676b80bd7a62050",
+              "quote": "אמר רבא מאי טעמא דמאן דאית ליה איסור כולל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "mosif",
+          "kind": "claim",
+          "text": "כדין איסור מוסיף.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ee31f780decd5810211d",
+              "quote": "מידי דהוה אאיסור מוסיף"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q_reason"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "kind": "claim",
+          "text": "הפוטר מבחין: מוסיף באותה חתיכה, לא בשתי חתיכות.",
+          "origin": "source_explicit",
+          "status": "anonymous_explanation",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "בעל השיטה הפוטרת",
+              "scope": "הפוטר מבחין: מוסיף באותה חתיכה, לא בשתי חתיכות."
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_38dfb066ae05f3d9925c",
+              "quote": "ומאן דפטר דלית ליה כי אמר איסור מוסיף בחדא חתיכה בשתי חתיכות לא אמרי'"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "figs",
+          "kind": "position",
+          "text": "למקבל כולל, נשבע שלא אוכל תאנים ואחר כך תאנים וענבים: מתוך שחל על ענבים חל על תאנים.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [
+            {
+              "role": "holder_or_speaker",
+              "surface": "רבא",
+              "scope": "למקבל כולל, נשבע שלא אוכל תאנים ואחר כך תאנים וענבים: מתוך שחל על ענבים חל על תאנים."
+            }
+          ],
+          "conditions": [
+            "למאן דאית ליה איסור כולל"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_83839ac8d2b69efa22a3",
+              "quote": "ואמר רבא למאן דאית ליה איסור כולל אמר שבועה שלא אוכל תאנים וחזר ואמר שבועה שלא אוכל תאנים וענבים מיגו דחייל אענבים חייל נמי אתאנים"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q_obvious",
+          "kind": "question",
+          "text": "פשיטא!",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a0ca38ce084e10103ebd",
+              "quote": "פשיטא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "self_created",
+          "kind": "claim",
+          "text": "החידוש שלא מגבילים כולל לאיסור מאליו, אלא גם הבא מעצמו.",
+          "origin": "source_explicit",
+          "status": "provisional",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ec4c683aba478fd0a48b",
+              "quote": "מהו דתימא איסור הבא מאליו אמרינן איסור הבא מעצמו לא אמרינן קמ\"ל:"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q_obvious"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "b"
+          ]
+        },
+        "utterances": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "mosif",
+            "other",
+            "self_created"
+          ]
+        },
+        "attributions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "q_reason",
+            "other",
+            "figs"
+          ]
+        },
+        "questions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "q_reason",
+            "q_obvious"
+          ]
+        },
+        "positions": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": [
+            "figs"
+          ]
+        },
+        "edges": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        },
+        "reconciliation": {
+          "state": "abstained",
+          "result": "unresolved",
+          "rationale": "Provisional sugya extraction; canonical exhaustive pass and independent qualification remain unclaimed.",
+          "atoms": []
+        }
+      }
+    }
+  ]
+}
