@@ -1,0 +1,1713 @@
+{
+  "source_sha256": "dd24d48aef18159564471380f7ba200302cc9889b22380aef724d2fb086a9d38",
+  "units": [
+    {
+      "id": "Berakhot_043_u01",
+      "title_he": "קושיה על נובלות",
+      "summary_he": "לפי תמרי זיקא מובנים שני הלשונות; לפי בושלי כמרא — קשיא.",
+      "source_read": true,
+      "source_ids": [
+        "seg_d8c23e678a84e5946c6a"
+      ],
+      "atoms": [
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "לפי תמרי זיקא מובן שינוי הלשון בין המשניות.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d8c23e678a84e5946c6a",
+              "quote": "בשלמא למ\"ד תמרי דזיקא היינו דהכא קרי לה נובלות סתמא והתם קרי לה תמרה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "לפי בושלי כמרא, היה צריך לשון אחת; נשאר ״קשיא״.",
+          "origin": "source_explicit",
+          "status": "open_teiku",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d8c23e678a84e5946c6a",
+              "quote": "אלא למ\"ד בושלי כמרא ניתני אידי ואידי נובלות תמרה או אידי ואידי נובלות סתמא קשיא:"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c1"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "היחידה נפתחת ונסגרת בתוך הקטעים שלה; אין המשך מעבר לגבולות הטעון סימון.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שיחה ישירה; שקלא וטריא סתמית.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הטענות, הדינים והמסקנות.",
+          "atoms": [
+            "c1"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שרשרת מסירה בקטע זה; שקלא וטריא סתמית בלבד.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה למענה או סומנה כפתוחה.",
+          "atoms": [
+            "q1"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין עמדות חדשות; הדעות נרשמו ביחידה הקודמת.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו קשרי הטיעון בין האטומים.",
+          "atoms": [
+            "q1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקרא 41a:1 מול האטומים; מסומן כקשיא ולא כתיקו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Berakhot_043_u02",
+      "title_he": "מחלוקת ר' יהודה וחכמים בקדימה",
+      "summary_he": "עולא: רק בברכות שוות; קושיה מברייתת צנון וזית ותירוצה בחסורי מחסרא.",
+      "source_read": true,
+      "source_ids": [
+        "seg_dbb0a75db948dfbfb114",
+        "seg_3238c2bcc0e5ac43487a",
+        "seg_c980c3b34241021c319d",
+        "seg_57b5960ccb50180756d9"
+      ],
+      "atoms": [
+        {
+          "id": "a1",
+          "kind": "attribution",
+          "text": "עולא: המחלוקת בברכות שוות — שבעה מול חביב.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "אמר עולא",
+              "resolution": "עולא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_dbb0a75db948dfbfb114",
+              "quote": "אמר עולא מחלוקת בשברכותיהן שוות דרבי יהודה סבר מין שבעה עדיף ורבנן סברי מין חביב עדיף"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "בברכות שונות, לדברי הכל מברך על כל אחד.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "עולא",
+              "resolution": "עולא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_dbb0a75db948dfbfb114",
+              "quote": "אבל בשאין ברכותיהן שוות ד\"ה מברך על זה וחוזר ומברך על זה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "ברייתא: מברך על הצנון ופוטר את הזית.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מיתיבי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3238c2bcc0e5ac43487a",
+              "quote": "מיתיבי היו לפניו צנון וזית מברך על הצנון ופוטר את הזית"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c2"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "מדובר כשהצנון עיקר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3238c2bcc0e5ac43487a",
+              "quote": "הב\"ע כשהצנון עיקר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "אם כן, וכי ר' יהודה אינו סובר שהעיקר פוטר את הטפלה?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "ר' יהודה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c980c3b34241021c319d",
+              "quote": "אי הכי אימא סיפא ר' יהודה אומר מברך על הזית שהזית ממין שבעה לית ליה לר' יהודה הא דתנן כל שהוא עיקר ועמו טפלה מברך על העיקר ופוטר את הטפלה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c3"
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "kind": "attribution",
+          "text": "ר' יהודה: אם הזית בא מחמת הצנון, הצנון פוטר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבי יהודה אומר",
+              "resolution": "רבי יהודה"
+            },
+            {
+              "role": "tanna",
+              "surface": "והתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c980c3b34241021c319d",
+              "quote": "והתניא רבי יהודה אומר אם מחמת צנון בא הזית מברך על הצנון ופוטר את הזית"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "kind": "claim",
+          "text": "חסרה לשון: בעיקר הכל מודים, והמחלוקת בדבר אחר.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_57b5960ccb50180756d9",
+              "quote": "לעולם בצנון עיקר עסקינן וכי פליגי רבי יהודה ורבנן במילתא אחריתי פליגי וחסורי מחסרא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "kind": "claim",
+          "text": "כשאין עיקר, מברך על כל אחד.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_57b5960ccb50180756d9",
+              "quote": "בד\"א כשהצנון עיקר אבל אין הצנון עיקר ד\"ה מברך על זה וחוזר ומברך על זה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c4"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "בשני מינים שווים בברכה: על איזה שירצה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "",
+              "resolution": ""
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_57b5960ccb50180756d9",
+              "quote": "ושני מינין בעלמא שברכותיהן שוות מברך על איזה מהן שירצה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ר' יהודה: על הזית, שהוא ממין שבעה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבי יהודה אומר",
+              "resolution": "רבי יהודה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_57b5960ccb50180756d9",
+              "quote": "רבי יהודה אומר מברך על הזית שהזית ממין שבעה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "היחידה נפתחת ונסגרת בתוך הקטעים שלה; אין המשך מעבר לגבולות הטעון סימון.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שיחה ישירה; ברייתות ושקלא וטריא.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הטענות, הדינים והמסקנות.",
+          "atoms": [
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשראות הייחוס והנוסחים החלופיים המפורשים.",
+          "atoms": [
+            "a1",
+            "a2"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה למענה או סומנה כפתוחה.",
+          "atoms": [
+            "q2",
+            "q3"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו עמדות החולקים.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו קשרי הטיעון בין האטומים.",
+          "atoms": [
+            "c2",
+            "q2",
+            "c3",
+            "q3",
+            "a2",
+            "c4",
+            "c5",
+            "p1",
+            "p2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו 41a:2-5 מול האטומים; כל שלב מיוצג.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Berakhot_043_u03",
+      "title_he": "ר' אמי ור' יצחק נפחא: היקף המחלוקת",
+      "summary_he": "אף בברכות שונות; להקדים; סדר הפסוק; ושיטת ר' חנן.",
+      "source_read": true,
+      "source_ids": [
+        "seg_361b714ce3dcea32f2ed",
+        "seg_8eb4a276d150c34cd4c2",
+        "seg_5326212919f0545fec62",
+        "seg_663fe4d24dc25ef43023"
+      ],
+      "atoms": [
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "אחד מהם: המחלוקת בברכות שוות בלבד.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבי אמי ורבי יצחק נפחא",
+              "resolution": "רבי אמי ורבי יצחק נפחא"
+            },
+            {
+              "role": "tanna",
+              "surface": "חד אמר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_361b714ce3dcea32f2ed",
+              "quote": "פליגי בה רבי אמי ורבי יצחק נפחא חד אמר מחלוקת בשברכותיהן שוות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p4"
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "position",
+          "text": "והשני: אף בברכות שונות.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "וחד אמר",
+              "resolution": "וחד אמר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_361b714ce3dcea32f2ed",
+              "quote": "וחד אמר אף בשאין ברכותיהן שוות נמי מחלוקת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "אין ידוע מי מן השניים אמר איזו דעה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_361b714ce3dcea32f2ed",
+              "quote": "רבי אמי ורבי יצחק נפחא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "בברכות שונות יש שתי ברכות; במה חולקים?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8eb4a276d150c34cd4c2",
+              "quote": "אלא למאן דאמר בשאין ברכותיהן שוות פליגי במאי פליגי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p4"
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "kind": "attribution",
+          "text": "ר' ירמיה: בדבר איזו קודמת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "א\"ר ירמיה",
+              "resolution": "רבי ירמיה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8eb4a276d150c34cd4c2",
+              "quote": "א\"ר ירמיה להקדים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q4"
+            }
+          ]
+        },
+        {
+          "id": "a4",
+          "kind": "attribution",
+          "text": "רב יוסף (או ר' יצחק): סדר הפסוק קובע קדימה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "דאמר רב יוסף",
+              "resolution": "רב יוסף"
+            },
+            {
+              "role": "holder",
+              "surface": "ואיתימא רבי יצחק",
+              "resolution": "רבי יצחק"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5326212919f0545fec62",
+              "quote": "דאמר רב יוסף ואיתימא רבי יצחק כל המוקדם בפסוק זה מוקדם לברכה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a3"
+            }
+          ]
+        },
+        {
+          "id": "c6",
+          "kind": "claim",
+          "text": "הפסוק המונה את שבעת המינים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רב יוסף",
+              "resolution": "רב יוסף"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5326212919f0545fec62",
+              "quote": "שנאמר (דברים ח, ח) ארץ חטה ושעורה וגפן ותאנה ורמון ארץ זית שמן ודבש"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a4"
+            }
+          ]
+        },
+        {
+          "id": "a5",
+          "kind": "attribution",
+          "text": "ר' חנן: הפסוק כולו לשיעורים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "א\"ר חנן",
+              "resolution": "רבי חנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_663fe4d24dc25ef43023",
+              "quote": "ופליגא דרבי חנן דא\"ר חנן כל הפסוק כולו לשיעורין נאמר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "a4"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "היחידה נפתחת ונסגרת בתוך הקטעים שלה; אין המשך מעבר לגבולות הטעון סימון.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שיחה ישירה; מימרות ושקלא וטריא בלבד.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הטענות, הדינים והמסקנות.",
+          "atoms": [
+            "c6"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשראות הייחוס והנוסחים החלופיים המפורשים.",
+          "atoms": [
+            "a3",
+            "a4",
+            "a5"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה למענה או סומנה כפתוחה.",
+          "atoms": [
+            "q4"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו עמדות החולקים.",
+          "atoms": [
+            "p3",
+            "p4"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו קשרי הטיעון בין האטומים.",
+          "atoms": [
+            "p3",
+            "p4",
+            "q4",
+            "a3",
+            "a4",
+            "c6",
+            "a5"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו 41a:6-9 מול האטומים; כל חלק מיוצג.",
+          "atoms": [
+            "x1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_043_u04",
+      "title_he": "שיעורים מן הפסוק",
+      "summary_he": "כל מין לשיעור: חטה, שעורה, גפן, תאנה, רמון, זית, דבש; ואסמכתא.",
+      "source_read": true,
+      "source_ids": [
+        "seg_d38b08c2361faa8fbc81",
+        "seg_e6ee6f6e08c720cb0439",
+        "seg_94a9602fde0de1d8f2c6",
+        "seg_8218d89a338300cf6b39",
+        "seg_cb78c33f4e347db76fa2",
+        "seg_1d9ee465ba14c5c345c3"
+      ],
+      "atoms": [
+        {
+          "id": "a6",
+          "kind": "attribution",
+          "text": "חטה: אכילת פרס בבית המנוגע.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבי חנן",
+              "resolution": "רבי חנן"
+            },
+            {
+              "role": "tanna",
+              "surface": "דתנן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d38b08c2361faa8fbc81",
+              "quote": "חטה דתנן הנכנס לבית המנוגע וכליו על כתפיו וסנדליו וטבעותיו בידיו הוא והן טמאין מיד היה לבוש כליו וסנדליו ברגליו וטבעותיו באצבעותיו הוא טמא מיד והן טהורין עד שישהא בכדי אכילת פרס פת חטין ולא פת שעורין מיסב ואוכלן בלפתן"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a7",
+          "kind": "attribution",
+          "text": "שעורה: עצם כשעורה מטמא במגע ובמשא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "דתנן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e6ee6f6e08c720cb0439",
+              "quote": "שעורה דתנן עצם כשעורה מטמא במגע ובמשא ואינו מטמא באהל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a6"
+            }
+          ]
+        },
+        {
+          "id": "c7",
+          "kind": "claim",
+          "text": "גפן — רביעית לנזיר; תאנה — גרוגרת בשבת; רימון — כלי בעלי בתים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבי חנן",
+              "resolution": "רבי חנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_94a9602fde0de1d8f2c6",
+              "quote": "גפן כדי רביעית יין לנזיר תאנה כגרוגרת להוצאת שבת רמון כדתנן כל כלי בעלי בתים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a6"
+            }
+          ]
+        },
+        {
+          "id": "c8",
+          "kind": "claim",
+          "text": "שיעור נקב כלי בעלי בתים כרימונים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבי חנן",
+              "resolution": "רבי חנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_8218d89a338300cf6b39",
+              "quote": "שיעורן כרמונים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c7"
+            }
+          ]
+        },
+        {
+          "id": "a8",
+          "kind": "attribution",
+          "text": "ר' יוסי בר' חנינא: שיעורי הארץ כזיתים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "אמר ר' יוסי ברבי חנינא",
+              "resolution": "רבי יוסי ברבי חנינא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cb78c33f4e347db76fa2",
+              "quote": "אמר ר' יוסי ברבי חנינא ארץ שכל שיעוריה כזיתים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c7"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "question",
+          "text": "והרי יש שיעורים אחרים!",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cb78c33f4e347db76fa2",
+              "quote": "כל שיעוריה סלקא דעתך והא איכא הנך דאמרן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "a8"
+            }
+          ]
+        },
+        {
+          "id": "c9",
+          "kind": "claim",
+          "text": "אלא ״רוב שיעוריה״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cb78c33f4e347db76fa2",
+              "quote": "אלא ארץ שרוב שיעוריה כזיתים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q5"
+            }
+          ]
+        },
+        {
+          "id": "c10",
+          "kind": "claim",
+          "text": "דבש — ככותבת הגסה ביום הכיפורים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רבי חנן",
+              "resolution": "רבי חנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1d9ee465ba14c5c345c3",
+              "quote": "דבש ככותבת הגסה ביום הכפורים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "c7"
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "question",
+          "text": "והדעה האחרת — מה תדרוש?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1d9ee465ba14c5c345c3",
+              "quote": "ואידך"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c11",
+          "kind": "claim",
+          "text": "השיעורים אינם כתובים; מדרבנן, והפסוק אסמכתא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1d9ee465ba14c5c345c3",
+              "quote": "הני שיעורין בהדיא מי כתיבי אלא מדרבנן וקרא אסמכתא בעלמא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q6"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "היחידה נפתחת ונסגרת בתוך הקטעים שלה; אין המשך מעבר לגבולות הטעון סימון.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שיחה ישירה; מימרות ומשניות ושקלא וטריא.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הטענות, הדינים והמסקנות.",
+          "atoms": [
+            "c7",
+            "c8",
+            "c9",
+            "c10",
+            "c11"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשראות הייחוס והנוסחים החלופיים המפורשים.",
+          "atoms": [
+            "a6",
+            "a7",
+            "a8"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה למענה או סומנה כפתוחה.",
+          "atoms": [
+            "q5",
+            "q6"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין מחלוקת נוספת בקטעים אלו.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו קשרי הטיעון בין האטומים.",
+          "atoms": [
+            "a7",
+            "c7",
+            "c8",
+            "a8",
+            "q5",
+            "c9",
+            "c10",
+            "c11"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו 41a:10-41b:3 מול האטומים; כל שיעור מיוצג.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Berakhot_043_u05",
+      "title_he": "רב חסדא ורב המנונא בסעודה",
+      "summary_he": "על מה מברכים קודם: ״ארץ״ הסמוכה.",
+      "source_read": true,
+      "source_ids": [
+        "seg_aa426f06aa9438b8defe",
+        "seg_c28a8507251e664653d0"
+      ],
+      "atoms": [
+        {
+          "id": "c12",
+          "kind": "claim",
+          "text": "רב המנונא בירך על התמרים קודם.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "narrator",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_aa426f06aa9438b8defe",
+              "quote": "רב חסדא ורב המנונא הוו יתבי בסעודתא אייתו לקמייהו תמרי ורמוני שקל רב המנונא בריך אתמרי ברישא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "רב חסדא: וכי אינך סובר את סדר הפסוק?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר ליה רב חסדא",
+              "resolution": "רב חסדא"
+            },
+            {
+              "role": "addressee",
+              "surface": "מר",
+              "resolution": "רב המנונא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_aa426f06aa9438b8defe",
+              "quote": "לא סבירא ליה מר להא דאמר רב יוסף ואיתימא ר' יצחק כל המוקדם בפסוק זה קודם לברכה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c12"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "רב המנונא: התמר שני ל״ארץ״ והרימון חמישי.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר ליה",
+              "resolution": "רב המנונא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c28a8507251e664653d0",
+              "quote": "זה שני לארץ וזה חמישי לארץ"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "רב חסדא: מי יתן לנו רגלי ברזל ונשמשך.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר ליה",
+              "resolution": "רב חסדא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c28a8507251e664653d0",
+              "quote": "מאן יהיב לן נגרי דפרזלא ונשמעינך:"
+            }
+          ],
+          "relations": [
+            {
+              "type": "refutes",
+              "target": "u2"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "היחידה נפתחת ונסגרת בתוך הקטעים שלה; אין המשך מעבר לגבולות הטעון סימון.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל פסוקית דוברת נרשמה עם קולה.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הטענות, הדינים והמסקנות.",
+          "atoms": [
+            "c12"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שרשרת מסירה מלבד זו המוזכרת במבע.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שאלה סתמית; קושיית רב חסדא נרשמה כמבע.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין מחלוקת פורמלית בקטע זה; מעשה בין שני אמוראים.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו קשרי הטיעון בין האטומים.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו 41b:4-5 מול האטומים.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Berakhot_043_u06",
+      "title_he": "ברכה על פירות בסעודה",
+      "summary_he": "רב הונא ורב נחמן מול רב ששת; ר' חייא; הלכתא דרב פפא; בן זומא ויין.",
+      "source_read": true,
+      "source_ids": [
+        "seg_336f53e2fc8096fa1272",
+        "seg_c427bd72cb632bbc682f",
+        "seg_454465ad3c5c4571a6b7"
+      ],
+      "atoms": [
+        {
+          "id": "p5",
+          "kind": "position",
+          "text": "רב הונא: תאנים וענבים בסעודה — ברכה לפניהם בלבד.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אמר רב הונא",
+              "resolution": "רב הונא"
+            },
+            {
+              "role": "tanna",
+              "surface": "איתמר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_336f53e2fc8096fa1272",
+              "quote": "אמר רב הונא טעונים ברכה לפניהם ואין טעונים ברכה לאחריהם"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p7"
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "position",
+          "text": "רב נחמן: כן.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אמר רב נחמן",
+              "resolution": "רב נחמן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_336f53e2fc8096fa1272",
+              "quote": "וכן אמר רב נחמן טעונים ברכה לפניהם ואין טעונים ברכה לאחריהם"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p5"
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "position",
+          "text": "רב ששת: אף לאחריהם.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ורב ששת אמר",
+              "resolution": "רב ששת"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_336f53e2fc8096fa1272",
+              "quote": "ורב ששת אמר טעונין ברכה בין לפניהם בין לאחריהם"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p5"
+            }
+          ]
+        },
+        {
+          "id": "c13",
+          "kind": "claim",
+          "text": "רק פת הבאה בכיסנין יוצאת מן הכלל.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רב ששת",
+              "resolution": "רב ששת"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_336f53e2fc8096fa1272",
+              "quote": "שאין לך דבר שטעון ברכה לפניו ואין טעון ברכה לאחריו אלא פת הבאה בכסנין בלבד"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p7"
+            }
+          ]
+        },
+        {
+          "id": "a9",
+          "kind": "attribution",
+          "text": "ר' חייא: הפת פוטרת כל מאכל והיין כל משקה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "א\"ר חייא",
+              "resolution": "רבי חייא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_336f53e2fc8096fa1272",
+              "quote": "ופליגא דר' חייא דא\"ר חייא פת פוטרת כל מיני מאכל ויין פוטר כל מיני משקים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p5"
+            },
+            {
+              "type": "challenges",
+              "target": "p7"
+            }
+          ]
+        },
+        {
+          "id": "a10",
+          "kind": "attribution",
+          "text": "רב פפא: מחמת הסעודה — בלא ברכה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "אמר רב פפא",
+              "resolution": "רב פפא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c427bd72cb632bbc682f",
+              "quote": "אמר רב פפא הלכתא דברים הבאים מחמת הסעודה בתוך הסעודה אין טעונים ברכה לא לפניהם ולא לאחריהם"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c14",
+          "kind": "claim",
+          "text": "שלא מחמתה — לפניהם; לאחר הסעודה — לפניהם ולאחריהם.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "רב פפא",
+              "resolution": "רב פפא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c427bd72cb632bbc682f",
+              "quote": "ושלא מחמת הסעודה בתוך הסעודה טעונים ברכה לפניהם ואין טעונים ברכה לאחריהם לאחר הסעודה טעונים ברכה בין לפניהם בין לאחריהם"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a10"
+            }
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "question",
+          "text": "מדוע מה שבא מחמת הסעודה פטור מברכה?",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "שאלו את בן זומא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_454465ad3c5c4571a6b7",
+              "quote": "שאלו את בן זומא מפני מה אמרו דברים הבאים מחמת הסעודה בתוך הסעודה אינם טעונים ברכה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a11",
+          "kind": "attribution",
+          "text": "בן זומא: הפת פוטרתם.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "אמר להם",
+              "resolution": "בן זומא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_454465ad3c5c4571a6b7",
+              "quote": "אמר להם הואיל ופת פוטרתן"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q7"
+            }
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "question",
+          "text": "אם כן גם היין יפטר בפת.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_454465ad3c5c4571a6b7",
+              "quote": "אי הכי יין נמי נפטריה פת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "a11"
+            }
+          ]
+        },
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "התשובה נמשכת ב-42a:1.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_454465ad3c5c4571a6b7",
+              "quote": "שאני יין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q8"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנו גבולות היחידה והמשכה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין שיחה ישירה מעבר לשאלה לבן זומא ותשובתו.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו הטענות, הדינים והמסקנות.",
+          "atoms": [
+            "c13",
+            "c14"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו שרשראות הייחוס והנוסחים החלופיים המפורשים.",
+          "atoms": [
+            "a9",
+            "a10",
+            "a11"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה למענה או סומנה כפתוחה.",
+          "atoms": [
+            "q7",
+            "q8"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו עמדות החולקים.",
+          "atoms": [
+            "p5",
+            "p6",
+            "p7"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו קשרי הטיעון בין האטומים.",
+          "atoms": [
+            "p5",
+            "p6",
+            "p7",
+            "c13",
+            "a9",
+            "c14",
+            "a11",
+            "q8",
+            "b1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו 41b:6-8 מול האטומים; המשך 41b:8 ב-42a.",
+          "atoms": []
+        }
+      }
+    }
+  ]
+}
