@@ -1,0 +1,1646 @@
+{
+  "source_sha256": "dd24d48aef18159564471380f7ba200302cc9889b22380aef724d2fb086a9d38",
+  "units": [
+    {
+      "id": "Berakhot_075_u01",
+      "source_ids": [
+        "seg_526b42d0511f7f6ac1d7"
+      ],
+      "title_he": "ברכת החמה בתקופתה",
+      "summary_he": "ברייתא קובעת ברכת עושה בראשית על ראיית החמה, הלבנה, הכוכבים והמזלות במצבם התקין, ואביי מזהה את הזמן של החמה בתקופתה במחזור בן עשרים ושמונה שנים.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "הסוגיה ממשיכה את ברכות הראייה מסוף עמוד נט ע״א (רקיע בטהרתו) ועוברת לגרמי השמים.",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b23a1746ff36668ed8eb",
+              "quote": "מיום שחרב בהמ\"ק לא נראית רקיע"
+            },
+            {
+              "source_id": "seg_526b42d0511f7f6ac1d7",
+              "quote": "תנו רבנן הרואה חמה בתקופתה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "ברייתא: הרואה חמה בתקופתה, לבנה בגבורתה, כוכבים במסילותם ומזלות כסדרם – אומר ״ברוך עושה בראשית״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "תנו רבנן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_526b42d0511f7f6ac1d7",
+              "quote": "תנו רבנן הרואה חמה בתקופתה לבנה בגבורתה וכוכבים במסילותם ומזלות כסדרן אומר ברוך עושה בראשית"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "ומתי הוא זמן זה (החמה בתקופתה)?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואימת",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_526b42d0511f7f6ac1d7",
+              "quote": "ואימת הוי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "אביי: בכל עשרים ושמונה שנה, כשהמחזור חוזר ותקופת ניסן נופלת בשבתאי, בערב יום שלישי אור לרביעי.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אביי",
+              "resolution": "אביי"
+            }
+          ],
+          "conditions": [
+            "מחזור של כ״ח שנה",
+            "תקופת ניסן בשבתאי"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_526b42d0511f7f6ac1d7",
+              "quote": "אמר אביי כל כ\"ח שנין והדר מחזור ונפלה תקופת ניסן בשבתאי באורתא דתלת נגהי ארבע"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "משמעות ״בשבתאי״ (שעת שלטון הכוכב שבתאי) ואיזה מן ארבעת הדברים בברייתא מתייחס למועד הזה אינן מפורשות בלשון אביי.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_526b42d0511f7f6ac1d7",
+              "quote": "ונפלה תקופת ניסן בשבתאי"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומן המעבר מהרקיע לגרמי השמים.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "דברי אביי.",
+          "atoms": [
+            "u1"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "הברייתא.",
+          "atoms": [
+            "c1"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "המועד מיוחס לאביי.",
+          "atoms": [
+            "u1"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שאלת ״ואימת״.",
+          "atoms": [
+            "q1"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "בקטע יש ברייתא ותשובה אחת של אביי, בלי דעה חולקת.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "תשובת אביי לשאלת המועד.",
+          "atoms": [
+            "u1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "בדקתי את ארבעת הגופים, הברכה והמועד; ספק אחד בפירוש.",
+          "atoms": [
+            "n1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_075_u02",
+      "source_ids": [
+        "seg_7fc160f0448a902ff94b",
+        "seg_c9b7715599659a434c88",
+        "seg_15a47a97e7db3e099c61",
+        "seg_fa432c842001bf34d106"
+      ],
+      "title_he": "ברכות על הים והנהרות, שמות החדקל והפרת, ובני מחוזא",
+      "summary_he": "הגמרא מבארת את ״לפרקים״ בברכת הים, ומביאה ברכות על הפרת והחדקל ליד הגשרים ומגבלתן. אגב כך מפרשים את שמות הנהרות ואת תכונות בני מחוזא.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "משנה: רבי יהודה אומר שהרואה את הים הגדול מברך עליו כשהוא רואה אותו ״לפרקים״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ר יהודה",
+              "resolution": "רבי יהודה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7fc160f0448a902ff94b",
+              "quote": "ר' יהודה אומר הרואה הים וכו': לפרקים"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "עד כמה הוא ״לפרקים״?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "עד כמה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7fc160f0448a902ff94b",
+              "quote": "עד כמה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "רמי בר אבא בשם רבי יצחק: עד שלושים יום.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רמי בר אבא",
+              "resolution": "רמי בר אבא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר יצחק",
+              "resolution": "רבי יצחק"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7fc160f0448a902ff94b",
+              "quote": "אמר רמי בר אבא א\"ר יצחק עד שלשים יום"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "ועוד בשם רבי יצחק: הרואה את הפרת ליד הגשר של בבל אומר ״ברוך עושה בראשית״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רמי בר אבא",
+              "resolution": "רמי בר אבא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר יצחק",
+              "resolution": "רבי יצחק"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c9b7715599659a434c88",
+              "quote": "ואמר רמי בר אבא א\"ר יצחק הרואה פרת אגשרא דבבל אומר ברוך עושה בראשית"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "ועתה, משהפרסים שינו את מהלך הנהר, מברכים רק מבית שבור ולמעלה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "והאידנא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "לאחר שהפרסים שינו את הנהר",
+            "מבית שבור ולמעלה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_c9b7715599659a434c88",
+              "quote": "והאידנא דשניוה פרסאי מבי שבור ולעיל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "רב יוסף אומר: מאיהי דקירא ולמעלה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רב יוסף",
+              "resolution": "רב יוסף"
+            }
+          ],
+          "conditions": [
+            "מאיהי דקירא ולמעלה"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_c9b7715599659a434c88",
+              "quote": "רב יוסף אמר מאיהי דקירא ולעיל"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "c2"
+            }
+          ]
+        },
+        {
+          "id": "u4",
+          "kind": "utterance",
+          "text": "ורמי בר אבא אמר: הרואה את החדקל ליד הגשר של שביסתנא אומר ״ברוך עושה בראשית״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ואמר רמי בר אבא",
+              "resolution": "רמי בר אבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c9b7715599659a434c88",
+              "quote": "ואמר רמי בר אבא הרואה דגלת אגשרא דשביסתנא אומר ברוך עושה בראשית"
+            }
+          ],
+          "relations": [
+            {
+              "type": "parallels",
+              "target": "u2"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "attribution",
+          "text": "מאמרי הים והפרת נמסרים מפי רמי בר אבא בשם רבי יצחק; מאמר החדקל מיוחס לרמי בר אבא לבדו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "רמי בר אבא",
+              "resolution": "רמי בר אבא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר יצחק",
+              "resolution": "רבי יצחק"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c9b7715599659a434c88",
+              "quote": "ואמר רמי בר אבא א\"ר יצחק"
+            },
+            {
+              "source_id": "seg_c9b7715599659a434c88",
+              "quote": "ואמר רמי בר אבא הרואה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "מהו פירוש השם ״חדקל״ (בראשית ב, יד)?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_15a47a97e7db3e099c61",
+              "quote": "מאי (בראשית ב, יד) חדקל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u5",
+          "kind": "utterance",
+          "text": "רב אשי: שמימיו חדים (חריפים) וקלים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ר אשי",
+              "resolution": "רב אשי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_15a47a97e7db3e099c61",
+              "quote": "א\"ר אשי שמימיו חדין וקלין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "ומהו פירוש ״פרת״?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_15a47a97e7db3e099c61",
+              "quote": "מאי פרת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "c3",
+          "kind": "claim",
+          "text": "שמימיו פרים ורבים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "שמימיו",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_15a47a97e7db3e099c61",
+              "quote": "שמימיו פרין ורבין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "u6",
+          "kind": "utterance",
+          "text": "רבא: בני מחוזא חריפים מפני ששתו את מי החדקל.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_fa432c842001bf34d106",
+              "quote": "ואמר רבא האי דחריפי בני מחוזא משום דשתו מיא דדגלת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "u5"
+            }
+          ]
+        },
+        {
+          "id": "u7",
+          "kind": "utterance",
+          "text": "הם אדומים מפני שמשמשים מיטתם ביום.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ואמר רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_fa432c842001bf34d106",
+              "quote": "האי דגיחורי משום דמשמשי ביממא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "u8",
+          "kind": "utterance",
+          "text": "ועיניהם נדות (אינן יציבות) מפני שהם גרים בבית אפל.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ואמר רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_fa432c842001bf34d106",
+              "quote": "והאי דניידי עינייהו משום דדיירו בבית אפל"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "מקומם המדויק של בית שבור, איהי דקירא ושביסתנא אינו מתברר מן הלשון; וכמו כן לא ברור אם ההגבלה ״והאידנא״ היא המשך דברי רבי יצחק או הערת הגמרא.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c9b7715599659a434c88",
+              "quote": "מבי שבור ולעיל"
+            },
+            {
+              "source_id": "seg_c9b7715599659a434c88",
+              "quote": "מאיהי דקירא ולעיל"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "רצף אחד של ברכות הים והנהרות עם נספחים לשוניים.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל מאמר ומאמר לפי בעליו.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3",
+            "u4",
+            "u5",
+            "u6",
+            "u7",
+            "u8"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "הציטוט מן המשנה, ההגבלה ופירוש פרת.",
+          "atoms": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שרשרת רמי בר אבא ורבי יצחק.",
+          "atoms": [
+            "t1"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "שאלת ״לפרקים״ ושתי שאלות השמות.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "שני הגבולות לברכת הפרת נרשמו כאמירות חלופיות, בלי עמדה נפרדת.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "תשובות, הגבלה, חלופה והקבלה.",
+          "atoms": [
+            "u1",
+            "c2",
+            "u3",
+            "u4",
+            "u5",
+            "c3",
+            "u6"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "בדקתי את ארבעת הקטעים; המקומות והייחוס נותרו ספק.",
+          "atoms": [
+            "n1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_075_u03",
+      "source_ids": [
+        "seg_7cf8466dd80e7b8e6458",
+        "seg_d5bd7c6ac5dc349eaff2",
+        "seg_dbede0a8745fd8e6d084",
+        "seg_aea8782485a49b2212fc",
+        "seg_aec556e2eaa8cb7a7c85",
+        "seg_83d0f14208dd4d06479f",
+        "seg_b0643530e2a7a6062ae2",
+        "seg_c60baf9a24f7ba9a2f35",
+        "seg_6c0dafb569fc838c1f32",
+        "seg_933a572fc7fbc60beda9",
+        "seg_cddfc0c712c353d0b136"
+      ],
+      "title_he": "ברכת הגשמים: הטוב והמטיב, מודים ושהחיינו",
+      "summary_he": "הגמרא מקשה על ברכת הטוב והמטיב על הגשמים ממאמר על נוסח אחר, ומתרצת לפי שמיעה או ראייה, כמות הגשם, בעלות על קרקע ושותפות בה. אגב כך נדון כלל ברכת הטוב והמטיב כשיש לאחרים הנאה.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "c1",
+          "kind": "claim",
+          "text": "משנה: על הגשמים מברכים ״הטוב והמטיב״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "על הגשמים",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7cf8466dd80e7b8e6458",
+              "quote": "על הגשמים כו': ועל הגשמים הטוב והמטיב מברך"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "והרי אמר רבי אבהו (ויש אומרים בברייתא שנינו): מאימתי מברכים על הגשמים – משיצא חתן לקראת כלה; (משמע שיש ברכה אחרת על הגשמים).",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "והא\"ר",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר אבהו",
+              "resolution": "רבי אבהו"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7cf8466dd80e7b8e6458",
+              "quote": "והא\"ר אבהו ואמרי לה במתניתא תנא מאימתי מברכין על הגשמים משיצא חתן לקראת כלה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "attribution",
+          "text": "הגבול ״משיצא חתן לקראת כלה״ מיוחס לרבי אבהו, ויש אומרים שהוא ברייתא.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "quoted_authority",
+              "surface": "ר אבהו",
+              "resolution": "רבי אבהו"
+            },
+            {
+              "role": "tanna",
+              "surface": "מתניתא תנא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7cf8466dd80e7b8e6458",
+              "quote": "והא\"ר אבהו ואמרי לה במתניתא תנא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "ומה מברכים?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d5bd7c6ac5dc349eaff2",
+              "quote": "מאי מברכין"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "רב יהודה: ״מודים אנחנו לך על כל טיפה וטיפה שהורדת לנו״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רב יהודה",
+              "resolution": "רב יהודה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d5bd7c6ac5dc349eaff2",
+              "quote": "אמר רב יהודה מודים אנחנו לך על כל טפה וטפה שהורדת לנו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "u1",
+          "kind": "utterance",
+          "text": "רבי יוחנן מסיים בה: ״אילו פינו מלא שירה כים... אין אנו מספיקים להודות לך ה׳ אלהינו... תשתחוה. ברוך אתה ה׳ רוב ההודאות״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבי יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d5bd7c6ac5dc349eaff2",
+              "quote": "ורבי יוחנן מסיים בה הכי אילו פינו מלא שירה כים וכו' אין אנו מספיקין להודות לך ה' אלהינו עד תשתחוה בא\"י רוב ההודאות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "qualifies",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "מדוע ״רוב ההודאות״ ולא ״כל ההודאות״?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "רוב ההודאות",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_dbede0a8745fd8e6d084",
+              "quote": "רוב ההודאות ולא כל ההודאות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "u1"
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "kind": "utterance",
+          "text": "רבא: אמור ״האל ההודאות״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_dbede0a8745fd8e6d084",
+              "quote": "אמר רבא אימא האל ההודאות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "kind": "utterance",
+          "text": "רב פפא: לכן נאמר את שניהם – ״רוב ההודאות״ ו״האל ההודאות״.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "ר פפא",
+              "resolution": "רב פפא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_dbede0a8745fd8e6d084",
+              "quote": "א\"ר פפא הלכך נימרינהו לתרוייהו רוב ההודאות והאל ההודאות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "question",
+          "text": "ומכל מקום קשה (המשנה מול הנוסח שהובא).",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואלא קשיא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_aea8782485a49b2212fc",
+              "quote": "ואלא קשיא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c1"
+            }
+          ]
+        },
+        {
+          "id": "a1",
+          "kind": "claim",
+          "text": "תירוץ: זה (הטוב והמטיב) כששמע על ירידת הגשם, וזה (מודים) כשראה אותו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ל\"ק",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "שמיעה: הטוב והמטיב",
+            "ראייה: מודים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_aea8782485a49b2212fc",
+              "quote": "ל\"ק הא דשמע משמע הא דחזא מחזי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "q4"
+            },
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "question",
+          "text": "אבל שמיעה היא בכלל בשורות טובות, וכבר שנינו שעל בשורות טובות אומר ״הטוב והמטיב״ (ולמה צריך להזכיר גשמים)?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "דשמע משמע",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_aec556e2eaa8cb7a7c85",
+              "quote": "דשמע משמע היינו בשורות טובות ותנן על בשורות טובות אומר ברוך הטוב והמטיב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "refutes",
+              "target": "a1"
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "kind": "claim",
+          "text": "אלא שניהם בראייה: אם ירד מעט – מודים; אם ירד הרבה – הטוב והמטיב.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "מעט גשם: מודים",
+            "הרבה גשם: הטוב והמטיב"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_83d0f14208dd4d06479f",
+              "quote": "אלא אידי ואידי דחזי מחזי ולא קשיא הא דאתא פורתא הא דאתא טובא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "q4"
+            },
+            {
+              "type": "answers",
+              "target": "q5"
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "kind": "claim",
+          "text": "ואם תרצה אמור: שניהם בגשם רב; מי שיש לו קרקע מברך הטוב והמטיב ומי שאין לו קרקע מודים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואב\"א",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "בעל קרקע: הטוב והמטיב",
+            "בלא קרקע: מודים"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_83d0f14208dd4d06479f",
+              "quote": "ואב\"א הא והא דאתא טובא ולא קשיא הא דאית ליה ארעא הא דלית ליה ארעא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "resolves",
+              "target": "q4"
+            },
+            {
+              "type": "alternative_to",
+              "target": "a2"
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "question",
+          "text": "בעל קרקע מברך הטוב והמטיב? והרי שנינו: בנה בית חדש או קנה כלים חדשים מברך שהחיינו; אם שלו ושל אחרים – אומר הטוב והמטיב.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "והא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b0643530e2a7a6062ae2",
+              "quote": "אית ליה ארעא הטוב והמטיב מברך והא (תנן) בנה בית חדש וקנה כלים חדשים אומר ברוך שהחיינו והגיענו לזמן הזה שלו ושל אחרים אומר הטוב והמטיב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "a3"
+            }
+          ]
+        },
+        {
+          "id": "a4",
+          "kind": "claim",
+          "text": "לא קשה: ״הטוב והמטיב״ כשיש לו שותפות בקרקע, ״שהחיינו״ כשאין לו שותפים.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "לא קשיא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [
+            "שותפות בקרקע: הטוב והמטיב",
+            "בלא שותפות: שהחיינו"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_c60baf9a24f7ba9a2f35",
+              "quote": "לא קשיא הא דאית ליה שותפות הא דלית ליה שותפות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q6"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "claim",
+          "text": "ונתמך מברייתא: הכלל – על דבר שלו בלבד אומר שהחיינו, ועל שלו ושל חברו אומר הטוב והמטיב.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "והתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c60baf9a24f7ba9a2f35",
+              "quote": "והתניא קצרו של דבר על שלו הוא אומר ברוך שהחיינו וקיימנו על שלו ועל של חבירו אומר ברוך הטוב והמטיב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "a4"
+            }
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "question",
+          "text": "וכי בכל מקום שאין אדם אחר שותף עמו אינו מברך הטוב והמטיב? והתניא: אמרו לו ילדה אשתו זכר – אומר הטוב והמטיב.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וכל היכא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6c0dafb569fc838c1f32",
+              "quote": "וכל היכא דלית לאחרינא בהדיה לא מברך הטוב והמטיב והתניא אמרו ליה ילדה אשתו זכר אומר ברוך הטוב והמטיב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c2"
+            }
+          ]
+        },
+        {
+          "id": "a5",
+          "kind": "claim",
+          "text": "שם גם אשתו שותפה, שהזכר נוח לה.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "התם",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6c0dafb569fc838c1f32",
+              "quote": "התם נמי דאיכא אשתו בהדיה דניחא לה בזכר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q7"
+            }
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "question",
+          "text": "תא שמע: מת אביו והוא יורשו – תחילה אומר דיין האמת ולבסוף הטוב והמטיב (אף שהירושה שלו).",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ת\"ש",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_933a572fc7fbc60beda9",
+              "quote": "ת\"ש מת אביו והוא יורשו בתחלה אומר ברוך דיין האמת ולבסוף הוא אומר ברוך הטוב והמטיב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c2"
+            }
+          ]
+        },
+        {
+          "id": "a6",
+          "kind": "claim",
+          "text": "שם כשיש אחים היורשים עמו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "התם",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_933a572fc7fbc60beda9",
+              "quote": "התם נמי דאיכא אחי דקא ירתי בהדיה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q8"
+            }
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "question",
+          "text": "תא שמע: שינוי יין אינו טעון ברכה ושינוי מקום טעון; ואמר רב יוסף בר אבא בשם רבי יוחנן שאף ששינוי יין פטור, אומר הטוב והמטיב.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ת\"ש",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "transmitter",
+              "surface": "ר יוסף בר אבא",
+              "resolution": "רב יוסף בר אבא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cddfc0c712c353d0b136",
+              "quote": "ת\"ש שינוי יין א\"צ לברך שינוי מקום צריך לברך וא\"ר יוסף בר אבא א\"ר יוחנן אע\"פ שאמרו שינוי יין א\"צ לברך אבל אומר ברוך הטוב והמטיב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "c2"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "attribution",
+          "text": "דין הטוב והמטיב על שינוי יין: רב יוסף בר אבא בשם רבי יוחנן.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "ר יוסף בר אבא",
+              "resolution": "רב יוסף בר אבא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cddfc0c712c353d0b136",
+              "quote": "וא\"ר יוסף בר אבא א\"ר יוחנן"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "a7",
+          "kind": "claim",
+          "text": "שם יש בני חבורה ששותים עמו.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "התם",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cddfc0c712c353d0b136",
+              "quote": "התם נמי דאיכא בני חבורה דשתו בהדיה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q9"
+            }
+          ]
+        },
+        {
+          "id": "n1",
+          "kind": "uncertainty",
+          "text": "בקטע ט לשון ״ואלא קשיא״ אינו מפרש איזו סתירה מתחדשת אחרי רב פפא; נראה שחוזרים לקושיה על המשנה ולא לנוסח החתימה.",
+          "origin": "editorial_inference",
+          "status": "unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_aea8782485a49b2212fc",
+              "quote": "ואלא קשיא"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "סוגיה אחת רצופה על ברכת הגשמים ועל כלל הטוב והמטיב.",
+          "atoms": []
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מאמרי רבי יוחנן, רבא ורב פפא.",
+          "atoms": [
+            "u1",
+            "u2",
+            "u3"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "המשנה, הברייתא וכל התירוצים.",
+          "atoms": [
+            "c1",
+            "c2",
+            "a1",
+            "a2",
+            "a3",
+            "a4",
+            "a5",
+            "a6",
+            "a7"
+          ]
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "ייחוס הגבול לרבי אבהו או לברייתא, ושרשרת שינוי היין.",
+          "atoms": [
+            "t1",
+            "t2"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל קושיה ושאלה בקטעים ו–טז.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3",
+            "q4",
+            "q5",
+            "q6",
+            "q7",
+            "q8",
+            "q9"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נוסח רב יהודה נרשם כעמדה, ורבי יוחנן כתוספת.",
+          "atoms": [
+            "p1"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "קושיות, תשובות, דחיות ותמיכות.",
+          "atoms": [
+            "q1",
+            "p1",
+            "u1",
+            "q3",
+            "u2",
+            "u3",
+            "a1",
+            "q5",
+            "a2",
+            "a3",
+            "a4",
+            "c2",
+            "a5",
+            "a6",
+            "a7"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "עברתי על אחד עשר הקטעים ווידאתי שכל חוליה בשקלא וטריא נרשמה; ספק אחד.",
+          "atoms": [
+            "n1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Berakhot_075_u04",
+      "source_ids": [
+        "seg_f905d6202e1f42f662ee"
+      ],
+      "title_he": "שהחיינו על בית וכלים חדשים",
+      "summary_he": "מחלוקת רב הונא ורבי יוחנן אם מי שיש לו כבר כיוצא בהם מברך שהחיינו על בית או כלים חדשים. הדיון נמשך בדף הבא.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "המשנה על בית וכלים חדשים פותחת דיון הנמשך בדף ס ע״א (לשון שנייה ומחלוקת התנאים).",
+          "origin": "editorial_inference",
+          "status": "asserted",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f905d6202e1f42f662ee",
+              "quote": "בנה בית חדש וקנה כלים חדשים וכו'"
+            },
+            {
+              "source_id": "seg_66ac74721e274bee4900",
+              "quote": "מכלל דכי קנה וחזר וקנה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "רב הונא: הברכה נאמרת רק כשאין לו כיוצא בהם; אם יש לו כבר כיוצא בהם אינו צריך לברך.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר הונא",
+              "resolution": "רב הונא"
+            }
+          ],
+          "conditions": [
+            "אין לו כיוצא בהם: מברך",
+            "יש לו כיוצא בהם: פטור"
+          ],
+          "evidence": [
+            {
+              "source_id": "seg_f905d6202e1f42f662ee",
+              "quote": "א\"ר הונא לא שנו אלא שאין לו כיוצא בהן אבל יש לו כיוצא בהן א\"צ לברך"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "רבי יוחנן: אפילו יש לו כיוצא בהם צריך לברך.",
+          "origin": "source_explicit",
+          "status": "asserted",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ר יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f905d6202e1f42f662ee",
+              "quote": "ור' יוחנן אמר אפילו יש לו כיוצא בהן צריך לברך"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "סומנה התחלת הדיון ושהוא נמשך לדף הבא.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "שני הדוברים נרשמו כבעלי עמדות.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין טענה נוספת מעבר לשתי העמדות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "העמדות מיוחסות בשמות.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "בקטע זה עצמו אין קושיה; היא באה בהמשך.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "מחלוקת רב הונא ורבי יוחנן.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "חלופה בין העמדות.",
+          "atoms": [
+            "p1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "בדקתי את הקטע: שתי העמדות ומקרה המשנה נרשמו.",
+          "atoms": []
+        }
+      }
+    }
+  ]
+}
