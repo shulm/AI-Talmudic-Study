@@ -1,0 +1,2015 @@
+{
+  "source_sha256": "991fdf80c9e63aa181875439631c2a08b49a8b9fb2b0118ccb44754d96da073e",
+  "units": [
+    {
+      "id": "Pesachim_104_u01",
+      "source_ids": [
+        "seg_e81172efc4d178fa5f2a",
+        "seg_3e7f3d9d648f7fc06134",
+        "seg_c2cf42d528ea37dbdf54"
+      ],
+      "title_he": "\"ועצם\", \"נא\" וחפזון",
+      "summary_he": "מקשים על שבירת עצם ואכילת נא: \"ועבדת\" משווה, ו\"בו\" למעט פסול, \"ממנו\" כדרבה בשם ר' יצחק; ואכילה בחפזון רק בפסח מצרים, מ\"אותו\".",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "המשך הקושיות מהקטע הקודם.",
+          "origin": "editorial_inference",
+          "status": "continues_from_previous",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e81172efc4d178fa5f2a",
+              "quote": "אלא מעתה דכתיב (במדבר ט, יב) ועצם"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "\"ועצם לא ישברו בו\" — רק בו?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלא מעתה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e81172efc4d178fa5f2a",
+              "quote": "ועצם לא ישברו בו ה\"נ דבו אינו שובר אבל שובר בפסח דורות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "\"ועבדת\".",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אמר קרא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e81172efc4d178fa5f2a",
+              "quote": "אמר קרא ועבדת"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "\"בו\" בכשר ולא בפסול.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "בו בכשר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e81172efc4d178fa5f2a",
+              "quote": "בו בכשר ולא בפסול"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "\"ממנו\" אי אתה אוכל אבל אוכל נא בדורות?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלא מעתה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3e7f3d9d648f7fc06134",
+              "quote": "אל תאכלו ממנו נא ממנו אי אתה אוכל אבל אתה אוכל נא בפסח דורות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "\"ועבדת\"; ו\"ממנו\" כדרבה בשם ר' יצחק.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אמר קרא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "לכדרבה",
+              "resolution": "רבה"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "א\"ר יצחק",
+              "resolution": "רבי יצחק"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_3e7f3d9d648f7fc06134",
+              "quote": "אמר קרא ועבדת אלא ממנו למה לי לכדרבה א\"ר יצחק"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "מנין אכילה בחפזון?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מנא לן",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c2cf42d528ea37dbdf54",
+              "quote": "מנא לן"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t4",
+          "kind": "utterance",
+          "text": "\"ואכלתם אותו בחפזון\" — אותו ולא אחר.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "דאמר קרא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c2cf42d528ea37dbdf54",
+              "quote": "דאמר קרא (שמות יב, יא) ואכלתם אותו בחפזון"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן הדרשות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; ר' יצחק נרשם באמירה.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע עמדות מוצהרות; קושיות ותירוצים.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 96a:22–24; הקושיות והמקור לחפזון נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_104_u02",
+      "source_ids": [
+        "seg_345eb13ab977491833a8",
+        "seg_6ea5b18e0ee2817992b3",
+        "seg_66ff7cc7c3735618caba"
+      ],
+      "title_he": "\"כל שבעה\" וחמץ במצרים",
+      "summary_he": "\"כל שבעה\" על חמץ, ומשמע שבמצרים לילה אחד; והרי ר' יוסי הגלילי אומר שחימוצו יום אחד. מתרצים שלילה אחד ודורות, וחימוצו כל היום.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "דיבור המתחיל מן המשנה.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_345eb13ab977491833a8",
+              "quote": "ופסח דורות נוהג כל שבעה וכו'"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "על מה? אם על פסח — אין פסח שבעה ימים.",
+          "origin": "source_explicit",
+          "status": "open_unanswered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אמאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_345eb13ab977491833a8",
+              "quote": "אמאי קאי אי לימא אפסח פסח כל שבעה מי איכא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "אם על חמץ — משמע שבמצרים לילה אחד; והרי ר' יוסי הגלילי: יום אחד.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלא אחמץ",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבי יוסי הגלילי",
+              "resolution": "רבי יוסי הגלילי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6ea5b18e0ee2817992b3",
+              "quote": "אלא אחמץ מכלל דפסח מצרים לילה אחד ותו לא והתניא רבי יוסי הגלילי אומר מנין לפסח מצרים שאין חימוצו נוהג אלא יום אחד ת\"ל (שמות יג, ג) לא יאכל חמץ וסמיך ליה היום אתם יוצאים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "כך אמר: לילה אחד, והוא הדין לדורות, וחימוצו כל היום, ודורות נוהג כל שבעה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ה\"ק",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_66ff7cc7c3735618caba",
+              "quote": "אלא ה\"ק לילה אחד והוא הדין לפסח דורות וחימוצו כל היום ופסח דורות נוהג כל שבעה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן התירוץ.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; התנא נקוב.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע עמדות נוספות; קושיה ותירוץ.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "q2",
+            "t1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 96a:25–96b:2; הקושיה והתירוץ נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_104_u03",
+      "source_ids": [
+        "seg_bf2374472096b889563b",
+        "seg_1c9024eef97d5d5bdd7f",
+        "seg_b2c95ad59c3e3c3329a4"
+      ],
+      "title_he": "משנה: תמורת פסח",
+      "summary_he": "ר' יהושע שמע שני דינים בתמורת פסח; ר' עקיבא מפרש: לפני השחיטה ירעה ויביא שלמים, אחריה קרב שלמים, וכן תמורתו.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "משנה חדשה.",
+          "origin": "source_explicit",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bf2374472096b889563b",
+              "quote": "א\"ר יהושע שמעתי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "ר' יהושע: שמעתי שתמורת פסח קריבה ושאינה קריבה, ואין לי לפרש.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "א\"ר יהושע",
+              "resolution": "רבי יהושע"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bf2374472096b889563b",
+              "quote": "שמעתי שתמורת פסח קריבה ותמורת פסח אינה קריבה ואין לי לפרש"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ר' עקיבא: פסח שנמצא לפני שחיטה ירעה ויביא בדמיו שלמים, וכן תמורתו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "א\"ר עקיבא",
+              "resolution": "רבי עקיבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1c9024eef97d5d5bdd7f",
+              "quote": "א\"ר עקיבא אני אפרש הפסח שנמצא קודם שחיטת הפסח ירעה עד שיסתאב וימכר ויביא בדמיו שלמים וכן תמורתו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "אחר שחיטה קרב שלמים, וכן תמורתו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אחר שחיטת",
+              "resolution": "רבי עקיבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b2c95ad59c3e3c3329a4",
+              "quote": "אחר שחיטת הפסח קרב שלמים וכן תמורתו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין אמירה נפרדת מן העמדות במשנה.",
+          "atoms": []
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן ההלכות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; התנאים נקובים ישירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שאלה מפורשת; משנה בלבד.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "p2",
+            "p3"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 96b:3–5; שני הדינים והפירוש נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_104_u04",
+      "source_ids": [
+        "seg_6e3529f85c464c54cb33",
+        "seg_78b2834a24e38dbec8a3",
+        "seg_9a04c1a792a421883737",
+        "seg_171cb63fcfbfc14a9374"
+      ],
+      "title_he": "ניסוח המשנה: לפני שחיטה או חצות",
+      "summary_he": "למה לא אמרו \"פסח קרב ואינו קרב\": ללמד שיש תמורה שאינה קרבה. רבה: לפני ואחר שחיטה; ר' זירא: חצות. כתנאים.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "פתיחת הגמרא.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6e3529f85c464c54cb33",
+              "quote": "ולימא פסח קרב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "ולמה לא \"פסח קרב ופסח אינו קרב\"?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ולימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6e3529f85c464c54cb33",
+              "quote": "ולימא פסח קרב ופסח אינו קרב"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "ללמד שיש תמורת פסח שאינה קרבה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "הא קמ\"ל",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_6e3529f85c464c54cb33",
+              "quote": "הא קמ\"ל דאיכא תמורת הפסח דלא קרבה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "רבה: לפני ואחר שחיטה שנינו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבה אמר",
+              "resolution": "רבה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_78b2834a24e38dbec8a3",
+              "quote": "רבה אמר קודם שחיטה ולאחר שחיטה שנינו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ר' זירא: לפני ואחר חצות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבי זירא אמר",
+              "resolution": "רבי זירא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_78b2834a24e38dbec8a3",
+              "quote": "רבי זירא אמר קודם חצות ולאחר חצות שנינו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "ולר' זירא: הרי שנה \"שחיטת הפסח\".",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ולרבי זירא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבי זירא",
+              "resolution": "רבי זירא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9a04c1a792a421883737",
+              "quote": "ולרבי זירא הא קתני קודם שחיטת הפסח"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "קודם זמן שחיטה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "אימא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9a04c1a792a421883737",
+              "quote": "אימא קודם זמן שחיטת הפסח"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "כתנאים: לאחר שחיטה יקרב; ר' אליעזר: לאחר חצות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "כתנאי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "ר\"א",
+              "resolution": "רבי אליעזר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_171cb63fcfbfc14a9374",
+              "quote": "כתנאי הפסח שנמצא קודם שחיטה ירעה לאחר שחיטה יקרב"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן העמדות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; החכמים נקובים ישירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "t1",
+            "p1",
+            "p2",
+            "q2",
+            "t2",
+            "t3"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 96b:6–9; הנוסחאות והברייתא נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_104_u05",
+      "source_ids": [
+        "seg_00e1ef52ea327099b5fb",
+        "seg_396bd4bd457b25d191c6",
+        "seg_c137e57ed32a3687e179",
+        "seg_43c81f35422752dc02c1",
+        "seg_b7a9e5d58b21b3197c3b",
+        "seg_b8a1da6500353a7afb0f",
+        "seg_cea15229484a291e0aa6"
+      ],
+      "title_he": "רבא: לא שנו אלא שנמצא אחר שחיטה; קושיית אביי",
+      "summary_he": "רבא: תמורה שנמצאה לפני שחיטה והומרה אחריה מכוח קדושה דחויה אינה קריבה. אביי מקשה מ\"אם כשב\"; רבא: אסמכתא; והמקרא לאליה ולשלמים.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "דיבור המתחיל מן המשנה.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_00e1ef52ea327099b5fb",
+              "quote": "אחר שחיטת הפסח יביא שלמים וכו'"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "רבא: רק כשנמצא והומר אחר שחיטה; אם נמצא לפני והומר אחריה — מכוח קדושה דחויה, ואינה קרבה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אמר רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_00e1ef52ea327099b5fb",
+              "quote": "אמר רבא לא שנו אלא שנמצא אחר שחיטה והמיר בו אחר שחיטה אבל נמצא קודם שחיטה והמיר בו אחר שחיטה תמורתו מכח קדושה דחויה קא אתא ולא קרבה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "אביי: \"אם כשב\" — לרבות תמורת הפסח אחר הפסח שקרבה שלמים.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "איתיביה אביי",
+              "resolution": "אביי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_396bd4bd457b25d191c6",
+              "quote": "איתיביה אביי (ויקרא ג, ז) אם כשב מה ת\"ל אם כשב לרבות תמורת הפסח אחר הפסח שקרבה שלמים"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "באיזה מקרה? אם נמצא והומר אחר שחיטה — למה קרא; אלא נמצא לפני והומר אחר.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "היכי דמי",
+              "resolution": "אביי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c137e57ed32a3687e179",
+              "quote": "היכי דמי אילימא שנמצא אחר שחיט' והמיר בו אחר שחיטה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "לא: לעולם אחר שחיטה, והמקרא אסמכתא.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "לא לעולם",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_43c81f35422752dc02c1",
+              "quote": "לא לעולם שנמצא אחר שחיטה והמיר בו אחר שחיטה וקרא אסמכתא בעלמא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "אז למה המקרא?",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b7a9e5d58b21b3197c3b",
+              "quote": "אלא קרא למאי אתא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "לרבות פסח לאליה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "כדתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b7a9e5d58b21b3197c3b",
+              "quote": "כדתניא כשב לרבות את הפסח לאליה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q3"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "\"אם כשב\" לפסח שעברה שנתו ושלמים מחמתו, לכל מצוות שלמים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "כשהוא אומר",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b8a1da6500353a7afb0f",
+              "quote": "כשהוא אומר אם כשב לרבות פסח שעברה שנתו ושלמים הבאין מחמת פסח לכל מצות שלמים שטעון סמיכה ונסכים ותנופת חזה ושוק"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t2"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "kind": "utterance",
+          "text": "\"ואם עז\" הפסיק: בעז אין אליה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "וכשהוא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cea15229484a291e0aa6",
+              "quote": "וכשהוא אומר ואם עז הפסיק הענין לימד על העז שאין טעונה אליה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t3"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן הדרשה.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; רבא ואביי נקובים ישירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 96b:10–16; הדין, הקושיה, התשובה והדרשה נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_104_u06",
+      "source_ids": [
+        "seg_a499912d90323539fd46",
+        "seg_d0630a4d159edb6046f9",
+        "seg_c2c66ec4c3be253478ca",
+        "seg_7f9a56409c0912af6564",
+        "seg_b8c8c89428f8b14e9598"
+      ],
+      "title_he": "לשון שנייה: ארישא",
+      "summary_he": "לגרסה אחרת, רבא: תמורה שנמצאה לפני שחיטה והומרה אחריה קריבה שלמים. אביי מקשה מברייתא \"הוא קרב ואין תמורתו\", והתיובתא עומדת.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "לשון אחר.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a499912d90323539fd46",
+              "quote": "איכא דמתני לה ארישא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "יש ששונים את דברי רבא על הרישא.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "איכא דמתני",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_a499912d90323539fd46",
+              "quote": "איכא דמתני לה ארישא הפסח שנמצא קודם שחיטת הפסח ירעה עד שיסתאב וימכר ויביא בדמיו שלמים וכן תמורתו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "רבא: רק כשהומר לפני שחיטה; אם אחריה — תמורתו קריבה שלמים, ששחיטה קובעת מה שראוי לו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אמר רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d0630a4d159edb6046f9",
+              "quote": "אמר רבא לא שנו אלא שנמצא קודם שחיטה והמיר בו קודם שחיטה אבל נמצא קודם שחיטה והמיר בו אחר שחיטה תמורתו קריבה שלמים מאי טעמא כי קבעה שחיטה מידי דחזי ליה מידי דלא חזי ליה לא קבעה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "אביי: \"אם כשב\" לרבות תמורת הפסח אחר הפסח; יכול אף לפני הפסח? — \"הוא\" קרב ואין תמורתו.",
+          "origin": "source_explicit",
+          "status": "open_unanswered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "איתיביה אביי",
+              "resolution": "אביי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c2c66ec4c3be253478ca",
+              "quote": "איתיביה אביי אם כשב מה תלמוד לומר לרבות תמורת הפסח אחר הפסח שקריבה שלמים"
+            },
+            {
+              "source_id": "seg_7f9a56409c0912af6564",
+              "quote": "יכול אף לפני הפסח כן תלמוד לומר הוא הוא קרב ואין תמורת הפסח קריבה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "באיזה מקרה? בהכרח: נמצא לפני והומר אחר שחיטה.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "היכי דמי",
+              "resolution": "אביי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b8c8c89428f8b14e9598",
+              "quote": "היכי דמי אילימא שנמצא קודם שחיטה והמיר בו קודם שחיטה פשיטא למה לי קרא אלא לאו שנמצא קודם שחיטה והמיר בו אחר שחיטה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "תיובתא דרבא.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "תיובתא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_b8c8c89428f8b14e9598",
+              "quote": "תיובתא דרבא תיובתא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "הנוסח בלשון השנייה הפוך בחלקו מן הראשונה.",
+          "origin": "editorial_inference",
+          "status": "open_unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d0630a4d159edb6046f9",
+              "quote": "אמר רבא לא שנו אלא שנמצא קודם שחיטה"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן הדרשה.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; רבא ואביי נקובים ישירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "t1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו שוב 96b:17–97a:2; המקור, הדין, הקושיה והתיובתא נרשמו.",
+          "atoms": [
+            "x1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Pesachim_104_u07",
+      "source_ids": [
+        "seg_f63701a77a71c769b515",
+        "seg_f82147323b49234f7a63",
+        "seg_ad43feb597a39c921970",
+        "seg_251feb36fe278aabd7da"
+      ],
+      "title_he": "שמואל: כל שבחטאת מתה בפסח קרב",
+      "summary_he": "שמואל: מה שבחטאת מתה — בפסח קרב שלמים, ומה שרועה — רועה; ר' יוחנן: רק אם נמצא אחר שחיטה. מקשים מעברה שנתה, ומתרצים באבודין.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "מימרה חדשה.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f63701a77a71c769b515",
+              "quote": "אמר שמואל כל שבחטאת"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "שמואל: כלל לפסח כמו חטאת.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אמר שמואל",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f63701a77a71c769b515",
+              "quote": "אמר שמואל כל שבחטאת מתה בפסח קרב שלמים וכל שבחטאת רועה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ר' יוחנן: קרב שלמים רק כשנמצא אחר שחיטה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ורבי יוחנן",
+              "resolution": "רבי יוחנן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f63701a77a71c769b515",
+              "quote": "ורבי יוחנן אמר אין הפסח קרב שלמים אלא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "רב יוסף: הכלל אינו; חטאת שעברה שנתה רועה, ואמר ר\"ל כאילו בבית הקברות.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "questioner",
+              "surface": "מתקיף לה רב יוסף",
+              "resolution": "רב יוסף"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "שמעון בן לקיש",
+              "resolution": "ריש לקיש"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_f82147323b49234f7a63",
+              "quote": "מתקיף לה רב יוסף וכללא הוא והרי חטאת שעברה שנתה דלרעיה אזלא דא\"ר שמעון בן לקיש חטאת שעברה שנתה רואין אותה כאילו היא עומדת בבית הקברות ורועה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "ואילו בפסח כזה קרב שלמים, כדתניא.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואילו",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "דתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_ad43feb597a39c921970",
+              "quote": "ואילו בפסח כי האי גוונא קרב שלמים דתניא כשב לרבות את הפסח לאליה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "שמואל אמר רק באבודין, לא בדחויין.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "answerer",
+              "surface": "א\"ל",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_251feb36fe278aabd7da",
+              "quote": "א\"ל כי קאמר שמואל באבודין בדחויין לא אמר"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "מי השיב לרב יוסף אינו מפורש.",
+          "origin": "editorial_inference",
+          "status": "open_unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_251feb36fe278aabd7da",
+              "quote": "א\"ל"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן ההלכה.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; החכמים נקובים ישירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "p1",
+            "p2",
+            "q1",
+            "q2",
+            "t1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו שוב 97a:3–6; המחלוקת, הקושיה והתירוץ נרשמו.",
+          "atoms": [
+            "x1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Pesachim_104_u08",
+      "source_ids": [
+        "seg_7978a2f3a4fc2b1a400b",
+        "seg_5a5c6f0f826f902c8285",
+        "seg_fdee55f149599188b76b",
+        "seg_4b009e34289cd35c88e8"
+      ],
+      "title_he": "אבודה לרבי ולחכמים; אבידת לילה",
+      "summary_he": "מקשים מאבודה בשעת הפרשה; שמואל כרבי שאבודה למיתה. מקשים מאבד לפני חצות, ומתרצים כרבא: אבידת לילה לאו אבידה; ושואלים על רועה לרבי.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "המשך הדיון.",
+          "origin": "editorial_inference",
+          "status": "continues_to_next",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7978a2f3a4fc2b1a400b",
+              "quote": "ואבוד מי משכחת לה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "גם אבוד קשה: לרבנן אבודה בשעת הפרשה רועה, כדתנן (חכמים: מתה רק כשנמצאת אחר כפרה).",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואבוד",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "דתנן",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבי",
+              "resolution": "רבי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7978a2f3a4fc2b1a400b",
+              "quote": "ואבוד מי משכחת לה והרי אבודה בשעת הפרשה לרבנן דלרעיה אזלא דתנן הפריש חטאתו ואבדה והפריש אחרת תחתיה ונמצאת הראשונה והרי שתיהן עומדות אחת מהן תקרב ושניה תמות דברי רבי וחכמים אומרים אין חטאת מתה אלא שנמצאת לאחר שנתכפרו בעלים הא קודם שנתכפרו בעלים רועה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "ובפסח אחר חצות קרב שלמים; שמואל כרבי שאבודה למיתה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואילו",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "שמואל",
+              "resolution": "שמואל"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5a5c6f0f826f902c8285",
+              "quote": "ואילו בפסח היכא דאבד ונמצא אחר חצות קודם שחיטה קרב שלמים שמואל כר' סבירא ליה דאמר אבודה למיתה אזלא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "לרבי כל אבודה מתה, ובפסח שאבד ונמצא לפני חצות רועה.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "והא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_fdee55f149599188b76b",
+              "quote": "והא כל אבודה לרבי מתה ואילו בפסח היכא דאבד קודם חצות ונמצא קודם חצות רועה קודם חצות לאו אבוד הוא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "כרבא: אבידת לילה אינה אבידה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "כדרבא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "דאמר רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_fdee55f149599188b76b",
+              "quote": "כדרבא דאמר רבא אבידת לילה לאו שמה אבידה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "question",
+          "text": "ואיך תמצא רועה לרבי?",
+          "origin": "source_explicit",
+          "status": "open_unresolved",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אלא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4b009e34289cd35c88e8",
+              "quote": "אלא רועה לרבי היכי משכחת לה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "חכמים: חטאת מתה רק כשנמצאה אחרי שנתכפרו הבעלים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "וחכמים אומרים",
+              "resolution": "חכמים"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_7978a2f3a4fc2b1a400b",
+              "quote": "אין חטאת מתה אלא שנמצאת לאחר שנתכפרו בעלים"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "התשובה לשאלה זו בעמוד הבא.",
+          "origin": "editorial_inference",
+          "status": "open_unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_4b009e34289cd35c88e8",
+              "quote": "היכי משכחת לה"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן הדרשות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; החכמים נקובים ישירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "q1",
+            "t1",
+            "q2",
+            "t2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו שוב 97a:7–10; הקושיות והתירוצים נרשמו; השאלה האחרונה פתוחה בקטע.",
+          "atoms": [
+            "x1"
+          ]
+        }
+      }
+    }
+  ]
+}
