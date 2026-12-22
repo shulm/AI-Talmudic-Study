@@ -1,0 +1,1282 @@
+{
+  "source_sha256": "991fdf80c9e63aa181875439631c2a08b49a8b9fb2b0118ccb44754d96da073e",
+  "units": [
+    {
+      "id": "Pesachim_114_u01",
+      "source_ids": [
+        "seg_d1992597d959988646a5",
+        "seg_5c0cf285582236649dc8",
+        "seg_2d477a858f6b4bf67cb0"
+      ],
+      "title_he": "שיעור מקוה ושולחן המקדש",
+      "summary_he": "שיעור מי מקוה ארבעים סאה באמה על אמה ברום שלוש; רבין בר חיננא: שולחן המקדש של פרקים; ודוחים: בים של שלמה.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "המשך הברייתא מהקטע הקודם.",
+          "origin": "editorial_inference",
+          "status": "continues_from_previous",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d1992597d959988646a5",
+              "quote": "אמה על אמה ברום שלש אמות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "שיעור מקוה: אמה על אמה ברום שלוש, ארבעים סאה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ושיערו חכמים",
+              "resolution": "חכמים"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d1992597d959988646a5",
+              "quote": "אמה על אמה ברום שלש אמות ושיערו חכמים שיעור מי מקוה ארבעים סאה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "שולחן המקדש של פרקים היה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "אמר רב אשי",
+              "resolution": "רב אשי"
+            },
+            {
+              "role": "holder",
+              "surface": "רבין בר חיננא",
+              "resolution": "רבין בר חיננא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5c0cf285582236649dc8",
+              "quote": "אמר רב אשי אמר לי רבין בר חיננא שולחן של מקדש של פרקים הוה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "שאם היה מחובר, איך היו מטבילים אמה באמה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר לי",
+              "resolution": "רב אשי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_5c0cf285582236649dc8",
+              "quote": "דאי ס\"ד הדוקי הוה מיהדק אמתא באמתא היכי מטבליה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p2"
+            }
+          ]
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "ומה קושיה? בים של שלמה, שמחזיק מאה וחמישים מקוה.",
+          "origin": "source_explicit",
+          "status": "open_unanswered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "מאי קושיא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "transmitter",
+              "surface": "דתני ר' חייא",
+              "resolution": "רבי חייא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_2d477a858f6b4bf67cb0",
+              "quote": "מאי קושיא דילמא בים שעשה שלמה הוה מטביל ליה דתני ר' חייא ים שעשה שלמה מחזיק מאה וחמשים מקוה טהרה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "t1"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן השיעור.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה נפרדת; המסירה נרשמה בעמדה.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "t1",
+            "q1"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 109b:1–3; השיעור, ההוכחה והדחייה נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_114_u02",
+      "source_ids": [
+        "seg_bf76d0e4e616c933e653",
+        "seg_255728868d161d7f9bdf",
+        "seg_058e1519a519193a6a15",
+        "seg_13ec8785c2cb22c6bb62"
+      ],
+      "title_he": "ארבע כוסות וזוגות: מזיקים",
+      "summary_he": "מקשים שזוגות סכנה; רב נחמן: ליל שימורים; רבא: כוס של ברכה מצטרף לטובה; רבינא: כל כוס מצווה בפני עצמה.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "דיבור המתחיל מן המשנה.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bf76d0e4e616c933e653",
+              "quote": "ולא יפחתו לו מארבעה"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "איך תיקנו מה שיש בו סכנה? הרי לא יאכל ולא ישתה תרי.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "היכי",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "tanna",
+              "surface": "והתניא",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_bf76d0e4e616c933e653",
+              "quote": "היכי מתקני רבנן מידי דאתי בה לידי סכנה והתניא לא יאכל אדם תרי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "רב נחמן: \"ליל שמורים\" — משומר מן המזיקים.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רב נחמן",
+              "resolution": "רב נחמן"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_255728868d161d7f9bdf",
+              "quote": "אמר רב נחמן אמר קרא (שמות יב, מב) ליל שמורים ליל המשומר ובא מן המזיקין"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "רבא: כוס של ברכה מצטרף לטובה ולא לרעה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבא אמר",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_058e1519a519193a6a15",
+              "quote": "רבא אמר כוס של ברכה מצטרף לטובה ואינו מצטרף לרעה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "רבינא: כל כוס מצווה בפני עצמה דרך חירות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "רבינא אמר",
+              "resolution": "רבינא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_058e1519a519193a6a15",
+              "quote": "רבינא אמר ארבעה כסי תקינו רבנן דרך חירות כל חד וחד"
+            },
+            {
+              "source_id": "seg_13ec8785c2cb22c6bb62",
+              "quote": "מצוה באפי נפשה הוא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            },
+            {
+              "type": "alternative_to",
+              "target": "t2"
+            }
+          ]
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן התירוצים.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה; החכמים נקובים ישירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע עמדות מוצהרות נוספות; קושיה ותירוצים.",
+          "atoms": []
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "נקראו שוב 109b:4–110a:1; הקושיה ושלושת התירוצים נרשמו.",
+          "atoms": []
+        }
+      }
+    },
+    {
+      "id": "Pesachim_114_u03",
+      "source_ids": [
+        "seg_cef99ea4b2765da5ed49",
+        "seg_c99e055b75888a76cabf",
+        "seg_d87fc264ff4c15130263",
+        "seg_53dfcebd0c974a46e54e"
+      ],
+      "title_he": "זוגות: צרכיו, שוק ודרך",
+      "summary_he": "אביי: לא יעשה צרכיו אפילו פעם אחת; השותה כפלים; רב יהודה: כשלא ראה שוק; רב פפא: כביציאה לדרך; וחכמים נזהרים.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "המשך הבירור.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cef99ea4b2765da5ed49",
+              "quote": "לא יעשה צרכיו תרי"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "q1",
+          "kind": "question",
+          "text": "למה? הרי נמלך.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "אמאי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cef99ea4b2765da5ed49",
+              "quote": "לא יעשה צרכיו תרי אמאי נמלך הוא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "אביי: לא יאכל ולא ישתה תרי, ולא יעשה צרכיו אפילו פעם אחת.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר אביי",
+              "resolution": "אביי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_cef99ea4b2765da5ed49",
+              "quote": "אמר אביי הכי קאמר לא יאכל תרי וישתה תרי ולא יעשה צרכיו אפילו פעם אחת דילמא חליש ומיתרע"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q1"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "ברייתא: שותה כפלים דמו בראשו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "ת\"ר",
+              "resolution": "תנא דברייתא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c99e055b75888a76cabf",
+              "quote": "ת\"ר שותה כפלים דמו בראשו"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "רב יהודה: כשלא ראה פני השוק; ורב חנניא בר ביבי יצא וראה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר רב יהודה",
+              "resolution": "רב יהודה"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "לרב חנניא בר ביבי",
+              "resolution": "רב חנניא בר ביבי"
+            },
+            {
+              "role": "transmitter",
+              "surface": "אמר רב אשי",
+              "resolution": "רב אשי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_c99e055b75888a76cabf",
+              "quote": "אמר רב יהודה אימתי בזמן שלא ראה פני השוק אבל ראה פני השוק הרשות בידו אמר רב אשי חזינא ליה לרב חנניא בר ביבי דאכל כסא הוה נפיק וחזי אפי שוקא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "kind": "utterance",
+          "text": "רק ביוצא לדרך; ר' זירא: לישן כיוצא; רב פפא: אף לבית הכסא.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר ר' זירא",
+              "resolution": "רבי זירא"
+            },
+            {
+              "role": "speaker",
+              "surface": "אמר רב פפא",
+              "resolution": "רב פפא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d87fc264ff4c15130263",
+              "quote": "ולא אמרן אלא לצאת לדרך אבל בביתו לא אמר ר' זירא ולישן כלצאת לדרך דמי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "question",
+          "text": "ובביתו לא? והרי רבא ספר קורות.",
+          "origin": "source_explicit",
+          "status": "answered",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "והא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבא",
+              "resolution": "רבא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d87fc264ff4c15130263",
+              "quote": "ובביתו לא והא רבא מני כשורי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "challenges",
+              "target": "t3"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "kind": "utterance",
+          "text": "אביי שאמו מושיטה לו שתי כוסות, ורב נחמן בר יצחק שמשו כוס כוס; אדם חשוב שונה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "tanna",
+              "surface": "ואביי",
+              "resolution": "אביי"
+            },
+            {
+              "role": "tanna",
+              "surface": "ורב נחמן בר יצחק",
+              "resolution": "רב נחמן בר יצחק"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_53dfcebd0c974a46e54e",
+              "quote": "ואביי כי שתי חד כסא מנקיט ליה אימיה תרי כסי בתרי ידיה ורב נחמן בר יצחק כי הוה שתי תרי כסי מנקיט ליה שמעיה חד כסא חד כסא מנקיט ליה תרי כסי בתרי ידיה אדם חשוב שאני"
+            }
+          ],
+          "relations": [
+            {
+              "type": "answers",
+              "target": "q2"
+            }
+          ]
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "משמעות \"מני כשורי\" תלויה בביאור.",
+          "origin": "editorial_inference",
+          "status": "open_unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_d87fc264ff4c15130263",
+              "quote": "מני כשורי"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן ההלכות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה נפרדת מן האמירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל שאלה וקושיה נרשמה וקושרה לתשובתה או סומנה פתוחה.",
+          "atoms": [
+            "q1",
+            "q2"
+          ]
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "t1",
+            "t2",
+            "t3",
+            "q2",
+            "t4"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו שוב 110a:2–5; ההלכות, ההסברים והמעשים נרשמו.",
+          "atoms": [
+            "x1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Pesachim_114_u04",
+      "source_ids": [
+        "seg_1d9b4eb87e257f2d4b73",
+        "seg_79049650e868afaab70d",
+        "seg_1ba4f6581b3bdd4026a7",
+        "seg_e2e1276f74395d67139b",
+        "seg_97888e50776c91802d2c"
+      ],
+      "title_he": "עשרה כוסות ושישה; כוס ברכה",
+      "summary_he": "עולא: עשרה כוסות אין בהם זוגות; שיתא ושמונה; ברכת כהנים: שלום, ויחונך, וישמרך לטובה מצטרף ולא לרעה; ורבא הוציא ארבע כוסות.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "שיעור הזוגות.",
+          "origin": "editorial_inference",
+          "status": "self_contained",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1d9b4eb87e257f2d4b73",
+              "quote": "אמר עולא עשרה כוסות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "עולא: עשרה כוסות אין בהם משום זוגות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אמר עולא",
+              "resolution": "עולא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1d9b4eb87e257f2d4b73",
+              "quote": "אמר עולא עשרה כוסות אין בהם משום זוגות"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "עולא לשיטתו: עשרה כוסות בבית האבל תיקנו, ואם יש בהן סכנה לא היו מתקנים; אבל שמונה יש.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "עולא לטעמיה",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1d9b4eb87e257f2d4b73",
+              "quote": "עולא לטעמיה דאמר עולא ואמרי לה במתניתא תנא עשרה כוסות תיקנו חכמים בבית האבל ואי ס\"ד עשרה כוסות יש בהן משום זוגות היכי קיימי רבנן ותקנו מילתא דאתי לידי סכנה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "ברכת \"שלום\" לטובה; שש יש בהן זוגות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רב חסדא ורבה בר רב הונא",
+              "resolution": "רב חסדא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_79049650e868afaab70d",
+              "quote": "רב חסדא ורבה בר רב הונא דאמרי תרוייהו שלום לטובה מצטרף לרעה לא מצטרף אבל שיתא יש בהן משום זוגות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p3"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p4"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "\"ויחונך\" לטובה; ארבע יש בהן זוגות.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "רבה ורב יוסף",
+              "resolution": "רבה"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1ba4f6581b3bdd4026a7",
+              "quote": "רבה ורב יוסף דאמרי תרוייהו ויחונך לטובה מצטרף לרעה לא מצטרף אבל ארבעה יש בהן משום זוגות"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p4"
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "position",
+          "text": "\"וישמרך\" לטובה.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "אביי ורבא",
+              "resolution": "אביי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_e2e1276f74395d67139b",
+              "quote": "אביי ורבא דאמרי תרוייהו וישמרך לטובה מצטרף לרעה לא מצטרף"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p2"
+            },
+            {
+              "type": "alternative_to",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "רבא הוציא רבנן בארבע כוסות; רבא בר ליואי ניזוק, ולא חשש, שאמרו משום שעסק בפרקא.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואזדא",
+              "resolution": "anonymous"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבא",
+              "resolution": "רבא"
+            },
+            {
+              "role": "quoted_authority",
+              "surface": "רבא בר ליואי",
+              "resolution": "רבא בר ליואי"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_97888e50776c91802d2c",
+              "quote": "ואזדא רבא לטעמיה דרבא אפקינהו לרבנן בארבעה כוסות אע\"ג דאיתזק רבא בר ליואי לא חש לה למילתא דאמר ההוא משום דאותבן בפירקא הוה"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p4"
+            }
+          ]
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "הכוס השביעית ואילך לפי ברכת כהנים; הסדר נסמך על ההסבר.",
+          "origin": "editorial_inference",
+          "status": "open_unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_79049650e868afaab70d",
+              "quote": "שלום לטובה"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן ההלכות.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה נפרדת מן העמדות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שאלה מפורשת; שיטות ומעשה.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "t1",
+            "p2",
+            "p3",
+            "p4",
+            "t2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו שוב 110a:6–10; כל הדעות והמעשה נרשמו.",
+          "atoms": [
+            "x1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Pesachim_114_u05",
+      "source_ids": [
+        "seg_0b2973173deda75e2261",
+        "seg_1f2d4a1497d887394afa",
+        "seg_52b7d46a785ed2896117",
+        "seg_9cb4986be8eb7e76a7dd"
+      ],
+      "title_he": "שדים ונשים כשפניות",
+      "summary_he": "יוסף שידא: אשמדאי ממונה על הזוגות; בתרי הורגים ובארבעה מזיקים; תקנה במניין; ואמימר: לחש נגד כשפניות.",
+      "source_read": true,
+      "atoms": [
+        {
+          "id": "b1",
+          "kind": "boundary",
+          "text": "סיפורי שדים.",
+          "origin": "editorial_inference",
+          "status": "continues_to_next",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0b2973173deda75e2261",
+              "quote": "אמר רב יוסף אמר לי יוסף שידא"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p1",
+          "kind": "position",
+          "text": "יוסף שידא: אשמדאי ממונה על כל הזוגות, ומלך אינו מזיק.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "אמר רב יוסף",
+              "resolution": "רב יוסף"
+            },
+            {
+              "role": "holder",
+              "surface": "אמר לי יוסף שידא",
+              "resolution": "יוסף שידא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0b2973173deda75e2261",
+              "quote": "אשמדאי מלכא דשידי ממונה הוא אכולהו זוגי ומלכא לא איקרי מזיק"
+            }
+          ],
+          "relations": []
+        },
+        {
+          "id": "p2",
+          "kind": "position",
+          "text": "יש אומרים: אדרבה, המלך עושה כרצונו.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "holder",
+              "surface": "איכא דאמרי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_0b2973173deda75e2261",
+              "quote": "איכא דאמרי לה להאי גיסא אדרבה מלכא [רתחנא הוא] מאי דבעי עביד שהמלך פורץ גדר לעשות לו דרך ואין מוחין בידו"
+            }
+          ],
+          "relations": [
+            {
+              "type": "alternative_to",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "position",
+          "text": "בתרי הורגים, בארבעה מזיקים; בתרי אף בשוגג.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "transmitter",
+              "surface": "אמר רב פפא",
+              "resolution": "רב פפא"
+            },
+            {
+              "role": "holder",
+              "surface": "אמר לי יוסף שידא",
+              "resolution": "יוסף שידא"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_1f2d4a1497d887394afa",
+              "quote": "אמר רב פפא אמר לי יוסף שידא בתרי קטלינן בארבעה לא קטלינן בארבעה מזקינן בתרי בין בשוגג בין במזיד בארבעה במזיד אין בשוגג לא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p1"
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "utterance",
+          "text": "תקנה: לאחוז אגודלים ולומר \"אתון ואנא תלתא\" ולהוסיף; פעם הגיע למאה ואחד ופקע השד.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "stam",
+              "surface": "ואי אישתלי",
+              "resolution": "anonymous"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_52b7d46a785ed2896117",
+              "quote": "ואי אישתלי ואיקרי ונפק מאי תקנתיה לינקוט זקפא דידיה דימיניה בידא דשמאליה וזקפא דשמאליה בידא דימיניה ונימא הכי אתון ואנא הא תלתא ואי שמיע ליה דאמר אתון ואנא הא ארבעה נימא ליה אתון ואנא הא חמשה ואי שמיע ליה דאמר אתון ואנא הא שיתא נימא ליה אתון ואנא הא שבעה הוה עובדא עד מאה וחד ופקע שידא"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "p3"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "kind": "utterance",
+          "text": "אמימר: ראש הכשפניות לימדה לחש נגדן.",
+          "origin": "source_explicit",
+          "status": "stated",
+          "roles": [
+            {
+              "role": "speaker",
+              "surface": "אמר אמימר",
+              "resolution": "אמימר"
+            }
+          ],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9cb4986be8eb7e76a7dd",
+              "quote": "אמר אמימר אמרה לי רישתינהי דנשים כשפניות האי מאן דפגע בהו בנשים כשפניות נימא הכי חרי חמימי בדיקולא בזייא לפומייכו נשי דחרשייא קרח קרחייכי פרח פרחייכי"
+            }
+          ],
+          "relations": [
+            {
+              "type": "supports",
+              "target": "t1"
+            }
+          ]
+        },
+        {
+          "id": "x1",
+          "kind": "uncertainty",
+          "text": "הלחש מתאר; משמעות מילותיו אינה ודאית.",
+          "origin": "editorial_inference",
+          "status": "open_unresolved",
+          "roles": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "source_id": "seg_9cb4986be8eb7e76a7dd",
+              "quote": "חרי חמימי בדיקולא בזייא"
+            }
+          ],
+          "relations": []
+        }
+      ],
+      "passes": {
+        "structure": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקבעו גבולות היחידה וזיקתה למה שלפניה או אחריה.",
+          "atoms": [
+            "b1"
+          ]
+        },
+        "utterances": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "כל משפט דיבור פוצל לפי קול ונרשם עם דוברו.",
+          "atoms": [
+            "t1",
+            "t2"
+          ]
+        },
+        "claims": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע דיוק קצר נפרד מן הסיפורים.",
+          "atoms": []
+        },
+        "attributions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שרשרת מסירה נפרדת מן האמירות.",
+          "atoms": []
+        },
+        "questions": {
+          "state": "completed",
+          "result": "none_found_after_pass",
+          "rationale": "אין בקטע שאלה מפורשת; סיפורים ותקנות.",
+          "atoms": []
+        },
+        "positions": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו העמדות או הלשונות החלופיות עם בעליהן.",
+          "atoms": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        "edges": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נרשמו יחסי תשובה, תמיכה, קושיה, הפרכה וחלופה.",
+          "atoms": [
+            "p2",
+            "p3",
+            "t1",
+            "t2"
+          ]
+        },
+        "reconciliation": {
+          "state": "completed",
+          "result": "records_found",
+          "rationale": "נקראו שוב 110a:11–14; הדברים, התקנה והלחש נרשמו.",
+          "atoms": [
+            "x1"
+          ]
+        }
+      }
+    }
+  ]
+}
