@@ -181,7 +181,7 @@ def pesachim_c5(st, ar, base, supplements):
     for o in ar.json(p)["patches"]:
         st.patch_atom(o["unit"], o["atom"], art=art, before=o["before"], after=o["after"], reason=o.get("reason"))
     ctx = supplements["pesachim_c5_errata_context"]
-    for o in json.loads(ctx.data)["patches"] if ctx.data else ():
+    for o in json.loads(ctx.data)["patches"]:
         st.patch_atom(o["unit"], o["atom"], art=ctx.id, before=o["before"], after=o["after"], reason=o.get("reason"), detail={"continuation": o.get("continuation")})
     p = base + "PASS_INDEX_ERRATA.json"
     _passes(st, ar.artifact(p, "correction"), ar.json(p)["patches"])

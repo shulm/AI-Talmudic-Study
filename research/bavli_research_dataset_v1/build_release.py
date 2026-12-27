@@ -17,7 +17,6 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 from bavli_dataset import ADAPTER_VERSION, SCHEMA_VERSION, acceptance, core, decisions, export, ids, parallels, queue, registry   # noqa: E402
 
-DEFAULT_PRIVATE = "F:/Talmud_Workspace/releases/bavli_v1_unpublished_inputs"
 DEFAULT_SOURCE = "F:/Sefaria-Export-master/json/Talmud/Bavli"
 
 
@@ -27,8 +26,6 @@ def main():
     ap.add_argument("--output", type=Path, required=True)
     ap.add_argument("--repo", type=Path, default=ROOT, help="any checkout holding the pinned commits")
     ap.add_argument("--source-root", type=Path, default=Path(DEFAULT_SOURCE), help="Sefaria export .../json/Talmud/Bavli; without it a degraded build has no text, offsets or parallels")
-    ap.add_argument("--unpublished-inputs", type=Path, default=Path(DEFAULT_PRIVATE), help="folder with the pinned annotation files that are not in Git")
-    ap.add_argument("--reduced", action="store_true", help="build without missing unpublished inputs; the affected checks are reported, not claimed")
     ap.add_argument("--formats", default="jsonl,sqlite,parquet")
     ap.add_argument("--schema-doc", type=Path, help="also write SCHEMA.md here")
     a = ap.parse_args()
@@ -38,7 +35,7 @@ def main():
     if ROOT.parents[1] in out.parents:
         sys.exit("Refusing to write a release inside the Git checkout: releases contain source text.")
     manifest = json.loads(a.manifest.read_text("utf-8"))
-    b = core.build_core(ROOT, manifest, a.repo, a.source_root if a.source_root and a.source_root.exists() else None, private=a.unpublished_inputs, reduced=a.reduced)
+    b = core.build_core(ROOT, manifest, a.repo, a.source_root if a.source_root and a.source_root.exists() else None)
 
     def tick(m):
         print(f"[{time.time() - t0:6.1f}s] {m}", flush=True)
@@ -63,7 +60,7 @@ def main():
     tick("JSONL written")
     content = ids.sha256_bytes("".join(f"{n}:{i['sha256']}\n" for n, i in sorted(info.items())).encode())
     release_id = "bavli_v1_" + content[:12]
-    rel = dict(release_id=release_id, content_sha256=content, adapter_version=ADAPTER_VERSION, schema_version=SCHEMA_VERSION, manifest_sha256=ids.sha256_bytes(a.manifest.read_bytes().replace(b"\r\n", b"\n")), source_text_state=b.source.text_state, reduced_without=b.reduced,
+    rel = dict(release_id=release_id, content_sha256=content, adapter_version=ADAPTER_VERSION, schema_version=SCHEMA_VERSION, manifest_sha256=ids.sha256_bytes(a.manifest.read_bytes().replace(b"\r\n", b"\n")), source_text_state=b.source.text_state,
                inputs=manifest["inputs"], supplemental=manifest["supplemental"], tables=info, counts=export.counts(b), parallels=b.parallel_stats, decision_candidates=b.decision_stats, acceptance=checks,
                status=dict(annotation_state="provisional", admitted_tractates=0, ml_eligible_records=0, note="Passing checks shows integrity, not semantic correctness."))
     (out / "RELEASE.json").write_text(json.dumps(rel, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")

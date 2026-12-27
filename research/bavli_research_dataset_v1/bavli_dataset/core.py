@@ -20,7 +20,7 @@ LANES = ("c2", "c3", "g2", "x1", "x2")
 C1 = {"C1-MEILAH": "Meilah", "C1-BEITZAH": "Beitzah", "C1-BAVA-KAMMA": "Bava Kamma"}
 
 
-def build_core(root: Path, manifest: dict, repo: Path, source_root: Path | None, log=print, only=None, private: Path | None = None, reduced: bool = False) -> Builder:
+def build_core(root: Path, manifest: dict, repo: Path, source_root: Path | None, log=print, only=None) -> Builder:
     t0 = time.time()
     gc.disable()        # millions of long-lived small objects; collection passes only cost time
 
@@ -31,7 +31,7 @@ def build_core(root: Path, manifest: dict, repo: Path, source_root: Path | None,
     src = SourceIndex.load(root / "supplemental_inputs" / sup["source_index"]["file"], source_root)
     b = Builder(src)
     b.manifest = manifest
-    supp = {k: Supplement(root, b, v, private, reduced) for k, v in sup.items()}
+    supp = {k: Supplement(root, b, v) for k, v in sup.items()}
     store = GitStore(repo)
     missing = [i for i in manifest["inputs"] if not store.has_commit(i["commit"])]
     if missing:

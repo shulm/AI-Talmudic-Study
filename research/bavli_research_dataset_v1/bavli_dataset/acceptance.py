@@ -6,10 +6,6 @@ from collections import Counter, defaultdict
 from . import schema, vocab
 
 
-# These depend on the unpublished inputs. A reduced build reports them and does not claim them.
-NEEDS_ALL_INPUTS = {"corrections_replayed", "producer_replay_hashes", "recorded_canonical_represented", "assessed_records_present", "restrictions_bound"}
-
-
 def run(b, manifest):
     out = []
     t = b.t
@@ -19,9 +15,6 @@ def run(b, manifest):
 
     def check(name, bad, **info):
         bad = list(bad)
-        if bad and b.reduced and name in NEEDS_ALL_INPUTS:
-            out.append(dict(check=name, status="REDUCED_INPUTS", failures=len(bad), sample=[str(x)[:200] for x in bad[:5]], missing_inputs=b.reduced, **info))
-            return
         out.append(dict(check=name, status="FAIL" if bad else "PASS", failures=len(bad), sample=[str(x)[:200] for x in bad[:5]], **info))
 
     dup = []

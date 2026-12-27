@@ -33,7 +33,7 @@ def load(ar, delta):
                 raise RuntimeError(f"canonical record hash mismatch {r['corpus_key']}")
             jobs[r["job_id"]].setdefault(r["native_record_id"], []).append((r["record"], art, r["assembly_state"]))
     n = 0
-    for line in gzip.decompress(delta.data).decode("utf-8").splitlines() if delta.data else ():
+    for line in gzip.decompress(delta.data).decode("utf-8").splitlines():
         r = json.loads(line)
         if ids.content_sha(r["record"]) != r["record_sha256"]:
             raise RuntimeError("delta record hash mismatch")

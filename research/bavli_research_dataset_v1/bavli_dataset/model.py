@@ -17,7 +17,6 @@ class Builder:
         self.rec: dict[str, dict] = {}       # record_id -> current row (effective or latest)
         self.alias: dict[tuple, str] = {}     # (namespace, tractate, batch, unit, local) -> record_id
         self.rev_index: dict[tuple, str] = {}  # (record_id, content sha) -> latest revision with that content
-        self.reduced: list[str] = []          # unpublished inputs this build did without
         self._rel_ids: dict[str, dict] = {}
         self.voc: Counter = Counter()
         self.persons = persons.Registry()

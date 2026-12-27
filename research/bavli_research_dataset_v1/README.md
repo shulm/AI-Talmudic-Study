@@ -9,12 +9,12 @@ One dataset built from the annotations that the project's agents already produce
 ```
 git fetch origin
 pip install -r requirements.txt
-python build_release.py --manifest inputs.json --output /path/outside/git/release --source-root ".../json/Talmud/Bavli" --unpublished-inputs DIR
+python build_release.py --manifest inputs.json --output /path/outside/git/release --source-root ".../json/Talmud/Bavli"
 ```
 
 - `inputs.json` pins every producer branch by commit and tree hash. The builder reads Git blobs at those commits, so checkouts and line endings do not matter. If a commit is missing locally, it stops and names it.
 - `--source-root` is the Sefaria export's `json/Talmud/Bavli` folder (Hebrew, Wikisource Talmud Bavli). Each tractate file is checked against its pinned SHA-256. Without it the build runs in a degraded mode: no source text, no quote verification, no text parallels.
-- Two pinned annotation files are not in Git, because they were found in no published branch: 11,755 newer canonical records and the Pesachim C5 errata context. Pass their folder with `--unpublished-inputs DIR`. Without them, add `--reduced`: the build still completes, lists what is missing in `RELEASE.json`, and marks the affected checks `REDUCED_INPUTS` instead of passed.
+- `supplemental_inputs/` holds four hash-pinned files that no producer branch carries, including 11,755 newer canonical records and the Pesachim C5 errata context.
 - Two builds from the same pins give the same `content_sha256` in `RELEASE.json`. SQLite and Parquet are generated views of the JSONL tables.
 - Releases contain source text and must stay outside Git. The builder refuses to write inside this checkout.
 - `python tools/pin_inputs.py` refreshes the pins to the current branch heads. `python tools/compare_builds.py A B` compares two releases.

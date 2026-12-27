@@ -74,25 +74,12 @@ class Archive:
 
 
 class Supplement:
-    """Hash-pinned input that no producer branch carries.
+    """Hash-pinned input committed with this package because no producer branch carries it."""
 
-    `published: false` marks annotation files that exist only on the project's machine. They are looked up
-    in the unpublished-inputs folder and never committed. `data` is None when a reduced build runs without one.
-    """
-
-    def __init__(self, root, builder, spec, private=None, allow_missing=False):
-        published = spec.get("published", True)
-        self.path = (root / "supplemental_inputs" if published else private or root) / spec["file"]
+    def __init__(self, root, builder, spec):
+        self.data = (root / "supplemental_inputs" / spec["file"]).read_bytes()
         self.id = ids.derived_id("art_", "supplemental", spec["file"])
-        self.data = self.path.read_bytes() if self.path.exists() else None
-        if self.data is None and not (allow_missing and not published):
-            raise SystemExit(f"Missing supplemental input {spec['file']} (expected at {self.path}). "
-                             "Pass --unpublished-inputs DIR, or --reduced to build without the unpublished files.")
-        if self.data is not None and ids.sha256_bytes(self.data) != spec["sha256"]:
+        if ids.sha256_bytes(self.data) != spec["sha256"]:
             raise RuntimeError(f"supplemental input {spec['file']} does not match its pin")
         builder.add("artifacts", artifact_id=self.id, input_id=spec["id"], family=spec["family"], branch=None, commit=None, path=spec["file"],
-                    git_blob=None, sha256=spec["sha256"], bytes=spec["bytes"], role="supplemental_input", imported=self.data is not None,
-                    restrictions=[] if published else ["not_published_in_git"])
-        if self.data is None:
-            builder.reduced.append(spec["id"])
-            builder.add("exclusions", exclusion_id=ids.derived_id("exc_", spec["id"]), scope="supplemental_input", input_id=spec["id"], path=spec["file"], reason="Unpublished input not available to this build", units=None, action="reduced_build")
+                    git_blob=None, sha256=spec["sha256"], bytes=spec["bytes"], role="supplemental_input", imported=True, restrictions=[])

@@ -28,13 +28,11 @@ sup = [("source_index", "source", "source_index.json.gz", "Text-free row counts 
        ("canonical_delta", "canonical", "canonical_delta_records.jsonl.gz", "11,754 records new since assembled_20261202_01 and one revised record, from the hash-verified snapshots recorded by the 12,756 census"),
        ("canonical_census", "canonical", "canonical_coverage_census.json.gz", "Completed canonical coordinates per tractate"),
        ("pesachim_c5_errata_context", "recovered_waves", "pesachim_c5_ERRATA_CONTEXT.json", "Replay step pinned by PASS_INDEX_ERRATA.base_sha256 but absent from PR 50")]
-private = Path(sys.argv[1] if len(sys.argv) > 1 else "F:/Talmud_Workspace/releases/bavli_v1_unpublished_inputs")
-UNPUBLISHED = {"canonical_delta", "pesachim_c5_errata_context"}      # annotation content found in no published branch
 
 
 def supplement(i, f, n, note):
-    data = ((private if i in UNPUBLISHED else root / "supplemental_inputs") / n).read_bytes()
-    return dict(id=i, family=f, file=n, sha256=ids.sha256_bytes(data), bytes=len(data), published=i not in UNPUBLISHED, note=note)
+    data = (root / "supplemental_inputs" / n).read_bytes()
+    return dict(id=i, family=f, file=n, sha256=ids.sha256_bytes(data), bytes=len(data), note=note)
 
 
 doc = dict(manifest_version=1, repository="https://github.com/shulm/AI-Talmudic-Study", edition=ids.EDITION, inputs=inputs, supplemental=[supplement(*x) for x in sup],
