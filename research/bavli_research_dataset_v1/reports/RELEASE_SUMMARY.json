@@ -1,0 +1,1387 @@
+{
+ "release_id": "bavli_v1_b3f1d8c646ae",
+ "content_sha256": "b3f1d8c646ae8658d04d92224a315fc6ae8b11c4170ea54892a6616fe9c1a806",
+ "adapter_version": "1.0.0",
+ "schema_version": "1.0.0",
+ "manifest_sha256": "62e305d11a87ab9c21a0d293a1097495b0721cec65231a9f52473ed43008b904",
+ "status": {
+  "annotation_state": "provisional",
+  "admitted_tractates": 0,
+  "ml_eligible_records": 0,
+  "note": "Passing checks shows integrity, not semantic correctness."
+ },
+ "counts": {
+  "records_by_family": {
+   "c1_compact": {
+    "effective": 10425
+   },
+   "canonical": {
+    "effective": 111277,
+    "excluded": 49,
+    "superseded": 2034
+   },
+   "codex_fv2": {
+    "effective": 37131,
+    "superseded": 2
+   },
+   "gemini_jsonl_v1": {
+    "effective": 25804,
+    "superseded": 68
+   },
+   "recovered_c4_c5": {
+    "effective": 14904,
+    "superseded": 1962,
+    "withdrawn": 92
+   },
+   "recovered_waves": {
+    "effective": 18254,
+    "superseded": 902,
+    "withdrawn": 3
+   }
+  },
+  "effective_by_kind": {
+   "attribution": 23943,
+   "boundary": 5422,
+   "claim": 62043,
+   "objection": 1302,
+   "other": 624,
+   "position": 37631,
+   "question": 27023,
+   "relation": 26579,
+   "uncertainty": 2485,
+   "utterance": 30743
+  },
+  "occurrences_by_family": {
+   "c1_compact": 806,
+   "canonical": 2023,
+   "codex_fv2": 3269,
+   "gemini_jsonl_v1": 1749,
+   "recovered_c4_c5": 2484,
+   "recovered_waves": 2480
+  },
+  "corrections": {
+   "gemini_jsonl_v1": {
+    "applied": 12
+   },
+   "recovered_c4_c5": {
+    "applied": 611,
+    "applied_via_producer_effective_view": 291,
+    "no_content_change": 36,
+    "superseded_patch_file": 5
+   },
+   "recovered_waves": {
+    "applied": 932,
+    "no_content_change": 11,
+    "skipped_by_producer": 2,
+    "superseded_patch_file": 2
+   }
+  },
+  "evidence_match": {
+   "c1_compact": {
+    "exact_unique": 12117
+   },
+   "canonical": {
+    "exact_offsets": 131849
+   },
+   "codex_fv2": {
+    "exact_unique": 39121
+   },
+   "gemini_jsonl_v1": {
+    "exact_unique": 16412
+   },
+   "recovered_c4_c5": {
+    "exact_repeated": 75,
+    "exact_unique": 16353,
+    "normalized_match": 552
+   },
+   "recovered_waves": {
+    "exact_unique": 20144
+   }
+  },
+  "transmissions": {
+   "absent": 6241,
+   "present": 7820,
+   "unknown": 57911
+  }
+ },
+ "parallels": {
+  "same_source_overlap": 861,
+  "local_repetition": 1681,
+  "text_reuse_weak_candidate": 11212,
+  "text_reuse_family_candidate": 1929,
+  "same_source_text": 170,
+  "recorded_continuation": 326,
+  "adjacent_open_boundary": 249,
+  "weak_pairs_across_splits": 3834
+ },
+ "decision_candidates": {
+  "problems_with_responses": 21206,
+  "problems_with_fewer_than_two_distinct_alternatives": 18010,
+  "candidates": 5029,
+  "exclusions": {
+   "not_admitted": 5029,
+   "semantically_unreviewed": 5029,
+   "alternatives_not_verified_as_competing": 5029,
+   "conditions_unknown_empty_field": 4486,
+   "transmission_unknown": 2389,
+   "role_not_established_as_holder:holder_or_speaker": 1002,
+   "transmission_present": 368,
+   "question_not_recorded": 347,
+   "quality_flag:low_extraction_density": 293,
+   "conditions_not_extracted": 219,
+   "argument_status_rejected": 206,
+   "role_not_established_as_holder:speaker": 167,
+   "restriction:comparator_unavailable": 157,
+   "identity_unresolved": 126,
+   "restriction:review_restriction": 112,
+   "identity_ambiguous": 103,
+   "restriction:admission_separate": 79,
+   "role_not_established_as_holder:answerer": 67,
+   "restriction:attribution_dedup_restriction": 64,
+   "commentary_derived": 42,
+   "argument_status_challenged": 26,
+   "overlapping_alternate_annotation": 22,
+   "multiple_or_no_leakage_groups": 17,
+   "argument_status_proposed": 15,
+   "argument_status_retracted": 13,
+   "argument_status_uncertain": 11,
+   "role_not_established_as_holder:holder_candidate": 8,
+   "restriction:expansion_hold": 7,
+   "argument_status_open": 4,
+   "argument_status_open_teiku": 2
+  }
+ },
+ "acceptance": [
+  {
+   "check": "primary_keys_unique",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "foreign_keys_resolve",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "aliases_resolve",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "reused_native_ids": 2330
+  },
+  {
+   "check": "records_resolve_to_artifact",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "records_resolve_to_source",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "records_located_only_through_their_unit": 9482
+  },
+  {
+   "check": "evidence_segments_known",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "evidence_in_record_tractate",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "exact_quotes_match_pinned_source",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "no_quote_mismatch",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "spelling_or_markup_only": 552
+  },
+  {
+   "check": "relation_endpoints_exist",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "explicitly_unresolved": 3
+  },
+  {
+   "check": "at_most_one_effective_revision",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "effective": 217795,
+   "historical": 5112
+  },
+  {
+   "check": "corrections_replayed",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "statuses": {
+    "applied": 1555,
+    "applied_via_producer_effective_view": 291,
+    "no_content_change": 47,
+    "skipped_by_producer": 2,
+    "superseded_patch_file": 7
+   }
+  },
+  {
+   "check": "record_patches_have_result",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "producer_replay_hashes",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "restrictions_bound",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "restrictions": 533
+  },
+  {
+   "check": "assessed_records_present",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "sanhedrin_hold_present",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "recorded_transmitter_never_absent",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "records_with_transmitter": 5150
+  },
+  {
+   "check": "absent_only_with_explicit_basis",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "reporter_or_quoted_never_holder",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "combined_role_not_promoted",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "commentator_not_primary_holder",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "commentary_flagged",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "empty_conditions_not_unconditional",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "states": {
+    "not_applicable": 58390,
+    "not_extracted": 31694,
+    "recorded": 22715,
+    "unknown_empty_field": 104996
+   }
+  },
+  {
+   "check": "inventory_complete",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "recorded_canonical_represented",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "canonical": 12756
+  },
+  {
+   "check": "coverage_states_partition",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "every_record_has_unit_or_is_pending",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "pending": 643
+  },
+  {
+   "check": "group_membership_complete",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "edge_endpoints_share_group",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "no_source_segment_in_two_splits",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "split_occurrences": {
+    "dev": 1709,
+    "test": 1789,
+    "train": 9313
+   }
+  },
+  {
+   "check": "no_admission_or_ml_upgrade",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "no_review_grants_admission",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  },
+  {
+   "check": "decision_candidates_ineligible",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "candidates": 5029
+  },
+  {
+   "check": "target_name_absent_from_learner_input",
+   "status": "PASS",
+   "failures": 0,
+   "sample": []
+  }
+ ],
+ "tables": {
+  "artifacts": {
+   "rows": 20057,
+   "sha256": "b5cfc233eafa8bc9018fab273f3340d24fe8190420bc554b627fc736cb4fc7c4"
+  },
+  "source_segments": {
+   "rows": 81793,
+   "sha256": "ee946266d69d5a226cb99290c265c29ca65934cddf58db94b889bee298d76a12"
+  },
+  "occurrences": {
+   "rows": 12811,
+   "sha256": "a2002602c586dc5f28c7e760268c2c3bd8ba67da1daefe11dca127aaafeeb5a2"
+  },
+  "occurrence_spans": {
+   "rows": 77338,
+   "sha256": "0a092e00a5a51a3b4ac06475533e0d8aa7111728685bac86c15d945ea28c3554"
+  },
+  "occurrence_revisions": {
+   "rows": 12320,
+   "sha256": "5094502c793c4f1f9ac18f156602f927661afb60f64e11bb631d09d4c8c53fde"
+  },
+  "occurrence_relations": {
+   "rows": 582,
+   "sha256": "5949cb8c17a57341f2eca94d510b67ccc1e74be02ae01966664921fe81bd8793"
+  },
+  "occurrence_memberships": {
+   "rows": 112846,
+   "sha256": "757e53219736003acedf4a50922ef04e3c0c2a0a48cb9bfe6ef7395aac80b8a6"
+  },
+  "occurrence_overlaps": {
+   "rows": 812,
+   "sha256": "25dd5508220e20904a10a94c9b6bfd4e8ab54833fecf17ebfb6b5b76f270d819"
+  },
+  "unit_passes": {
+   "rows": 52552,
+   "sha256": "3dc4620166495fc6593a8e4e4a12276fc4418edd95e022fddd094365ba87ff1b"
+  },
+  "records": {
+   "rows": 222907,
+   "sha256": "6e14c6218a63d7672124d238c05493fd8208ef6a54a55ea354efef970a694874"
+  },
+  "record_payloads": {
+   "rows": 222907,
+   "sha256": "7974a767c08c6b21caf91fb8d9e94594f0ecf51572ce2c2ea6a912fc1bf0421f"
+  },
+  "record_evidence": {
+   "rows": 236623,
+   "sha256": "a26621050750839633ebba2a1969d56d59c6a6bda5f9d2a9ff016ee43c225dee"
+  },
+  "attributions": {
+   "rows": 171275,
+   "sha256": "8118ab25c5b1397ce36105086cbc2a1e0afe374cee7bc9ab157837c4c3713116"
+  },
+  "transmissions": {
+   "rows": 73948,
+   "sha256": "2c95d740ca8f6ade6e7d889a471b13bc101291f39ca598b3db3a42e79b94ffd3"
+  },
+  "conditions": {
+   "rows": 27546,
+   "sha256": "e71997176987ffd96a9eccfa5703ca068988c9bf12cc6297aef5e6d232e7b48a"
+  },
+  "relations": {
+   "rows": 94125,
+   "sha256": "a6e5f265fdcb21b018850ccd5adce0dc0df0fc3bb7beac022c3bef53429954d3"
+  },
+  "persons": {
+   "rows": 1610,
+   "sha256": "4bbb559a74bd8441389483abcb36a0e82c9d4a99b52f7a3724d2ab5c8060b169"
+  },
+  "person_aliases": {
+   "rows": 16986,
+   "sha256": "4cb3d30aa6ba39bf169de91179424ef813c354082519ed850027cdced0b4d581"
+  },
+  "aliases": {
+   "rows": 266415,
+   "sha256": "42d87dfd3b7a3047ac15081a25ba0f3d8e246467ec2c7eb46a4bf443dae6d943"
+  },
+  "review_events": {
+   "rows": 648,
+   "sha256": "7ea557458c353b4821a0064fe8c0ebc3032b9faea19436adcde82f1ca7feda43"
+  },
+  "patch_events": {
+   "rows": 1902,
+   "sha256": "fe70c4e215628240c8b5b406471bf2a514fde9f636a156b679b452bae3668aa2"
+  },
+  "restrictions": {
+   "rows": 533,
+   "sha256": "2af29c0d038ac360d592f339d0fba52b52f3b3641a6404ef9ff48e4976982fa7"
+  },
+  "quality_flags": {
+   "rows": 279,
+   "sha256": "ee8f0e029341a062b755f55c826a1262d961fc814000e7437df83f61bab68c7f"
+  },
+  "pending_context": {
+   "rows": 643,
+   "sha256": "f5597b155f6cca0615d168bbb204ff2e8ae96e732c5d1859c7044a86ff3e184b"
+  },
+  "coverage": {
+   "rows": 81793,
+   "sha256": "658954a6da51ab31cba3da753c92bf2f9462377a24826640012172ccfc4973ad"
+  },
+  "coverage_ledger": {
+   "rows": 37,
+   "sha256": "0e5a9141f63027bc670a0a410ad097f7e18abb0c3fa8dc64323f13393863b42f"
+  },
+  "lineage": {
+   "rows": 100,
+   "sha256": "1e1aecc41768952b741a6007bcf262a99a4e2fe0d29841e03f333bbfe1dd9a87"
+  },
+  "vocab_mappings": {
+   "rows": 6751,
+   "sha256": "b653947eff1bb543216ddad895d56880e902042c2978cbec9363f1bae9779ee1"
+  },
+  "exclusions": {
+   "rows": 2,
+   "sha256": "ec657fd36799a4d0b3ba82313d422fb7e8fdd4c6fed7f3cff61b8c2f17a4b91d"
+  },
+  "anomalies": {
+   "rows": 1,
+   "sha256": "d96ccd8f9e9c3ecea683644dd511051d2a4d557fa438dacc047295104c4507f5"
+  },
+  "segment_parallel_edges": {
+   "rows": 26760,
+   "sha256": "53202e11606bfddbd867a6479a977f6d3f4c311b0b27987cf33d838f97cd869c"
+  },
+  "parallel_edges": {
+   "rows": 15853,
+   "sha256": "60623788ea7f593a8fe64be501edc5aa54bad4ed4c855f1c4897979ef971ec3e"
+  },
+  "thematic_edges": {
+   "rows": 476,
+   "sha256": "6d4133bc5743458b552ec67b9e2239a99a670a9ac69759f0947cf5d1ca9552bf"
+  },
+  "groups": {
+   "rows": 31745,
+   "sha256": "2bef31e9d49270c0461f762cd1a648d413a2a6348603618b6b55a5f2ac08ccdd"
+  },
+  "group_memberships": {
+   "rows": 38433,
+   "sha256": "0d514df4d74aa5e5e36dddacb41f317b65d1bc382a017f803646484ddb141837"
+  },
+  "scholar_counts": {
+   "rows": 11530,
+   "sha256": "2bb0f6b4cf9713877332c8e45d02870bbbebb594ec08ec55b50ab496bc7e2be8"
+  },
+  "scholar_edges": {
+   "rows": 13983,
+   "sha256": "f11ab24621a6bcacec3d90b4157f35686737552ec59dcd3bdafe0f3a8b16fd9a"
+  },
+  "decision_candidates": {
+   "rows": 5029,
+   "sha256": "2dcc39d8cdec9af3fb35f34300df1cea49f97a624740ca8d5eff6b43b165f87d"
+  },
+  "enrichment_queue": {
+   "rows": 5597,
+   "sha256": "b42cfbb5856e06a3164152a9a1f7f1c831f9e049c0719fbe63ca2cf39379fda8"
+  },
+  "repair_proposals": {
+   "rows": 3,
+   "sha256": "39813c1671184de7e05967faaeebbd6be99f3c8f5cebedb36e6c587392231097"
+  }
+ },
+ "coverage_ledger": [
+  {
+   "tractate": "Arakhin",
+   "inventory": 1183,
+   "canonical_recorded": 250,
+   "canonical_unqualified": 250,
+   "provisional_lane": 913,
+   "provisional_recovered_net": 0,
+   "combined_represented": 1163,
+   "outside_current_artifacts": 20,
+   "coverage_percent": 98.31,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 801,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Avodah Zarah",
+   "inventory": 2131,
+   "canonical_recorded": 215,
+   "canonical_unqualified": 215,
+   "provisional_lane": 0,
+   "provisional_recovered_net": 1896,
+   "combined_represented": 2111,
+   "outside_current_artifacts": 20,
+   "coverage_percent": 99.06,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 2111,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[\"attribution_dedup_restriction\"]"
+  },
+  {
+   "tractate": "Bava Batra",
+   "inventory": 3804,
+   "canonical_recorded": 397,
+   "canonical_unqualified": 397,
+   "provisional_lane": 0,
+   "provisional_recovered_net": 3407,
+   "combined_represented": 3804,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 3804,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[\"comparator_unavailable\"]"
+  },
+  {
+   "tractate": "Bava Kamma",
+   "inventory": 4314,
+   "canonical_recorded": 404,
+   "canonical_unqualified": 404,
+   "provisional_lane": 3910,
+   "provisional_recovered_net": 0,
+   "combined_represented": 4314,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 4313,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Bava Metzia",
+   "inventory": 3660,
+   "canonical_recorded": 84,
+   "canonical_unqualified": 84,
+   "provisional_lane": 3576,
+   "provisional_recovered_net": 0,
+   "combined_represented": 3660,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 2229,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Beitzah",
+   "inventory": 1151,
+   "canonical_recorded": 412,
+   "canonical_unqualified": 412,
+   "provisional_lane": 739,
+   "provisional_recovered_net": 0,
+   "combined_represented": 1151,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1151,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Bekhorot",
+   "inventory": 1957,
+   "canonical_recorded": 621,
+   "canonical_unqualified": 621,
+   "provisional_lane": 1316,
+   "provisional_recovered_net": 0,
+   "combined_represented": 1937,
+   "outside_current_artifacts": 20,
+   "coverage_percent": 98.98,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1207,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Berakhot",
+   "inventory": 2749,
+   "canonical_recorded": 858,
+   "canonical_unqualified": 858,
+   "provisional_lane": 1748,
+   "provisional_recovered_net": 0,
+   "combined_represented": 2606,
+   "outside_current_artifacts": 143,
+   "coverage_percent": 94.8,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 329,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 2608,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Chagigah",
+   "inventory": 735,
+   "canonical_recorded": 735,
+   "canonical_unqualified": 735,
+   "provisional_lane": 0,
+   "provisional_recovered_net": 0,
+   "combined_represented": 735,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 735,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[\"admission_separate\"]"
+  },
+  {
+   "tractate": "Chullin",
+   "inventory": 4393,
+   "canonical_recorded": 168,
+   "canonical_unqualified": 168,
+   "provisional_lane": 1729,
+   "provisional_recovered_net": 0,
+   "combined_represented": 1897,
+   "outside_current_artifacts": 2496,
+   "coverage_percent": 43.18,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1897,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Eruvin",
+   "inventory": 3646,
+   "canonical_recorded": 190,
+   "canonical_unqualified": 190,
+   "provisional_lane": 3456,
+   "provisional_recovered_net": 0,
+   "combined_represented": 3646,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 2412,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Gittin",
+   "inventory": 2992,
+   "canonical_recorded": 110,
+   "canonical_unqualified": 110,
+   "provisional_lane": 2882,
+   "provisional_recovered_net": 0,
+   "combined_represented": 2992,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1533,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Horayot",
+   "inventory": 451,
+   "canonical_recorded": 341,
+   "canonical_unqualified": 341,
+   "provisional_lane": 0,
+   "provisional_recovered_net": 0,
+   "combined_represented": 341,
+   "outside_current_artifacts": 110,
+   "coverage_percent": 75.61,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 341,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Keritot",
+   "inventory": 1211,
+   "canonical_recorded": 100,
+   "canonical_unqualified": 100,
+   "provisional_lane": 1111,
+   "provisional_recovered_net": 0,
+   "combined_represented": 1211,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 755,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Ketubot",
+   "inventory": 3038,
+   "canonical_recorded": 312,
+   "canonical_unqualified": 312,
+   "provisional_lane": 2726,
+   "provisional_recovered_net": 0,
+   "combined_represented": 3038,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1810,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Kiddushin",
+   "inventory": 2406,
+   "canonical_recorded": 90,
+   "canonical_unqualified": 90,
+   "provisional_lane": 2316,
+   "provisional_recovered_net": 0,
+   "combined_represented": 2406,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1187,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Makkot",
+   "inventory": 709,
+   "canonical_recorded": 253,
+   "canonical_unqualified": 253,
+   "provisional_lane": 456,
+   "provisional_recovered_net": 0,
+   "combined_represented": 709,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 709,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Megillah",
+   "inventory": 1213,
+   "canonical_recorded": 420,
+   "canonical_unqualified": 420,
+   "provisional_lane": 128,
+   "provisional_recovered_net": 0,
+   "combined_represented": 548,
+   "outside_current_artifacts": 665,
+   "coverage_percent": 45.18,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 548,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Meilah",
+   "inventory": 515,
+   "canonical_recorded": 416,
+   "canonical_unqualified": 416,
+   "provisional_lane": 99,
+   "provisional_recovered_net": 0,
+   "combined_represented": 515,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 515,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Menachot",
+   "inventory": 3783,
+   "canonical_recorded": 540,
+   "canonical_unqualified": 540,
+   "provisional_lane": 3243,
+   "provisional_recovered_net": 0,
+   "combined_represented": 3783,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 570,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 3779,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Moed Katan",
+   "inventory": 1026,
+   "canonical_recorded": 512,
+   "canonical_unqualified": 512,
+   "provisional_lane": 514,
+   "provisional_recovered_net": 0,
+   "combined_represented": 1026,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1026,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Nazir",
+   "inventory": 1299,
+   "canonical_recorded": 110,
+   "canonical_unqualified": 110,
+   "provisional_lane": 1189,
+   "provisional_recovered_net": 0,
+   "combined_represented": 1299,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 871,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Nedarim",
+   "inventory": 1509,
+   "canonical_recorded": 1165,
+   "canonical_unqualified": 1165,
+   "provisional_lane": 0,
+   "provisional_recovered_net": 344,
+   "combined_represented": 1509,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1509,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Niddah",
+   "inventory": 2665,
+   "canonical_recorded": 215,
+   "canonical_unqualified": 215,
+   "provisional_lane": 0,
+   "provisional_recovered_net": 2450,
+   "combined_represented": 2665,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 2665,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Pesachim",
+   "inventory": 3519,
+   "canonical_recorded": 236,
+   "canonical_unqualified": 236,
+   "provisional_lane": 2051,
+   "provisional_recovered_net": 1043,
+   "combined_represented": 3330,
+   "outside_current_artifacts": 189,
+   "coverage_percent": 94.63,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 950,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 3330,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Rosh Hashanah",
+   "inventory": 1025,
+   "canonical_recorded": 342,
+   "canonical_unqualified": 342,
+   "provisional_lane": 683,
+   "provisional_recovered_net": 0,
+   "combined_represented": 1025,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 896,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Sanhedrin",
+   "inventory": 4171,
+   "canonical_recorded": 38,
+   "canonical_unqualified": 38,
+   "provisional_lane": 0,
+   "provisional_recovered_net": 0,
+   "combined_represented": 38,
+   "outside_current_artifacts": 4133,
+   "coverage_percent": 0.91,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 38,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[\"expansion_hold\"]"
+  },
+  {
+   "tractate": "Shabbat",
+   "inventory": 3778,
+   "canonical_recorded": 119,
+   "canonical_unqualified": 119,
+   "provisional_lane": 1392,
+   "provisional_recovered_net": 2235,
+   "combined_represented": 3746,
+   "outside_current_artifacts": 32,
+   "coverage_percent": 99.15,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 578,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 3745,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Shevuot",
+   "inventory": 1555,
+   "canonical_recorded": 97,
+   "canonical_unqualified": 97,
+   "provisional_lane": 1458,
+   "provisional_recovered_net": 0,
+   "combined_represented": 1555,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1555,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Sotah",
+   "inventory": 1635,
+   "canonical_recorded": 241,
+   "canonical_unqualified": 241,
+   "provisional_lane": 0,
+   "provisional_recovered_net": 1374,
+   "combined_represented": 1615,
+   "outside_current_artifacts": 20,
+   "coverage_percent": 98.78,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1615,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Sukkah",
+   "inventory": 1361,
+   "canonical_recorded": 401,
+   "canonical_unqualified": 401,
+   "provisional_lane": 960,
+   "provisional_recovered_net": 0,
+   "combined_represented": 1361,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1352,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Taanit",
+   "inventory": 895,
+   "canonical_recorded": 801,
+   "canonical_unqualified": 801,
+   "provisional_lane": 0,
+   "provisional_recovered_net": 74,
+   "combined_represented": 875,
+   "outside_current_artifacts": 20,
+   "coverage_percent": 97.77,
+   "full_artifact_coverage": 0,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 879,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Tamid",
+   "inventory": 207,
+   "canonical_recorded": 207,
+   "canonical_unqualified": 207,
+   "provisional_lane": 0,
+   "provisional_recovered_net": 0,
+   "combined_represented": 207,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 207,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[\"admission_separate\"]"
+  },
+  {
+   "tractate": "Temurah",
+   "inventory": 1150,
+   "canonical_recorded": 104,
+   "canonical_unqualified": 104,
+   "provisional_lane": 1046,
+   "provisional_recovered_net": 0,
+   "combined_represented": 1150,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1150,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Yevamot",
+   "inventory": 3869,
+   "canonical_recorded": 278,
+   "canonical_unqualified": 278,
+   "provisional_lane": 3591,
+   "provisional_recovered_net": 0,
+   "combined_represented": 3869,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 1497,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Yoma",
+   "inventory": 2271,
+   "canonical_recorded": 180,
+   "canonical_unqualified": 180,
+   "provisional_lane": 2091,
+   "provisional_recovered_net": 0,
+   "combined_represented": 2271,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 2271,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  },
+  {
+   "tractate": "Zevachim",
+   "inventory": 3817,
+   "canonical_recorded": 794,
+   "canonical_unqualified": 794,
+   "provisional_lane": 0,
+   "provisional_recovered_net": 3023,
+   "combined_represented": 3817,
+   "outside_current_artifacts": 0,
+   "coverage_percent": 100.0,
+   "full_artifact_coverage": 1,
+   "lane_recovered_overlap": 0,
+   "canonical_provisional_overlap": 0,
+   "segments_with_effective_records": 3817,
+   "canonical_segments_without_effective_record": 0,
+   "admitted": 0,
+   "ml_eligible": 0,
+   "holds": "[]"
+  }
+ ],
+ "groups": [
+  {
+   "group_type": "leakage",
+   "groups": 8183,
+   "multi_unit_groups": 1363,
+   "units_in_multi_unit_groups": 5991,
+   "largest": 1324
+  },
+  {
+   "group_type": "text_reuse",
+   "groups": 11186,
+   "multi_unit_groups": 782,
+   "units_in_multi_unit_groups": 2407,
+   "largest": 41
+  },
+  {
+   "group_type": "thematic",
+   "groups": 12376,
+   "multi_unit_groups": 363,
+   "units_in_multi_unit_groups": 798,
+   "largest": 8
+  }
+ ],
+ "splits": [
+  {
+   "split": "dev",
+   "occurrences": 1709,
+   "groups": 1204
+  },
+  {
+   "split": "test",
+   "occurrences": 1789,
+   "groups": 1276
+  },
+  {
+   "split": "train",
+   "occurrences": 9313,
+   "groups": 5703
+  }
+ ],
+ "enrichment_queue": [
+  {
+   "kind": "assessed_defect",
+   "priority": 1,
+   "items": 9
+  },
+  {
+   "kind": "confirmed_omission",
+   "priority": 1,
+   "items": 2
+  },
+  {
+   "kind": "repair_proposal",
+   "priority": 1,
+   "items": 3
+  },
+  {
+   "kind": "constructed_view_attributed",
+   "priority": 2,
+   "items": 14
+  },
+  {
+   "kind": "low_extraction_density",
+   "priority": 2,
+   "items": 277
+  },
+  {
+   "kind": "transmission_unknown_marker",
+   "priority": 2,
+   "items": 1307
+  },
+  {
+   "kind": "edge_pass_without_relations",
+   "priority": 3,
+   "items": 496
+  },
+  {
+   "kind": "unresolved_name",
+   "priority": 3,
+   "items": 3486
+  },
+  {
+   "kind": "unresolved_relation_endpoint",
+   "priority": 3,
+   "items": 3
+  }
+ ],
+ "quality_flag_segments": [
+  {
+   "tractate": "Bava Kamma",
+   "flag_type": "confirmed_omission",
+   "batches": 2,
+   "segments": 2
+  },
+  {
+   "tractate": "Bava Kamma",
+   "flag_type": "low_extraction_density",
+   "batches": 62,
+   "segments": 1619
+  },
+  {
+   "tractate": "Berakhot",
+   "flag_type": "low_extraction_density",
+   "batches": 52,
+   "segments": 1196
+  },
+  {
+   "tractate": "Menachot",
+   "flag_type": "low_extraction_density",
+   "batches": 56,
+   "segments": 1697
+  },
+  {
+   "tractate": "Pesachim",
+   "flag_type": "low_extraction_density",
+   "batches": 54,
+   "segments": 1387
+  },
+  {
+   "tractate": "Shabbat",
+   "flag_type": "low_extraction_density",
+   "batches": 53,
+   "segments": 917
+  }
+ ]
+}

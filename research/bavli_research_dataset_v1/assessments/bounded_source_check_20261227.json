@@ -1,0 +1,414 @@
+{
+ "assessment_id": "dataset_v1_bounded_source_check_20261227",
+ "drawn_by": "tools/draw_assessment_sample.py, seed dataset-v1-assessment-20261227",
+ "from_release": "bavli_v1_ae3b1f572108",
+ "reader": "Claude Opus 5.6, the builder of this dataset",
+ "method": "Each record was compared with its full source segment and its recorded roles, transmission, conditions and status. Segments already used by earlier audits were excluded.",
+ "exposure": [
+  "The producer's text, roles and quotes were visible together with the source, so this is not a blind or source-first check.",
+  "The reader built the adapters and is not independent of them.",
+  "No commentary was consulted and wider context was not systematically reread, so statuses that depend on the later discussion were not judged.",
+  "Missing records were not looked for: this measures what was recorded, not what was omitted."
+ ],
+ "scope": "43 records in 20 strata. It is a sample, not corpus validation, and the strata are too small for per-family rates.",
+ "definitions": {
+  "SUPPORTED": "The paraphrase and recorded roles agree with the segment.",
+  "SUPPORTED_WITH_DEFECT": "The paraphrase is grounded, but a role, transmission, segmentation or wording defect would mislead a use of the record.",
+  "NOT_SUPPORTED": "The paraphrase contradicts or is absent from the segment."
+ },
+ "totals": {
+  "records": 43,
+  "SUPPORTED": 34,
+  "SUPPORTED_WITH_DEFECT": 9,
+  "NOT_SUPPORTED": 0
+ },
+ "items": [
+  {
+   "record_id": "rec_fbafc849aafa90dc7728",
+   "stratum": "c1_compact",
+   "ref": "Bava Kamma 119a:11",
+   "kind": "question",
+   "verdict": "SUPPORTED_WITH_DEFECT",
+   "defect": "record_text_unclear",
+   "finding": "The text names one word and a side but does not state the objection: the other view too must explain the verse 'he takes the life of its owners'."
+  },
+  {
+   "record_id": "rec_463721c7ea1992b28c76",
+   "stratum": "c1_compact",
+   "ref": "Beitzah 17a:14",
+   "kind": "question",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_5bbed88db74e65253b3b",
+   "stratum": "canonical",
+   "ref": "Ketubot 11a:10",
+   "kind": "position",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_f51385b36806a00620c8",
+   "stratum": "canonical",
+   "ref": "Moed Katan 9a:14",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_a34051ef2b041c80bef2",
+   "stratum": "canonical",
+   "ref": "Beitzah 4a:4",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_67d25b9f7cde47fec68e",
+   "stratum": "canonical",
+   "ref": "Chagigah 11b:14",
+   "kind": "position",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_d01e74ffeb3abef045be",
+   "stratum": "canonical",
+   "ref": "Zevachim 11b:17",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_9fa142c97eea5011e2b0",
+   "stratum": "codex_fv2.c2",
+   "ref": "Berakhot 58a:16",
+   "kind": "position",
+   "verdict": "SUPPORTED_WITH_DEFECT",
+   "defect": "attribution",
+   "finding": "The holder field contains the verb 'we expound', not a person. The speaker is the narrator of the preceding story."
+  },
+  {
+   "record_id": "rec_1b6122856819722fffc0",
+   "stratum": "codex_fv2.c2",
+   "ref": "Sukkah 22b:6",
+   "kind": "question",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_f049ee0c60ec3528f5b5",
+   "stratum": "codex_fv2.c3",
+   "ref": "Yoma 64a:16",
+   "kind": "position",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_d3f9de5a69b8effe9b5b",
+   "stratum": "codex_fv2.c3",
+   "ref": "Temurah 24a:18",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_23c0869acb8900af0f15",
+   "stratum": "codex_fv2.g2",
+   "ref": "Pesachim 111b:13",
+   "kind": "claim",
+   "verdict": "SUPPORTED_WITH_DEFECT",
+   "defect": "role_surface",
+   "finding": "The voice field contains 'one who drinks', which is the subject of the rule and not a speaker."
+  },
+  {
+   "record_id": "rec_a9b789eb0e2c68b00670",
+   "stratum": "codex_fv2.g2",
+   "ref": "Moed Katan 25a:17",
+   "kind": "position",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_c0ced5bee1461f789fda",
+   "stratum": "codex_fv2.x1",
+   "ref": "Shevuot 47a:9",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_655377d64df1de65c908",
+   "stratum": "codex_fv2.x1",
+   "ref": "Shabbat 90b:5",
+   "kind": "question",
+   "verdict": "SUPPORTED_WITH_DEFECT",
+   "defect": "segmentation",
+   "finding": "One record joins the question about the first tanna, its answer and the next objection. The first tanna is also entered as the voice, although the Gemara is asking about him."
+  },
+  {
+   "record_id": "rec_f74ad41514e06f3efe01",
+   "stratum": "codex_fv2.x2",
+   "ref": "Menachot 85a:11",
+   "kind": "position",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_87a1d224fc8fb5a2b531",
+   "stratum": "codex_fv2.x2",
+   "ref": "Megillah 13b:6",
+   "kind": "question",
+   "verdict": "SUPPORTED_WITH_DEFECT",
+   "defect": "role_surface",
+   "finding": "The questioner field repeats the question itself."
+  },
+  {
+   "record_id": "rec_9030b12ccfc9b1e903f1",
+   "stratum": "gemini_jsonl_v1.g1",
+   "ref": "Nazir 32b:8",
+   "kind": "position",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_ea7aba85b14bfdeba455",
+   "stratum": "gemini_jsonl_v1.g1",
+   "ref": "Eruvin 31b:16",
+   "kind": "question",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_58a0806b739a64367b7c",
+   "stratum": "gemini_jsonl_v1.g3",
+   "ref": "Bava Metzia 29a:2",
+   "kind": "question",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_d7844eeb9b2771711698",
+   "stratum": "gemini_jsonl_v1.g3",
+   "ref": "Gittin 38a:7",
+   "kind": "position",
+   "verdict": "SUPPORTED_WITH_DEFECT",
+   "defect": "constructed_view",
+   "finding": "The passage says how the case would be settled according to Abaye. The record presents it as Abaye's own direct position with an explicit 'no transmitter'."
+  },
+  {
+   "record_id": "rec_eb64b10f545e243e6b4b",
+   "stratum": "gemini_jsonl_v1.g4",
+   "ref": "Arakhin 20b:1",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_65160638772e67fcac5c",
+   "stratum": "gemini_jsonl_v1.g4",
+   "ref": "Kiddushin 72b:12",
+   "kind": "position",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_8bd7a14435481798e8ae",
+   "stratum": "gemini_jsonl_v1.g5",
+   "ref": "Ketubot 90b:13",
+   "kind": "position",
+   "verdict": "SUPPORTED_WITH_DEFECT",
+   "defect": "transmission",
+   "finding": "Rabbah is quoted as reporting what the students of Rav's academy said. The producer recorded an explicit null transmitter and an anonymous reporter, so the reporter is lost."
+  },
+  {
+   "record_id": "rec_273184f3c64ed831b16b",
+   "stratum": "gemini_jsonl_v1.g5",
+   "ref": "Bekhorot 40b:7",
+   "kind": "position",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_85fb54e8fd21225fec1a",
+   "stratum": "recovered.c4",
+   "ref": "Avodah Zarah 54a:11",
+   "kind": "question",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_eca694bb537c267308ed",
+   "stratum": "recovered.c4",
+   "ref": "Bava Batra 106b:8",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_a956fdf93799e8cad621",
+   "stratum": "recovered.c5",
+   "ref": "Sotah 21a:8",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_d4bd9231522447324360",
+   "stratum": "recovered.c5",
+   "ref": "Sotah 44a:1",
+   "kind": "claim",
+   "verdict": "SUPPORTED_WITH_DEFECT",
+   "defect": "attribution_omitted",
+   "finding": "The text names Beit Shammai but no role is recorded."
+  },
+  {
+   "record_id": "rec_a481a7ce69ac8723848a",
+   "stratum": "recovered.fv2_pilot",
+   "ref": "Taanit 29b:1",
+   "kind": "position",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_16d5af9fd40bf5130edc",
+   "stratum": "recovered.fv2_pilot",
+   "ref": "Taanit 28b:13",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_2103a05524c703003e77",
+   "stratum": "wave.Berakhot",
+   "ref": "Berakhot 40b:14",
+   "kind": "question",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_8ced7c560b0afdd7d03e",
+   "stratum": "wave.Berakhot",
+   "ref": "Berakhot 36b:7",
+   "kind": "question",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_8f7785357745eda2eeb2",
+   "stratum": "wave.Menachot",
+   "ref": "Menachot 104b:17",
+   "kind": "question",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_e6d97c5a35aee809acc4",
+   "stratum": "wave.Menachot",
+   "ref": "Menachot 108b:12",
+   "kind": "question",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_610e1b683dba664ef6de",
+   "stratum": "wave.Niddah",
+   "ref": "Niddah 51b:19",
+   "kind": "question",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_3f5f89f5ad0a164ecd21",
+   "stratum": "wave.Niddah",
+   "ref": "Niddah 36b:8",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_75738380f2d5f310f31b",
+   "stratum": "wave.Pesachim",
+   "ref": "Pesachim 78a:4",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_91fce986894d32f2f8aa",
+   "stratum": "wave.Pesachim",
+   "ref": "Pesachim 49b:14",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_53b5f64dbfc8c2741e3b",
+   "stratum": "wave.Shabbat",
+   "ref": "Shabbat 52a:9",
+   "kind": "position",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_2bad184e6fee7e41735c",
+   "stratum": "wave.Shabbat",
+   "ref": "Shabbat 60a:12",
+   "kind": "claim",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_f93a217e2aa093153701",
+   "stratum": "wave.Zevachim",
+   "ref": "Zevachim 24b:7",
+   "kind": "question",
+   "verdict": "SUPPORTED",
+   "defect": null,
+   "finding": null
+  },
+  {
+   "record_id": "rec_736541a68f437588e91b",
+   "stratum": "wave.Zevachim",
+   "ref": "Zevachim 48a:10",
+   "kind": "position",
+   "verdict": "SUPPORTED_WITH_DEFECT",
+   "defect": "constructed_view",
+   "finding": "The Gemara supplies Rabbi Akiva's reading of the verse. The record enters him as the speaker."
+  }
+ ]
+}

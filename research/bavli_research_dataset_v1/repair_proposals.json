@@ -1,0 +1,20 @@
+{
+ "note": "Proposals only. Prepared from the pinned Wikisource text and the exact effective record versions. They are never applied by the builder.",
+ "proposals": [
+  {"namespace": "codex_fv2.c3", "unit": "CH_C3_090_1", "record": "a3", "ref": "Chullin 48a:14", "expected_content_sha256": "88fe48dee43f2369dc7e437bb734d0cc5c04a1a4a939a746fd08c3f81ac1e201",
+   "title": "Record that Rav Mattana's ruling is limited to the kidney by Shmuel's reply",
+   "finding": "The record states 'pus: tereifa; clear water: permitted' with no case. The passage opens with growths on the lung, so the record reads as a lung ruling. Shmuel's reply (record a4) says the statement was made about the kidney.",
+   "proposed": {"qualification": {"text": "נאמר בכוליא, לא בריאה (לפי תשובת שמואל)", "qualifies_record": "a3", "status": "attributed_clarification"}, "relation": {"source": "a4", "target": "a3", "type": "qualifies"}},
+   "source_quote": "אמר ליה ההיא בכוליא אתמר", "supplied_by": "Shmuel, as speaker of the reply. Rav Mattana is not recorded as stating the limitation himself.", "origin": "source_explicit"},
+  {"namespace": "codex_fv2.c3", "unit": "CH_C3_090_1", "record": "a5", "ref": "Chullin 48a:15", "expected_content_sha256": "806429c54c3cd41ad1782e52e7af7a59cbb0b78a96fafdadfd942656cef58111",
+   "title": "Separate Rabbi Yirmeya as reporter from the view he reports about Rabbi Yohanan",
+   "finding": "The only role is holder_or_speaker = Rabbi Yirmeya. He is describing what Rabbi Yohanan did and that Rabbi Yohanan did not hold the lenient view, so he is a reporter and not the holder.",
+   "proposed": {"roles": [{"role": "reporting_speaker", "surface": "רבי ירמיה"}, {"role": "holder", "surface": "רבי יוחנן", "scope": "לא סבר כהיתר"}], "split": "Consider two records: the practice of referring the cases, and Rabbi Yohanan's non-acceptance of the lenient ruling."},
+   "source_quote": "דכי אתו לקמיה דרבי יוחנן משדר להו לקמיה דרבי יהודה ברבי שמעון", "supplied_by": "Rabbi Yirmeya, as speaker in the narrative", "origin": "source_explicit"},
+  {"namespace": "codex_fv2.c3", "unit": "CH_C3_090_1", "record": "a11", "ref": "Chullin 48b:1", "expected_content_sha256": "021b4d444102bfb78b3d453756f9e1022c933cfed57184ac0baacf8979f5fee2",
+   "title": "Treat Rava's story about Rav Nahman as testimony about conduct, not a stated position",
+   "finding": "Rav Nahman is recorded as holder_or_speaker, but the source says he saw the growths and said nothing. A permissive ruling is an inference from silence, which this unit records separately as commentary (a12).",
+   "proposed": {"roles": [{"role": "reporting_speaker", "surface": "רבא"}], "assertion_mode": "reported_conduct", "subject_person": "רב נחמן"},
+   "source_quote": "ולא אמר להו ולא מידי", "supplied_by": "Rava, as narrator (48a:16)", "origin": "source_explicit"}
+ ]
+}
