@@ -1,6 +1,6 @@
 # Query examples
 
-Real output from `bavli_v1_b3f1d8c646ae`, shortened. All results are unreviewed candidates.
+Real output from `bavli_v1_eefbbe8b40e2`, shortened. All results are unreviewed candidates.
 
 ### `python query.py --db RELEASE/bavli_v1.sqlite recommend "Chullin 48a:14" --limit 3`
 

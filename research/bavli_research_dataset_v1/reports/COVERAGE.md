@@ -1,6 +1,6 @@
 # Coverage by tractate
 
-Source segments represented by pinned artifacts, from `bavli_v1_b3f1d8c646ae`. Representation is not review: nothing is admitted.
+Source segments represented by pinned artifacts, from `bavli_v1_eefbbe8b40e2`. Representation is not review: nothing is admitted.
 
 "With records" counts segments that at least one effective record cites. Recovered counts exclude segments that a production lane already covers.
 

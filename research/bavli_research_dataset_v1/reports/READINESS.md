@@ -1,6 +1,6 @@
 # Research readiness: Bavli Research Dataset V1
 
-Release `bavli_v1_b3f1d8c646ae`, 27 December 2026. Figures come from [RELEASE_SUMMARY.json](RELEASE_SUMMARY.json). Tractate figures are in [COVERAGE.md](COVERAGE.md).
+Release `bavli_v1_eefbbe8b40e2`, 27 December 2026. Figures come from [RELEASE_SUMMARY.json](RELEASE_SUMMARY.json). Tractate figures are in [COVERAGE.md](COVERAGE.md).
 
 **In short.** The dataset is ready for exploration, retrieval and planning annotation work. It is not ready for statistical claims about scholars, or for training. No tractate is admitted, no text parallel has been reviewed, and a 43-record source check found a usable but imperfect level of role and transmission data.
 
@@ -69,7 +69,7 @@ Every stored quote was found in the pinned source: 235,996 exactly, 75 exactly b
 - Acceptance checks: 35 of 35 passed. Automated tests: 61 passed, 1 skipped (no real unit has the combination it tests).
 - Two builds from the same pins, with different hash seeds, were identical in all 40 tables.
 - After only the C3 pin was moved forward, all 12,804 earlier units and 222,817 earlier record states kept their IDs. No unit changed its split, and none were set aside as conflicts.
-- A build without the unpublished files: it completes and reports 2 checks as `REDUCED_INPUTS` (`producer_replay_hashes`, `recorded_canonical_represented`). 33 pass.
+- One of those two builds ran in a fresh clone of the branch, so the committed files are enough for the full build.
 
 ### Source-based sample
 
@@ -100,7 +100,7 @@ The four decision controls (text only, scholar tendency, other scholars' matched
 
 - The enrichment queue has 5,597 items. The largest kinds are unidentified names and quotes whose wording suggests an unrecorded transmitter.
 - Producers flagged low extraction density in Menachot (1,697 segments), Bava Kamma (1,619 segments), Pesachim (1,387 segments), Berakhot (1,196 segments), Shabbat (917 segments).
-- 11,755 newer canonical records were found in no published branch. They are pinned by hash and used in this release, but not committed. See the README for reduced builds.
+- 11,755 newer canonical records were found in no producer branch. They are committed in `supplemental_inputs/` with their original snapshot hashes.
 - The older export of 2,976 parallel groups is not reproduced. The corpus and thresholds changed, and that export dropped singletons and edges.
 - Large leakage groups are expected. The largest has 1,324 units and is assigned to training.
 - `INTEGRATION_20261202_01_POINTER.json` was not found in the repository, so nothing depends on it.
@@ -114,5 +114,4 @@ About 3.5 minutes on an 8-core Windows 10 desktop with Python 3.12, without a GP
 1. **Independent review of a small gold set.** Choose units with explicit disputes and recorded conditions. This is the only route to admission and to a first training set.
 2. **Transmission repair.** Work through the `transmission_unknown_marker` items, whose quotes already show the formula.
 3. **Judge parallels.** Review the strongest text families first, which would give the recommender its first relevance labels.
-4. **Publish the newer canonical snapshots** if the project agrees, so that anyone can make a full build.
-5. **Coverage.** Let C3 finish Chullin. Sanhedrin needs a decision about its hold, which this work does not make.
+4. **Coverage.** Let C3 finish Chullin. Sanhedrin needs a decision about its hold, which this work does not make.
