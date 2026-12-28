@@ -1,6 +1,6 @@
 # Query examples
 
-Real output from `bavli_v1_eefbbe8b40e2`, shortened. All results are unreviewed candidates.
+Real output from `bavli_v1_c3925a513961`, shortened. All results are unreviewed candidates.
 
 ### `python query.py --db RELEASE/bavli_v1.sqlite recommend "Chullin 48a:14" --limit 3`
 
@@ -64,7 +64,7 @@ Real output from `bavli_v1_eefbbe8b40e2`, shortened. All results are unreviewed 
   {
    "ref": "Chullin 47b:8 - Chullin 47b:10",
    "title": "אטימות וקול בריאה",
-   "score": 1.156,
+   "score": 1.155,
    "reasons": [
     {
      "reason": "shared concepts in recorded questions and claims",
@@ -200,14 +200,14 @@ Real output from `bavli_v1_eefbbe8b40e2`, shortened. All results are unreviewed 
 ```json
 {
  "counts": {
-  "records": 1705,
-  "occurrences": 1131,
-  "unique_problems": 799
+  "records": 1710,
+  "occurrences": 1135,
+  "leakage_groups": 803
  },
  "transmission": {
-  "unknown": 832,
+  "unknown": 833,
   "absent": 155,
-  "present": 718
+  "present": 722
  },
  "note": "'unknown' means no transmission was recorded or it is unclear; it does not mean direct."
 }
@@ -218,9 +218,9 @@ Real output from `bavli_v1_eefbbe8b40e2`, shortened. All results are unreviewed 
 ```json
 {
  "counts": {
-  "records": 1154,
-  "occurrences": 639,
-  "unique_problems": 479
+  "records": 1167,
+  "occurrences": 646,
+  "leakage_groups": 486
  }
 }
 ```
@@ -230,8 +230,8 @@ Real output from `bavli_v1_eefbbe8b40e2`, shortened. All results are unreviewed 
 ```json
 {
  "counts": {
-  "occurrences": 626,
-  "unique_problems": 449
+  "occurrences": 628,
+  "leakage_groups": 451
  },
  "first": {
   "ref": "Arakhin 4b:21 - Arakhin 5a:12",
@@ -248,7 +248,7 @@ Real output from `bavli_v1_eefbbe8b40e2`, shortened. All results are unreviewed 
   "relations": 15,
   "records": 14,
   "occurrences": 13,
-  "unique_problems": 9,
+  "leakage_groups": 9,
   "with_different_recorded_qualifications": 0
  },
  "first": {
@@ -282,7 +282,7 @@ Real output from `bavli_v1_eefbbe8b40e2`, shortened. All results are unreviewed 
   "relations": 102,
   "records": 101,
   "occurrences": 88,
-  "unique_problems": 59,
+  "leakage_groups": 59,
   "with_different_recorded_qualifications": 10
  },
  "first": {
@@ -354,6 +354,8 @@ Real output from `bavli_v1_eefbbe8b40e2`, shortened. All results are unreviewed 
  ],
  "relations": [
   {
+   "relation_id": "rel_7fba8f90b4b4fb41c3ec",
+   "artifact_id": "art_5b990affa4444fa285ce",
    "type": "answers",
    "raw": "answers",
    "src": "claim:a1",
@@ -362,6 +364,8 @@ Real output from `bavli_v1_eefbbe8b40e2`, shortened. All results are unreviewed 
    "endpoint_state": "resolved"
   },
   {
+   "relation_id": "rel_ec15ab4d9bcf577ee8c3",
+   "artifact_id": "art_5b990affa4444fa285ce",
    "type": "answers",
    "raw": "answers",
    "src": "claim:a7",

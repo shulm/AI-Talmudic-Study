@@ -1,9 +1,10 @@
 {
- "release_id": "bavli_v1_eefbbe8b40e2",
- "content_sha256": "eefbbe8b40e2d464346fa85c7a1acaf90450e8c06f1fc76e9e86c542e6ffc5cd",
- "adapter_version": "1.0.0",
- "schema_version": "1.0.0",
- "manifest_sha256": "fb872632a784bdd1db030ab4dfd746282873d33ef99582178c01dab5860eb6b1",
+ "split_policy_version": 2,
+ "release_id": "bavli_v1_c3925a513961",
+ "content_sha256": "c3925a513961fd1edf4aec6047dd808c8db7345f58804ff57c75741579f1d82c",
+ "adapter_version": "1.1.0",
+ "schema_version": "1.1.0",
+ "manifest_sha256": "ed61412746625f9259239cb77c51e264124072a7d97d71fd6a1d088f2ad0db10",
  "status": {
   "annotation_state": "provisional",
   "admitted_tractates": 0,
@@ -21,7 +22,7 @@
     "superseded": 2034
    },
    "codex_fv2": {
-    "effective": 37131,
+    "effective": 37932,
     "superseded": 2
    },
    "gemini_jsonl_v1": {
@@ -40,13 +41,13 @@
    }
   },
   "effective_by_kind": {
-   "attribution": 23943,
+   "attribution": 23958,
    "boundary": 5422,
-   "claim": 62043,
+   "claim": 62453,
    "objection": 1302,
    "other": 624,
-   "position": 37631,
-   "question": 27023,
+   "position": 37788,
+   "question": 27242,
    "relation": 26579,
    "uncertainty": 2485,
    "utterance": 30743
@@ -54,7 +55,7 @@
   "occurrences_by_family": {
    "c1_compact": 806,
    "canonical": 2023,
-   "codex_fv2": 3269,
+   "codex_fv2": 3328,
    "gemini_jsonl_v1": 1749,
    "recovered_c4_c5": 2484,
    "recovered_waves": 2480
@@ -84,7 +85,7 @@
     "exact_offsets": 131849
    },
    "codex_fv2": {
-    "exact_unique": 39121
+    "exact_unique": 39922
    },
    "gemini_jsonl_v1": {
     "exact_unique": 16412
@@ -100,45 +101,45 @@
   },
   "transmissions": {
    "absent": 6241,
-   "present": 7820,
-   "unknown": 57911
+   "present": 7907,
+   "unknown": 58175
   }
  },
  "parallels": {
   "same_source_overlap": 861,
-  "local_repetition": 1681,
-  "text_reuse_weak_candidate": 11212,
-  "text_reuse_family_candidate": 1929,
+  "local_repetition": 1690,
+  "text_reuse_weak_candidate": 11287,
+  "text_reuse_family_candidate": 1942,
   "same_source_text": 170,
   "recorded_continuation": 326,
   "adjacent_open_boundary": 249,
-  "weak_pairs_across_splits": 3834
+  "weak_pairs_across_splits": 3869
  },
  "decision_candidates": {
-  "problems_with_responses": 21206,
-  "problems_with_fewer_than_two_distinct_alternatives": 18010,
-  "candidates": 5029,
+  "problems_with_responses": 21396,
+  "problems_with_fewer_than_two_distinct_alternatives": 18174,
+  "candidates": 5063,
   "exclusions": {
-   "not_admitted": 5029,
-   "semantically_unreviewed": 5029,
-   "alternatives_not_verified_as_competing": 5029,
-   "conditions_unknown_empty_field": 4486,
-   "transmission_unknown": 2389,
-   "role_not_established_as_holder:holder_or_speaker": 1002,
-   "transmission_present": 368,
+   "not_admitted": 5063,
+   "semantically_unreviewed": 5063,
+   "alternatives_not_verified_as_competing": 5063,
+   "conditions_unknown_empty_field": 4520,
+   "transmission_unknown": 2412,
+   "role_not_established_as_holder:holder_or_speaker": 1036,
+   "transmission_present": 379,
    "question_not_recorded": 347,
    "quality_flag:low_extraction_density": 293,
    "conditions_not_extracted": 219,
-   "argument_status_rejected": 206,
+   "argument_status_rejected": 208,
    "role_not_established_as_holder:speaker": 167,
    "restriction:comparator_unavailable": 157,
-   "identity_unresolved": 126,
-   "restriction:review_restriction": 112,
-   "identity_ambiguous": 103,
+   "restriction:review_restriction": 146,
+   "identity_unresolved": 128,
+   "identity_ambiguous": 104,
    "restriction:admission_separate": 79,
    "role_not_established_as_holder:answerer": 67,
    "restriction:attribution_dedup_restriction": 64,
-   "commentary_derived": 42,
+   "commentary_derived": 43,
    "argument_status_challenged": 26,
    "overlapping_alternate_annotation": 22,
    "multiple_or_no_leakage_groups": 17,
@@ -152,6 +153,15 @@
   }
  },
  "acceptance": [
+  {
+   "check": "active_detached_manifest",
+   "status": "PASS",
+   "failures": 0,
+   "sample": [],
+   "dispositions": {
+    "effective": 105
+   }
+  },
   {
    "check": "primary_keys_unique",
    "status": "PASS",
@@ -221,7 +231,7 @@
    "status": "PASS",
    "failures": 0,
    "sample": [],
-   "effective": 217795,
+   "effective": 218596,
    "historical": 5112
   },
   {
@@ -254,7 +264,7 @@
    "status": "PASS",
    "failures": 0,
    "sample": [],
-   "restrictions": 533
+   "restrictions": 603
   },
   {
    "check": "assessed_records_present",
@@ -273,7 +283,7 @@
    "status": "PASS",
    "failures": 0,
    "sample": [],
-   "records_with_transmitter": 5150
+   "records_with_transmitter": 5237
   },
   {
    "check": "absent_only_with_explicit_basis",
@@ -311,10 +321,10 @@
    "failures": 0,
    "sample": [],
    "states": {
-    "not_applicable": 58390,
+    "not_applicable": 58405,
     "not_extracted": 31694,
     "recorded": 22715,
-    "unknown_empty_field": 104996
+    "unknown_empty_field": 105782
    }
   },
   {
@@ -361,9 +371,9 @@
    "failures": 0,
    "sample": [],
    "split_occurrences": {
-    "dev": 1709,
-    "test": 1789,
-    "train": 9313
+    "dev": 1716,
+    "test": 1804,
+    "train": 9350
    }
   },
   {
@@ -383,7 +393,7 @@
    "status": "PASS",
    "failures": 0,
    "sample": [],
-   "candidates": 5029
+   "candidates": 5063
   },
   {
    "check": "target_name_absent_from_learner_input",
@@ -394,24 +404,24 @@
  ],
  "tables": {
   "artifacts": {
-   "rows": 20057,
-   "sha256": "ca0007d25c1f54394c3642dccacb28113ceb3d0eca81e3307e82f4b9783e5a0d"
+   "rows": 20529,
+   "sha256": "d2b556b9a1832019b03ffa394a9a048e691b9ba4040a649d61a2ada58cf8120b"
   },
   "source_segments": {
    "rows": 81793,
    "sha256": "ee946266d69d5a226cb99290c265c29ca65934cddf58db94b889bee298d76a12"
   },
   "occurrences": {
-   "rows": 12811,
-   "sha256": "a2002602c586dc5f28c7e760268c2c3bd8ba67da1daefe11dca127aaafeeb5a2"
+   "rows": 12870,
+   "sha256": "47748498eb20ac90a36ea49c641984f6cadc538df62e331f3634d7767d8d669e"
   },
   "occurrence_spans": {
-   "rows": 77338,
-   "sha256": "0a092e00a5a51a3b4ac06475533e0d8aa7111728685bac86c15d945ea28c3554"
+   "rows": 77706,
+   "sha256": "a9d27eb74ce4f509af57b337dbe7c0d2d89e951bd3c7304206c9e9225c0658e5"
   },
   "occurrence_revisions": {
-   "rows": 12320,
-   "sha256": "5094502c793c4f1f9ac18f156602f927661afb60f64e11bb631d09d4c8c53fde"
+   "rows": 12379,
+   "sha256": "97ac1f5ab79d5af01e045a463e0cf5ed915073634f5ad879589a56218667bbc7"
   },
   "occurrence_relations": {
    "rows": 582,
@@ -426,60 +436,64 @@
    "sha256": "25dd5508220e20904a10a94c9b6bfd4e8ab54833fecf17ebfb6b5b76f270d819"
   },
   "unit_passes": {
-   "rows": 52552,
-   "sha256": "3dc4620166495fc6593a8e4e4a12276fc4418edd95e022fddd094365ba87ff1b"
+   "rows": 53024,
+   "sha256": "94fa5d58d9f34aec0ad9f0e39f04e997acd6d8e3389527ff140c54696026efa4"
   },
   "records": {
-   "rows": 222907,
-   "sha256": "6e14c6218a63d7672124d238c05493fd8208ef6a54a55ea354efef970a694874"
+   "rows": 223708,
+   "sha256": "ae096eaeefae33766afca2b58ff97ccba1f73e738823cbd189645c438e9d088c"
   },
   "record_payloads": {
-   "rows": 222907,
-   "sha256": "7974a767c08c6b21caf91fb8d9e94594f0ecf51572ce2c2ea6a912fc1bf0421f"
+   "rows": 223708,
+   "sha256": "205c6ccdacabd97a222020f48b5413e878aaf290d240431942e95681de97810f"
   },
   "record_evidence": {
-   "rows": 236623,
-   "sha256": "a26621050750839633ebba2a1969d56d59c6a6bda5f9d2a9ff016ee43c225dee"
+   "rows": 237424,
+   "sha256": "1f3cdc9a0328b04be8ffaff7cbd2bc94c94ca170431f0078c4617b2d52d73036"
   },
   "attributions": {
-   "rows": 171275,
-   "sha256": "8118ab25c5b1397ce36105086cbc2a1e0afe374cee7bc9ab157837c4c3713116"
+   "rows": 172076,
+   "sha256": "d6448cbda53ad15065404a651cb1de0ce52b9ebc8eeb2985f162abe5cf273abc"
   },
   "transmissions": {
-   "rows": 73948,
-   "sha256": "2c95d740ca8f6ade6e7d889a471b13bc101291f39ca598b3db3a42e79b94ffd3"
+   "rows": 74299,
+   "sha256": "7b4222c57b900c6769ecab2d70b408847dd645456cb7aba2206e2c5c07291216"
   },
   "conditions": {
    "rows": 27546,
    "sha256": "e71997176987ffd96a9eccfa5703ca068988c9bf12cc6297aef5e6d232e7b48a"
   },
+  "detached_assertions": {
+   "rows": 109,
+   "sha256": "d2a67f412b7cb2545c9f8492519fe645870415883e4d93ffe82683dc5403f1db"
+  },
   "relations": {
-   "rows": 94125,
-   "sha256": "a6e5f265fdcb21b018850ccd5adce0dc0df0fc3bb7beac022c3bef53429954d3"
+   "rows": 94360,
+   "sha256": "eb230c5e26550aacae725a6fba6a08ddcd90f7ebc1086df33ef408b8ff2752bf"
   },
   "persons": {
-   "rows": 1610,
-   "sha256": "4bbb559a74bd8441389483abcb36a0e82c9d4a99b52f7a3724d2ab5c8060b169"
+   "rows": 1614,
+   "sha256": "43a7f4d7418243c8862b7302d161c9452055ecb622d4aa9c37a03c2d7011205c"
   },
   "person_aliases": {
-   "rows": 16986,
-   "sha256": "4cb3d30aa6ba39bf169de91179424ef813c354082519ed850027cdced0b4d581"
+   "rows": 17003,
+   "sha256": "1e7ecfe6a04085b624e7980c544dbed6acd00aa214679cbe0e89405a15e70d20"
   },
   "aliases": {
-   "rows": 266415,
-   "sha256": "42d87dfd3b7a3047ac15081a25ba0f3d8e246467ec2c7eb46a4bf443dae6d943"
+   "rows": 268076,
+   "sha256": "9951016d3771f1cb1e927a809540675a2b77c5150c8ded194f5cb2bc13a1eb76"
   },
   "review_events": {
-   "rows": 648,
-   "sha256": "7ea557458c353b4821a0064fe8c0ebc3032b9faea19436adcde82f1ca7feda43"
+   "rows": 707,
+   "sha256": "bf605820afa6066a671d27bc5ea9edfb2cc96e18d08d11541044e85d265e9f83"
   },
   "patch_events": {
    "rows": 1902,
    "sha256": "fe70c4e215628240c8b5b406471bf2a514fde9f636a156b679b452bae3668aa2"
   },
   "restrictions": {
-   "rows": 533,
-   "sha256": "2af29c0d038ac360d592f339d0fba52b52f3b3641a6404ef9ff48e4976982fa7"
+   "rows": 603,
+   "sha256": "b982786b8d7b0eb0e3d37944b6f95e3dc9c6bf8e0938e258e4782937bf6fb3a9"
   },
   "quality_flags": {
    "rows": 279,
@@ -491,63 +505,63 @@
   },
   "coverage": {
    "rows": 81793,
-   "sha256": "658954a6da51ab31cba3da753c92bf2f9462377a24826640012172ccfc4973ad"
+   "sha256": "53aa2ae6f2794ec6ad3bf854f10d1c6ffbbd0e5c609f16d1ed9ffca04e907ea2"
   },
   "coverage_ledger": {
    "rows": 37,
-   "sha256": "0e5a9141f63027bc670a0a410ad097f7e18abb0c3fa8dc64323f13393863b42f"
+   "sha256": "834d1e61f439596b2f26f8d95141adbd42a19494d3386536f573c2f49a6a617a"
   },
   "lineage": {
    "rows": 100,
    "sha256": "1e1aecc41768952b741a6007bcf262a99a4e2fe0d29841e03f333bbfe1dd9a87"
   },
   "vocab_mappings": {
-   "rows": 6751,
-   "sha256": "b653947eff1bb543216ddad895d56880e902042c2978cbec9363f1bae9779ee1"
+   "rows": 6754,
+   "sha256": "00986e24e6ca8b89ebf39e72f3e75f432c33eaaeb3dec628acf18f27efd86d2d"
   },
   "exclusions": {
    "rows": 2,
-   "sha256": "ec657fd36799a4d0b3ba82313d422fb7e8fdd4c6fed7f3cff61b8c2f17a4b91d"
+   "sha256": "b6228a990648281476f17c852f7feca715fc558a6ff61d5dc2929bd14b5c6489"
   },
   "anomalies": {
-   "rows": 1,
-   "sha256": "d96ccd8f9e9c3ecea683644dd511051d2a4d557fa438dacc047295104c4507f5"
+   "rows": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "segment_parallel_edges": {
    "rows": 26760,
    "sha256": "53202e11606bfddbd867a6479a977f6d3f4c311b0b27987cf33d838f97cd869c"
   },
   "parallel_edges": {
-   "rows": 15853,
-   "sha256": "60623788ea7f593a8fe64be501edc5aa54bad4ed4c855f1c4897979ef971ec3e"
+   "rows": 15950,
+   "sha256": "e0a50fa1e8a140d9ae972341b6ee6ffd365fc6304a4b3a036a3b96f0c82416bb"
   },
   "thematic_edges": {
-   "rows": 476,
-   "sha256": "6d4133bc5743458b552ec67b9e2239a99a670a9ac69759f0947cf5d1ca9552bf"
+   "rows": 479,
+   "sha256": "6418aaa38d1d95e47d4139893112def2bba68b66999e3c8564eeca6a7b51e537"
   },
   "groups": {
-   "rows": 31745,
-   "sha256": "2bef31e9d49270c0461f762cd1a648d413a2a6348603618b6b55a5f2ac08ccdd"
+   "rows": 31890,
+   "sha256": "eb65ff3f8971354735b0c1d0fee01edc72d54ff11201ab7b74cec4bfe5141b4a"
   },
   "group_memberships": {
-   "rows": 38433,
-   "sha256": "0d514df4d74aa5e5e36dddacb41f317b65d1bc382a017f803646484ddb141837"
+   "rows": 38610,
+   "sha256": "37e2002b01f66c1d51be3ee34cdb37d7e9f791e86ff900506df70c1455327b2b"
   },
   "scholar_counts": {
-   "rows": 11530,
-   "sha256": "2bb0f6b4cf9713877332c8e45d02870bbbebb594ec08ec55b50ab496bc7e2be8"
+   "rows": 11556,
+   "sha256": "4dfd8410ce84d6ef5dae5630b6e140422c5050b0f95684ca2c644b4562d7ee3d"
   },
   "scholar_edges": {
-   "rows": 13983,
-   "sha256": "f11ab24621a6bcacec3d90b4157f35686737552ec59dcd3bdafe0f3a8b16fd9a"
+   "rows": 14030,
+   "sha256": "a2bbab5aa6e45093d3878d9323e9b7f847e533253e79c48809dc0f1a5ff23623"
   },
   "decision_candidates": {
-   "rows": 5029,
-   "sha256": "2dcc39d8cdec9af3fb35f34300df1cea49f97a624740ca8d5eff6b43b165f87d"
+   "rows": 5063,
+   "sha256": "c8a9d10d52dde2bb4fc2ecb2e87046640f30d185940db1a1a5e22a1e2c796cb2"
   },
   "enrichment_queue": {
-   "rows": 5597,
-   "sha256": "b42cfbb5856e06a3164152a9a1f7f1c831f9e049c0719fbe63ca2cf39379fda8"
+   "rows": 5610,
+   "sha256": "46d637529fb417901e43199810fe34853f6751632b62236c4c7fcc0e501635ef"
   },
   "repair_proposals": {
    "rows": 3,
@@ -731,15 +745,15 @@
    "inventory": 4393,
    "canonical_recorded": 168,
    "canonical_unqualified": 168,
-   "provisional_lane": 1729,
+   "provisional_lane": 2097,
    "provisional_recovered_net": 0,
-   "combined_represented": 1897,
-   "outside_current_artifacts": 2496,
-   "coverage_percent": 43.18,
+   "combined_represented": 2265,
+   "outside_current_artifacts": 2128,
+   "coverage_percent": 51.56,
    "full_artifact_coverage": 0,
    "lane_recovered_overlap": 0,
    "canonical_provisional_overlap": 0,
-   "segments_with_effective_records": 1897,
+   "segments_with_effective_records": 2265,
    "canonical_segments_without_effective_record": 0,
    "admitted": 0,
    "ml_eligible": 0,
@@ -1262,41 +1276,41 @@
  "groups": [
   {
    "group_type": "leakage",
-   "groups": 8183,
-   "multi_unit_groups": 1363,
-   "units_in_multi_unit_groups": 5991,
-   "largest": 1324
+   "groups": 8222,
+   "multi_unit_groups": 1369,
+   "units_in_multi_unit_groups": 6017,
+   "largest": 1325
   },
   {
    "group_type": "text_reuse",
-   "groups": 11186,
-   "multi_unit_groups": 782,
-   "units_in_multi_unit_groups": 2407,
+   "groups": 11236,
+   "multi_unit_groups": 785,
+   "units_in_multi_unit_groups": 2419,
    "largest": 41
   },
   {
    "group_type": "thematic",
-   "groups": 12376,
-   "multi_unit_groups": 363,
-   "units_in_multi_unit_groups": 798,
+   "groups": 12432,
+   "multi_unit_groups": 366,
+   "units_in_multi_unit_groups": 804,
    "largest": 8
   }
  ],
  "splits": [
   {
    "split": "dev",
-   "occurrences": 1709,
-   "groups": 1204
+   "occurrences": 1716,
+   "groups": 1210
   },
   {
    "split": "test",
-   "occurrences": 1789,
-   "groups": 1276
+   "occurrences": 1804,
+   "groups": 1284
   },
   {
    "split": "train",
-   "occurrences": 9313,
-   "groups": 5703
+   "occurrences": 9350,
+   "groups": 5728
   }
  ],
  "enrichment_queue": [
@@ -1328,17 +1342,17 @@
   {
    "kind": "transmission_unknown_marker",
    "priority": 2,
-   "items": 1307
+   "items": 1311
   },
   {
    "kind": "edge_pass_without_relations",
    "priority": 3,
-   "items": 496
+   "items": 499
   },
   {
    "kind": "unresolved_name",
    "priority": 3,
-   "items": 3486
+   "items": 3492
   },
   {
    "kind": "unresolved_relation_endpoint",

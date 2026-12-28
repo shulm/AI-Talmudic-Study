@@ -1,6 +1,6 @@
 # Coverage by tractate
 
-Source segments represented by pinned artifacts, from `bavli_v1_eefbbe8b40e2`. Representation is not review: nothing is admitted.
+Source segments represented by pinned artifacts, from `bavli_v1_c3925a513961`. Representation is not review: nothing is admitted.
 
 "With records" counts segments that at least one effective record cites. Recovered counts exclude segments that a production lane already covers.
 
@@ -15,7 +15,7 @@ Source segments represented by pinned artifacts, from `bavli_v1_eefbbe8b40e2`. R
 | Bekhorot | 1,957 | 621 | 1,316 | 0 | 1,937 | 98.98 | 20 | 1,207 |
 | Berakhot | 2,749 | 858 | 1,748 | 0 | 2,606 | 94.80 | 143 | 2,608 |
 | Chagigah | 735 | 735 | 0 | 0 | 735 | 100.00 | 0 | 735 |
-| Chullin | 4,393 | 168 | 1,729 | 0 | 1,897 | 43.18 | 2,496 | 1,897 |
+| Chullin | 4,393 | 168 | 2,097 | 0 | 2,265 | 51.56 | 2,128 | 2,265 |
 | Eruvin | 3,646 | 190 | 3,456 | 0 | 3,646 | 100.00 | 0 | 2,412 |
 | Gittin | 2,992 | 110 | 2,882 | 0 | 2,992 | 100.00 | 0 | 1,533 |
 | Horayot | 451 | 341 | 0 | 0 | 341 | 75.61 | 110 | 341 |
@@ -43,4 +43,4 @@ Source segments represented by pinned artifacts, from `bavli_v1_eefbbe8b40e2`. R
 | Yevamot | 3,869 | 278 | 3,591 | 0 | 3,869 | 100.00 | 0 | 1,497 |
 | Yoma | 2,271 | 180 | 2,091 | 0 | 2,271 | 100.00 | 0 | 2,271 |
 | Zevachim | 3,817 | 794 | 0 | 3,023 | 3,817 | 100.00 | 0 | 3,817 |
-| **Total** | 81,793 | 12,756 | 45,323 | 15,846 | 73,925 | 90.38 | 7,868 | 62,868 |
+| **Total** | 81,793 | 12,756 | 45,691 | 15,846 | 74,293 | 90.83 | 7,500 | 63,236 |

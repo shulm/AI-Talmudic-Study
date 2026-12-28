@@ -1,6 +1,6 @@
 """Write the generated reports from a built release: python tools/write_reports.py RELEASE [--freeze-split]
 
---freeze-split rewrites splits/frozen_split_v1.json. Do that only when starting a new split version.
+--freeze-split creates splits/frozen_split_v2.json once. Do that only when starting a new split version.
 """
 import json
 import sys
@@ -14,7 +14,7 @@ rel = Path(sys.argv[1])
 db = query.DB(rel / "bavli_v1.sqlite")
 r = json.loads((rel / "RELEASE.json").read_text("utf-8"))
 dump = lambda p, x: p.write_text(json.dumps(x, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-summary = {k: r[k] for k in ("release_id", "content_sha256", "adapter_version", "schema_version", "manifest_sha256", "status", "counts", "parallels", "decision_candidates", "acceptance")}
+summary = {k: r[k] for k in ("split_policy_version", "release_id", "content_sha256", "adapter_version", "schema_version", "manifest_sha256", "status", "counts", "parallels", "decision_candidates", "acceptance")}
 summary["tables"] = {k: dict(rows=v["rows"], sha256=v["sha256"]) for k, v in r["tables"].items()}
 summary["coverage_ledger"] = db.rows("SELECT * FROM coverage_ledger ORDER BY tractate")
 summary["groups"] = db.rows("SELECT group_type, count(*) groups, sum(size>1) multi_unit_groups, sum(CASE WHEN size>1 THEN size ELSE 0 END) units_in_multi_unit_groups, max(size) largest FROM groups GROUP BY group_type")
@@ -32,7 +32,11 @@ C += [row(x["tractate"], x) for x in summary["coverage_ledger"]] + [row("**Total
 if "--freeze-split" in sys.argv:
     split = {x["occurrence_id"]: x["split"] for x in db.rows("SELECT occurrence_id, split FROM group_memberships WHERE group_type='leakage' ORDER BY occurrence_id")}
     (ROOT / "splits").mkdir(exist_ok=True)
-    (ROOT / "splits" / "frozen_split_v1.json").write_text(json.dumps(dict(split_version="v1", rule="Leakage groups keep the split recorded here. A later group that joins two splits is marked conflict_excluded.", occurrences=split), indent=0) + "\n", encoding="utf-8", newline="\n")
+    with (ROOT / "splits" / "frozen_split_v2.json").open("x",encoding="utf-8",newline="\n") as f:
+        json.dump(dict(split_version="v2", release_id=r["release_id"], parent="v1",
+                       rule="Conflicts excluded. Oversized held-out groups excluded. Threshold 500.",
+                       occurrences=split),f,indent=0)
+        f.write("\n")
 
 L = ["# Query examples", "", f"Real output from `{r['release_id']}`, shortened. All results are unreviewed candidates.", ""]
 

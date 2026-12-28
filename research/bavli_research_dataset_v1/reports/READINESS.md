@@ -1,6 +1,8 @@
-# Research readiness: Bavli Research Dataset V1
+# Original release readiness (historical)
 
-Release `bavli_v1_eefbbe8b40e2`, 27 December 2026. Figures come from [RELEASE_SUMMARY.json](RELEASE_SUMMARY.json). Tractate figures are in [COVERAGE.md](COVERAGE.md).
+See [the follow-up](../FOLLOWUP52.md) for the current snapshot. The checks and build comparisons below are historical producer reports.
+
+Release `bavli_v1_eefbbe8b40e2`, 27 December 2026. Figures come from [frozen summary](FROZEN_SUMMARY.json). Tractate figures are in [frozen coverage](FROZEN_COVERAGE.md).
 
 **In short.** The dataset is ready for exploration, retrieval and planning annotation work. It is not ready for statistical claims about scholars, or for training. No tractate is admitted, no text parallel has been reviewed, and a 43-record source check found a usable but imperfect level of role and transmission data.
 
@@ -19,7 +21,7 @@ Release `bavli_v1_eefbbe8b40e2`, 27 December 2026. Figures come from [RELEASE_SU
 | Tractates fully represented | 25 of 37 | 25 of 37 |
 | Admitted | 0 | 0 |
 
-- The whole change comes from the C3 lane (Chullin), which kept producing after the starting figures were recorded.
+- The increase of 283 comprises 155 new Chullin coordinates and 128 previously published Megillah coordinates omitted by the earlier census.
 - "Represented" means a producer processed the segment. 62,868 segments are cited by at least one effective record.
 - Gaps: Sanhedrin 4,133 (expansion hold in force), Chullin 2,496 (C3 still in progress), Megillah 665, Pesachim 189, Berakhot 143, Horayot 110, Shabbat 32, and 20 each in Arakhin, Avodah Zarah, Bekhorot, Sotah and Taanit.
 - Recovered waves also cover 2,427 segments that a lane covers. Both annotations are kept and coverage counts each segment once.
@@ -43,10 +45,10 @@ Records are not opinions. The canonical family stores a claim, its attribution, 
 | Family | Applied | No content change | Replaced by a later file | Skipped by the producer | Unresolved |
 |---|---:|---:|---:|---:|---:|
 | `gemini_jsonl_v1` | 12 | 0 | 0 | 0 | 0 |
-| `recovered_c4_c5` | 902 | 36 | 5 | 0 | 0 |
+| `recovered_c4_c5` | 611 | 36 | 5 | 0 | 0 |
 | `recovered_waves` | 932 | 11 | 2 | 2 | 0 |
 
-- C5 corrections were applied through the producer's effective files: 291 patches.
+- The table counts 1,555 applied operations. A separate 291 applied_via_producer_effective_view events import C5 corrected files without independent operation replay.
 - Replayed output matches every hash the producers published: Pesachim C5 37 of 37 batches, Menachot C5 16 of 16, Niddah C4 21 of 21, Pesachim C4 37 of 37, and all 1,463 recovered C4 units.
 - C3's review proposals are catalogued as artifacts. They are not imported as corrections because the lane has not applied them.
 
@@ -73,7 +75,7 @@ Every stored quote was found in the pinned source: 235,996 exactly, 75 exactly b
 
 ### Source-based sample
 
-43 records from 20 producer strata were read against their source segments ([details](../assessments/bounded_source_check_20261227.json)).
+This unblinded check did not measure omissions or estimate a corpus error rate. 43 records from 20 producer strata were read against their source segments ([details](../assessments/bounded_source_check_20261227.json)).
 
 - 34 were supported. 9 were grounded in the text but had a defect that could mislead a use. None contradicted the text.
 - The defects: views that the Gemara constructs for a scholar were recorded as his own statement (2), wrong text in a name field (2), narrator recorded as an unnamed "we expound" (1), a lost reporter (1), an omitted named school (1), merged question and answer (1), and an unclear paraphrase (1).
@@ -91,7 +93,7 @@ Every stored quote was found in the pinned source: 235,996 exactly, 75 exactly b
 | Agreement and disagreement | Candidates only | Relations are unreviewed and coverage is uneven. For Abaye and Rava there are 15 explicit dispute relations |
 | Transmission network | Candidates only | Unknown is far more common than recorded, so missing links mean nothing |
 | Clustering | Ready to explore | Text families and themes are automatic. None is a reviewed parallel |
-| Individual decision modeling | Not ready | 5,029 candidates, 0 eligible. No admission, no review, and conditions are mostly unknown |
+| Individual decision modeling | Not ready | 5,029 candidates, 0 eligible. Prior independent audit and senior reviews exist, but there is no admission or task-qualified training set, and conditions are mostly unknown |
 | Commentary integration | Structure ready | Attribution and origin fields exist. No commentary text was added |
 
 The four decision controls (text only, scholar tendency, other scholars' matched histories, shuffled history) are implemented and tested on synthetic data only. They refuse ineligible records.

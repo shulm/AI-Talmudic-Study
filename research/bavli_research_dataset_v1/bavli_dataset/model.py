@@ -291,6 +291,9 @@ class Builder:
                    src_record_id=src, tgt_record_id=tgt, src_native=src_native, tgt_native=tgt_native, type=rt, type_raw=type_raw,
                    derivation=derivation, owner_revision_id=owner, family=family, artifact_id=artifact_id, evidence=evidence or [],
                    endpoint_state=state, version_status=version_status, review_state=review_state, note=note, native_id=native_id)
+        if derivation == "detached_link_file":
+            # A producer can renew provenance without changing either endpoint.
+            rel["relation_id"] = ids.derived_id("assert_", rel["relation_id"], artifact_id)
         old = self._rel_ids.get(rel["relation_id"])
         if old is not None:        # the producer listed the same edge twice in one record
             self.anomaly("duplicate_relation_collapsed", relation_id=rel["relation_id"], type_raw=type_raw)

@@ -74,12 +74,12 @@ def build(b):
             for q in ps[i + 1:]:
                 co[(p, q)].add(o)
     for (p, role, kind, tr), (r, o, g, t) in sorted(counts.items()):
-        b.add("scholar_counts", person_id=p, role=role, record_kind=kind, transmission_state=tr, records=len(r), occurrences=len(o), unique_problems=len(g), tractates=len(t))
+        b.add("scholar_counts", person_id=p, role=role, record_kind=kind, transmission_state=tr, records=len(r), occurrences=len(o), leakage_groups=len(g), tractates=len(t))
     for (p, q, typ), rs in sorted(net.items()):
         os_ = {o for r in rs for o in where.get(r, ())}
-        b.add("scholar_edges", edge_id=ids.derived_id("sed_", p, q, typ), src_person_id=p, tgt_person_id=q, edge_type=typ, records=len(rs), occurrences=len(os_), unique_problems=len({leak[o] for o in os_}),
+        b.add("scholar_edges", edge_id=ids.derived_id("sed_", p, q, typ), src_person_id=p, tgt_person_id=q, edge_type=typ, records=len(rs), occurrences=len(os_), leakage_groups=len({leak[o] for o in os_}),
               sample_record_ids=sorted(rs)[:20], review_state="unreviewed", basis="recorded_relation_or_chain")
     for (p, q), os_ in sorted(co.items()):
-        b.add("scholar_edges", edge_id=ids.derived_id("sed_", p, q, "co_discussed"), src_person_id=p, tgt_person_id=q, edge_type="co_discussed", records=None, occurrences=len(os_), unique_problems=len({leak[o] for o in os_}),
+        b.add("scholar_edges", edge_id=ids.derived_id("sed_", p, q, "co_discussed"), src_person_id=p, tgt_person_id=q, edge_type="co_discussed", records=None, occurrences=len(os_), leakage_groups=len({leak[o] for o in os_}),
               sample_record_ids=[], review_state="unreviewed", basis="co_occurrence_only_not_agreement_or_dispute")
     b.holders = holders

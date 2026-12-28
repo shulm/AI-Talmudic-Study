@@ -1,4 +1,4 @@
-# Schema 1.0.0: concepts and mappings
+# Schema 1.1.0: concepts and mappings
 
 Field-by-field reference: [SCHEMA.md](SCHEMA.md) (generated). This page explains how producer formats become the unified core.
 
@@ -58,3 +58,7 @@ Field-by-field reference: [SCHEMA.md](SCHEMA.md) (generated). This page explains
 ## Decision candidates
 
 `learner_input` holds the question, its conditions and the masked alternatives. Everything about the target scholar is in `evaluator`. This follows the learner and evaluator boundary in `research/decision_functions_2026-11-24/`. The raw source text is not in the learner input because it contains the answer.
+
+## Detached assertions in 1.1
+
+For detached files only, the assertion ID hashes the former logical relation ID and the commit/path artifact ID. Distinct producer files survive even with identical endpoints. Use reports/DELTA52.json for the old-to-new ID mapping including recovered waves. For C4 use detached_assertions.logical_id to follow revisions. Manifest entries are verified against raw Git bytes or the equivalent producer CRLF bytes. Missing entries fail acceptance. Unresolved and moved endpoints are excluded with explicit dispositions. A manifest selection takes precedence over filename sort. Files outside that manifest retain their version-order policy. The link artifact carries provenance. Join each endpoint to effective_records and record_evidence to inspect quoted text. An empty link evidence array means the producer supplied no separate quotation.

@@ -34,6 +34,8 @@ def main():
     out = a.output.resolve()
     if ROOT.parents[1] in out.parents:
         sys.exit("Refusing to write a release inside the Git checkout: releases contain source text.")
+    if out.exists() and any(out.iterdir()):
+        sys.exit("Use a fresh output directory")
     manifest = json.loads(a.manifest.read_text("utf-8"))
     b = core.build_core(ROOT, manifest, a.repo, a.source_root if a.source_root and a.source_root.exists() else None)
 
@@ -60,7 +62,7 @@ def main():
     tick("JSONL written")
     content = ids.sha256_bytes("".join(f"{n}:{i['sha256']}\n" for n, i in sorted(info.items())).encode())
     release_id = "bavli_v1_" + content[:12]
-    rel = dict(release_id=release_id, content_sha256=content, adapter_version=ADAPTER_VERSION, schema_version=SCHEMA_VERSION, manifest_sha256=ids.sha256_bytes(a.manifest.read_bytes().replace(b"\r\n", b"\n")), source_text_state=b.source.text_state,
+    rel = dict(split_policy_version=2, release_id=release_id, content_sha256=content, adapter_version=ADAPTER_VERSION, schema_version=SCHEMA_VERSION, manifest_sha256=ids.sha256_bytes(a.manifest.read_bytes().replace(b"\r\n", b"\n")), source_text_state=b.source.text_state,
                inputs=manifest["inputs"], supplemental=manifest["supplemental"], tables=info, counts=export.counts(b), parallels=b.parallel_stats, decision_candidates=b.decision_stats, acceptance=checks,
                status=dict(annotation_state="provisional", admitted_tractates=0, ml_eligible_records=0, note="Passing checks shows integrity, not semantic correctness."))
     (out / "RELEASE.json").write_text(json.dumps(rel, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")

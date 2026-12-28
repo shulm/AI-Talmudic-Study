@@ -276,7 +276,11 @@ def unit_states(b, ar, ns, tract, batch, prefix, states, atom_index, addr, ctx_o
 
 def crosslinks(b, ar, P, Q, side, atom_index):
     mpath = Q + "producer_crosslink_manifest_v001.json"
-    active = {x["path"].replace("\\", "/").rsplit("/", 1)[1] for x in ar.json(mpath)["active"]}
+    entries = ar.json(mpath)["active"]
+    active = {x["path"].replace(chr(92), "/").split("/")[-1]: x["sha256"] for x in entries}
+    if len(active) != len(entries):
+        raise ValueError("Repeated active link name")
+    b.active_links = active
     ar.artifact(mpath, "correction")
     links = [p for p in side if "/producer_crosslinks/" in p] + [p for p in side if re.search(r"_link(_v\d{3})?\.json$", p)]
     stems = defaultdict(list)
@@ -287,17 +291,32 @@ def crosslinks(b, ar, P, Q, side, atom_index):
             d = ar.json(p)
             art = ar.artifact(p, "correction")
             last = p == sorted(versions, key=lambda q: (q != stem, q))[-1]
-            listed = p.rsplit("/", 1)[1] in active or "/producer_crosslinks/" not in p
+            name = p.rsplit("/", 1)[1]
+            digest = active.get(name) if "/producer_crosslinks/" in p else None
+            if digest:
+                raw = ar.bytes(p)
+                crlf = raw.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+                if digest not in (ids.sha256_bytes(raw), ids.sha256_bytes(crlf)):
+                    raise ValueError(f"Manifest hash mismatch: {p}")
+            listed = bool(digest) if "/producer_crosslinks/" in p else last
+            disposition = "effective" if listed else "superseded"
             addr = lambda f: re.search(r"([a-z_]+)[\\/_](\d{3})(?:_v\d{3})?\.json$", d[f].replace("\\", "/").rsplit("producer_fresh/", 1)[-1].replace("quality_corrections/producer_audit/", ""))
             m, t = addr("source_proposal" if "source_proposal" in d else "source_file"), addr("target_proposal" if "target_proposal" in d else "target_file")
             sr = atom_index.get(((m.group(1), int(m.group(2))), *d["source"]))
             tr = atom_index.get(((t.group(1), int(t.group(2))), *d["target"]))
+            if listed and not (sr and tr):
+                disposition = "unresolved_endpoint"
             for r, sid in ((sr, d.get("source_id")), (tr, d.get("target_id"))):
                 if r and b.rec[r]["first_segment_id"] != sid:
                     b.anomaly("crosslink_endpoint_moved_by_correction", path=p, record_id=r, expected_segment=sid)
-                    listed = False
-            b.add_relation(family=ar.family, src=sr, tgt=tr, src_native=str(d["source"]), tgt_native=str(d["target"]), type_raw=d["relation"], derivation="detached_link_file", artifact_id=art, note=d.get("reason"),
-                           version_status="effective" if last and listed else "superseded", review_state="unreviewed" if listed else "not_in_active_manifest")
+                    if listed:
+                        disposition = "excluded_moved_endpoint"
+            row = b.add_relation(family=ar.family, src=sr, tgt=tr, src_native=str(d["source"]), tgt_native=str(d["target"]), type_raw=d["relation"], derivation="detached_link_file", artifact_id=art, note=d.get("reason"),
+                           version_status=disposition if disposition in ("effective", "superseded") else "excluded",
+                           review_state="unreviewed" if disposition == "effective" else disposition)
+            logical = ids.derived_id("rel_", "", sr or str(d["source"]), tr or str(d["target"]), d["relation"], "detached_link_file", "")
+            b.add("detached_assertions", relation_id=row["relation_id"], logical_id=logical,
+                  filename=name, manifest_sha256=digest, disposition=disposition)
 
 
 def ingest_c5(b, ar, ns):
