@@ -82,7 +82,7 @@ def publish(root):
                               disposition="pending_producer_review",accepted=False,replayed=False))
     hashes={name:write(name,obj) for name,obj in [
         ("readings.json",readings),("adjudication.json",decisions),("repairs.json",proposals)]}
-    hashes["judgments.json"]=sha(HERE/"judgments.json")
+    hashes["judgments.json"]=hashlib.sha256((HERE/"judgments.json").read_bytes().replace(b"\r\n",b"\n")).hexdigest()
     meta=dict(version=VERSION,release="bavli_v1_eefbbe8b40e2",locks=LOCKS,
               sample=result["manifest_sha256"],comparison_sha256=sha(d/"comparison.json"),
               adjudication="AI only, focal propositions and window endpoints, no human validation",

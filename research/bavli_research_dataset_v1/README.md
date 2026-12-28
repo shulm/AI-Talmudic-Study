@@ -4,6 +4,8 @@ One dataset built from the annotations that the project's agents already produce
 
 **Everything here is provisional.** Admitted tractates: 0 of 37. Records eligible for training: 0. Passing the checks shows integrity (IDs, quotes, links, replay). It does not show that an annotation reads the Gemara correctly.
 
+See [issue 52 results and commands](FOLLOWUP52.md) for the current release. The original inputs.json stays frozen.
+
 ## Build
 
 ```
@@ -57,7 +59,7 @@ Example outputs are in [reports/QUERY_EXAMPLES.md](reports/QUERY_EXAMPLES.md).
 - **Conditions.** `unknown_empty_field` means the producer left the list empty. It does not mean unconditional.
 - **Statuses.** `argument_status` is about the argument. Annotation and review state have their own columns. Raw values are kept in `*_raw`, and every mapping used is in `vocab_mappings`.
 - **Overlaps.** Where a recovered wave covers the same source as a production lane, both annotations are kept. The wave unit is marked `overlapping_alternate`, and coverage counts the segment once.
-- **Counts.** Report records, occurrences and unique problems separately. "Unique problems" counts leakage groups, which is a conservative merge and not a scholarly judgment.
+- **Counts.** Report records, occurrences and leakage_groups separately. Leakage groups conservatively join potential overlaps and cannot count distinct problems.
 - **Names.** A resolved person means an exact normalized name match, not a historical identification. Names shared by several sages stay flagged in `persons.homonym_note`.
 
 **Three kinds of group, never interchangeable.** `text_reuse`: candidate families that share long rare wording. `thematic`: similar producer titles, summaries and claims. `leakage`: over-inclusive groups that must stay on one side of a split. No group has been reviewed as a scholarly parallel.

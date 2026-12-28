@@ -314,6 +314,20 @@ Primary key: `condition_id`
 | `origin` | TEXT |  |
 | `evidence_basis` | TEXT |  |
 
+## detached_assertions
+
+Detached assertion to legacy logical edge and producer manifest disposition.
+
+Primary key: `relation_id`
+
+| column | type | references |
+|---|---|---|
+| `relation_id` | TEXT | relations.relation_id |
+| `logical_id` | TEXT |  |
+| `filename` | TEXT |  |
+| `manifest_sha256` | TEXT |  |
+| `disposition` | TEXT |  |
+
 ## relations
 
 Embedded, standalone and detached argument links in one directed table.
@@ -685,7 +699,7 @@ Primary key: `group_id`, `occurrence_id`
 
 ## scholar_counts
 
-Record, occurrence and unique-problem counts kept apart.
+Record, occurrence and leakage-group counts kept apart.
 
 Primary key: `person_id`, `role`, `record_kind`, `transmission_state`
 
@@ -697,7 +711,7 @@ Primary key: `person_id`, `role`, `record_kind`, `transmission_state`
 | `transmission_state` | TEXT |  |
 | `records` | INTEGER |  |
 | `occurrences` | INTEGER |  |
-| `unique_problems` | INTEGER |  |
+| `leakage_groups` | INTEGER |  |
 | `tractates` | INTEGER |  |
 
 ## scholar_edges
@@ -714,7 +728,7 @@ Primary key: `edge_id`
 | `edge_type` | TEXT |  |
 | `records` | INTEGER |  |
 | `occurrences` | INTEGER |  |
-| `unique_problems` | INTEGER |  |
+| `leakage_groups` | INTEGER |  |
 | `sample_record_ids` | JSON |  |
 | `review_state` | TEXT |  |
 | `basis` | TEXT |  |
