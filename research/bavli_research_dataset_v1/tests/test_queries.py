@@ -34,7 +34,7 @@ def test_recommender_finds_known_related_discussions(q, here, there):
 
 def test_scholar_counts_are_separate_and_ordered(q):
     c = query.scholar(q, "רב", "positions", None, 3, None)["counts"]
-    assert c["records"] > c["occurrences"] >= c["unique_problems"] > 100
+    assert c["records"] > c["occurrences"] >= c["leakage_groups"] > 100
 
 
 def test_transmitted_positions_carry_their_chain(q):

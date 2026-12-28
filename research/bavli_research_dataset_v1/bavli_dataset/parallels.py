@@ -82,6 +82,15 @@ def segment_edges(source):
     return pairs
 
 
+def assign_split(key, members, frozen):
+    old = {frozen[o] for o in members if frozen and o in frozen}
+    if len(old) > 1:
+        return "conflict_excluded"
+    if len(members) >= TRAIN_ONLY_SIZE:
+        return "train" if not old or old == {"train"} else "oversized_excluded"
+    return next(iter(old)) if old else split_of(key)
+
+
 def build(b, frozen=None):
     src = b.source
     occ = b.occ
@@ -181,10 +190,7 @@ def build(b, frozen=None):
             gid = ids.derived_id("grp_", kind, key)
             split = None
             if kind == "leakage":
-                split = "train" if len(m) >= TRAIN_ONLY_SIZE else split_of(key)
-                old = sorted({frozen[o] for o in m if frozen and o in frozen})
-                if old:
-                    split = old[0] if len(old) == 1 else "conflict_excluded"
+                split = assign_split(key, m, frozen)
             b.add("groups", group_id=gid, group_type=kind, size=len(m), singleton=len(m) == 1, tractates=sorted({occ[o]["tractate"] for o in m}), split=split,
                   review_state="unreviewed_candidate" if kind != "leakage" else "conservative_not_a_parallel_claim")
             for o in m:

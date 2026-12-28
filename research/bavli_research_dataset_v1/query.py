@@ -42,7 +42,12 @@ class DB:
 
     def occurrences(self, target, all_=False):
         """Accept an occurrence ID, a producer unit ID or a source reference."""
-        hit = self.rows("SELECT * FROM occurrences WHERE occurrence_id=?1 OR native_unit_id=?1", target)
+        hit = self.rows("SELECT * FROM occurrences WHERE occurrence_id=?", target)
+        if not hit:
+            hit = self.rows("SELECT * FROM occurrences WHERE native_unit_id=? ORDER BY occurrence_id", target)
+            if len(hit) > 1:
+                return dict(error="ambiguous_native_unit_id", target=target,
+                            candidates=[{k: o[k] for k in ("occurrence_id", "namespace", "tractate", "producer_batch") if k in o} for o in hit])
         if not hit:
             hit = self.rows("""SELECT o.* FROM source_segments s JOIN occurrence_spans p ON p.segment_id=s.segment_id AND p.span_role='core' JOIN occurrences o USING(occurrence_id)
                                WHERE s.ref=? ORDER BY o.analysis_role='primary' DESC, o.core_segments, o.occurrence_id""", target)
@@ -112,6 +117,9 @@ def lexical(db, oid, score, why):
 
 def recommend(db, target, k=10):
     got = db.occurrences(target)
+    if isinstance(got, dict):
+        return got
+    alternatives = [brief(x) for x in db.occurrences(target, True)[1:]]
     if not got:
         return dict(error="no occurrence at this reference", target=target, coverage=db.one("SELECT state FROM coverage WHERE ref=?", target))
     o = got[0]
@@ -147,11 +155,14 @@ def recommend(db, target, k=10):
         out.append(dict(score=round(score[x], 3), **brief(c), reasons=why[x], restrictions=db.restrictions(x, c["tractate"]), status="candidate_not_reviewed_parallel"))
         if len(out) == k:
             break
-    return dict(release=db.release(), query=brief(o), other_units_at_this_ref=len(db.occurrences(target, True)) - 1, results=out)
+    return dict(release=db.release(), query=brief(o), other_units_at_this_ref=len(alternatives), alternatives=alternatives, results=out)
 
 
 # B. scholars ---------------------------------------------------------------
-STATED = "('holder','holder_or_speaker','speaker')"
+def role_policy(strict):
+    roles = ["holder"] if strict else ["holder", "holder_or_speaker", "speaker"]
+    return "(" + ",".join("'" + role + "'" for role in roles) + ")", dict(
+        mode="strict_holder" if strict else "inclusive", accepted_roles=roles)
 
 
 def count(db, rows):
@@ -167,7 +178,7 @@ def count(db, rows):
     for i in range(0, len(occ), 800):
         part = occ[i:i + 800]
         groups |= {g["group_id"] for g in db.rows(f"SELECT group_id FROM group_memberships WHERE group_type='leakage' AND occurrence_id IN ({','.join('?' * len(part))})", *part)}
-    return dict(records=len(rec), occurrences=len(occ), unique_problems=len(groups))
+    return dict(records=len(rec), occurrences=len(occ), leakage_groups=len(groups))
 
 
 def show(db, r):
@@ -178,14 +189,27 @@ def show(db, r):
                 conditions_state=r["conditions_state"], argument_status=r["argument_status"], origin=r["origin"], review_state=r["review_state"], evidence=db.evidence(r["revision_id"]))
 
 
-def scholar(db, name, view, transmission, limit, tractate):
+def scholar(db, name, view, transmission, limit, tractate, strict_holder=False):
+    roles, policy = role_policy(strict_holder)
     p = db.person(name)
     if view == "summary":
-        return dict(release=db.release(), person=p, counts=db.rows("SELECT role, record_kind, transmission_state, records, occurrences, unique_problems FROM scholar_counts WHERE person_id=? ORDER BY records DESC", p["person_id"]),
-                    network=db.rows("""SELECT e.edge_type, a.canonical_name src, b.canonical_name tgt, e.records, e.occurrences, e.unique_problems FROM scholar_edges e JOIN persons a ON a.person_id=e.src_person_id
-                    JOIN persons b ON b.person_id=e.tgt_person_id WHERE e.src_person_id=?1 OR e.tgt_person_id=?1 ORDER BY (e.edge_type='co_discussed'), e.occurrences DESC LIMIT ?2""", p["person_id"], limit))
+        metric = "leakage_groups" if any(x["name"] == "leakage_groups" for x in db.rows("PRAGMA table_info(scholar_counts)")) else "unique_problems"
+        clause = " AND role='holder'" if strict_holder else ""
+        counts = db.rows(f"""SELECT role, record_kind, transmission_state, records, occurrences,
+                            {metric} AS leakage_groups FROM scholar_counts WHERE person_id=? {clause}
+                            ORDER BY records DESC""", p["person_id"])
+        # Aggregated network edges have no holder-only provenance.
+        network = [] if strict_holder else db.rows(f"""SELECT e.edge_type, a.canonical_name src,
+                    b.canonical_name tgt, e.records, e.occurrences, e.{metric} AS leakage_groups
+                    FROM scholar_edges e JOIN persons a ON a.person_id=e.src_person_id
+                    JOIN persons b ON b.person_id=e.tgt_person_id WHERE e.src_person_id=?1 OR e.tgt_person_id=?1
+                    ORDER BY (e.edge_type='co_discussed'), e.occurrences DESC LIMIT ?2""", p["person_id"], limit)
+        if not strict_holder:
+            policy = dict(mode="all_recorded_roles", accepted_roles=sorted({r["role"] for r in counts}))
+        return dict(release=db.release(), person=p, counts=counts, network=network,
+                    network_omitted=strict_holder, role_policy=policy)
     sql = f"""SELECT DISTINCT r.* FROM attributions a JOIN records r USING(revision_id) LEFT JOIN transmissions x USING(revision_id) WHERE a.person_id=? AND r.version_status='effective'
-              AND r.kind IN ('position','claim') AND r.commentary_derived=0 AND a.role IN {STATED}"""
+              AND r.kind IN ('position','claim') AND r.commentary_derived=0 AND a.role IN {roles}"""
     args = [p["person_id"]]
     if transmission:
         sql += " AND coalesce(x.state,'unknown')=?"
@@ -194,6 +218,9 @@ def scholar(db, name, view, transmission, limit, tractate):
         sql += " AND r.tractate=?"
         args.append(tractate)
     if view == "transmitted":
+        if strict_holder:
+            return dict(error="chain_membership_is_not_holder_attribution")
+        policy = dict(mode="transmission_chain", accepted_roles=["chain_member"])
         sql = """SELECT DISTINCT r.* FROM transmissions x JOIN records r USING(revision_id), json_each(x.members) m WHERE r.version_status='effective' AND x.state='present' AND json_extract(m.value,'$.person_id')=?"""
         args = [p["person_id"]]
         if tractate:
@@ -201,20 +228,21 @@ def scholar(db, name, view, transmission, limit, tractate):
             args.append(tractate)
     rows = db.rows(sql + " ORDER BY r.tractate, r.first_ref, r.record_id", *args)
     split = Counter(x["s"] for r in rows if (x := db.one("SELECT state s FROM transmissions WHERE revision_id=?", r["revision_id"])))
-    return dict(release=db.release(), person=p, view=view, counts=count(db, rows), transmission=dict(split), note="'unknown' means no transmission was recorded or it is unclear; it does not mean direct.", results=[show(db, r) for r in rows[:limit]])
+    return dict(release=db.release(), person=p, role_policy=policy, view=view, counts=count(db, rows), transmission=dict(split), note="'unknown' means no transmission was recorded or it is unclear; it does not mean direct.", results=[show(db, r) for r in rows[:limit]])
 
 
-def pair(db, a, b, view, limit):
+def pair(db, a, b, view, limit, strict_holder=False):
+    roles, policy = role_policy(strict_holder)
     p, q = db.person(a), db.person(b)
     ids_ = (p["person_id"], q["person_id"])
     if view == "discussions":
-        rows = db.rows(f"""SELECT o.* FROM occurrences o WHERE o.occurrence_id IN (SELECT w.occurrence_id FROM attributions a JOIN records r USING(revision_id) JOIN record_places w ON w.record_id=r.record_id WHERE a.person_id=? AND a.role IN {STATED} AND r.version_status='effective' AND r.commentary_derived=0
-                           INTERSECT SELECT w.occurrence_id FROM attributions a JOIN records r USING(revision_id) JOIN record_places w ON w.record_id=r.record_id WHERE a.person_id=? AND a.role IN {STATED} AND r.version_status='effective' AND r.commentary_derived=0) ORDER BY o.tractate, o.occurrence_id""", *ids_)
+        rows = db.rows(f"""SELECT o.* FROM occurrences o WHERE o.occurrence_id IN (SELECT w.occurrence_id FROM attributions a JOIN records r USING(revision_id) JOIN record_places w ON w.record_id=r.record_id WHERE a.person_id=? AND a.role IN {roles} AND r.version_status='effective' AND r.commentary_derived=0
+                           INTERSECT SELECT w.occurrence_id FROM attributions a JOIN records r USING(revision_id) JOIN record_places w ON w.record_id=r.record_id WHERE a.person_id=? AND a.role IN {roles} AND r.version_status='effective' AND r.commentary_derived=0) ORDER BY o.tractate, o.occurrence_id""", *ids_)
         g = {db.one("SELECT group_id g FROM group_memberships WHERE group_type='leakage' AND occurrence_id=?", o["occurrence_id"])["g"] for o in rows}
-        return dict(release=db.release(), pair=[p["canonical_name"], q["canonical_name"]], counts=dict(occurrences=len(rows), unique_problems=len(g)), note="Both are recorded as stating something here. That alone is not a dispute.", results=[brief(o) for o in rows[:limit]])
+        return dict(release=db.release(), role_policy=policy, pair=[p["canonical_name"], q["canonical_name"]], counts=dict(occurrences=len(rows), leakage_groups=len(g)), note="Both are recorded as stating something here. That alone is not a dispute.", results=[brief(o) for o in rows[:limit]])
     types = "('disagrees')" if view == "disputes" else "('disagrees','challenges','rejects')"
     rows = db.rows(f"""SELECT DISTINCT r.relation_id, r.type, r.type_raw, s.record_id sr, s.revision_id sv, t.record_id tr, t.revision_id tv FROM effective_relations r JOIN effective_records s ON s.record_id=r.src_record_id JOIN effective_records t ON t.record_id=r.tgt_record_id
-                       JOIN attributions a ON a.revision_id=s.revision_id AND a.role IN {STATED} JOIN attributions b ON b.revision_id=t.revision_id AND b.role IN {STATED}
+                       JOIN attributions a ON a.revision_id=s.revision_id AND a.role IN {roles} JOIN attributions b ON b.revision_id=t.revision_id AND b.role IN {roles}
                        WHERE r.type IN {types} AND s.commentary_derived=0 AND t.commentary_derived=0 AND ((a.person_id=?1 AND b.person_id=?2) OR (a.person_id=?2 AND b.person_id=?1)) ORDER BY s.tractate, s.first_ref, r.relation_id""", *ids_)
     out = []
     diff = 0
@@ -223,12 +251,15 @@ def pair(db, a, b, view, limit):
         quals = bool(s["conditions"] or t["conditions"]) and s["conditions"] != t["conditions"]
         diff += quals
         out.append(dict(relation=r["type"], relation_raw=r["type_raw"], source=s, target=t, different_recorded_qualifications=quals))
-    return dict(release=db.release(), pair=[p["canonical_name"], q["canonical_name"]], view=view, basis="explicit recorded relation between records each stated by one of the two", counts=dict(relations=len(rows), **count(db, [{"record_id": r["sr"]} for r in rows]), with_different_recorded_qualifications=diff), results=out[:limit])
+    return dict(release=db.release(), role_policy=policy, pair=[p["canonical_name"], q["canonical_name"]], view=view, basis="explicit recorded relation between records each stated by one of the two", counts=dict(relations=len(rows), **count(db, [{"record_id": r["sr"]} for r in rows]), with_different_recorded_qualifications=diff), results=out[:limit])
 
 
 # C. argument structure -----------------------------------------------------
 def argument(db, target):
     got = db.occurrences(target)
+    if isinstance(got, dict):
+        return got
+    alternatives = [brief(x) for x in db.occurrences(target, True)[1:]]
     if not got:
         return dict(error="no occurrence at this reference", target=target)
     o = got[0]
@@ -244,10 +275,10 @@ def argument(db, target):
     by = lambda f: [show_(r) for r in recs if f(r)]
     p = db.one("SELECT state FROM unit_passes WHERE occurrence_id=? AND layer='edges'", o["occurrence_id"])
     kinds = Counter(r["derivation"] for r in rels)
-    return dict(release=db.release(), occurrence=brief(o), summary=o["summary"], restrictions=db.restrictions(o["occurrence_id"], o["tractate"]), questions=[{**show_(r), "linked_response_recorded": r["record_id"] in ans} for r in recs if r["kind"] in ("question", "objection")], positions_and_claims=by(lambda r: r["kind"] in ("position", "claim")),
+    return dict(release=db.release(), occurrence=brief(o), alternatives=alternatives, summary=o["summary"], restrictions=db.restrictions(o["occurrence_id"], o["tractate"]), questions=[{**show_(r), "linked_response_recorded": r["record_id"] in ans} for r in recs if r["kind"] in ("question", "objection")], positions_and_claims=by(lambda r: r["kind"] in ("position", "claim")),
                 rejected=by(lambda r: r["argument_status"] == "rejected"), unresolved=by(lambda r: r["argument_status"] in ("open", "open_teiku", "uncertain")),
                 other=by(lambda r: r["kind"] not in ("question", "objection", "position", "claim", "relation", "utterance", "attribution", "structure", "boundary")),
-                relations=[dict(type=r["type"], raw=r["type_raw"], src=label.get(r["src_record_id"], r["src_native"]), tgt=label.get(r["tgt_record_id"], r["tgt_native"]), derivation=r["derivation"], endpoint_state=r["endpoint_state"]) for r in rels],
+                relations=[dict(relation_id=r["relation_id"], artifact_id=r["artifact_id"], type=r["type"], raw=r["type_raw"], src=label.get(r["src_record_id"], r["src_native"]), tgt=label.get(r["tgt_record_id"], r["tgt_native"]), derivation=r["derivation"], endpoint_state=r["endpoint_state"]) for r in rels],
                 relation_accounting=dict(edge_pass=p["state"] if p else "not_recorded", by_derivation=dict(kinds), note="An empty edge pass is not a finding of no relations when embedded or detached links exist." if rels and p and "none" in (p["state"] or "") else None), review_state="unreviewed")
 
 
@@ -281,15 +312,15 @@ def main():
     ap.add_argument("--db", required=True)
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("recommend"); s.add_argument("target"); s.add_argument("--limit", type=int, default=10)
-    s = sub.add_parser("scholar"); s.add_argument("name"); s.add_argument("--view", choices=["summary", "positions", "transmitted"], default="summary"); s.add_argument("--transmission", choices=["present", "absent", "unknown"]); s.add_argument("--tractate"); s.add_argument("--limit", type=int, default=20)
-    s = sub.add_parser("pair"); s.add_argument("a"); s.add_argument("b"); s.add_argument("--view", choices=["discussions", "disputes", "opposition"], default="discussions"); s.add_argument("--limit", type=int, default=20)
+    s = sub.add_parser("scholar"); s.add_argument("--strict-holder", action="store_true"); s.add_argument("name"); s.add_argument("--view", choices=["summary", "positions", "transmitted"], default="summary"); s.add_argument("--transmission", choices=["present", "absent", "unknown"]); s.add_argument("--tractate"); s.add_argument("--limit", type=int, default=20)
+    s = sub.add_parser("pair"); s.add_argument("--strict-holder", action="store_true"); s.add_argument("a"); s.add_argument("b"); s.add_argument("--view", choices=["discussions", "disputes", "opposition"], default="discussions"); s.add_argument("--limit", type=int, default=20)
     s = sub.add_parser("argument"); s.add_argument("target")
     s = sub.add_parser("search"); s.add_argument("text"); s.add_argument("--in", dest="where", choices=["source", "sugyot", "records"], default="source"); s.add_argument("--tractate"); s.add_argument("--kind"); s.add_argument("--limit", type=int, default=20)
     s = sub.add_parser("decisions"); s.add_argument("--scholar"); s.add_argument("--limit", type=int, default=5)
     s = sub.add_parser("coverage"); s.add_argument("tractate", nargs="?")
     a = ap.parse_args()
     db = DB(a.db)
-    out = {"recommend": lambda: recommend(db, a.target, a.limit), "scholar": lambda: scholar(db, a.name, a.view, a.transmission, a.limit, a.tractate), "pair": lambda: pair(db, a.a, a.b, a.view, a.limit), "argument": lambda: argument(db, a.target),
+    out = {"recommend": lambda: recommend(db, a.target, a.limit), "scholar": lambda: scholar(db, a.name, a.view, a.transmission, a.limit, a.tractate, a.strict_holder), "pair": lambda: pair(db, a.a, a.b, a.view, a.limit, a.strict_holder), "argument": lambda: argument(db, a.target),
            "search": lambda: search(db, a.text, a.where, a.tractate, a.kind, a.limit), "decisions": lambda: decisions(db, a.scholar, a.limit),
            "coverage": lambda: db.rows("SELECT * FROM coverage_ledger" + (" WHERE tractate=?" if a.tractate else ""), *([a.tractate] if a.tractate else []))}[a.cmd]()
     print(json.dumps(out, ensure_ascii=False, indent=1))

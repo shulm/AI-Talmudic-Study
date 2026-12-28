@@ -17,6 +17,17 @@ def run(b, manifest):
         bad = list(bad)
         out.append(dict(check=name, status="FAIL" if bad else "PASS", failures=len(bad), sample=[str(x)[:200] for x in bad[:5]], **info))
 
+    attached = {r["relation_id"]: r for r in t["relations"] if r["derivation"] == "detached_link_file"}
+    active = [a for a in t["detached_assertions"] if a["manifest_sha256"]]
+    expected = Counter(getattr(b, "active_links", {}).items())
+    seen = Counter((a["filename"], a["manifest_sha256"]) for a in active)
+    bad = list((expected - seen) + (seen - expected))
+    for a in active:
+        row = attached.get(a["relation_id"], {})
+        if not ((a["disposition"] == "effective" and row.get("version_status") == "effective" and row.get("endpoint_state") == "resolved")
+                or (a["disposition"] in ("excluded_moved_endpoint", "unresolved_endpoint") and row.get("version_status") == "excluded")):
+            bad.append(a["filename"])
+    check("active_detached_manifest", bad, dispositions=dict(Counter(a["disposition"] for a in active)))
     dup = []
     for name, d in schema.TABLES.items():
         if d["pk"] and t.get(name):
