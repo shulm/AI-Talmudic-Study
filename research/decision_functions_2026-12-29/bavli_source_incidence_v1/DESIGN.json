@@ -1,198 +1,182 @@
 {
-  "schema_version": "1.0.0",
-  "study_id": "bavli_source_incidence_v1",
-  "assignment_date": "2026-12-29",
-  "status": "PROSPECTIVE_NOT_EXECUTED",
-  "purpose": [
-    "meaning_preserving_text_views",
-    "fixed_inventory_development_retrieval",
-    "source_problem_incidence_discovery",
-    "conditional_fresh_AI_reference_readiness"
-  ],
-  "repository": "shulm/AI-Talmudic-Study",
-  "pins": {
-    "execution_pr": 56,
-    "execution_commit": "5c01c723975430b528508d58bfe9f5ad0813897f",
-    "original_assignment_pr": 55,
-    "original_assignment_commit": "39acb10304a98a64250c33a97855468a386b6d60",
+  "schema_version": "2.0.0",
+  "study_id": "bavli_local01_review_addendum_to_PR58",
+  "status": "SUPPLEMENT_TO_PR58_NOT_EXECUTED",
+  "updated": "2026-12-29",
+  "coordination": {
+    "single_execution_assignment_pr": 58,
+    "execution_base_commit": "59ddc1d2f49574a7dab8ade619ee49270c85fb6d",
+    "historical_identity_parent_pr": 57,
+    "historical_identity_commit": "b5fbe7f2f7f50f5b547b8d72728b0cf32fc44e24",
+    "reviewed_initial_execution_pr": 56,
+    "reviewed_initial_execution_commit": "5c01c723975430b528508d58bfe9f5ad0813897f",
+    "check_issue2_existing_ownership": true,
+    "duplicate_execution": false,
+    "initial_extended_proposal_commit": "b897f9bfb8a08e9a05a6a9d69873c1c6bcf16a7b",
+    "initial_extended_proposal_execution_authorized": false,
+    "withdrawn_budgets": [
+      "24_calibration_windows",
+      "240_fresh_family_reviews",
+      "new_retrieval_encodings_and_grades",
+      "16_assignment_searches",
+      "expanded_tractate_source_scope"
+    ]
+  },
+  "source": {
     "integration_commit": "a8e086d5a8bb8fed8e001ad62a21014c2629a5fd",
     "release_id": "bavli_v1_c3925a513961",
     "release_content_sha256": "c3925a513961fd1edf4aec6047dd808c8db7345f58804ff57c75741579f1d82c",
-    "manifest_sha256": "ed61412746625f9259239cb77c51e264124072a7d97d71fd6a1d088f2ad0db10",
-    "encoder_model": "intfloat/multilingual-e5-small",
-    "encoder_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+    "input_manifest_sha256": "ed61412746625f9259239cb77c51e264124072a7d97d71fd6a1d088f2ad0db10",
+    "rebuild_authorized": false,
+    "refresh_authorized": false
   },
-  "preserves": {
-    "local01_status": "REFERENCE_INSUFFICIENT_FOR_PRIMARY",
-    "local01_real_predictive_fits": 0,
-    "local01_immutable": true,
-    "PR32_primary_failure": true,
-    "PR20_and_PR27_statuses": true,
-    "PR18_not_executed": true,
-    "original_floors": true,
-    "source_corpora_immutable": true,
-    "production_eligibility_unchanged": true,
-    "pending_repairs_unapplied": true,
-    "existing_strong_families_intact": true
-  },
-  "budgets": {
-    "legacy_mechanical_views": 661,
-    "legacy_source_audit_families": 108,
-    "fixed_query_ids": 20,
-    "fixed_candidate_ids": 661,
-    "new_displayed_pairs_max": 240,
-    "new_pair_grading_judgments_max": 480,
-    "new_encoding_inputs_max": 2200,
-    "encoder_models": 1,
-    "calibration_windows_max": 24,
-    "fresh_validation_packets_max": 240,
-    "validation_batch_size": 40,
-    "validation_batches_max": 6,
-    "initial_paired_source_readings_max": 528,
-    "additional_adjudication_cases_max": 80,
-    "source_segments_per_packet_max": 120,
-    "source_whitespace_words_per_packet_max": 4000,
-    "reader_delivered_source_words_aggregate_max": 600000,
-    "assignment_solver_calls_max": 16,
-    "assignment_solver_seconds_per_call_max": 120,
-    "predictive_parameter_training_fits": 0,
-    "repeated_fixture_optimizations": 0
-  },
-  "accounting": {
-    "charge_packets": "at_assignment_without_refunds_for_merges_exclusions_or_failure",
-    "source_word_count": "count_each_reader_delivery_including_repeated_or_overlapping_text_and_expansions",
-    "TFIDF_fits": "unsupervised_vocabulary_fits_counted_separately",
-    "assignment_solver": "not_a_predictive_fit; log_each_call_and_status",
-    "resource_unknowns": "report_unknown_not_zero"
-  },
-  "lane_A": {
-    "views": [
-      "legacy_to_legacy",
-      "raw_to_raw",
-      "span_policy_to_span_policy"
+  "scope": {
+    "source_tractates": [
+      "Bava Kamma",
+      "Bava Metzia",
+      "Shabbat",
+      "Eruvin",
+      "Beitzah",
+      "Pesachim",
+      "Sukkah",
+      "Moed Katan",
+      "Berakhot"
     ],
-    "index_IDs_fixed": true,
-    "re_deduplication": false,
-    "repair_rule_freeze_before_new_rankings": true,
-    "source_verbatim_paraphrase_neutral_types_separate": true,
-    "global_unresolved_alias_deletion": false,
-    "occurrence_specific_edit_allowlist": true,
-    "unverified_span_policy": "retain_raw_and_flag_identity_residue",
-    "span_arm_claim": "partially_audited_not_fully_anonymized",
-    "cache_reuse": "exact_text_hash_prefix_tokenizer_model_pooling_normalization_match",
-    "tfidf_settings": "original_char_wb_3_to_5_sublinear_l2_max50000",
-    "tfidf_fit_corpus": "each_fixed_arm_candidate_inventory",
-    "new_grade_identity": "query_text_hash_plus_candidate_text_hash",
-    "grade_readers": 2,
-    "grade_resolution": "minimum_of_two_with_each_reader_reported",
-    "new_grades_blinded_to": [
-      "representation",
-      "view_arm",
-      "rank",
-      "score"
-    ],
-    "new_exposures_registered": true,
-    "no_exhaustive_recall_claim": true,
-    "no_negation_distance_threshold": true
-  },
-  "lane_B": {
-    "source_inventory": "same_pinned_source_and_release_beyond_decision_candidates",
-    "discovery_tiers": [
-      "mention",
-      "attributed_proposition",
-      "prospective_competing_problem",
-      "independently_reviewed_task"
-    ],
-    "scope": [
+    "topics": [
       "civil_property",
       "prayer",
       "festival_shabbat_procedure"
     ],
-    "calibration_use": "development_only_excluded_from_fresh_witness",
-    "eight_filter_sensitivities": [
-      "candidate_table_dependence",
-      "nine_tractate_only_components",
-      "exact_role_and_identity_filter",
-      "compact_focal_length_and_span",
-      "single_tractate_focus",
-      "disjoint_reading_context",
-      "all_external_weak_links_exclusion",
-      "producer_quality_flags"
-    ],
-    "holds_and_exposure_not_relaxed": true,
-    "canonical_identity_evidence_required": true,
-    "literal_name_pooling_not_identity_resolution": true,
-    "one_problem_menu_per_family": true,
-    "planning_labels": "chosen_answer_values_absent",
-    "large_review_requires_checked_candidate_witness": true,
-    "metadata_witness_not_historical_eligibility": true,
-    "reader_context": "fresh_source_only_no_inherited_coordinator_or_producer_answers",
-    "paired_readings_locked_before_comparison": true,
-    "full_proposition_alternatives": true,
-    "question_polarity_mapping_explicit": true,
-    "human_validated": false,
-    "production_admitted": false,
-    "chronology": "not_assumed_from_daf_order"
+    "whole_release_metadata_summaries": true,
+    "scored_component_size_excluded_at": 500,
+    "holds_preserved": true,
+    "prior_exposure_union_required": true
   },
-  "primary_planning": {
-    "blocks": [
+  "views": [
+    "A_old_frame_replay",
+    "B_broader_attribution_metadata",
+    "C_source_window_leads"
+  ],
+  "scenarios": [
+    "SUPPORTED_LINKS_ONLY",
+    "CONDITIONAL_REVIEW"
+  ],
+  "target": {
+    "family_blocks": [
       "background",
       "development_support",
       "development_query",
       "evaluation_support",
       "evaluation_query"
     ],
-    "scholar_cohorts_disjoint": true,
-    "family_blocks_disjoint": true,
-    "max_selected_problems_per_family": 1,
-    "exclude_existing_component_size_at_least": 500,
-    "background_min_observations": 100,
-    "background_min_families": 40,
     "background_min_scholars": 5,
+    "background_min_families": 40,
+    "background_min_observations": 100,
     "development_scholars_min": 5,
     "development_scholars_max": 10,
     "evaluation_scholars_min": 10,
     "evaluation_scholars_max": 20,
-    "min_independent_support_families_per_person": 4,
-    "min_independent_query_families_per_person": 4,
-    "evaluation_query_families_min": 40,
-    "optimistic_family_lower_bound": 92,
-    "optimistic_observation_lower_bound": 220,
-    "later_primary_K": 4,
-    "alternative_fixed_scholar_regime": "coverage_report_and_future_protocol_proposal_only"
+    "support_families_per_person": 4,
+    "query_families_per_person_min": 4,
+    "evaluation_distinct_query_families_min": 40,
+    "necessary_family_lower_bound": 92,
+    "necessary_observation_lower_bound": 220,
+    "scholar_cohorts_disjoint": true,
+    "family_blocks_disjoint": true
   },
-  "stopping": {
+  "search": {
+    "max_attempts": 4,
+    "graphs_searched": [
+      "B_SUPPORTED_LINKS_ONLY",
+      "B_CONDITIONAL_REVIEW",
+      "C_SUPPORTED_LINKS_ONLY",
+      "C_CONDITIONAL_REVIEW"
+    ],
+    "wall_seconds_per_attempt": 300,
+    "settings_frozen_before_search": true,
+    "post_timeout_restarts": false,
+    "process_tree_memory_limit_bytes": 4294967296,
+    "existing_local_libraries_only": true,
+    "independent_witness_checker": true,
     "statuses": [
       "CANDIDATE_WITNESS_FOUND",
-      "REVIEWED_WITNESS_FOUND",
-      "REGISTERED_FRAME_INFEASIBLE",
-      "BUDGET_INSUFFICIENT",
-      "SOLVER_UNRESOLVED",
+      "INFEASIBLE_FOR_DEFINED_GRAPH",
+      "SEARCH_UNRESOLVED",
       "ACCESS_BLOCKED"
-    ],
-    "large_review_stop": "first_valid_reviewed_witness_or_proven_scoped_obstruction_or_resource_cap",
-    "family_budget_stop": "eligible_families + max_additional_independent_families < 92",
-    "incidence_obstruction_scope": "registered_frame_or_documented_conservative_completion_envelope",
-    "timeout_is_infeasibility": false,
-    "predictive_fit_after_readiness": false
+    ]
   },
-  "lane_C": {
-    "strict_query_keys_schema": true,
-    "reject_labeled_query_mappings": true,
-    "reject_extra_fields_and_unused_support_labels": true,
-    "guard_tests_without_optimization": true,
-    "new_public_receipt_bytes": "UTF-8/LF_exact_committed_bytes",
-    "private_hash_domain_separate": true,
-    "preserve_historical_receipts": true,
-    "full_scientific_runner_claim": false
+  "operations": {
+    "new_execution_branch": true,
+    "draft_pr": true,
+    "issue_2_report_and_readback": true,
+    "predictive_fits": 0,
+    "new_encodings": 0,
+    "model_downloads": 0,
+    "new_independent_label_readings": 0,
+    "new_target_label_generation": 0,
+    "paid_external_calls": 0,
+    "corpus_repair_replay": false,
+    "production_admission": false,
+    "merge_authorized": false,
+    "automatic_next_study": false,
+    "repeat_optimizer_fixtures": false,
+    "new_ranking_or_grading": false
   },
-  "publication": {
-    "new_draft_PR": true,
-    "issue_2_summary": true,
-    "readback": true,
-    "merges": false,
-    "source_packets_in_Git": false,
-    "results_path": "new_runs_directory_under_this_assignment",
-    "historical_predictions_as_attributions": false
+  "graph_clarifications": {
+    "source_problem_hypothesis_ID_required": true,
+    "max_selected_problem_menus_per_family": 1,
+    "no_pooling_unrelated_problems_within_family": true,
+    "conditional_problem_grouping_debt_explicit": true,
+    "identity_alternatives_exclusive": true,
+    "labels_absent_from_assignment": true,
+    "full_enumerated_graph_search": true,
+    "future_packet_max_families": 320,
+    "independent_checker_counterexample_required": "aggregate_degrees_pass_but_each_family_pools_unrelated_problem_holders",
+    "extra_assignment_searches": 0,
+    "fixed_scholar_new_problem_coverage": "descriptive_only_from_existing_census"
+  },
+  "renderer_clarifications": {
+    "source_paraphrase_neutral_view_types_distinct": true,
+    "explicit_approved_local_spans": true,
+    "global_alias_deletion": false,
+    "unresolved_span_policy": "retain_raw_with_residue_or_fail_contract",
+    "meaningful_proposition_answer_schema": "future_inputs_only_no_new_target_labels",
+    "question_polarity_mapping": "constructed_or_established_examples_only",
+    "new_retrieval_experiment": false
+  },
+  "interface_and_receipts": {
+    "frozen_old_pilot_code_unchanged": true,
+    "new_namespace_strict_query_key_adapter": true,
+    "reject_labeled_mappings": true,
+    "tests_without_optimization": true,
+    "full_real_runner_claim": false,
+    "historical_receipts_unchanged": true,
+    "new_public_byte_domain": "exact_committed_UTF8_LF",
+    "private_native_byte_domain_separate": true,
+    "published_readback": true
+  },
+  "historical_status": {
+    "pr56_57": "REFERENCE_INSUFFICIENT_FOR_PRIMARY",
+    "personalization": "UNTESTED",
+    "pr32": "VERIFIED_COMPLETE_PRIMARY_FAILURE_40_OF_82",
+    "pr20": "INCOMPLETE_NUMERICALLY_UNRESOLVED",
+    "pr27": "POST_HOC_DIAGNOSTIC",
+    "pr18_execution_authorized": false,
+    "local_observations": 25,
+    "local_families": 11,
+    "provisionally_identity_linked_observations": 4,
+    "linked_families": 2,
+    "linked_holders": 2,
+    "qualifying_K4_holders": 0
+  },
+  "review_scope": {
+    "public_arithmetic_replayed": true,
+    "public_git_blob_hashes_and_LF_CRLF_reconciled": true,
+    "private_source_replayed": false,
+    "historical_identity_independently_certified": false,
+    "new_source_readings": 0,
+    "new_encodings": 0,
+    "new_assignment_searches": 0,
+    "predictive_fits": 0
   }
 }

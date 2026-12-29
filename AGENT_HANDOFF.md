@@ -1,14 +1,18 @@
 # Research handoff — updated 2026-12-29
 
-## First empirical pilot review and source-incidence follow-up — 2026-12-29
+## Empirical pilot review — coordinated with PR #57/#58, 2026-12-29
 
-PR #56 at `5c01c723975430b528508d58bfe9f5ad0813897f` executed the empirical assignment below and returned **REFERENCE_INSUFFICIENT_FOR_PRIMARY**: 87 selected families, 11 retained, 25 holder–family observations, and zero real predictive fits. The 108 optimization attempts were constructed engineering fixtures. Personal-history gain, interaction, and donor specificity remain unestimated.
+PR #56 at `5c01c723975430b528508d58bfe9f5ad0813897f` completed local01 as **REFERENCE_INSUFFICIENT_FOR_PRIMARY**: 11 retained families, 25 local observations, zero real predictive fits. PR #57 at `b5fbe7f2f7f50f5b547b8d72728b0cf32fc44e24` adds a conservative identity audit: four observations provisionally linked across two families, with no K=4-plus-query holder. Personal-history prediction remains untested.
 
-Read [the review](research/decision_functions_2026-12-29/reviews/bavli_local01/REVIEW.md), [public arithmetic replay](research/decision_functions_2026-12-29/reviews/bavli_local01/PUBLIC_ARITHMETIC_REPLAY.json), and [public-byte digest reconciliation](research/decision_functions_2026-12-29/reviews/bavli_local01/PUBLIC_DIGEST_REPLAY.json). All 17 historical JSON receipt hashes match CRLF reconstruction; Git stores LF. Preserve the original receipts and label byte domains explicitly.
+**The sole next execution assignment is PR #58 at `59ddc1d2f49574a7dab8ade619ee49270c85fb6d`.** Read its [prompt](https://github.com/shulm/AI-Talmudic-Study/blob/59ddc1d2f49574a7dab8ade619ee49270c85fb6d/research/decision_functions_2026-12-29/bavli_source_incidence_feasibility_v1/NEXT_AGENT_PROMPT.md) and current issue #2 ownership. Do not launch a duplicate.
 
-The current fresh-agent task is [source-incidence discovery and text preservation](research/decision_functions_2026-12-29/bavli_source_incidence_v1/NEXT_AGENT_PROMPT.md), with [specification](research/decision_functions_2026-12-29/bavli_source_incidence_v1/SPEC.md) and [machine limits](research/decision_functions_2026-12-29/bavli_source_incidence_v1/DESIGN.json). It repairs development text views, performs one fixed retrieval comparison, checks a problem-aware five-block candidate witness before large paired review, and conditionally builds up to 240 fresh family packets. It permits **zero predictive/parameter-training fits**. The 92-family minimum belongs to the original five-block design; report fixed-scholar/new-problem coverage separately if that is the supported future regime.
+This branch supplies [an independent review](research/decision_functions_2026-12-29/reviews/bavli_local01/REVIEW.md), [public arithmetic](research/decision_functions_2026-12-29/reviews/bavli_local01/PUBLIC_ARITHMETIC_REPLAY.json), [LF/CRLF reconciliation](research/decision_functions_2026-12-29/reviews/bavli_local01/PUBLIC_DIGEST_REPLAY.json), and [a coordinated launch addendum](research/decision_functions_2026-12-29/bavli_source_incidence_v1/NEXT_AGENT_PROMPT.md). The initial extended proposal at `b897f9bfb8a08e9a05a6a9d69873c1c6bcf16a7b` is withdrawn as an execution instruction.
 
-Keep local01 and historical statuses unchanged. PR #32 remains complete / primary failure; do not repeat its 82 worlds or PR #18. Source corpora, production eligibility, pending repairs, and repository visibility remain unchanged. Nothing merges. This handoff update publishes review and a prospective assignment; no new source readings, encodings, or optimizer runs were performed while preparing it.
+Keep PR #58's scope: same nine tractates/topics; three incidence views; four searches capped at 300 seconds; at most 320 families in a proposed future review packet; renderer regression on exposed/constructed examples. **Zero new independent label readings, target labels, encodings, downloads, predictive fits, paid calls or optimizer-fixture reruns.** A witness prepares future review, not automatic execution.
+
+The addendum requires one coherent prospective problem/menu per family, explicit answer-proposition/polarity semantics, a strict query-key adapter in the new namespace, and exact public-byte receipts. Do not edit the frozen pilot code/results. Preserve original receipts: all 17 values match CRLF reconstruction while Git contains LF.
+
+PR #32 stays complete / primary failure; do not repeat it or execute PR #18. All earlier statuses, sources, holds, production eligibility, pending repairs and visibility stay unchanged. Nothing merges. This delivery is review/coordination only.
 
 ## Empirical text-to-decision assignment — 2026-12-29
 

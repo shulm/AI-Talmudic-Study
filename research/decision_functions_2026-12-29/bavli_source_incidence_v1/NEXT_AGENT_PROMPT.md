@@ -1,96 +1,66 @@
-# Fresh-agent prompt: recover source incidence and preserve decision meaning
+# Coordinated fresh-agent launch prompt
 
-Continue `shulm/AI-Talmudic-Study` from this assignment commit, based on PR #56 at `5c01c723975430b528508d58bfe9f5ad0813897f`. Execute the bounded investigation in `SPEC.md` and `DESIGN.json`; publish measured findings in a new draft PR and issue #2. Do not merge anything.
+Continue `shulm/AI-Talmudic-Study` with **the existing PR #58 assignment**, using this review/addendum for the additional correctness requirements below. Do not launch a competing source-incidence study.
 
-Read `AGENTS.md`, the root handoff, this directory's specification, and `../reviews/bavli_local01/REVIEW.md`. Preserve the original pilot and all historical outcomes. Its status remains `REFERENCE_INSUFFICIENT_FOR_PRIMARY`: 11 retained families, 25 observations, and zero real predictive fits. The 92-family/220-observation minimum belongs to the original five-block design. It is not a universal minimum for studying a scholar's decisions.
+## Start and coordinate
 
-## Objective
+Implementation base:
+`59ddc1d2f49574a7dab8ade619ee49270c85fb6d`
 
-Resolve the measured upstream problems before another prediction experiment:
+Primary prompt:
+https://github.com/shulm/AI-Talmudic-Study/blob/59ddc1d2f49574a7dab8ade619ee49270c85fb6d/research/decision_functions_2026-12-29/bavli_source_incidence_feasibility_v1/NEXT_AGENT_PROMPT.md
 
-1. Preserve source meaning while constructing numerical-model input text.
-2. Discover recurring scholars and genuine decision problems beyond the existing candidate table.
-3. Demonstrate a feasible problem-level incidence assignment before commissioning another large paired review.
-4. Where that graph is promising, build a fresh independently AI-reviewed task reference with meaningful answer propositions.
+Read its DESIGN.json, repository AGENTS.md/handoff, PR #56/#57 reports, current issue #2 ownership, and this addendum's SPEC.md and review. If the assignment already has an owner or completed delivery, continue that work instead of duplicating it. Apply added checks to saved witnesses without repeating completed searches; a failed check does not authorize a changed-setting rerun.
 
-You may perform fixed-model encoding, retrieval, assignment-solver optimization, and bounded source review. Perform **zero predictive/parameter-training fits**. Do not rerun the 108 optimization fixtures, PR #32, or PR #18. PR #32 remains primary failure; prior unresolved/diagnostic statuses remain unchanged.
+PR #56/#57 remain REFERENCE_INSUFFICIENT_FOR_PRIMARY. The original reference has 25 local observations in 11 families; PR #57's conservative historical-identity screen provisionally links four observations across two families. No holder meets four supports plus four queries. Personal-history prediction remains untested. PR #32's synthetic confirmation remains complete/primary failure.
 
-## Inputs and access
+The wider proposal in this PR's first commit `b897f9bfb8a08e9a05a6a9d69873c1c6bcf16a7b` is withdrawn as an execution instruction. Its new-reading, encoding and expanded-search budgets are not active.
 
-Reuse the verified PR #53 release `bavli_v1_c3925a513961`, integration commit `a8e086d5a8bb8fed8e001ad62a21014c2629a5fd`, and authorized source corpus. Use the existing private packets/cache where accessible. Do not refresh producer branches, alter source corpora, apply pending repairs, or change production eligibility/guards.
+## Execute PR #58's bounded work
 
-The full database/source/reader artifacts are outside Git. Resolve actual release, source, and private-cache paths on your host. If unavailable, complete public verification and runnable preparation and report the exact missing artifacts; do not substitute recalled source or claim source experiments ran.
+Reuse the same pinned PR #53 release and authorized local source files. Preserve holds, exposure, strong families, production eligibility and source immutability. Do not rebuild or refresh producer inputs.
 
-Read the additive digest reconciliation: local01's 17 historical hashes match CRLF reconstruction, while Git contains LF bytes. Preserve both domains explicitly. Do not overwrite the old receipt or treat this known byte difference as unexplained content drift.
+Construct:
+A. Replay of the old selection under its original exposure cutoff.
+B. Broader effective attribution/position metadata beyond decision_candidates.
+C. Deduplicated source-window leads in the same nine-tractate/topic scope.
 
-## Lane A — text-preservation repair and one retrieval comparison
+B/C and all future witnesses use the accumulated exposure union, including all 87 old packets and identity01. Name co-occurrence is a discovery signal, not a dispute label. Distinguish holders, reporters, identity alternatives and unresolved family links.
 
-Trace all 661 original question views from source/producer text through legacy masking. Record each matched alias, provenance, exact offsets and deleted substring. Identify the actual deletion responsible for query 22's lost negation using private evidence; do not guess it from public counts.
+Measure filter losses and repeated-scholar coverage before proposing further review. Search the full enumerated graphs, with at most 320 families in the proposed witness/future packet.
 
-The existing experimental regex deletes every boundary match to individual or unresolved aliases. Replace this policy with occurrence-specific, evidenced name spans. Distinguish source-aligned text from producer paraphrases and new neutral formulations. Offsets in one do not automatically apply to another.
+Run exactly the authorized four B/C × supported/conditional searches, at most 300 seconds each, using frozen settings and existing local libraries. A checked witness, a certified obstruction for the defined graph, and a timeout are different outcomes.
 
-Source-audit at most the 108 already exposed displayed families, including all 20 queries. Require an edit allow-list and character/source mapping. Preserve negation, conditions, quantities, actors, scope, and conclusion markers. Add focused Hebrew combining-mark and prefix cases. Marker counts alone do not prove preservation.
+Perform zero new independent label readings, target-label generation, encodings, downloads, predictive fits, paid calls, or optimizer-fixture reruns. A candidate witness prepares future review; it does not authorize conducting it.
 
-If a span cannot be justified, retain raw text and flag identity residue. Do not call it anonymized or prediction-eligible. The span-policy retrieval arm may be partially audited with raw fallback; report that coverage explicitly.
+## Additional graph correctness requirement
 
-Freeze rules before new rankings. Keep exactly the same 20 query IDs and 661 candidate IDs, even if corrected duplicate relationships change. Compare:
+Keep a prospective problem/event identifier below each source-family identifier. Select at most one coherent problem/menu per family for the original predictive design.
 
-- legacy queries against legacy index;
-- raw queries against raw index;
-- span-policy queries against span-policy index.
+Do not pool holders from unrelated disputes within one family to manufacture a valid incidence assignment. Add a constructed false-witness case to the independent checker. Preserve exclusive identity alternatives and cohort separation.
 
-Use the original TF–IDF settings and frozen E5 revision `614241f622f53c4eeff9890bdc4f31cfecc418b3`. No encoder/model search or fine-tuning. Reuse caches only on exact text/configuration hash matches. Fit TF–IDF per arm with identical settings and account for those unsupervised fits separately. At most 2,200 new encoding inputs.
+Keep the original floors unchanged: 100 background observations in 40 families/five scholars; 5–10 development and 10–20 evaluation scholars, each with four designated supports and at least four query families; at least 40 evaluation-query families. The 92-family/220-observation bounds are necessary, not sufficient.
 
-Two clean, method/rank/arm-blinded readers grade at most 240 new displayed pairs, deduplicated by both text hashes. Preserve the original 0–3 rubric and minimum-of-two resolution, reporting each reader. Old grades apply only to identical displayed text. Report useful analogues, condition compatibility, identity residue, uncertainty, and source-audit coverage; no exhaustive recall or broad encoder-superiority claim.
+Also report fixed-scholar/new-problem coverage descriptively, without extra search or fits. If a narrower regime is supported, propose its future estimand explicitly. Do not call it a successful execution of the original primary study.
 
-All new inspected results join the exposure ledger. Synchronize it before fresh source-reference selection. High similarity between opposite conclusions is not itself a failure; the important distinction must remain present and interpretable.
+## Renderer and answer semantics
 
-## Lane B — discover repeated decisions before large review
+Implement the additive approved-attribution-span renderer required by PR #58. Global alias deletion remains prohibited even with word boundaries. Distinguish source text, producer paraphrases and neutral formulations; require justified local spans, source hashes, offsets and edit maps.
 
-Inventory the pinned source/annotation data beyond `decision_candidates`: effective positions, claims, explicit attributions, argument relations, and source locators. Name co-occurrence and disagreement formulas are discovery signals, never labels.
+Preserve negation, conditions, quantities, actors, scope and conclusion markers. Retain raw text with an uncertainty flag or fail closed when a span is not justified. Use exposed/constructed regression cases only.
 
-Keep separate tiers for mentions, attributed propositions, prospective decision problems, and independently reviewed tasks. Resolve canonical scholar identities with evidence; do not equate literal spellings or speakers/reporters with holders. Preserve ambiguity and transmission information.
+The review independently found that all three useful E5 pairs were also useful TF–IDF pairs. TF–IDF's two extra slots both came from query 22, whose negation was damaged. Preserve the old 5/60 and 3/60 counts and their compromised interpretation. Do not re-encode, rerank or regrade them here.
 
-Use at most 24 calibration windows as development material, preferably already exposed where useful. They do not count toward the fresh witness. Then freeze discovery rules, topic scope, identity policy, priorities, and graph-checking code.
+For future reference schemas, require meaningful proposition alternatives and explicit polarity/menu mappings. Bare yes/no is not transferable answer meaning. Demonstrate this on constructed or already established examples without generating new target labels. Record that answer-only proposition features can still carry contextual information.
 
-Produce an ordered filter funnel and the eight prespecified one-factor sensitivities in SPEC.md. In particular measure candidate-table dependence, nine-tractate filtering, compact windows, context-buffer exclusion, and external-link handling. Scope content to civil/property, prayer, and festival/Shabbat procedure. Preserve holds and exposure; broader discovery does not grant eligibility.
+## Small engineering safeguards
 
-Prospectively remove the arbitrary single-tractate/20-step/disjoint-context requirements where evidence permits, while keeping existing strong families intact. Reading-context overlap and shared problem/answer evidence are different questions. Merge or quarantine genuine/unresolved relevant overlap; never split a strong family to inflate sample size.
+Preserve the old pilot code. In the new implementation namespace, add a strict query-key schema/adapter rejecting labeled mappings, extra fields and malformed/duplicate keys before feature construction. Test that boundary without optimization. Do not claim this completes the separate scorer, supervisor or real-run manifest.
 
-Build a graph with candidate problem units P, scholars S, and source-family map g(P). Store holder–problem edges with provenance and review tier, without chosen-answer values in the planner. Select at most one problem/menu per family. Do not pool holders from unrelated disputes in the same family to manufacture a feasibility witness.
+Use the additive public digest reconciliation: all 17 historical local01 hashes match CRLF reconstruction; Git stores LF. Keep old receipts unchanged. Hash exact published UTF-8/LF bytes in new public receipts and read them back. Label private native-byte hashes separately.
 
-Before a large review pass, produce an explicit five-block metadata assignment under the original floors:
+## Deliver and stop
 
-- Background: 100 observations, 40 families, at least five scholars.
-- Development: 5–10 scholars, each at least four support and four query families.
-- Evaluation: 10–20 scholars, each at least four support and four query families, and at least 40 distinct evaluation-query families.
-- Scholar cohorts and all five source-family blocks are disjoint.
-- At most 240 fresh families, within the source-reading budgets.
+Use PR #58's output namespace and deliver its census, graphs, search ledger, independently checked witness/obstruction, conditional future review manifest, renderer patch/regressions, and final report/handoff. Include the additional problem-level checker, query-schema contract and byte-domain receipts.
 
-Use a separate choice-blind checker. Distinguish a valid witness, registered-frame infeasibility, resource insufficiency, and solver timeout. At most 16 assignment-solver calls, each at most 120 seconds. A failed heuristic or incomplete discovery graph does not prove corpus-wide impossibility.
-
-Also report descriptive feasibility for fixed-scholar/new-problem studies, including Rav and Shmuel where identities are established. If that narrower regime is the supported route, propose a separate future estimand/protocol; do not relabel the old study or run an alternative prediction experiment here.
-
-## Conditional fresh reference
-
-Only after a checked candidate witness, commission up to 240 fresh family packets in six batches of at most 40. Charge each packet at assignment; exclusion or merging does not refund it. Two clean source-only readers seal their outputs before comparison. No producer answers, prior coordinator conversation, other reading, or prediction is supplied.
-
-Independently establish coherent questions, material conditions, two to four competing conclusions, exact holders and choices, argument stage, transmission, continuation, reversals/versions, and provenance. Use the original semantic standards. At most 80 additional scoped adjudications, including links, identities, and overlap; unresolved cases are quarantined.
-
-Render alternatives as self-contained neutral propositions. Bare yes/no does not supply transferable answer meaning. Preserve a semantic mapping when question polarity or menu order changes. The renderer receives no holder identity or chosen-answer marker. Keep evidence and labels separate from learner views.
-
-New records remain AI-reviewed with human_validated=false and production_admitted=false, under a distinct experimental contract. Do not promote existing ineligible rows or alter the production evaluator.
-
-Recheck the reviewed graph after each batch. Stop at the first fully reviewed witness, a valid scoped budget/frame obstruction, or the cap. The maximum per packet is 120 segments and 4,000 source words including expansion; aggregate reader-delivered source text is capped at 600,000 whitespace-delimited words across all source-reading work. Context beyond a cap remains unresolved; do not truncate it into a valid task.
-
-## Lane C — small engineering boundaries
-
-Fix the preparation interface to accept only an explicit query-key schema and reject labeled mappings, extra fields, duplicates, or unused support labels. Demonstrate failure before feature construction using small contract checks without optimization. Document the separate scorer/supervisor/manifest/checkpoint work still needed; this interface fix alone is not a complete real-run boundary.
-
-New public receipt writers must define UTF-8/LF bytes and verify published readback. Preserve all old receipts and artifacts. Do not repeat optimization fixtures for these changes.
-
-## Publication and handoff
-
-Implement under `labs/bavli_source_incidence_v1/` and place new results in a fresh `runs/` directory here. Deliver transformation traces/contracts, retrieval manifests/grades/results, identity/incidence tiers, filter-loss census, exposure ledger, graph witness or scoped obstruction, packet-budget ledger, paired reference when commissioned, resource and public-byte receipts, AGENT_REPORT.md, and NEXT_HANDOFF.md.
-
-Keep source packets, full databases, model cache, and label files outside Git. Publish a new draft PR and issue #2 summary and read them back. Report meaning preservation, retrieval, candidate feasibility, and reviewed-reference feasibility separately. A reviewed witness is data readiness; personal-history performance remains unestimated in this assignment. Nothing merges automatically.
+Keep source-bearing files outside Git. Publish one draft execution PR and one issue #2 update, read them back, and stop at the reviewable census/engineering result. Do not automatically commission new source readings, run a corrected retrieval experiment, train a predictor, merge, or admit the corpus.

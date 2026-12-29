@@ -1,19 +1,20 @@
-# Source-incidence and text-preservation investigation
+# Review addendum to the existing source-incidence assignment
 
-Status: **prospective assignment; not executed**. Date: 2026-12-29.
+Status: **supplement to PR #58; no second execution assignment**. Updated 2026-12-29.
 
-The first empirical pilot returned `REFERENCE_INSUFFICIENT_FOR_PRIMARY`. The next task addresses the two measured upstream problems: damaged text views and loss of repeated scholar coverage during sampling.
+The publication check found parallel PR #57's historical-holder audit and PR #58's already published source-incidence plan. The wider proposal in this PR's initial commit `b897f9bfb8a08e9a05a6a9d69873c1c6bcf16a7b` is withdrawn as an execution instruction. In particular, its 24-window calibration, 240-family review, new retrieval grading/encoding, and 16-search budgets are not active.
 
-- [NEXT_AGENT_PROMPT.md](NEXT_AGENT_PROMPT.md): fresh-agent execution instructions.
-- [SPEC.md](SPEC.md): exact scientific-development scope, graph contract, budgets, and stop rules.
-- [DESIGN.json](DESIGN.json): machine-readable limits.
-- [Review of local01](../reviews/bavli_local01/REVIEW.md): findings and evidence limits.
-- [Public arithmetic replay](../reviews/bavli_local01/PUBLIC_ARITHMETIC_REPLAY.json) and [digest reconciliation](../reviews/bavli_local01/PUBLIC_DIGEST_REPLAY.json).
+**The execution base is PR #58 at `59ddc1d2f49574a7dab8ade619ee49270c85fb6d`.** Follow its [primary prompt](https://github.com/shulm/AI-Talmudic-Study/blob/59ddc1d2f49574a7dab8ade619ee49270c85fb6d/research/decision_functions_2026-12-29/bavli_source_incidence_feasibility_v1/NEXT_AGENT_PROMPT.md) and machine contract. Check issue #2 for existing ownership/delivery before starting; continue an existing execution rather than duplicate it.
 
-Start from the assignment commit, based on PR #56 at `5c01c723975430b528508d58bfe9f5ad0813897f`. Reuse its pinned PR #53 release `bavli_v1_c3925a513961` and encoder `intfloat/multilingual-e5-small` at `614241f622f53c4eeff9890bdc4f31cfecc418b3`. Do not refresh producer inputs.
+This addendum contributes:
 
-The work may run text encoding, retrieval, graph-assignment optimization, and bounded independent source review. **It performs zero predictive/parameter-training fits and does not repeat the 108 optimization fixtures.** TF–IDF vocabulary fitting and graph solver calls are accounted separately from supervised fits.
+- [The reviewed findings](../reviews/bavli_local01/REVIEW.md).
+- [Independent public arithmetic](../reviews/bavli_local01/PUBLIC_ARITHMETIC_REPLAY.json) and [LF/CRLF digest reconciliation](../reviews/bavli_local01/PUBLIC_DIGEST_REPLAY.json).
+- [A coordinated launch prompt](NEXT_AGENT_PROMPT.md).
+- [Supplemental correctness requirements](SPEC.md) and [machine-readable coordination](DESIGN.json).
 
-The source lane measures the broad candidate graph, uses at most 24 development discovery windows, freezes its rules, and requires an explicit metadata assignment witness before commissioning up to 240 fresh paired family reviews. These are ceilings, not quotas. A witness is provisional until source review establishes its edges and semantic task fields. Preserve all holds, source files, existing strong families, and production eligibility fields.
+Keep PR #58's same nine-tractate/topic scope, three census views, two identity scenarios, four searches of at most 300 seconds, and 320-family ceiling on a proposed future review packet. Perform zero new independent label readings, target-label generation, encodings, downloads, predictive fits, paid calls, or optimizer-fixture reruns.
 
-Publish execution in a new draft PR and issue #2. Nothing merges automatically. Missing private source/cache access must be reported precisely; public reports do not substitute for the underlying source-bearing artifacts.
+The extra requirements clarify one coherent prospective problem/menu per family, answer-proposition semantics, explicit public-byte receipts, and a strict query-key adapter in the new implementation namespace. They do not authorize source review, a new retrieval experiment, or model training.
+
+PR #57 leaves four of the 25 local observations provisionally linked across two families; none supplies a K=4 history plus queries. All insufficiency and earlier synthetic statuses remain unchanged. No merge or corpus admission is authorized.
