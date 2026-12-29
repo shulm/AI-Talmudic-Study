@@ -26,12 +26,16 @@ def search(label,d):
         else:cover.append([p])
     info=dict(eligible=eligible,cover=cover,degrees={p:len(s) for p,s in options.items()})
     if len(cover)<15:return dict(status=fail,**info)
+    return allocate(view,graph,aliases,eligible,info)
+
+def allocate(view,graph,aliases,eligible,info):
+    fail="INFEASIBLE_FOR_DEFINED_GRAPH"
     # Binary variables for problem/block, usage, cohort and padding occupancy.
     costs=[]; I=[];J=[];V=[];lo=[];hi=[]
     def var(cost=0):
         costs.append(cost);return len(costs)-1
     def bound(pos,low=-np.inf,high=np.inf,neg=()):
-        for a,t in [(pos,1),(neg,-1)]:
+        for t,a in [(pos,1),(neg,-1)]:
             for j in t:I.append(len(lo));J.append(j);V.append(a)
         lo.append(low);hi.append(high)
     problem=defaultdict(list);family=defaultdict(list);used={};members=defaultdict(list)
