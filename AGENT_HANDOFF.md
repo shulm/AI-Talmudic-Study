@@ -1,5 +1,15 @@
 # Research handoff — updated 2026-12-29
 
+## First empirical pilot review and source-incidence follow-up — 2026-12-29
+
+PR #56 at `5c01c723975430b528508d58bfe9f5ad0813897f` executed the empirical assignment below and returned **REFERENCE_INSUFFICIENT_FOR_PRIMARY**: 87 selected families, 11 retained, 25 holder–family observations, and zero real predictive fits. The 108 optimization attempts were constructed engineering fixtures. Personal-history gain, interaction, and donor specificity remain unestimated.
+
+Read [the review](research/decision_functions_2026-12-29/reviews/bavli_local01/REVIEW.md), [public arithmetic replay](research/decision_functions_2026-12-29/reviews/bavli_local01/PUBLIC_ARITHMETIC_REPLAY.json), and [public-byte digest reconciliation](research/decision_functions_2026-12-29/reviews/bavli_local01/PUBLIC_DIGEST_REPLAY.json). All 17 historical JSON receipt hashes match CRLF reconstruction; Git stores LF. Preserve the original receipts and label byte domains explicitly.
+
+The current fresh-agent task is [source-incidence discovery and text preservation](research/decision_functions_2026-12-29/bavli_source_incidence_v1/NEXT_AGENT_PROMPT.md), with [specification](research/decision_functions_2026-12-29/bavli_source_incidence_v1/SPEC.md) and [machine limits](research/decision_functions_2026-12-29/bavli_source_incidence_v1/DESIGN.json). It repairs development text views, performs one fixed retrieval comparison, checks a problem-aware five-block candidate witness before large paired review, and conditionally builds up to 240 fresh family packets. It permits **zero predictive/parameter-training fits**. The 92-family minimum belongs to the original five-block design; report fixed-scholar/new-problem coverage separately if that is the supported future regime.
+
+Keep local01 and historical statuses unchanged. PR #32 remains complete / primary failure; do not repeat its 82 worlds or PR #18. Source corpora, production eligibility, pending repairs, and repository visibility remain unchanged. Nothing merges. This handoff update publishes review and a prospective assignment; no new source readings, encodings, or optimizer runs were performed while preparing it.
+
 ## Empirical text-to-decision assignment — 2026-12-29
 
 Start the new empirical investigation with [the fresh-agent prompt](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/NEXT_AGENT_PROMPT.md), [experimental specification](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/EXPERIMENT_SPEC.md), and [dataset assessment](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/ASSESSMENT.md).
