@@ -24,4 +24,3 @@ for g in sorted(pool,key=priority):
 save(O/'priority.json',selected)
 print(len(pool),len(selected),Counter(S[x['focus'][0]]['tractate'] for x in selected))
 print(sum(len(S[i]['text_plain']) for x in selected for i in x['context']))
-
