@@ -19,7 +19,7 @@ def check(d,view,rows):
         c=(b+1)//2
         assert cohort.setdefault(p,c)==c
         panel[c].add(p);counts[b,p]+=1;fs[b].add(f)
-    for p in cohort:assert not set(d['aliases'].get(p,[])).intersection(cohort)
+    for p in cohort:assert not (set(d['aliases'].get(p,[]))-{p}).intersection(cohort)
     assert 92<=len(blocks)<=320 and len(ids)>=220
     assert len(panel[0])>=5 and len(fs[0])>=40 and sum(counts[0,p] for p in panel[0])>=100
     assert 5<=len(panel[1])<=10 and 10<=len(panel[2])<=20 and len(fs[4])>=40
@@ -73,9 +73,24 @@ if __name__=='__main__':
                             if not x['exposed'] and v[1]<=label[0]:potential[p].add(x['f'])
                     eligible={p for p,s in potential.items() if len(s)>=8}
                     assert eligible==set(r['eligible'])
-                    cliques=r['cover']
-                    assert {p for c in cliques for p in c}==eligible and len(cliques)<15
-                    assert all(q in d['aliases'][p] for c in cliques for p in c for q in c if p!=q)
+                    # Independent family-capacity cut. Every eligible singleton
+                    # outside the two incompatible pairs must participate in B.
+                    conflicts={tuple(sorted([p,q])) for p in eligible for q in d['aliases'][p]
+                               if p!=q and q in eligible}
+                    blocked=set(chain.from_iterable(conflicts))
+                    assert len(blocked)==2*len(conflicts)
+                    assert len(eligible)-len(conflicts)==15
+                    required=eligible-blocked
+                    scarce={'per_08cd42ea91b544d88f39','per_cac51cb7b7c270973ab1','per_f482bbc8f142b53e7d7a'}
+                    assert scarce<=required
+                    capacity=defaultdict(int)
+                    for x in d['graph'].values():
+                        if x['exposed']:continue
+                        k=sum(p in scarce and v[1]<=label[0] for p,v in x['people'].items())
+                        capacity[x['f']]=max(capacity[x['f']],k)
+                    assert sum(capacity.values())<8*len(scarce)
+                    receipt[label+'_cut']=dict(maximum=sum(capacity.values()),required=24,
+                        incompatible=sorted(conflicts),scholars=sorted(scarce))
                 receipt[label]='bound verified'
             else:receipt[label]='no certificate'
         save(O/'CHECK.json',receipt)
