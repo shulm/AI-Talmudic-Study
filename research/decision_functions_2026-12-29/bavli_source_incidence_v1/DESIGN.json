@@ -1,0 +1,182 @@
+{
+  "schema_version": "2.0.0",
+  "study_id": "bavli_local01_review_addendum_to_PR58",
+  "status": "SUPPLEMENT_TO_PR58_NOT_EXECUTED",
+  "updated": "2026-12-29",
+  "coordination": {
+    "single_execution_assignment_pr": 58,
+    "execution_base_commit": "59ddc1d2f49574a7dab8ade619ee49270c85fb6d",
+    "historical_identity_parent_pr": 57,
+    "historical_identity_commit": "b5fbe7f2f7f50f5b547b8d72728b0cf32fc44e24",
+    "reviewed_initial_execution_pr": 56,
+    "reviewed_initial_execution_commit": "5c01c723975430b528508d58bfe9f5ad0813897f",
+    "check_issue2_existing_ownership": true,
+    "duplicate_execution": false,
+    "initial_extended_proposal_commit": "b897f9bfb8a08e9a05a6a9d69873c1c6bcf16a7b",
+    "initial_extended_proposal_execution_authorized": false,
+    "withdrawn_budgets": [
+      "24_calibration_windows",
+      "240_fresh_family_reviews",
+      "new_retrieval_encodings_and_grades",
+      "16_assignment_searches",
+      "expanded_tractate_source_scope"
+    ]
+  },
+  "source": {
+    "integration_commit": "a8e086d5a8bb8fed8e001ad62a21014c2629a5fd",
+    "release_id": "bavli_v1_c3925a513961",
+    "release_content_sha256": "c3925a513961fd1edf4aec6047dd808c8db7345f58804ff57c75741579f1d82c",
+    "input_manifest_sha256": "ed61412746625f9259239cb77c51e264124072a7d97d71fd6a1d088f2ad0db10",
+    "rebuild_authorized": false,
+    "refresh_authorized": false
+  },
+  "scope": {
+    "source_tractates": [
+      "Bava Kamma",
+      "Bava Metzia",
+      "Shabbat",
+      "Eruvin",
+      "Beitzah",
+      "Pesachim",
+      "Sukkah",
+      "Moed Katan",
+      "Berakhot"
+    ],
+    "topics": [
+      "civil_property",
+      "prayer",
+      "festival_shabbat_procedure"
+    ],
+    "whole_release_metadata_summaries": true,
+    "scored_component_size_excluded_at": 500,
+    "holds_preserved": true,
+    "prior_exposure_union_required": true
+  },
+  "views": [
+    "A_old_frame_replay",
+    "B_broader_attribution_metadata",
+    "C_source_window_leads"
+  ],
+  "scenarios": [
+    "SUPPORTED_LINKS_ONLY",
+    "CONDITIONAL_REVIEW"
+  ],
+  "target": {
+    "family_blocks": [
+      "background",
+      "development_support",
+      "development_query",
+      "evaluation_support",
+      "evaluation_query"
+    ],
+    "background_min_scholars": 5,
+    "background_min_families": 40,
+    "background_min_observations": 100,
+    "development_scholars_min": 5,
+    "development_scholars_max": 10,
+    "evaluation_scholars_min": 10,
+    "evaluation_scholars_max": 20,
+    "support_families_per_person": 4,
+    "query_families_per_person_min": 4,
+    "evaluation_distinct_query_families_min": 40,
+    "necessary_family_lower_bound": 92,
+    "necessary_observation_lower_bound": 220,
+    "scholar_cohorts_disjoint": true,
+    "family_blocks_disjoint": true
+  },
+  "search": {
+    "max_attempts": 4,
+    "graphs_searched": [
+      "B_SUPPORTED_LINKS_ONLY",
+      "B_CONDITIONAL_REVIEW",
+      "C_SUPPORTED_LINKS_ONLY",
+      "C_CONDITIONAL_REVIEW"
+    ],
+    "wall_seconds_per_attempt": 300,
+    "settings_frozen_before_search": true,
+    "post_timeout_restarts": false,
+    "process_tree_memory_limit_bytes": 4294967296,
+    "existing_local_libraries_only": true,
+    "independent_witness_checker": true,
+    "statuses": [
+      "CANDIDATE_WITNESS_FOUND",
+      "INFEASIBLE_FOR_DEFINED_GRAPH",
+      "SEARCH_UNRESOLVED",
+      "ACCESS_BLOCKED"
+    ]
+  },
+  "operations": {
+    "new_execution_branch": true,
+    "draft_pr": true,
+    "issue_2_report_and_readback": true,
+    "predictive_fits": 0,
+    "new_encodings": 0,
+    "model_downloads": 0,
+    "new_independent_label_readings": 0,
+    "new_target_label_generation": 0,
+    "paid_external_calls": 0,
+    "corpus_repair_replay": false,
+    "production_admission": false,
+    "merge_authorized": false,
+    "automatic_next_study": false,
+    "repeat_optimizer_fixtures": false,
+    "new_ranking_or_grading": false
+  },
+  "graph_clarifications": {
+    "source_problem_hypothesis_ID_required": true,
+    "max_selected_problem_menus_per_family": 1,
+    "no_pooling_unrelated_problems_within_family": true,
+    "conditional_problem_grouping_debt_explicit": true,
+    "identity_alternatives_exclusive": true,
+    "labels_absent_from_assignment": true,
+    "full_enumerated_graph_search": true,
+    "future_packet_max_families": 320,
+    "independent_checker_counterexample_required": "aggregate_degrees_pass_but_each_family_pools_unrelated_problem_holders",
+    "extra_assignment_searches": 0,
+    "fixed_scholar_new_problem_coverage": "descriptive_only_from_existing_census"
+  },
+  "renderer_clarifications": {
+    "source_paraphrase_neutral_view_types_distinct": true,
+    "explicit_approved_local_spans": true,
+    "global_alias_deletion": false,
+    "unresolved_span_policy": "retain_raw_with_residue_or_fail_contract",
+    "meaningful_proposition_answer_schema": "future_inputs_only_no_new_target_labels",
+    "question_polarity_mapping": "constructed_or_established_examples_only",
+    "new_retrieval_experiment": false
+  },
+  "interface_and_receipts": {
+    "frozen_old_pilot_code_unchanged": true,
+    "new_namespace_strict_query_key_adapter": true,
+    "reject_labeled_mappings": true,
+    "tests_without_optimization": true,
+    "full_real_runner_claim": false,
+    "historical_receipts_unchanged": true,
+    "new_public_byte_domain": "exact_committed_UTF8_LF",
+    "private_native_byte_domain_separate": true,
+    "published_readback": true
+  },
+  "historical_status": {
+    "pr56_57": "REFERENCE_INSUFFICIENT_FOR_PRIMARY",
+    "personalization": "UNTESTED",
+    "pr32": "VERIFIED_COMPLETE_PRIMARY_FAILURE_40_OF_82",
+    "pr20": "INCOMPLETE_NUMERICALLY_UNRESOLVED",
+    "pr27": "POST_HOC_DIAGNOSTIC",
+    "pr18_execution_authorized": false,
+    "local_observations": 25,
+    "local_families": 11,
+    "provisionally_identity_linked_observations": 4,
+    "linked_families": 2,
+    "linked_holders": 2,
+    "qualifying_K4_holders": 0
+  },
+  "review_scope": {
+    "public_arithmetic_replayed": true,
+    "public_git_blob_hashes_and_LF_CRLF_reconciled": true,
+    "private_source_replayed": false,
+    "historical_identity_independently_certified": false,
+    "new_source_readings": 0,
+    "new_encodings": 0,
+    "new_assignment_searches": 0,
+    "predictive_fits": 0
+  }
+}

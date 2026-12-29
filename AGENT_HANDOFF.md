@@ -1,5 +1,19 @@
 # Research handoff — updated 2026-12-29
 
+## Empirical pilot review — coordinated with PR #57/#58, 2026-12-29
+
+PR #56 at `5c01c723975430b528508d58bfe9f5ad0813897f` completed local01 as **REFERENCE_INSUFFICIENT_FOR_PRIMARY**: 11 retained families, 25 local observations, zero real predictive fits. PR #57 at `b5fbe7f2f7f50f5b547b8d72728b0cf32fc44e24` adds a conservative identity audit: four observations provisionally linked across two families, with no K=4-plus-query holder. Personal-history prediction remains untested.
+
+**The sole next execution assignment is PR #58 at `59ddc1d2f49574a7dab8ade619ee49270c85fb6d`.** Read its [prompt](https://github.com/shulm/AI-Talmudic-Study/blob/59ddc1d2f49574a7dab8ade619ee49270c85fb6d/research/decision_functions_2026-12-29/bavli_source_incidence_feasibility_v1/NEXT_AGENT_PROMPT.md) and current issue #2 ownership. Do not launch a duplicate.
+
+This branch supplies [an independent review](research/decision_functions_2026-12-29/reviews/bavli_local01/REVIEW.md), [public arithmetic](research/decision_functions_2026-12-29/reviews/bavli_local01/PUBLIC_ARITHMETIC_REPLAY.json), [LF/CRLF reconciliation](research/decision_functions_2026-12-29/reviews/bavli_local01/PUBLIC_DIGEST_REPLAY.json), and [a coordinated launch addendum](research/decision_functions_2026-12-29/bavli_source_incidence_v1/NEXT_AGENT_PROMPT.md). The initial extended proposal at `b897f9bfb8a08e9a05a6a9d69873c1c6bcf16a7b` is withdrawn as an execution instruction.
+
+Keep PR #58's scope: same nine tractates/topics; three incidence views; four searches capped at 300 seconds; at most 320 families in a proposed future review packet; renderer regression on exposed/constructed examples. **Zero new independent label readings, target labels, encodings, downloads, predictive fits, paid calls or optimizer-fixture reruns.** A witness prepares future review, not automatic execution.
+
+The addendum requires one coherent prospective problem/menu per family, explicit answer-proposition/polarity semantics, a strict query-key adapter in the new namespace, and exact public-byte receipts. Do not edit the frozen pilot code/results. Preserve original receipts: all 17 values match CRLF reconstruction while Git contains LF.
+
+PR #32 stays complete / primary failure; do not repeat it or execute PR #18. All earlier statuses, sources, holds, production eligibility, pending repairs and visibility stay unchanged. Nothing merges. This delivery is review/coordination only.
+
 ## Empirical text-to-decision assignment — 2026-12-29
 
 Start the new empirical investigation with [the fresh-agent prompt](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/NEXT_AGENT_PROMPT.md), [experimental specification](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/EXPERIMENT_SPEC.md), and [dataset assessment](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/ASSESSMENT.md).
