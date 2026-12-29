@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0.0",
+  "review_date": "2026-12-29",
+  "review_scope": "published_GitHub_reports_code_manifests_and_public_modeling_arrays",
+  "independent_full_corpus_rebuild": false,
+  "private_release_or_source_access": false,
+  "scientific_fits_executed": 0,
+  "model_downloads": 0,
+  "scope_note": "Counts are published release counts reconciled from inspected artifacts. This assignment is not a new independent source audit. The public PR32 primary arrays were separately reconciled by a reviewing agent; the full private verifier was not rerun.",
+  "source_pins": {
+    "requested_branch": "research/bavli-unified-research-dataset-v1",
+    "requested_pr": 51,
+    "requested_commit": "9be81fd79d24227b535b13ad81a3fce828bf7bf4",
+    "integration_branch": "codex/research-v1-52",
+    "integration_pr": 53,
+    "integration_commit": "a8e086d5a8bb8fed8e001ad62a21014c2629a5fd",
+    "release_id": "bavli_v1_c3925a513961",
+    "release_content_sha256": "c3925a513961fd1edf4aec6047dd808c8db7345f58804ff57c75741579f1d82c",
+    "input_manifest_sha256": "ed61412746625f9259239cb77c51e264124072a7d97d71fd6a1d088f2ad0db10",
+    "adapter_version": "1.1.0",
+    "dataset_schema_version": "1.1.0",
+    "split_policy_version": 2,
+    "digest_verification": "documented_release_content_and_manifest_procedure_not_raw_SQLite_bytes"
+  },
+  "inspected_primary_artifacts": [
+    {
+      "commit": "9be81fd79d24227b535b13ad81a3fce828bf7bf4",
+      "path": "AGENTS.md"
+    },
+    {
+      "commit": "9be81fd79d24227b535b13ad81a3fce828bf7bf4",
+      "path": "AGENT_HANDOFF.md",
+      "blob_sha": "5feba213ba09f2729c9db2417228e2c593db9a60"
+    },
+    {
+      "commit": "9be81fd79d24227b535b13ad81a3fce828bf7bf4",
+      "path": "research/bavli_research_dataset_v1/reports/READINESS.md"
+    },
+    {
+      "commit": "9be81fd79d24227b535b13ad81a3fce828bf7bf4",
+      "path": "research/bavli_research_dataset_v1/schema/SCHEMA.md",
+      "blob_sha": "9f07a85f5679db4e9bab98441f84acb934c0642a"
+    },
+    {
+      "commit": "9be81fd79d24227b535b13ad81a3fce828bf7bf4",
+      "path": "research/bavli_research_dataset_v1/bavli_dataset/decisions.py",
+      "blob_sha": "416321f715cfa386e3ecccbe7c9b464446aef158",
+      "unchanged_at_integration_commit": true
+    },
+    {
+      "commit": "9be81fd79d24227b535b13ad81a3fce828bf7bf4",
+      "path": "research/bavli_research_dataset_v1/bavli_dataset/evaluate.py",
+      "blob_sha": "e7b38c48eeed0fbf11ddeb6ad348c44d2cb0e64a",
+      "unchanged_at_integration_commit": true
+    },
+    {
+      "commit": "a8e086d5a8bb8fed8e001ad62a21014c2629a5fd",
+      "path": "research/bavli_research_dataset_v1/FOLLOWUP52.md",
+      "blob_sha": "2b4c16bf524306c420c652d4e9e36edbf8b75789"
+    },
+    {
+      "commit": "a8e086d5a8bb8fed8e001ad62a21014c2629a5fd",
+      "path": "research/bavli_research_dataset_v1/reports/RELEASE_SUMMARY.json"
+    },
+    {
+      "commit": "a8e086d5a8bb8fed8e001ad62a21014c2629a5fd",
+      "path": "research/bavli_research_dataset_v1/inputs52.json",
+      "reviewer": "dataset_readiness_review"
+    },
+    {
+      "commit": "a8e086d5a8bb8fed8e001ad62a21014c2629a5fd",
+      "path": "research/bavli_research_dataset_v1/bavli_dataset/reviews.py",
+      "reviewer": "dataset_readiness_review"
+    },
+    {
+      "commit": "73f4f76bbf30669abcd0f6963f541bc26f7c929c",
+      "path": "research/decision_functions_2026-11-24/runs/uncapped_single_history_confirmation_v1/NEXT_HANDOFF.md"
+    },
+    {
+      "commit": "73f4f76bbf30669abcd0f6963f541bc26f7c929c",
+      "path": "research/decision_functions_2026-11-24/runs/uncapped_single_history_confirmation_v1/RESULT_STATUS.json"
+    }
+  ],
+  "source_claims": {
+    "requested": {
+      "represented_coordinates": 73925,
+      "total_inventory_coordinates": 81793,
+      "effective_records": 217795,
+      "decision_candidates": 5029,
+      "admitted_tractates": 0,
+      "eligible_training_examples": 0,
+      "weak_cross_split_candidates": 3834
+    },
+    "refreshed": {
+      "represented_coordinates": 74293,
+      "total_inventory_coordinates": 81793,
+      "effective_records": 218596,
+      "effective_relations": 92085,
+      "decision_candidates": 5063,
+      "admitted_tractates": 0,
+      "eligible_training_examples": 0,
+      "weak_cross_split_candidates": 3869
+    },
+    "prior_reference": {
+      "source_windows": 60,
+      "human_validated": false,
+      "repair_proposals": 10,
+      "repair_proposals_applied": 0,
+      "incident_weak_links": 203,
+      "incident_links_examined": 7,
+      "benchmark": false
+    }
+  },
+  "literature_primary_sources": [
+    "https://aclanthology.org/D19-1410/",
+    "https://aclanthology.org/2024.acl-long.399/",
+    "https://arxiv.org/abs/2402.05672",
+    "https://huggingface.co/intfloat/multilingual-e5-small",
+    "https://proceedings.mlr.press/v80/garnelo18a.html"
+  ],
+  "interpretation": "Dataset is useful for retrieval, source review, and separate exploratory task construction. It does not yet supply admitted supervised labels. The newly assigned prediction study remains unexecuted.",
+  "peer_review_scope": [
+    "dataset_source_evidence_and_reference_contract",
+    "mathematical_features_fit_inventory_and_numerics",
+    "history_information_budget_splits_and_historical_state"
+  ]
+}

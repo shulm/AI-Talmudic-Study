@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0.0",
+  "study_id": "bavli_decision_geometry_pilot_v1",
+  "assignment_date": "2026-12-29",
+  "status": "PROSPECTIVE_NOT_EXECUTED",
+  "study_type": "exploratory_supplied_choice_prediction_against_fresh_ai_reference",
+  "repository": "shulm/AI-Talmudic-Study",
+  "source_pins": {
+    "requested_branch": "research/bavli-unified-research-dataset-v1",
+    "requested_pr": 51,
+    "requested_commit": "9be81fd79d24227b535b13ad81a3fce828bf7bf4",
+    "integration_branch": "codex/research-v1-52",
+    "integration_pr": 53,
+    "integration_commit": "a8e086d5a8bb8fed8e001ad62a21014c2629a5fd",
+    "release_id": "bavli_v1_c3925a513961",
+    "release_content_sha256": "c3925a513961fd1edf4aec6047dd808c8db7345f58804ff57c75741579f1d82c",
+    "input_manifest_sha256": "ed61412746625f9259239cb77c51e264124072a7d97d71fd6a1d088f2ad0db10",
+    "adapter_version": "1.1.0",
+    "dataset_schema_version": "1.1.0",
+    "split_policy_version": 2,
+    "digest_verification": "documented_release_content_and_manifest_procedure_not_raw_SQLite_bytes"
+  },
+  "historical_synthetic": {
+    "pr": 32,
+    "final_commit": "73f4f76bbf30669abcd0f6963f541bc26f7c929c",
+    "execution_status": "VERIFIED_COMPLETE",
+    "scientific_outcome": "PRIMARY_FAILURE",
+    "passed_worlds": 40,
+    "total_worlds": 82,
+    "required_passes": 72,
+    "scientific_qualification": false,
+    "rerun_authorized": false
+  },
+  "stages": [
+    "J0_access_and_feasibility",
+    "J1_representation_experiments",
+    "J2_fresh_reference",
+    "J3_prefit_freeze",
+    "J4_fit_evaluate_verify",
+    "J5_publish_handoff"
+  ],
+  "reference": {
+    "max_families": 320,
+    "batch_size": 80,
+    "max_initial_readings": 640,
+    "max_additional_adjudication_cases": 80,
+    "stop_rule": "first_completed_batch_supporting_frozen_graph_constraints_else_320",
+    "human_validated": false,
+    "production_admitted": false,
+    "original_eligibility_flags_unchanged": true,
+    "original_evaluator_unchanged": true,
+    "origin": "independent_ai_source_review",
+    "permitted_use": [
+      "within_pilot_fitting",
+      "within_pilot_adaptation",
+      "within_pilot_evaluation"
+    ],
+    "candidate_menu_size_min": 2,
+    "candidate_menu_size_max": 4,
+    "max_task_menus_per_family": 1,
+    "max_choices_per_holder_family": 1,
+    "exclude_existing_component_size_at_least": 500,
+    "topic_scope": [
+      "civil_property",
+      "prayer",
+      "festival_shabbat_procedure"
+    ],
+    "clean_context_reviewers": true,
+    "extra_adjudication_budget_includes_weak_links": true
+  },
+  "geometry": {
+    "max_index_texts": 10000,
+    "query_families": 20,
+    "neighbors_per_method": 3,
+    "max_reviewed_pairs": 120,
+    "independent_readers": 2,
+    "max_constructed_probes": 12,
+    "exposure_ledger_required": true
+  },
+  "representations": {
+    "lexical": {
+      "type": "character_tfidf",
+      "analyzer": "char_wb",
+      "ngram_range": [
+        3,
+        5
+      ],
+      "sublinear_tf": true,
+      "norm": "l2",
+      "max_features": 50000
+    },
+    "encoder": {
+      "model_id": "intfloat/multilingual-e5-small",
+      "revision": "RESOLVE_IMMUTABLE_REVISION_BEFORE_ENCODER_USE",
+      "pooling": "attention_masked_mean",
+      "normalize": true,
+      "prefix": "query: ",
+      "max_tokens": 512,
+      "fine_tuning": false,
+      "max_encoder_models": 1,
+      "license": "MIT"
+    },
+    "max_unique_encoded_inputs": 12000,
+    "predictive_preprocessing_scope": "background_training_inputs_only",
+    "pca_components": 16,
+    "pca_whiten": false,
+    "pca_weighting": "uniform_unique_background_question_and_answer_texts",
+    "normalize_pca_rows": true,
+    "eight_coordinate_definition": "first_8_of_unit_16_without_renormalization",
+    "menu_center_before_rms": true,
+    "rms_weighting": "equal_background_family_and_candidate",
+    "rms_zero_threshold": 1e-08
+  },
+  "splitting": {
+    "scholar_sets_disjoint": true,
+    "family_blocks_disjoint": true,
+    "family_blocks": [
+      "background_train",
+      "development_support",
+      "development_query",
+      "evaluation_support",
+      "evaluation_query"
+    ],
+    "assignment_outcome_blind": true,
+    "background_min_observations": 100,
+    "background_min_families": 40,
+    "background_min_scholars": 5,
+    "development_min_scholars": 5,
+    "development_max_scholars": 10,
+    "evaluation_min_scholars": 10,
+    "evaluation_max_scholars": 20,
+    "min_query_families_per_development_or_evaluation_scholar": 4,
+    "evaluation_min_distinct_query_families": 40,
+    "primary_available_history_K": 4,
+    "secondary_available_history_K": [
+      8,
+      16
+    ],
+    "secondary_cohorts": "predeclared_count_qualified_subsets_of_primary_panel",
+    "secondary_histories_nested": true,
+    "secondary_compare_primary_on_same_cohort": true,
+    "on_infeasible": "REFERENCE_INSUFFICIENT_FOR_PRIMARY",
+    "final_feasibility_after_all_review_grouping_neutralization_and_token_exclusions": true,
+    "evaluation_query_labels_available_to_fitter": false,
+    "unused_secondary_support_labels_available_to_K4_fitter": false
+  },
+  "models": {
+    "population_features": 33,
+    "population_ridge_grid": [
+      0.1,
+      1,
+      10
+    ],
+    "population_fit_count": 3,
+    "post_selection_population_refit": false,
+    "personal_heads": {
+      "S8": 8,
+      "S16": 16,
+      "I16": 16
+    },
+    "personal_ridge_grid": [
+      0.1,
+      1,
+      10
+    ],
+    "personal_ridge_selection": "common_ridge_minimizing_mean_of_three_heads_development_family_NLL",
+    "ridge_tie_tolerance": 1e-08,
+    "ridge_tie_preference": "larger",
+    "lexical_beta_grid": [
+      0,
+      1,
+      4
+    ],
+    "kernel_tau_grid": [
+      0,
+      1,
+      4
+    ],
+    "effect_tie_preference": "smaller",
+    "kernel_question_weight": "exp(5*(cosine-1))",
+    "kernel_prior_weight": 1,
+    "kernel_support_residual": "chosen_answer_embedding_minus_population_expected_answer_embedding",
+    "fit_inventory_formula": "3 + 9*Ndev + 6*Ntest + 6*N8 + 6*N16",
+    "final_refit": false,
+    "scientific_retries": 0,
+    "float_dtype": "float64",
+    "solver_optimization_tuning_data": "constructed_fixtures_only",
+    "solver_freeze": "before_first_counted_real_data_fit",
+    "corrupted_histories_shared_across_heads": true,
+    "corrupted_histories_nested_across_K": true
+  },
+  "controls": [
+    "uniform",
+    "lexical",
+    "population",
+    "nested_S8",
+    "capacity_S16",
+    "complete_matched_donor_history",
+    "one_fixed_uniform_random_choice_corruption",
+    "kernel_uniform_weights",
+    "I16_personal_question_vector_derangement",
+    "candidate_order_equivariance"
+  ],
+  "evaluation": {
+    "primary_metric": "equal_family_mean_observed_choice_NLL",
+    "primary_contrasts": [
+      "population_minus_I16_own",
+      "S8_own_minus_I16_own",
+      "S16_own_minus_I16_own",
+      "I16_donor_minus_I16_own"
+    ],
+    "secondary_metrics": [
+      "unnormalized_multiclass_brier_sum",
+      "accuracy",
+      "coverage",
+      "per_scholar",
+      "macro_scholar"
+    ],
+    "bootstrap_unit": "whole_source_family",
+    "bootstrap_replicates": 2000,
+    "bootstrap_paired": true,
+    "interval": "percentile_95",
+    "uncertainty_conditioning": "fixed_scholar_panel_histories_models_and_AI_reference",
+    "positive_candidate_rule": "valid_complete_execution_and_all_four_primary_lower_interval_endpoints_above_zero",
+    "interpretation": "exploratory_candidate_for_independent_confirmation",
+    "synthetic_oracle_metrics": false,
+    "NLL_source": "stable_saved_log_softmax",
+    "retrospective_probability_floor": false
+  },
+  "operations": {
+    "new_execution_branch": true,
+    "draft_pr_required": true,
+    "issue_2_update_required": true,
+    "published_readback_required": true,
+    "merge_authorized": false,
+    "source_modification_authorized": false,
+    "production_repair_replay_authorized": false,
+    "full_corpus_or_cache_in_git": false,
+    "public_model_downloads_max": 1,
+    "external_paid_model_calls": false,
+    "new_external_corpus_upload": false,
+    "optional_hypothesis_predictions_max": 10
+  },
+  "execution_freeze_required_fields": [
+    "actual_source_paths_and_hashes",
+    "reference_and_use_contract",
+    "exposure_ledger",
+    "graph_assignment_algorithm_and_ties",
+    "exact_model_and_tokenizer_revision",
+    "unicode_and_tokenization_rules",
+    "all_random_seeds",
+    "partitions_episodes_and_donor_assignments",
+    "corrupted_histories",
+    "exact_fit_ids_and_counts",
+    "solver_versions_settings_and_tolerances",
+    "test_label_access_separation",
+    "analysis_code_commit"
+  ]
+}

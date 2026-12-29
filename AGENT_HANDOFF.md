@@ -1,4 +1,14 @@
-# Research handoff — updated 2026-11-24
+# Research handoff — updated 2026-12-29
+
+## Empirical text-to-decision assignment — 2026-12-29
+
+Start the new empirical investigation with [the fresh-agent prompt](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/NEXT_AGENT_PROMPT.md), [experimental specification](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/EXPERIMENT_SPEC.md), and [dataset assessment](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/ASSESSMENT.md).
+
+The requested dataset branch is pinned at `9be81fd79d24227b535b13ad81a3fce828bf7bf4` (PR #51). The assignment uses the corrected, separately unmerged PR #53 integration at `a8e086d5a8bb8fed8e001ad62a21014c2629a5fd` and release `bavli_v1_c3925a513961`. It reports 218,596 effective heterogeneous records and 5,063 candidate decisions, with **zero admitted/training-eligible examples**. Preserve original flags, guards, source files, producer assignments, and pending repairs. A new task-specific AI reference requires fresh independent source evidence and its own scoped experimental-use contract.
+
+The 82-world synthetic confirmation is **already completed** in PR #32 at `73f4f76bbf30669abcd0f6963f541bc26f7c929c`: verified complete / primary failure, 40/82 passed versus 72 required. Do not repeat that prospective assignment from older handoffs or alter its outcome. PR #20 remains unresolved and PR #27 remains diagnostic evidence.
+
+Next work: execute bounded retrieval/representation experiments; review at most 320 fresh source families; conditionally run a frozen supplied-choice prediction pilot with four total history observations. This entry publishes an assignment only: **no new scientific fits or source-bearing corpus rebuild ran during its preparation**. Keep execution and dataset PRs as drafts; nothing is merged by this assignment. Full releases/source packets remain outside Git. The repository remains public under the user's existing decision.
 
 ## Rolling Bavli integration — 2026-11-29, review031
 
