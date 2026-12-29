@@ -1,0 +1,5 @@
+# Next investigation for review only
+
+Prioritize source coverage. Before commissioning more readings, enumerate compact source-centered dispute windows using attribution incidence beyond the candidate table, preserving the current exclusions and all new exposures. Measure how many disjoint families and repeated holders are lost separately to context overlap, external links and candidate-only sampling. Require an outcome-blind feasible five-block assignment on the metadata graph before drawing another review sample. At minimum this graph needs 15 scholars with eight distinct families each plus an independent background. The current review lacks at least 81 families and 195 observations even under favorable allocation. An independent future evaluation must account for reuse exclusions too.
+
+Use the existing damaged questions as regression fixtures for span-specific attribution removal and fail on lost negation or conditions before any new retrieval run. Do not retune these rankings. Do not launch a new study, weaken thresholds or promote AI readings to historical facts.
