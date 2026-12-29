@@ -62,6 +62,8 @@ Sources: [geometry report](https://github.com/shulm/AI-Talmudic-Study/blob/b5fbe
 
 ## The next deliverable
 
+View A alone uses the original frozen exposure cutoff to replay historical selection. Views B/C and every future witness use the accumulated exposure union, including all 87 subsequently read packets.
+
 The executor will produce three candidate-incidence views: replay of the old selection; broader attribution metadata in the same scope; and direct source-window leads beyond the decision table. It will search the full enumerated graphs and cap the proposed witness/review packet at 320 families.
 
 The result must contain a separately checked five-block assignment, a valid obstruction for a precisely defined graph, or an explicitly unresolved search. All assignments remain candidate-level. A conditional witness can justify a targeted future review plan with named identity, attribution, family-link and semantic debts. It cannot authorize fitting or declare labels correct.

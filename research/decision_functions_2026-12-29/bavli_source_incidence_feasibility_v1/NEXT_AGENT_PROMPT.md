@@ -23,7 +23,7 @@ Whole-release metadata may be summarized to compare with the reported 837-family
 
 Reuse the pinned data to construct three named views:
 
-A. **Old-frame replay.** Reproduce the selection rules and identify why 87 families were selected. Reconcile the reported global, scoped and sampled holder-incidence counts when the release is accessible. Read legacy outputs without importing scripts that overwrite them. If a legacy replay needs files, use a separate temporary output root.
+A. **Old-frame replay.** Reproduce the selection rules with the original frozen exposure cutoff used by PR #56 before its 87 source packets were read, and identify why 87 families were selected. Keep this historical replay separate from the accumulated exposure union used for B/C and every future witness. Reconcile the reported global, scoped and sampled holder-incidence counts when the release is accessible. Read legacy outputs without importing scripts that overwrite them. If a legacy replay needs files, use a separate temporary output root.
 
 B. **Broader metadata incidence.** Join effective attributions, utterances, positions, source spans and family memberships, including source events lacking a generated decision-candidate row. Remove discretionary compact-window and greedy padding exclusions from this census. Preserve every actual hold, source exposure and uncertainty. Record exactly how each formerly discarded event changes state.
 
