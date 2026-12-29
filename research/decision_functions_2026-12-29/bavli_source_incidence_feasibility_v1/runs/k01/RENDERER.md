@@ -1,0 +1,15 @@
+# K4 input preservation
+
+Run python -B labs/bavli_source_incidence_feasibility_v1/renderer_test.py from the worktree. Requires the original local01 private views and pinned person_aliases JSONL. [Receipt](RENDERER_TESTS.json) records 32 expected rejections, three exposed regressions and the exact source-to-output traces. Python standard library only. No new semantic readings, selection, grading, ranking, retrieval or model use. The three displays were already exposed. Private strings remain external.
+
+## What failed
+
+The original boundary matcher reproduced the saved masked field on each selected display. On query 22 the aliases אם, חייב and לא were deleted at [7,9), [81,85) and [104,106). The producer paraphrase still contained those tokens. These specific losses first occurred in masking. This does not establish fidelity to the original sugya. No attribution edit was justified for that query, so the new output is identical. Query 188 lost חייב and לאו and the old matcher also consumed the attached prefix on the name. The new approved span [27,32) preserves the prefix. Display 50 lost אם and לא. Only [16,24) is approved. Intervals apply to the original paraphrase exclusively. The historical compromised scores remain 5/60 and 3/60. All three useful E5 pairs were shared, and both extra lexical hits arose from query 22 according to PR59.
+
+## Interface and limits
+
+Identity normalization preserves code points, punctuation and vowel marks. A reviewed document kind, UTF-8 digest, ordered offsets, exact text, approving party and attribution role bind each approved edit. The allow-list is intentionally restricted to fixture spellings. Combining marks are stripped for permission matching only. Edits cannot intersect supplied protected intervals. Each replacement is a generic placeholder. Unchanged characters map one-to-one. Removed characters map to null with the inserted interval documented separately. Only the first return value is learner text. Never pass the audit log into features. Keep source, paraphrase and reformulation approvals separate. The calling reviewer must mark all substantive or unresolved spans, confirm roles and exclude residual answer or identity clues. Narrow lexical guards do not certify unreviewed text. Placeholder repetition need not mean coreference.
+
+Constructed tests cover minimal changes to condition and negation, protected actors, quantifiers, punctuation, overlapping aliases, stale approvals, field provenance and metadata guards. The strict adapter compares plain tuple keys against a trusted frozen manifest and checks four permitted supports per person before feature construction. It rejects labeled query mappings and extra or malformed data. This does not implement a process boundary or repair the old predictor.
+
+Use self-contained answer propositions. The constructed location pair maps yes/no to opposite propositions when question polarity changes. Bare yes/no is rejected. Propositions carry context, so S8/S16 answer features can contain problem information. I16 adds explicit interaction. This is an interface check only.

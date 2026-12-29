@@ -1,0 +1,3 @@
+# Next investigation for separate authorization
+
+Audit the 72 zero-substitute families first, within the fixed 192-family manifest. Check the 16 raw-source contributions wherever they occur in that same manifest. Before any answer reading, test whether each proposed identity survives alias reconciliation and whether sufficient continuation can be supplied without disclosing prior exposed or parallel material. Use the problem IDs and original role evidence, not historical candidate answers. Quarantine unresolved components and report which indispensable blocks break. No automatic replacement, fresh readings, fitting or corpus modification is authorized by this handoff.
