@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0.0",
+  "study_id": "bavli_source_incidence_feasibility_v1",
+  "status": "PROSPECTIVE_NOT_EXECUTED",
+  "assignment_date": "2026-12-29",
+  "study_type": "candidate_incidence_feasibility_and_renderer_engineering",
+  "parent_pr": 57,
+  "parent_commit": "b5fbe7f2f7f50f5b547b8d72728b0cf32fc44e24",
+  "prior_execution_commit": "5c01c723975430b528508d58bfe9f5ad0813897f",
+  "prior_assignment_commit": "39acb10304a98a64250c33a97855468a386b6d60",
+  "source": {
+    "integration_commit": "a8e086d5a8bb8fed8e001ad62a21014c2629a5fd",
+    "release_id": "bavli_v1_c3925a513961",
+    "release_content_sha256": "c3925a513961fd1edf4aec6047dd808c8db7345f58804ff57c75741579f1d82c",
+    "input_manifest_sha256": "ed61412746625f9259239cb77c51e264124072a7d97d71fd6a1d088f2ad0db10",
+    "rebuild_authorized": false,
+    "refresh_authorized": false
+  },
+  "scope": {
+    "source_tractates": [
+      "Bava Kamma",
+      "Bava Metzia",
+      "Shabbat",
+      "Eruvin",
+      "Beitzah",
+      "Pesachim",
+      "Sukkah",
+      "Moed Katan",
+      "Berakhot"
+    ],
+    "topics": [
+      "civil_property",
+      "prayer",
+      "festival_shabbat_procedure"
+    ],
+    "whole_release_metadata_summaries": true,
+    "scored_component_size_excluded_at": 500,
+    "holds_preserved": true,
+    "prior_exposure_union_required": true
+  },
+  "views": [
+    "A_old_frame_replay",
+    "B_broader_attribution_metadata",
+    "C_source_window_leads"
+  ],
+  "scenarios": [
+    "SUPPORTED_LINKS_ONLY",
+    "CONDITIONAL_REVIEW"
+  ],
+  "target": {
+    "family_blocks": [
+      "background",
+      "development_support",
+      "development_query",
+      "evaluation_support",
+      "evaluation_query"
+    ],
+    "background_min_scholars": 5,
+    "background_min_families": 40,
+    "background_min_observations": 100,
+    "development_scholars_min": 5,
+    "development_scholars_max": 10,
+    "evaluation_scholars_min": 10,
+    "evaluation_scholars_max": 20,
+    "support_families_per_person": 4,
+    "query_families_per_person_min": 4,
+    "evaluation_distinct_query_families_min": 40,
+    "necessary_family_lower_bound": 92,
+    "necessary_observation_lower_bound": 220,
+    "scholar_cohorts_disjoint": true,
+    "family_blocks_disjoint": true
+  },
+  "graph": {
+    "max_families_in_full_census": null,
+    "max_families_in_witness_and_reserve_packet": 320,
+    "identity_alternatives_exclusive": true,
+    "possible_aliases_not_assumed_distinct": true,
+    "max_observations_per_holder_family": 1,
+    "each_counted_family_has_used_observation": true,
+    "strong_families_preserved": true,
+    "context_padding_separate_from_focal_overlap": true,
+    "source_event_provenance_required": true,
+    "outcome_values_not_used_in_assignment": true,
+    "conditional_witness_requires_debt_ledger": true,
+    "view_C_includes_deduplicated_B": true,
+    "exposed_families_allowed_blocks": [
+      "background"
+    ],
+    "view_A_exposure_cutoff": "original_PR56_selection_freeze",
+    "views_B_C_and_all_future_witnesses_use_accumulated_exposure_union": true
+  },
+  "search": {
+    "max_attempts": 4,
+    "graphs_searched": [
+      "B_SUPPORTED_LINKS_ONLY",
+      "B_CONDITIONAL_REVIEW",
+      "C_SUPPORTED_LINKS_ONLY",
+      "C_CONDITIONAL_REVIEW"
+    ],
+    "wall_seconds_per_attempt": 300,
+    "settings_frozen_before_search": true,
+    "post_timeout_restarts": false,
+    "process_tree_memory_limit_bytes": 4294967296,
+    "existing_local_libraries_only": true,
+    "independent_witness_checker": true,
+    "statuses": [
+      "CANDIDATE_WITNESS_FOUND",
+      "INFEASIBLE_FOR_DEFINED_GRAPH",
+      "SEARCH_UNRESOLVED",
+      "ACCESS_BLOCKED"
+    ]
+  },
+  "renderer": {
+    "new_additive_implementation": true,
+    "development_material": "exposed_and_constructed_only",
+    "explicit_approved_attribution_spans": true,
+    "source_digest_and_offsets_required": true,
+    "global_alias_replacement": false,
+    "edit_mapping_required": true,
+    "semantic_preservation_regressions_required": true,
+    "old_retrieval_results_unchanged": true
+  },
+  "operations": {
+    "new_execution_branch": true,
+    "draft_pr": true,
+    "issue_2_report_and_readback": true,
+    "predictive_fits": 0,
+    "new_encodings": 0,
+    "model_downloads": 0,
+    "new_independent_label_readings": 0,
+    "new_target_label_generation": 0,
+    "paid_external_calls": 0,
+    "corpus_repair_replay": false,
+    "production_admission": false,
+    "merge_authorized": false,
+    "automatic_next_study": false
+  },
+  "historical_status": {
+    "pr56_57": "REFERENCE_INSUFFICIENT_FOR_PRIMARY",
+    "personalization": "UNTESTED",
+    "pr32": "VERIFIED_COMPLETE_PRIMARY_FAILURE_40_OF_82",
+    "pr20": "INCOMPLETE_NUMERICALLY_UNRESOLVED",
+    "pr27": "POST_HOC_DIAGNOSTIC",
+    "pr18_execution_authorized": false
+  }
+}

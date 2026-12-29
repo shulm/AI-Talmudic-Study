@@ -1,5 +1,14 @@
 # Research handoff — updated 2026-12-29
 
+## Source-incidence feasibility after completed PR #56/#57 — 2026-12-29
+
+The empirical pilot is complete as **REFERENCE_INSUFFICIENT_FOR_PRIMARY** in PR #56 `5c01c723975430b528508d58bfe9f5ad0813897f` and PR #57 `b5fbe7f2f7f50f5b547b8d72728b0cf32fc44e24`. Its selected frame had 87 families, below the necessary 92 before review; 11 retained families yielded 25 local observations, with four observations provisionally linked across families. No real predictive fit ran. The 5/60 lexical and 3/60 E5 retrieval counts remain compromised by masking damage. Older instructions to start that pilot below are historical.
+
+Next task: [source-incidence census and renderer prompt](research/decision_functions_2026-12-29/bavli_source_incidence_feasibility_v1/NEXT_AGENT_PROMPT.md), [review](research/decision_functions_2026-12-29/bavli_source_incidence_feasibility_v1/README.md), [machine contract](research/decision_functions_2026-12-29/bavli_source_incidence_feasibility_v1/DESIGN.json). Reuse the pinned PR #53 release. Measure losses at each selection filter, find and independently check a candidate five-block allocation before planning more readings, and fix neutral rendering on exposed/constructed cases. This assignment authorizes no new independent label readings, encoder use or prediction fits. A candidate witness supports a targeted future review plan only.
+
+Check issue #2 for current ownership. Preserve holds, exposure, producer data, admission flags and all old outcomes. No corpus rebuild, source repair or merge is part of this assignment. This package is prospective; it records no new census or search execution.
+
+
 ## Empirical text-to-decision assignment — 2026-12-29
 
 Start the new empirical investigation with [the fresh-agent prompt](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/NEXT_AGENT_PROMPT.md), [experimental specification](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/EXPERIMENT_SPEC.md), and [dataset assessment](research/decision_functions_2026-12-29/bavli_decision_geometry_pilot_v1/ASSESSMENT.md).
