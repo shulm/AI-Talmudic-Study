@@ -1,5 +1,9 @@
 # Research handoff — updated 2026-12-29
 
+## Decision supply S01 — 2026-12-31
+
+SUPPLY_AUDIT_COMPLETE from PR62 assignment fd7dabb3c108a557e6259724e4fedc37a7acdb40. [Report](research/decision_functions_2026-12-31/bavli_decision_supply_audit_v1/runs/s01/REPORT.md) and [handoff](research/decision_functions_2026-12-31/bavli_decision_supply_audit_v1/runs/s01/NEXT_HANDOFF.md). Paired review of 34 new families plus cached evidence produced inventory clearances of 0, 1, 2 and 0 in frozen target order. No eight-family history. The 12 frozen background candidates stayed unopened. This inventory grants no training permission. Keep PR61 FIXED_WITNESS_REFUTED and the 97/100 background shortfall. Do not rerun its stopped review, replace failed nominations, repeat searches or start another study automatically.
+
 ## Coordinated PR #60/#61 review and decision-supply inventory — 2026-12-31
 
 The current result is **FIXED_WITNESS_REFUTED**, delivered by PR #61 at `31629d1d5c4e1308a423c25de4b1c5ed255beeb3`. Public independent review reproduced all 223 event links, the one-event support failure and the full 216-row / 187-family optimistic remainder. Its source exclusions are paired AI judgments; no private scholarly rereading was performed during supervision.
