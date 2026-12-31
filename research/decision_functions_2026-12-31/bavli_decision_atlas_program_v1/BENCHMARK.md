@@ -27,6 +27,8 @@ For each target cluster and outer fold:
 5. Require at least 50 background holder-family observations from at least 20 independent components. Otherwise this target-fold episode is structurally ineligible before any score.
 6. Query all eligible target observations in the held-out fold, one per selected family. No additional target or donor labels are accessible to the learner.
 
+A target-fold combination with fewer than four eligible target-history families, no donor with four eligible disjoint history families, no held-out target queries, or insufficient common background is structurally ineligible. Freeze its reason. Do not reduce history size, borrow query-family observations, replace donors after reading positions or change folds.
+
 Write the episode list, history IDs, donor IDs, background membership, queries, folds, admission receipts, code/config hashes and pending-attempt ledger to BENCHMARK_FREEZE.json before training or producing predictions. Evaluation labels remain in a scorer-only artifact.
 
 ### Fixed execution gate
@@ -49,7 +51,7 @@ Counterbalance menu ordering with a deterministic family-level hash independent 
 
 Use character TF-IDF with `char_wb` n-grams 3–5, sublinear term frequency, L2 normalization, maximum 20,000 features. Fit one vocabulary per target-fold using only its common background neutral question/condition and all-proposition text. Transform histories and queries with that vocabulary. Do not use the explorer's all-corpus index, a global vocabulary or a test-fitted embedding.
 
-Let v(q) denote the vector of question plus conditions, and v(a) the vector of a standalone proposition. No new encoder download, fine-tuning or external model prediction.
+Let v(q) denote the vector of question plus conditions, and v(a) the vector of a standalone proposition. If either vector has zero norm, define its cosine similarity as zero. No new encoder download, fine-tuning or external model prediction.
 
 ## 4. Five fixed probability methods
 
@@ -65,7 +67,7 @@ For each background observation and each of its candidate propositions, form spa
 
 `x(q,a) = [v(q), v(a), v(q) elementwise-multiplied-by v(a)]`.
 
-The binary training target is one for the documented chosen proposition, zero for the other supplied propositions. Weight every option row by the inverse of the number of holder observations in its dependency component times the number of alternatives, so each component has equal aggregate weight.
+The binary training target is one for the documented chosen proposition, zero for the other supplied propositions. For option j of background observation i, use sample_weight w_ij = 1 / (N_c(i) * |A_i|), where N_c(i) is the number of eligible background holder-family observations in i's dependency component and |A_i| is its menu size. Summing over options and observations gives each component aggregate weight one.
 
 Fit one L2 logistic regression with C=1, intercept enabled, no class reweighting, maximum 1000 iterations and tolerance 1e-4 using the installed CPU library. Freeze solver and version before fit; use a deterministic supported solver. No parameter search. At query time apply softmax to its option logits to obtain the local-menu probability vector P(a).
 

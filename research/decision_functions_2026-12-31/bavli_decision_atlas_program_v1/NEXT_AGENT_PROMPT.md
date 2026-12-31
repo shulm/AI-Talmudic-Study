@@ -43,7 +43,7 @@ Use independent source readers blind to producer choices and independent negativ
 
 Work through the entire tractate queue. Use up to three child agents for independent producer/reviewer work, respecting clean contexts and task leases. The coordinator owns integration.
 
-Checkpoint after each tractate and sealed stage, then continue. Finish the bank, explorer and descriptive report even when cases are invalid or no scholar reaches the old eight-family threshold. A failed benchmark gate skips fitting only.
+Checkpoint after each tractate and sealed stage, then continue. Complete all nine discovery frames, freeze the global review frames and thirty-target dossier list, and only then start paired independent reviews. Give cross-tractate dependency families one canonical owner and global review claim. Finish the bank, explorer and descriptive report even when cases are invalid or no scholar reaches the old eight-family threshold. A failed benchmark gate skips fitting only.
 
 Do not stop after eight cases, one tractate, a negative finding or a closed background gate. Do not request routine approval between stages already covered by this programme. If a context/session limit intervenes, save exact progress and the next action so the same programme can resume; do not claim completion or create another small task.
 

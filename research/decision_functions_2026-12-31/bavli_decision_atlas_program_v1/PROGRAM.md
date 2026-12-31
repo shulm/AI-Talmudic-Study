@@ -65,7 +65,9 @@ Raw and normalized text are separate. Keep negation, polarity, qualifications an
 
 ## 6. Freeze and execute large independent review
 
-After each tractate's discovery pass, freeze that tractate's complete review lists before independent judgments are returned.
+Complete the nine permitted development-source discovery frames first, with per-tractate checkpoints and parallel producers. Then freeze all candidate and negative-review frames and the global identity-dossier target list from discovery incidence. Only after this global barrier may the independent review queues start. Dossiers are assembled later from the sealed local readings. No early tractate review result may influence the target list.
+
+At frame freeze, give each dependency family one canonical owner tractate: the earliest tractate in the frozen programme order containing an eligible focal candidate for that family. Register one global family claim and select/review its primary focal problem once. Other tractates retain occurrence coverage and cross-references. Negative-audit windows must come from eligible families with no positive candidate in the frozen frame, have one canonical owner, and cannot overlap another selected packet. Later-established merges preserve every original receipt and actual resource charge, but receive one component credit; no backfilling.
 
 Candidate review: choose up to 150 distinct development dependency families with candidate coherent problems. Allocate across chapters/source regions proportionally using the largest-remainder rule and stable-hash priorities. Resolve ties by canonical IDs. Freeze one primary focal problem per selected family by source order then ID; retain other problems as provisional bank records. Record population sizes and inclusion probabilities. Sparse tractates contribute fewer cases; do not transfer their quota or invent records.
 
@@ -73,7 +75,7 @@ Missed-case audit: independently sample up to 30 non-overlapping, in-scope devel
 
 Two clean independent reader contexts receive raw source, necessary permitted context and a blank contract, without producer conclusions, target identities, expected outcome, model scores or allocation role. Source readers necessarily see the text's conclusions. Seal each original reading before comparison. Record model/session identity and access controls accurately; instructions and directories on a shared host are not OS isolation.
 
-Use batches of at most 12 packets and 512 total source-segment entries, whichever limit is reached first. Each packet has at most 128 segment entries. Required context must not be truncated to obtain eligibility. Additional context reviews may consume the common 200-unit follow-up pool; otherwise keep the case unresolved.
+Use batches of at most 12 packets and 512 total source-segment entries, whichever limit is reached first. Each packet has at most 128 segment entries. Before any model delivery, assert that every focal, overlap, padding, continuation and linked-core coordinate is outside the protected reserve and unauthorized holds. Required context must not be truncated to obtain eligibility. Additional context reviews may consume the common 200-unit follow-up pool; otherwise keep the case unresolved.
 
 Review topic, coherent question, competing maintained propositions, roles, continuation, attribution, scope and dependence together. Mere substring evidence or paired AI agreement does not establish human scholarly validation. Retain accepted, contradicted and unresolved judgments with reasons. Material disputes may receive one adjudication; no repeated voting until agreement.
 
@@ -85,7 +87,7 @@ If the negative audit finds a missed decision, retain an `audit_discovery` recor
 
 Index every encountered name surface and local role. Keep local speaker occurrences, textual attribution clusters and historical-person hypotheses as different entities, with proposed links, alternative identities, collisions and evidence against a merge.
 
-After all discovery manifests are frozen, select up to 30 dossier targets by distinct development candidate-family incidence, then canonical-ID tie-break. Freeze this list before paired review outcomes or model results are used to choose targets. Cases outside these dossiers remain represented; lack of a dossier is not evidence of historical identity.
+At the global discovery barrier, select up to 30 dossier targets by distinct development candidate-family incidence, then canonical-ID tie-break. Freeze this list before any paired independent review starts. Cases outside these dossiers remain represented; lack of a dossier is not evidence of historical identity.
 
 After local readings are sealed, two independent dossier readers assess each target using reviewed/cached evidence and the necessary registry alternatives. Each dossier has at most 128 source entries; additional required review consumes the shared follow-up pool. A repeated spelling is insufficient. An identical counterpart or reporting chain is not a universal requirement. Preserve unresolved links.
 

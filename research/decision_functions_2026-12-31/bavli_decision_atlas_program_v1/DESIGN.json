@@ -87,7 +87,8 @@
     "resplit_after_results": false,
     "reserved_coordinates_explicitly_not_semantically_reviewed": true,
     "preexisting_reservations_preserved": true,
-    "prior_exposure_cutoff": "All recorded prior development/source contact through PR64 and any later completed or active work; reconcile before freeze"
+    "prior_exposure_cutoff": "All recorded prior development/source contact through PR64 and any later completed or active work; reconcile before freeze",
+    "packet_guard_all_delivered_coordinates": true
   },
   "review": {
     "positive_families_per_tractate_max": 150,
@@ -117,7 +118,11 @@
     "reader_outputs_sealed_before_comparison": true,
     "human_validated": false,
     "production_admitted": false,
-    "additional_context_and_adjudication_shared_pool_max": 200
+    "additional_context_and_adjudication_shared_pool_max": 200,
+    "global_discovery_and_dossier_target_freeze_before_independent_review": true,
+    "cross_tractate_family_owner": "earliest programme-order tractate with an eligible focal candidate; one global family claim; other occurrences cross-referenced",
+    "negative_frame": "eligible no-decision windows in families without positive candidates; canonical owner; no overlap with another selected packet",
+    "late_merges": "preserve all receipts and actual charges; single component credit; no backfill"
   },
   "identity": {
     "all_surface_forms_indexed": true,
@@ -163,7 +168,15 @@
     "max_target_clusters": 30,
     "gate_construction_frozen_once": true,
     "hyperparameter_multiplier": 1,
-    "source_heldout_canonical_option_order": "stable_hash_independent_of_choice"
+    "source_heldout_canonical_option_order": "stable_hash_independent_of_choice",
+    "structurally_ineligible_if": [
+      "fewer_than_four_target_history_families",
+      "no_four_family_disjoint_donor",
+      "no_heldout_target_queries",
+      "insufficient_common_background"
+    ],
+    "sample_weight": "1/(background_holder_family_observations_in_component * observation_menu_size)",
+    "cosine_zero_vector_value": 0
   },
   "resources": {
     "paid_external_calls": 0,
@@ -194,7 +207,16 @@
     "production_promotions": 0,
     "source_corpus_rebuilds": 0,
     "new_assignment_needed_between_authorized_stages": false,
-    "required_source_pass_completion": "all permitted development coordinates semantically screened; reserved/held exclusions separately accounted; unprocessed or source-access-blocked coordinates cannot be called screened"
+    "required_source_pass_completion": "all permitted development coordinates semantically screened; reserved/held exclusions separately accounted; unprocessed or source-access-blocked coordinates cannot be called screened",
+    "global_stage_order": [
+      "all_nine_discovery_frames",
+      "global_review_frames_and_identity_target_freeze",
+      "paired_source_and_negative_audit",
+      "paired_identity_dossiers_and_followups",
+      "bank_atlas_explorer_and_descriptive_analysis",
+      "one_benchmark_gate_and_conditional_execution",
+      "final_delivery"
+    ]
   },
   "terminal_statuses": [
     "PROGRAM_COMPLETE_BENCHMARK_EXECUTED",
