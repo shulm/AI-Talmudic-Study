@@ -92,12 +92,18 @@
     "source_choices_seen_by_reference_readers": true,
     "blind_to_producer_labels_and_expected_holder": true,
     "blind_to_previous_block_and_shortfall": true,
-    "freeze_local_readings_before_identity_dossiers": true,
     "seal_each_reading_before_comparison": true,
     "source_evidence_private": true,
     "holdout_choice_labels_public": false,
     "human_validated": false,
-    "record_reader_identity_and_access_controls": true
+    "record_reader_identity_and_access_controls": true,
+    "freeze_personal_local_readings_before_identity_dossiers": true,
+    "execution_order": [
+      "complete_and_seal_personal_packet_readings",
+      "complete_and_seal_four_paired_identity_dossiers_and_relevant_adjudications",
+      "evaluate_background_gate_once",
+      "if_gate_met_review_prefrozen_background_packets_otherwise_leave_unopened"
+    ]
   },
   "identity_layers": [
     "local_named_holder",
