@@ -1,0 +1,115 @@
+{
+  "study_id": "bavli_outside_graph_disputes_v1",
+  "status": "PROSPECTIVE_NOT_EXECUTED",
+  "parent": "b16b33698de19d87e727ee142cb83c25a3440c95",
+  "freeze_s01": "e2a36e7e69265b82f6faf0c6f928cba87afa94c5",
+  "pr60": "150052210fa62eb052e25786b995372cf1ead9d1",
+  "pr61": "31629d1d5c4e1308a423c25de4b1c5ed255beeb3",
+  "pr61_status": "FIXED_WITNESS_REFUTED",
+  "source": {
+    "integration_commit": "a8e086d5a8bb8fed8e001ad62a21014c2629a5fd",
+    "release_id": "bavli_v1_c3925a513961",
+    "release_content_sha256": "c3925a513961fd1edf4aec6047dd808c8db7345f58804ff57c75741579f1d82c",
+    "input_manifest_sha256": "ed61412746625f9259239cb77c51e264124072a7d97d71fd6a1d088f2ad0db10",
+    "rebuild_authorized": false,
+    "refresh_authorized": false
+  },
+  "scope": {
+    "source_tractates": [
+      "Bava Kamma",
+      "Bava Metzia",
+      "Shabbat",
+      "Eruvin",
+      "Beitzah",
+      "Pesachim",
+      "Sukkah",
+      "Moed Katan",
+      "Berakhot"
+    ],
+    "topics": [
+      "civil_property",
+      "prayer",
+      "festival_shabbat_procedure"
+    ],
+    "whole_release_metadata_summaries": true,
+    "scored_component_size_excluded_at": 500,
+    "holds_preserved": true,
+    "prior_exposure_union_required": true
+  },
+  "priority_people": [
+    "per_485e1ea014e67304fc39",
+    "per_64caaaee6ea6bf838e2a",
+    "per_834d1750783536cd778a",
+    "per_ef691880b5507deb6e36"
+  ],
+  "graph": {
+    "events.gz": "3bf288aae303a4c5b1eda162d25d36200156ed3497ab1d4562aaff2db989c7d5",
+    "graph.gz": "bed327442e96f1cd5e4117369bf3d0c9068802f7b0627743ce344ac97a03700f",
+    "anchor_count": 2470,
+    "root_count": 1194,
+    "exclude_entire_C_roots": true
+  },
+  "run": "runs/o01",
+  "primary_unit": "independent outside source family with one adjudicated procedure dispute",
+  "limits": {
+    "discovery_passes": 1,
+    "focus_width_segments": 3,
+    "context_each_side": 8,
+    "max_segment_entries_per_packet": 96,
+    "max_families": 24,
+    "batch": 6,
+    "readers": 2,
+    "max_initial_assessments": 48,
+    "max_adjudications": 6,
+    "max_assessment_units": 54,
+    "max_focal_problems_per_component": 1,
+    "reserves": 0,
+    "backfill": false,
+    "max_discovery_wall_seconds": 1800,
+    "max_index_rss_bytes": 4294967296
+  },
+  "order": [
+    "priority before other",
+    "same segment before adjacent",
+    "fewer unresolved weak links",
+    "SHA256 of UTF-8 outside-v1|family|anchor",
+    "family",
+    "anchor"
+  ],
+  "statuses": [
+    "COMPLETE",
+    "PARTIAL_RESOURCE_LIMIT",
+    "ACCESS_BLOCKED",
+    "COORDINATION_ALREADY_ASSIGNED"
+  ],
+  "verdicts": [
+    "SUPPORTED_OUTSIDE_FRESH",
+    "SUPPORTED_DEPENDENT_OR_EXPOSED",
+    "NOT_A_PROCEDURE_DISPUTE",
+    "UNRESOLVED"
+  ],
+  "operations": {
+    "new_historical_identity_dossiers": 0,
+    "prediction": 0,
+    "training": 0,
+    "solver": 0,
+    "encoder": 0,
+    "paid_calls": 0,
+    "downloads": 0,
+    "production_admission": false,
+    "merge": false,
+    "automatic_followup": false
+  },
+  "coordination": {
+    "overlap_branch": "execution/outside60",
+    "exclude_screened_and_reserved_roots": true,
+    "require_contact_ledger": true,
+    "reuse_existing_work": true
+  },
+  "dispatch": {
+    "requires_exclusive_atlas_partition": true,
+    "coordination": "https://github.com/shulm/AI-Talmudic-Study/issues/2#issuecomment-8265328986",
+    "pr64_screen": "d3f264874c8e8b4d2c72913cad2efbb947e521c8",
+    "otherwise": "COORDINATION_ALREADY_ASSIGNED"
+  }
+}
