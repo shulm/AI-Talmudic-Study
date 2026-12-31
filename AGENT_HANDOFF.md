@@ -1,5 +1,9 @@
 # Research handoff — updated 2026-12-29
 
+## Fixed C source review after PR 60 — 2026-12-31
+
+**FIXED_WITNESS_REFUTED.** PR 58 was already executed by PR 60 at 150052210fa62eb052e25786b995372cf1ead9d1. Do not rerun its searches or release more packets. The first eight paired readings broke the saved C allocation. [Report](research/decision_functions_2026-12-31/bavli_witness_source_review_v1/REVIEW_REPORT.md) and [next handoff](research/decision_functions_2026-12-31/bavli_witness_source_review_v1/NEXT_HANDOFF.md). Earlier prospective instructions below are historical. No corpus-wide impossibility claim or predictive experiment.
+
 ## Source-incidence feasibility after completed PR #56/#57 — 2026-12-29
 
 The empirical pilot is complete as **REFERENCE_INSUFFICIENT_FOR_PRIMARY** in PR #56 `5c01c723975430b528508d58bfe9f5ad0813897f` and PR #57 `b5fbe7f2f7f50f5b547b8d72728b0cf32fc44e24`. Its selected frame had 87 families, below the necessary 92 before review; 11 retained families yielded 25 local observations, with four observations provisionally linked across families. No real predictive fit ran. The 5/60 lexical and 3/60 E5 retrieval counts remain compromised by masking damage. Older instructions to start that pilot below are historical.
