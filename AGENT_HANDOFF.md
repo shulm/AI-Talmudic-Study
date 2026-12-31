@@ -1,5 +1,14 @@
 # Research handoff — updated 2026-12-29
 
+## Coordinated PR #60/#61 review and decision-supply inventory — 2026-12-31
+
+The current result is **FIXED_WITNESS_REFUTED**, delivered by PR #61 at `31629d1d5c4e1308a423c25de4b1c5ed255beeb3`. Public independent review reproduced all 223 event links, the one-event support failure and the full 216-row / 187-family optimistic remainder. Its source exclusions are paired AI judgments; no private scholarly rereading was performed during supervision.
+
+The next single assignment is the bounded [decision-supply audit](research/decision_functions_2026-12-31/bavli_decision_supply_audit_v1/NEXT_AGENT_PROMPT.md), with [review](research/decision_functions_2026-12-31/bavli_decision_supply_audit_v1/README.md) and [machine limits](research/decision_functions_2026-12-31/bavli_decision_supply_audit_v1/DESIGN.json). Check issue #2 for ownership. It measures source-supported decision supply for the four deficient identity hypotheses before any new allocation. At most 12 new families per identity, plus a pre-frozen conditional background block of at most 12; paired source reviews and separate identity dossiers; no solver, predictive fit, paid service, corpus repair, production admission or merge.
+
+This new task has its own namespace and source-review scope. Do not repeat PR #58/#60 searches, resume PR #61's stopped 76-family review, rewrite sealed evidence or silently repair the old witness. Earlier prospective instructions below are historical. Personalization remains untested.
+
+
 ## Fixed C source review after PR 60 — 2026-12-31
 
 **FIXED_WITNESS_REFUTED.** PR 58 was already executed by PR 60 at 150052210fa62eb052e25786b995372cf1ead9d1. Do not rerun its searches or release more packets. The first eight paired readings broke the saved C allocation. [Report](research/decision_functions_2026-12-31/bavli_witness_source_review_v1/REVIEW_REPORT.md) and [next handoff](research/decision_functions_2026-12-31/bavli_witness_source_review_v1/NEXT_HANDOFF.md). Earlier prospective instructions below are historical. No corpus-wide impossibility claim or predictive experiment.
