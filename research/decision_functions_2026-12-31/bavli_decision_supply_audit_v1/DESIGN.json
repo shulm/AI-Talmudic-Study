@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "study_id": "bavli_decision_supply_audit_v1",
+  "assignment_date": "2026-12-31",
+  "status": "PROSPECTIVE_NOT_EXECUTED",
+  "purpose": "Measure source-supported decision supply before considering a new allocation; do not repair the refuted witness",
+  "parents": {
+    "pr60": "150052210fa62eb052e25786b995372cf1ead9d1",
+    "pr61": "31629d1d5c4e1308a423c25de4b1c5ed255beeb3",
+    "pr61_status": "FIXED_WITNESS_REFUTED",
+    "pr61_freeze": "9553cfba3af04c4cde2b7a02c8826cc4bb5a4412"
+  },
+  "source": {
+    "integration_commit": "a8e086d5a8bb8fed8e001ad62a21014c2629a5fd",
+    "release_id": "bavli_v1_c3925a513961",
+    "release_content_sha256": "c3925a513961fd1edf4aec6047dd808c8db7345f58804ff57c75741579f1d82c",
+    "input_manifest_sha256": "ed61412746625f9259239cb77c51e264124072a7d97d71fd6a1d088f2ad0db10",
+    "rebuild_authorized": false,
+    "refresh_authorized": false
+  },
+  "scope": {
+    "source_tractates": [
+      "Bava Kamma",
+      "Bava Metzia",
+      "Shabbat",
+      "Eruvin",
+      "Beitzah",
+      "Pesachim",
+      "Sukkah",
+      "Moed Katan",
+      "Berakhot"
+    ],
+    "topics": [
+      "civil_property",
+      "prayer",
+      "festival_shabbat_procedure"
+    ],
+    "whole_release_metadata_summaries": true,
+    "scored_component_size_excluded_at": 500,
+    "holds_preserved": true,
+    "prior_exposure_union_required": true
+  },
+  "targets": [
+    {
+      "person": "per_485e1ea014e67304fc39",
+      "old_block": "development_query",
+      "invalid_event": 13978
+    },
+    {
+      "person": "per_64caaaee6ea6bf838e2a",
+      "old_block": "development_support",
+      "invalid_event": 48869
+    },
+    {
+      "person": "per_834d1750783536cd778a",
+      "old_block": "evaluation_support",
+      "invalid_event": 11593
+    },
+    {
+      "person": "per_ef691880b5507deb6e36",
+      "old_block": "evaluation_support",
+      "invalid_event": 35583
+    }
+  ],
+  "selection": {
+    "frozen_before_new_source_reading": true,
+    "metadata_universe": "Pinned C events/graph for the four named identity hypotheses, plus eligible nonpersonal background leads",
+    "repeat_pr61_eight_read_families": false,
+    "discard_or_replace_after_reading": false,
+    "one_focal_problem_per_strong_family": true,
+    "per_identity_new_family_cap": 12,
+    "background_new_family_cap": 12,
+    "total_unique_new_focal_family_cap": 60,
+    "personal_order": "Previously nominated and still-unopened candidate families first; then all remaining eligible metadata leads; sort each tier by canonical family ID then anchor segment ID; reuse a shared packet without backfilling a consumed slot",
+    "background_order": "Families outside all 15 original personal identities and original personal assigned families; no known alias collision or known strong/weak dependency with personal packet set; sort by canonical family ID then anchor; exposed material may be used for background only",
+    "freeze_background_with_personal_manifest": true,
+    "background_opening_gate": "At least one target has >=8 distinct source-supported decision families meeting original historical identity and exposure requirements, with no unresolved blocking dependency; necessary local condition only, no split or global feasibility claim",
+    "candidate_counts_are_not_decision_counts": true
+  },
+  "review": {
+    "focal_readers_per_family": 2,
+    "max_initial_focal_assessments": 120,
+    "identity_dossiers": 4,
+    "readers_per_dossier": 2,
+    "max_initial_dossier_assessments": 8,
+    "max_additional_adjudications": 12,
+    "max_total_assessment_units": 140,
+    "batch_families": 8,
+    "max_context_segment_entries_per_packet": 96,
+    "max_context_segment_entries_per_identity_dossier": 96,
+    "context_overflow_status": "UNRESOLVED_CONTEXT_LIMIT",
+    "source_choices_seen_by_reference_readers": true,
+    "blind_to_producer_labels_and_expected_holder": true,
+    "blind_to_previous_block_and_shortfall": true,
+    "freeze_local_readings_before_identity_dossiers": true,
+    "seal_each_reading_before_comparison": true,
+    "source_evidence_private": true,
+    "holdout_choice_labels_public": false,
+    "human_validated": false,
+    "record_reader_identity_and_access_controls": true
+  },
+  "identity_layers": [
+    "local_named_holder",
+    "textual_attribution_cluster_supported",
+    "historical_person_link_supported",
+    "unresolved",
+    "contradicted"
+  ],
+  "required_fields": [
+    "family_id",
+    "focal_problem_id",
+    "source_digest",
+    "required_context",
+    "scope",
+    "neutral_question",
+    "material_conditions",
+    "competing_propositions",
+    "holder_role",
+    "reporter_chain",
+    "local_position_evidence",
+    "identity_hypothesis",
+    "identity_evidence",
+    "dependency_status",
+    "historical_exposure",
+    "reference_only_access",
+    "review_provenance",
+    "permitted_use"
+  ],
+  "accounting": {
+    "source_supported_counts_separate_from_optimistic_upper_counts": true,
+    "unreviewed_not_accepted": true,
+    "unresolved_not_accepted": true,
+    "one_observation_per_holder_and_independent_family": true,
+    "linked_family_components_count_once": true,
+    "overlap_with_old_other_scholars_or_blocks_recorded": true,
+    "background_shortfall_separate": 3,
+    "old_allocation_unchanged": true,
+    "full_metadata_universe_is_not_fully_source_reviewed": true,
+    "no_population_yield_inference": true,
+    "original_rule_usable_lower_bound_requires_all_debts_cleared": true,
+    "textual_cluster_counts_do_not_qualify_historical_person_claim": true
+  },
+  "operations": {
+    "new_execution_branch": true,
+    "draft_pr": true,
+    "issue_2_claim_and_report": true,
+    "complete_one_bounded_inventory_without_intermediate_permission": true,
+    "paid_external_calls": 0,
+    "new_model_downloads": 0,
+    "encoder_runs": 0,
+    "predictive_fits": 0,
+    "allocation_solver_calls": 0,
+    "old_suite_replays": 0,
+    "corpus_rebuilds": 0,
+    "production_admissions": 0,
+    "merges": 0,
+    "new_source_only_reviews_permitted_when_agent_is_given_this_assignment": true,
+    "private_formulation_and_position_annotation_for_source_validation": true,
+    "automatic_next_study": false,
+    "original_sealed_artifacts_read_only": true
+  },
+  "terminal_statuses": [
+    "SUPPLY_AUDIT_COMPLETE",
+    "SUPPLY_AUDIT_PARTIAL_RESOURCE_LIMIT",
+    "ACCESS_BLOCKED",
+    "COORDINATION_ALREADY_ASSIGNED"
+  ],
+  "historical_status": {
+    "pr56_57": "REFERENCE_INSUFFICIENT_FOR_PRIMARY",
+    "pr60": "CONDITIONAL_CANDIDATE_ALLOCATION_FOUND",
+    "pr61": "FIXED_WITNESS_REFUTED",
+    "personalization": "UNTESTED",
+    "pr32": "VERIFIED_COMPLETE_PRIMARY_FAILURE_40_OF_82",
+    "pr20": "INCOMPLETE_NUMERICALLY_UNRESOLVED",
+    "pr27": "POST_HOC_DIAGNOSTIC",
+    "pr18_execution_authorized": false
+  }
+}
