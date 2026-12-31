@@ -1,5 +1,19 @@
 # Research handoff — updated 2026-12-29
 
+## Larger decision-atlas programme after completed PR #63 — 2026-12-31
+
+The user requested substantially larger work. Completed PR #64 at `d3f264874c8e8b4d2c72913cad2efbb947e521c8` is the execution base; reuse its screen and all contacts. PR #65 at `f466f208857436fa775e1fa30e2a6f092c4e7f97` is a method supplement under atlas ownership, not a separately dispatched small run. PR #63 at `b16b33698de19d87e727ee142cb83c25a3440c95` completed the four-ID S01 inventory and exhausted its finite fresh graph frame; do not repeat it or merely raise its per-ID cap.
+
+The new single assignment is [the decision-atlas master prompt](research/decision_functions_2026-12-31/bavli_decision_atlas_program_v1/NEXT_AGENT_PROMPT.md), with [programme contract](research/decision_functions_2026-12-31/bavli_decision_atlas_program_v1/PROGRAM.md), [machine limits](research/decision_functions_2026-12-31/bavli_decision_atlas_program_v1/DESIGN.json), [resumable queue](research/decision_functions_2026-12-31/bavli_decision_atlas_program_v1/TASKS.json) and [conditional benchmark](research/decision_functions_2026-12-31/bavli_decision_atlas_program_v1/BENCHMARK.md). Check issue #2 for ownership, then continue through the nine permitted tractates and all encountered scholars.
+
+Mandatory work: source discovery beyond the old graph; source-disposition coverage; up to 1,350 paired candidate-family reviews plus 270 paired negative-screen audits; 30 paired identity dossiers; a shared 200-unit follow-up pool; JSONL/SQLite bank, local explorer, atlas and descriptive research. Maximum 3,500 independent assessment units. Source discovery is additional and metered separately.
+
+This is a new authorized programme with its own research-use contract. It permits prior-exposed developmental evidence under new versioned scoped admission, and conditional CPU benchmarking in the new namespace. It does not change old permissions, production admission or historical outcomes. Protected reserve remains unopened/unscored. No paid calls, old-study replay, allocation search, source rebuild, production promotion or merge.
+
+Complete mandatory outputs despite invalid cases or failure of the predictive gate. Checkpoint and continue automatically across stages and context limits. Earlier small-task prospective instructions below are historical.
+
+
+
 ## Outside-graph discovery after S01
 
 [Discovery report](research/decision_functions_2026-12-31/bavli_outside_graph_v1/REPORT.md). The single-reader screen found six local contrasts, including one application of competing definitions. Carry forward the reference-only contacts in review.json. No new qualified historical links or training permission. Do not reopen the S01 background or the refuted witness.
