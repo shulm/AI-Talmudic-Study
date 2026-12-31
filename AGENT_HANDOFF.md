@@ -1,5 +1,9 @@
 # Research handoff — updated 2026-12-29
 
+## PR 64 Shabbat verification
+
+[Independent review](research/decision_functions_2026-12-31/shabbat64_verification/REPORT.md) of cases 42, 57 and 58 confirms the local attributions only for development. No fresh history credit. Preserve the Shabbat 18a flour parallel, shared 155b Mishnah, unresolved external links and all REPLAY.json contacts. No residual atlas discovery was undertaken.
+
 ## Outside-graph discovery after S01
 
 [Discovery report](research/decision_functions_2026-12-31/bavli_outside_graph_v1/REPORT.md). The single-reader screen found six local contrasts, including one application of competing definitions. Carry forward the reference-only contacts in review.json. No new qualified historical links or training permission. Do not reopen the S01 background or the refuted witness.
