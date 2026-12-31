@@ -1,5 +1,9 @@
 # Research handoff — updated 2026-12-29
 
+## O01 · proposed outside-graph procedure-dispute inventory
+
+[PR63 review](research/decision_functions_2026-12-31/bavli_outside_graph_disputes_v1/README.md) and [next-agent prompt](research/decision_functions_2026-12-31/bavli_outside_graph_disputes_v1/NEXT_AGENT_PROMPT.md). Planning only. Check current issue #2, PRs and overlapping execution/outside60 work before claiming. No duplicate discovery or readings. The target is new source-supported local disputes outside every PR60 C root, subject to accumulated exposure and hold restrictions. At most 24 families and 54 assessments. No allocation, training, production admission or merge. Preserve the closed S01 gate and PR61 refutation.
+
 ## Decision supply S01 — 2026-12-31
 
 SUPPLY_AUDIT_COMPLETE from PR62 assignment fd7dabb3c108a557e6259724e4fedc37a7acdb40. [Report](research/decision_functions_2026-12-31/bavli_decision_supply_audit_v1/runs/s01/REPORT.md) and [handoff](research/decision_functions_2026-12-31/bavli_decision_supply_audit_v1/runs/s01/NEXT_HANDOFF.md). Paired review of 34 new families plus cached evidence produced inventory clearances of 0, 1, 2 and 0 in frozen target order. No eight-family history. The 12 frozen background candidates stayed unopened. This inventory grants no training permission. Keep PR61 FIXED_WITNESS_REFUTED and the 97/100 background shortfall. Do not rerun its stopped review, replace failed nominations, repeat searches or start another study automatically.
